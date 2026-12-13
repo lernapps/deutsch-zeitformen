@@ -151,9 +151,10 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: "x", seed: 1 }
+            - { answer: "lachte", seed: 1 }
           rejected:
-            - { answer: "y", seed: 1 }
+            - { answer: "lacht", seed: 1 }
+            - { answer: "lachten", seed: 1 }
       - type: single-choice
         id: fehler-finden
         text: "„Gestern singt die Ente im Garten.“ Was stimmt an dem Satz nicht?"
