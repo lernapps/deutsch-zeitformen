@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Präsens und Präteritum
+summary: |
+  Der Zeitstrahl kommt dazu: ein Pfeil zeigt das Jetzt. Das Präsens steht beim Jetzt, das Präteritum davor. Du legst
+  Sätze auf den Strahl, bildest beide Zeitformen und lernst, wofür man sie braucht.
+pages: [zeitstrahl]

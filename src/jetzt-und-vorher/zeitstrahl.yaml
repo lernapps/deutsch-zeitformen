@@ -1,0 +1,161 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Zeitstrahl
+description: "Präsens und Präteritum auf dem Zeitstrahl: Zeitangabe und Verbform zeigen, ob etwas jetzt ist oder vorbei."
+competencies: [tempus-praesens-praeteritum]
+blocks:
+  - type: section
+    id: einstieg
+    title: Jetzt oder vorbei?
+    blocks:
+      - type: text
+        text: |
+          **Erinnerung:** Im Kapitel davor hast du das Präteritum gebildet: sang, strickte, ging.
+
+          Lies zwei Sätze: „Jetzt **singt** der Toaster.“ und „Gestern **sang** der Toaster.“ Der Toaster ist gleich.
+          Was ist anders? Das **Wann**. Auf dieser Seite lernst du, das Wann auf einem **Zeitstrahl** zu zeigen.
+          Probier es gleich aus: Wo liegt der Satz?
+      - type: vue-component
+        id: strahl-einstieg
+        component: Zeitstrahl
+        props:
+          modus: platz
+          plaetze: [vergangen, jetzt]
+          zeitformen: [praesens, praeteritum]
+          plaene: [zeit-akk, zeit-ohne]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "jetzt", seed: 1 }
+          rejected:
+            - { answer: "vergangen", seed: 1 }
+  - type: section
+    id: regel
+    title: So liest du den Strahl
+    blocks:
+      - type: text
+        text: |
+          Der Strahl läuft von links nach rechts, von früher nach später. Der Pfeil **jetzt** zeigt den Moment, in dem
+          jemand den Satz sagt. Was gerade passiert, liegt beim Pfeil. Was schon vorbei ist, liegt links davon: **vor
+          dem Jetzt**.
+
+          Zwei Dinge im Satz zeigen dir den Platz: die **Zeitangabe** (gestern, jetzt) und die **Verbform** (sang,
+          singt). Steht das Verb im **Präsens**, liegt der Satz beim Jetzt. Steht es im **Präteritum**, liegt er vor
+          dem Jetzt.
+      - type: table
+        caption: Zeitangabe und Verbform zeigen auf denselben Platz.
+        header: [Satz, Zeitangabe und Verbform, Platz]
+        rows:
+          - [Gerade singt die Ente., "gerade, singt (Präsens)", jetzt]
+          - [Gestern sang die Ente., "gestern, sang (Präteritum)", vor dem Jetzt]
+          - [Die Ente sang., "sang (Präteritum)", vor dem Jetzt]
+      - type: definition
+        term: Präsens
+        explanation: Die Zeitform für das, was jetzt geschieht. Merkwort Gegenwart. Beispiel „sie singt“.
+      - type: definition
+        term: Präteritum
+        explanation: Eine Zeitform für das, was vorbei ist. Merkwort Vergangenheit. Beispiel „sie sang“.
+      - type: definition
+        term: Zeitstrahl
+        explanation: Eine Linie von früher nach später. Der Pfeil „jetzt“ zeigt, wann jemand spricht. Jede Zeitform hat einen Platz darauf.
+  - type: section
+    id: merke
+    title: Wenn die Zeitangabe fehlt
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Nicht jeder Satz hat eine Zeitangabe. Dann entscheidet die Verbform allein: „Die Ente sang.“ liegt vor
+              dem Jetzt. Die Verbform zeigt den Platz immer, die Zeitangabe nur manchmal.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: true-false
+        id: zeitangabe-allein
+        text: "Stimmt das? Ohne Zeitangabe kann man nicht sagen, wo ein Satz auf dem Strahl liegt."
+        answer: false
+        explanation: "Die Verbform zeigt den Platz auch allein. „Die Ente sang.“ steht im Präteritum, also vor dem Jetzt."
+      - type: matching
+        id: satz-und-platz
+        text: Welcher Platz gehört zu welchem Satz?
+        pairs:
+          - left: Der Igel schläft gerade.
+            right: jetzt
+          - left: Der Igel schlief.
+            right: vor dem Jetzt
+        explanation: "„schläft“ ist Präsens und liegt beim Jetzt. „schlief“ ist Präteritum und liegt vor dem Jetzt."
+      - type: vue-component
+        id: strahl-platz
+        component: Zeitstrahl
+        props:
+          modus: platz
+          plaetze: [vergangen, jetzt]
+          zeitformen: [praesens, praeteritum]
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "jetzt", seed: 1 }
+          rejected:
+            - { answer: "vergangen", seed: 1 }
+      - type: vue-component
+        id: strahl-zeitform
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          plaetze: [vergangen, jetzt]
+          zeitformen: [praesens, praeteritum]
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "lachte", seed: 1 }
+            - { answer: "hat gelacht", seed: 1 }
+          rejected:
+            - { answer: "lacht", seed: 1 }
+            - { answer: "ist gelacht", seed: 1 }
+      - type: single-choice
+        id: welcher-platz
+        text: "„Letzte Woche kochte der Opa eine Suppe.“ Wo liegt der Satz?"
+        options:
+          - text: vor dem Jetzt
+            correct: true
+            info: "Richtig. „letzte Woche“ und „kochte“ (Präteritum) zeigen beide: Das ist vorbei."
+          - text: jetzt
+            correct: false
+            info: "Beim Jetzt stünde das Präsens: „kocht“. „kochte“ hat die Endung „-te“ wie das Präteritum."
+          - text: Man kann es nicht sagen.
+            correct: false
+            info: "Doch: Zeitangabe und Verbform zeigen den Platz. Beide sagen hier: vorbei."
+        explanation: "„letzte Woche“ und „kochte“ zeigen auf denselben Platz: vor dem Jetzt."
+      - type: text
+        text: |
+          Jetzt kennst du zwei Plätze auf dem Strahl. Auf der nächsten Seite bildest du Präsens und Präteritum in
+          allen Personen: ich sang, du sangst, wir sangen.

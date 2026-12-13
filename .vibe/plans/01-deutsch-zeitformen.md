@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: deutsch-zeitformen, first version
@@ -33,6 +33,7 @@ Zeitform im Text durch.
   sondern ein kurzer Absatz „Erinnerung“ am Kapitelanfang: structure.md erlaubt keine Recap-Seite für einen Baustein,
   den die App selbst übt (wie in E01). Recap-Seiten nur für `verb-konjugieren` (E01): am Anfang von Kap. 1 und, kompakt
   mit „werden“, von Kap. 4.
+- Kein `scope`: Die App hat keine offene Aufgabe (`open-task`) und folgt keinem Material des Creators.
 - Zeitstrahl (K-12) baue ich als erste App nach der Beschreibung; Satzbaukasten (K-15) kopiere ich aus
   lernapps/deutsch-wortarten (Branch `work`) mit Herkunft im Dateikopf.
 
@@ -309,10 +310,10 @@ futur/wiederholung. Erinnerungsabsatz am Anfang von Kap. 2, 3, 5.
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Satzbaukasten aus deutsch-wortarten kopieren (Herkunft im Kopf), Verben um praet, partizip2, hilfsverb, klasse ergänzen, Zeitangaben anlegen; SatzbaukastenZeitformen.ts mit inZeitform und Test mit 1000 Seeds; Größe gzip messen
 - [ ] Zeitstrahl (K-12) mit Logikmodul und Test: Modus platz, Plätze und Pfeile, Tabelle Platz → Zeitformen

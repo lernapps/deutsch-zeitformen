@@ -1,0 +1,143 @@
+# Texte für Kinder in den Komponenten Zeitstrahl, Verbtabelle und Fehlertext (Regeln #488, Nachtrag 3): Aufträge,
+# Namen und die Meldungen von reason, als Vorlagen mit Platzhaltern in geschweiften Klammern.
+# Zeitstrahl: {angabe} Zeitangabe, {verbform} Verbform im Satz, {zeitform} ihr Name, {platz} der richtige Platz,
+# {gewaehlt} der gewählte Platz oder die getippte Form, {verb} Infinitiv, {konjunktion}.
+
+# Namen
+- { id: zeitform.praesens, text: Präsens }
+- { id: zeitform.praeteritum, text: Präteritum }
+- { id: zeitform.perfekt, text: Perfekt }
+- { id: zeitform.plusquamperfekt, text: Plusquamperfekt }
+- { id: zeitform.futur1, text: Futur I }
+- { id: zeitform.futur2, text: Futur II }
+- { id: platz.vorvergangen, text: "vor dem Dann (vorbei)" }
+- { id: platz.vergangen, text: vor dem Jetzt }
+- { id: platz.jetzt, text: jetzt }
+- { id: platz.vorzukunft, text: "vor dem Dann (später)" }
+- { id: platz.zukunft, text: nach dem Jetzt }
+- { id: platz.immer, text: immer }
+- { id: verhaeltnis.vorher, text: vorher }
+- { id: verhaeltnis.gleichzeitig, text: gleichzeitig }
+- { id: verhaeltnis.nachher, text: nachher }
+- { id: textsorte.geschichte, text: "Schreib es so, wie man eine Geschichte aufschreibt." }
+- { id: textsorte.gespraech, text: "Schreib es so, wie man es einer Freundin erzählt." }
+
+# Strahl
+- { id: strahl.name, text: Zeitstrahl }
+- { id: strahl.frueher, text: früher }
+- { id: strahl.spaeter, text: später }
+- { id: pfeil.jetzt, text: jetzt }
+- { id: pfeil.dann, text: dann }
+- { id: pfeil.hier.jetzt, text: "hier steht der Pfeil jetzt" }
+- { id: pfeil.hier.dann, text: "hier steht der Pfeil dann" }
+- { id: band.immer, text: "immer: gilt zu jeder Zeit" }
+- { id: dann.satz, text: "Der Pfeil „dann“ zeigt auf diesen Satz" }
+- { id: dann.name, text: "Der Pfeil „dann“ zeigt auf" }
+- { id: plaetze, text: Plätze }
+- { id: fester.platz, text: Der Platz ist markiert }
+- { id: gewaehlt, text: gewählt }
+- { id: eingabe.form, text: Verbform }
+- { id: eingabe.hinweis, text: "Schreib die ganze Verbform in die Lücke, auch wenn sie aus zwei Teilen besteht." }
+- { id: luecke, text: Lücke }
+
+# Aufträge
+- { id: auftrag.platz, text: "Wo liegt das Geschehen? Wähl den Platz auf dem Strahl." }
+- { id: auftrag.platz.dann, text: "Wo liegt das Geschehen? Der Pfeil „dann“ zeigt auf {dann}." }
+- {
+    id: auftrag.platz.dannsatz,
+    text: "Wo liegt das Geschehen im unteren Satz? Der Pfeil „dann“ zeigt auf den oberen Satz.",
+  }
+- { id: auftrag.zeitform, text: "Der Platz ist markiert. In welcher Zeitform steht „{verb}“ in der Lücke?" }
+- { id: auftrag.form, text: "Der Platz ist markiert. Welche Form von „{verb}“ passt in die Lücke?" }
+- { id: auftrag.tippen, text: "Der Platz ist markiert. Schreib die passende Form von „{verb}“ in die Lücke." }
+- { id: auftrag.gefuege, text: "Welche Form von „{verb}“ passt in die Lücke? Schreib sie auf." }
+- { id: auftrag.reihenfolge, text: "Wann geschah „{haupt}“, verglichen mit „{neben}“?" }
+
+# Meldungen bei falscher Antwort (reason)
+- {
+    id: grund.platz,
+    text: "Schau auf „{angabe}“ und „{verbform}“ ({zeitform}). Beide zeigen auf denselben Platz: {platz}.",
+  }
+- {
+    id: grund.platz.ohne,
+    text: "Der Satz hat keine Zeitangabe. Dann entscheidet die Verbform: „{verbform}“ ist {zeitform}. Das liegt {platz}.",
+  }
+- {
+    id: grund.vorvergangen,
+    text: "„{verbform}“ ist Plusquamperfekt. Es liegt vor dem anderen Geschehen in der Vergangenheit: vor dem Pfeil „dann“.",
+  }
+- {
+    id: grund.vorzukunft,
+    text: "„{verbform}“ ist Futur II. „{angabe}“ setzt den Pfeil „dann“. Das Geschehen ist vorher fertig: zwischen jetzt und dann.",
+  }
+- {
+    id: grund.immer,
+    text: "„{angabe}“ zeigt: Das passiert immer wieder, nicht nur einmal. Das Präsens „{verbform}“ gilt dann für jede Zeit.",
+  }
+- {
+    id: grund.vermutung,
+    text: "Achte auf „{angabe}“. Der Satz sagt nicht, was später kommt. Er vermutet etwas. Spricht der Satz über später oder über jetzt?",
+  }
+- {
+    id: grund.reihenfolge.nachher,
+    text: "„{konjunktion}“ zeigt: Das Geschehen im Nebensatz („{angabe}“) war zuerst. Was vorher geschah, steht eine Stufe weiter links.",
+  }
+- {
+    id: grund.reihenfolge.gleichzeitig,
+    text: "„{konjunktion}“ zeigt: Beide Geschehen laufen zur selben Zeit. Sie stehen in derselben Zeitform: „{verbform}“ und „{angabe}“.",
+  }
+- {
+    id: grund.reihenfolge.vorher,
+    text: "„{konjunktion}“ zeigt: Das Geschehen im Nebensatz („{angabe}“) kommt erst danach.",
+  }
+- {
+    id: grund.gefuege.plusquamperfekt,
+    text: "Der Hauptsatz steht im Präteritum („{angabe}“). Was nach „nachdem“ vorher geschah, steht eine Stufe weiter links: im Plusquamperfekt (hatte oder war und Partizip II).",
+  }
+- {
+    id: grund.gefuege.perfekt,
+    text: "Der Hauptsatz steht im Präsens („{angabe}“). Was nach „nachdem“ vorher geschah, steht eine Stufe weiter links: im Perfekt (hat oder ist und Partizip II).",
+  }
+- {
+    id: grund.gefuege.praeteritum,
+    text: "Bei „{konjunktion}“ liegen beide Geschehen auf derselben Stufe. Der Hauptsatz steht im Präteritum („{angabe}“), also auch der Nebensatz.",
+  }
+- {
+    id: grund.gefuege.praesens,
+    text: "Bei „{konjunktion}“ liegen beide Geschehen auf derselben Stufe. Der Hauptsatz steht im Präsens („{angabe}“), also auch der Nebensatz.",
+  }
+- {
+    id: grund.hilfsverb,
+    text: "Frag nach dem Hilfsverb: Bewegt sich etwas von einem Ort zum anderen, oder ändert sich ein Zustand? Dann „sein“. Sonst „haben“.",
+  }
+- { id: grund.partizip, text: "„{verb}“ ist ein starkes Verb. Sein Partizip II endet auf „-en“, nicht auf „-t“." }
+- {
+    id: grund.praeteritum,
+    text: "„{verb}“ ist ein starkes Verb. Im Präteritum hängt es kein „-te“ an, es ändert den Vokal.",
+  }
+- {
+    id: grund.form.vergangen,
+    text: "Der Platz liegt vor dem Jetzt. Dort passen Präteritum und Perfekt. Bilde eine davon von „{verb}“.",
+  }
+- {
+    id: grund.form.jetzt,
+    text: "Der Platz ist jetzt. Dort passt das Präsens. Bilde das Präsens von „{verb}“ zum Subjekt.",
+  }
+- {
+    id: grund.form.zukunft,
+    text: "Der Platz liegt nach dem Jetzt. Dort passen Futur I (werden und Infinitiv) und das Präsens mit Zeitangabe.",
+  }
+- {
+    id: grund.form.vorvergangen,
+    text: "Der Platz liegt vor dem Pfeil „dann“ in der Vergangenheit. Dort passt das Plusquamperfekt: hatte oder war und Partizip II.",
+  }
+- {
+    id: grund.form.vorzukunft,
+    text: "Der Platz liegt vor dem Pfeil „dann“ in der Zukunft. Dort passt das Futur II: werden, Partizip II und haben oder sein.",
+  }
+- { id: grund.form.immer, text: "Was immer gilt, steht im Präsens. Bilde das Präsens von „{verb}“ zum Subjekt." }
+
+# Keine Antwort
+- { id: leer.platz, text: Wähl zuerst einen Platz auf dem Strahl. }
+- { id: leer.zeitform, text: Wähl oder schreib zuerst eine Form. }
+- { id: leer.reihenfolge, text: "Wähl zuerst: vorher, gleichzeitig oder nachher." }
