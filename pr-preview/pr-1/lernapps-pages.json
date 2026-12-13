@@ -4,6 +4,32 @@
   "recapSkip": true,
   "pages": [
     {
+      "path": "verben/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/verb-konjugieren"
+    },
+    {
+      "path": "verben/praeteritum/",
+      "title": "Das Präteritum bilden",
+      "competencies": [
+        "starke-und-schwache-verben"
+      ]
+    },
+    {
+      "path": "verben/partizip/",
+      "title": "Das Partizip II bilden",
+      "competencies": [
+        "starke-und-schwache-verben"
+      ]
+    },
+    {
+      "path": "verben/stammformen/",
+      "title": "Die Stammformen",
+      "competencies": [
+        "starke-und-schwache-verben"
+      ]
+    },
+    {
       "path": "jetzt-und-vorher/zeitstrahl/",
       "title": "Der Zeitstrahl",
       "competencies": [

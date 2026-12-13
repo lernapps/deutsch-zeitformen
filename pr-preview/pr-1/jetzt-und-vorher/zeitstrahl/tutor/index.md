@@ -77,8 +77,6 @@ Sätze und ihre Plätze:
 
 - **Präsens**: Eine Zeitform. Mit ihr sagt man vor allem, was jetzt geschieht, zum Beispiel „sie singt“. Andere Namen sind Gegenwart oder Gegenwartsform.
 
-- **Präteritum**: Eine Zeitform für das, was vorbei ist, zum Beispiel „sie sang“. Andere Namen sind Vergangenheit oder Vergangenheitsform.
-
 - **Zeitstrahl**: Eine Linie von früher nach später. Der Pfeil „jetzt“ zeigt, wann jemand spricht. Jede Zeitform hat einen Platz darauf.
 
 - **Zeitangabe**: Ein Wort oder eine Wortgruppe, die sagt, wann etwas geschieht, zum Beispiel „gestern“, „jetzt“ oder „letzte Woche“.
