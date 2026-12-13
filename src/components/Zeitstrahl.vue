@@ -210,7 +210,7 @@ const tab = (liste: string[], x: string) =>
               @click="waehle(p)"
               @keydown="taste($event, reihe, p)"
             >
-              <span v-if="gewaehlt === p" aria-hidden="true">✓ </span>{{ t(`platz.${p}`) }}
+              <span v-if="gewaehlt === p" aria-hidden="true">➜ </span>{{ t(`platz.${p}`) }}
             </button>
             <span v-else-if="sichtbar(p)" class="zs-platz zs-anderer" aria-hidden="true">{{ t(`platz.${p}`) }}</span>
             <span v-else class="zs-platz zs-zu" aria-hidden="true"></span>
@@ -231,7 +231,7 @@ const tab = (liste: string[], x: string) =>
             @click="waehle('immer')"
             @keydown="taste($event, reihe, 'immer')"
           >
-            <span v-if="gewaehlt === 'immer'" aria-hidden="true">✓ </span>{{ t("band.immer") }}
+            <span v-if="gewaehlt === 'immer'" aria-hidden="true">➜ </span>{{ t("band.immer") }}
           </button>
         </div>
       </div>
@@ -270,7 +270,7 @@ const tab = (liste: string[], x: string) =>
           )
         "
       >
-        <span v-if="gewaehlt === o.id" aria-hidden="true">✓ </span>{{ o.text }}
+        <span v-if="gewaehlt === o.id" aria-hidden="true">➜ </span>{{ o.text }}
       </button>
     </div>
     <div v-else-if="task.modus === 'zeitform'" class="zs-tippen">

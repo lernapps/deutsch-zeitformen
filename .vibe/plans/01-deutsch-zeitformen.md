@@ -340,8 +340,9 @@ futur/wiederholung. Erinnerungsabsatz am Anfang von Kap. 2, 3, 5.
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator für den Creator, 2026-12-13: Fachlich und didaktisch gut, die übrigen Seiten dürfen dem Muster folgen; Aussehen und Ton prüft der Mensch bei der Freigabe. Häkchen: ➜ oder Rahmen, nie ✓. reason sagt, worauf das Kind achten soll, nicht den richtigen Platz. Tutor-Tabelle optional. Als Nächstes Fehlertext (Kap. 5) bauen und den Commit melden.
 - [ ] Kapitel 1: Verbtabelle (luecke, sortieren), generated über verben; Seiten verben/wiederholung, praeteritum, partizip, stammformen
 - [ ] Kapitel 2 fertig: Verbtabelle konjugieren, Platz immer, Zeitstrahl zeitform; Seiten konjugieren, gebrauch, erzaehlen
 - [ ] Kapitel 3: Perfekt und Plusquamperfekt in inZeitform, Pfeil dann; Seiten perfekt-bilden, haben-oder-sein, plusquamperfekt, gespraech-und-text
