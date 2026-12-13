@@ -329,7 +329,6 @@
           trinken,
           schreiben,
           rufen,
-          backen,
         ],
     }
   glieder:
@@ -341,8 +340,14 @@
         adjektiv: 0.15,
       }
     - { rolle: praedikat, form: [verb] }
-    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.3, begleiter: [bestimmt, unbestimmt] }
-    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], adjektiv: 0.15 }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        numerus: [sg],
+        begleiter: [bestimmt, unbestimmt],
+        adjektiv: 0.15,
+      }
 # Ein Satz ohne Objekt (Perfekt mit „haben“)
 - id: zeit-ohne
   satzart: aussage
@@ -363,7 +368,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verb: { ids: [springen, klettern, laufen, gehen, fliegen, rennen, fallen, huepfen, rollen, kommen, fahren, wandern] }
+  verb: { ids: [springen, klettern, laufen, gehen, fliegen, rennen, fallen, huepfen, rollen, kommen, fahren] }
   glieder:
     - {
         rolle: subjekt,
@@ -372,13 +377,14 @@
         begleiter: [bestimmt, unbestimmt],
       }
     - { rolle: praedikat, form: [verb] }
-    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel], numerus: [sg] }
 # Veränderung eines Zustands (Perfekt mit „sein“)
 - id: zeit-zustand
   satzart: aussage
+  absurd: 0
   verbstellung: zweit
   zeitform: praesens
-  verb: { ids: [wachsen, schmelzen, verschwinden, erwachen, verwelken, platzen] }
+  verb: { ids: [wachsen, schmelzen, verschwinden, erwachen, verwelken, platzen, erschrecken, zerbrechen, erbluehen] }
   glieder:
-    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], adjektiv: 0.15 }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], adjektiv: 0.4 }
     - { rolle: praedikat, form: [verb] }

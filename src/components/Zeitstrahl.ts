@@ -8,16 +8,7 @@
 // Modus `reihenfolge`: ein Satzgefüge; geschah das Geschehen des Hauptsatzes vorher, gleichzeitig oder nachher?
 // Die Sätze kommen aus dem Satzbaukasten (K-15) und SatzbaukastenZeitformen.ts; die Lösung steht vorher fest.
 
-import {
-  baue,
-  haupt,
-  type Lexikon,
-  type Satz,
-  type VerbEintrag,
-  varianten,
-  type Zeitform,
-  zufall,
-} from "./Satzbaukasten.ts";
+import { baue, type Lexikon, type Satz, type VerbEintrag, varianten, type Zeitform, zufall } from "./Satzbaukasten.ts";
 import {
   gefuege,
   hilfsverbe,
@@ -27,6 +18,7 @@ import {
   praedikatTexte,
   type Zeitangabe,
   zeitfaehig,
+  ZEITFORMEN as ZEITFORMEN_ALLE,
 } from "./SatzbaukastenZeitformen.ts";
 import { type Daten, lexikon, mische, text } from "./Wortarten.ts";
 
@@ -97,6 +89,22 @@ export interface Task {
   verbform: string;
   konjunktion: string;
   absurd: boolean;
+  /** Die offenen Plätze des Kapitels, auch im Modus zeitform (zur Anzeige). */
+  offen: Platz[];
+  /** Das Subjekt des Satzes (Modus zeitform), für die Meldung zur Personalform. */
+  subjekt: string;
+  /** Modus zeitform, tippen: Kann die richtige Form zwei Teile haben? */
+  mehrteilig: boolean;
+  /** Modus zeitform, tippen: die Formen der geübten Zeitformen, die die Lösung zeigt. */
+  anzeige: string[];
+  /** Modus zeitform, tippen: Formen derselben Zeitform in anderen Personen (klein). */
+  personen: string[];
+  /** Modus zeitform, tippen: ein starkes Verb schwach gebildet (schwimmte), in allen Personen (klein). */
+  schwach: string[];
+  /** Modus zeitform, tippen: alle Formen des Verbs (klein), um ein anderes Verb zu erkennen. */
+  bekannt: string[];
+  /** Modus zeitform: nur das Präteritum ist für den Platz vor dem Jetzt geübt. */
+  nurPraeteritum: boolean;
 }
 export type Answer = string;
 
@@ -111,9 +119,13 @@ export function lexZeit(d: Daten): Lexikon {
   return {
     ...l,
     verben: l.verben.filter((v) => zeitfaehig(v)),
-    praepositionen: l.praepositionen.filter(
-      (p) => p.fall !== "wechsel" || ["auf", "in", "unter", "hinter"].includes(p.wort),
-    ),
+    // Richtung: „auf“ mit Möbeln (auf den Tisch), „in“ mit Orten (in den Garten); andere Paare klingen schief.
+    praepositionen: l.praepositionen
+      .filter((p) => p.fall !== "wechsel" || p.wort === "auf" || p.wort === "in")
+      .map((p) =>
+        p.wort === "auf" ? { ...p, gruppen: ["moebel"] } : p.wort === "in" ? { ...p, gruppen: ["ort"] } : p,
+      ),
+    nomen: l.nomen.filter((n) => !["wiese", "see"].includes(n.id)),
   };
 }
 function satzAusPlan(seed: number, d: Props, lex: Lexikon, plaene?: string[]): Satz {
@@ -208,7 +220,7 @@ export function generate(seed: number, d: Props): Task {
     const ohneGeht =
       d.modus === "platz" &&
       ((platz === "vergangen" && !vermutung) || (platz === "zukunft" && zeitform === "futur1" && !vermutung));
-    if (liste.length > 0 && !(ohneGeht && z.zahl() < 0.3)) angabe = z.wahl(liste);
+    if (liste.length > 0 && !(ohneGeht && z.zahl() < 0.6)) angabe = z.wahl(liste);
   }
   if (angabe) satz = mitZeitangabe(satz, angabe);
   // Pfeil „dann“
@@ -227,7 +239,17 @@ export function generate(seed: number, d: Props): Task {
   const p = pw[0]?.merkmale.person ?? 3;
   const n = pw[0]?.merkmale.numerus ?? "sg";
   const verbform = pw.map((w) => w.text).join(" ");
+  const sk = satz.karten.find((k) => k.rolle === "subjekt" && k.teilsatz === 0);
+  const subjekt = sk ? sk.woerter.map((i) => satz.woerter[i]?.text ?? "").join(" ") : "";
   const base = {
+    offen,
+    subjekt,
+    mehrteilig: false,
+    anzeige: [] as string[],
+    personen: [] as string[],
+    schwach: [] as string[],
+    bekannt: [] as string[],
+    nurPraeteritum: false,
     dannSatz,
     dannName,
     bezug,
@@ -273,10 +295,11 @@ export function generate(seed: number, d: Props): Task {
             if (!richtig.includes(norm(f))) falsche.push({ antwort: f, art: "partizip" });
           }
         }
-        if (x === "praeteritum" && verb.klasse === "stark") {
-          const schwach = verb.inf.replace(/e?n$/, "") + "te";
-          const f = pr.replace(haupt(pr.split(" ")[0] ?? ""), schwach);
-          if (!richtig.includes(norm(f)) && p === 3 && n === "sg") falsche.unshift({ antwort: f, art: "praeteritum" });
+        if (x === "praeteritum" && verb.klasse !== "schwach") {
+          const stamm = verb.inf.replace(/e?n$/, "");
+          const w = { ...verb, praet: `${stamm}${/[dt]$/.test(stamm) ? "ete" : "te"}`, extra: {} };
+          const f = praedikatTexte(w, x, p, n)[0];
+          if (f && !richtig.includes(norm(f)) && pr) falsche.unshift({ antwort: f, art: "praeteritum" });
         }
       }
       const gesehen = new Set<string>();
@@ -285,6 +308,36 @@ export function generate(seed: number, d: Props): Task {
           gesehen.add(norm(f.antwort));
           fehler.push(f);
         }
+      const personen: string[] = [];
+      const schwach: string[] = [];
+      const bekannt = new Set<string>();
+      for (const [pp, nn] of [
+        [1, "sg"],
+        [2, "sg"],
+        [3, "sg"],
+        [1, "pl"],
+        [2, "pl"],
+        [3, "pl"],
+      ] as const) {
+        for (const x of ZEITFORMEN_ALLE)
+          for (const f of praedikatTexte(verb, x, pp, nn)) for (const w of norm(f).split(" ")) bekannt.add(w);
+        for (const x of geuebt.length > 0 ? geuebt : erlaubt) {
+          for (const f of praedikatTexte(verb, x, pp, nn)) if (!richtig.includes(norm(f))) personen.push(norm(f));
+          if (x === "praeteritum" && verb.klasse !== "schwach") {
+            const stamm = verb.inf.replace(/e?n$/, "");
+            const w = { ...verb, praet: `${stamm}${/[dt]$/.test(stamm) ? "ete" : "te"}`, extra: {} };
+            for (const f of praedikatTexte(w, x, pp, nn)) schwach.push(norm(f));
+          }
+        }
+      }
+      Object.assign(base, {
+        personen,
+        schwach,
+        bekannt: [...bekannt],
+        mehrteilig: (geuebt.length > 0 ? geuebt : erlaubt).some((x) => x !== "praesens" && x !== "praeteritum"),
+        anzeige: (geuebt.length > 0 ? geuebt : erlaubt).flatMap((x) => praedikatTexte(verb, x, p, n)),
+        nurPraeteritum: platz === "vergangen" && !d.zeitformen.includes("perfekt"),
+      });
       if (eingabe === "form") {
         const richtigeForm = formen(erlaubt.find((x) => d.zeitformen.includes(x)) ?? erlaubt[0] ?? "praesens")[0] ?? "";
         const ablenker = fehler.slice(0, 3).map((f) => f.antwort);
@@ -421,6 +474,14 @@ function generateGefuege(seed: number, d: Props): Task {
     verbform: pw.map((w) => w.text).join(" "),
     konjunktion: konj.wort,
     absurd: satz.absurd,
+    offen: [],
+    subjekt: "",
+    mehrteilig: true,
+    anzeige: richtig,
+    personen: [],
+    schwach: [],
+    bekannt: [],
+    nurPraeteritum: false,
   };
 }
 
@@ -461,6 +522,14 @@ function generateReihenfolge(seed: number, d: Props): Task {
     verbform: f0.map((i) => satz.woerter[i]?.text ?? "").join(" "),
     konjunktion: konj.wort,
     absurd: satz.absurd,
+    offen: [],
+    subjekt: "",
+    mehrteilig: false,
+    anzeige: [],
+    personen: [],
+    schwach: [],
+    bekannt: [],
+    nurPraeteritum: false,
   };
 }
 
@@ -494,6 +563,7 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     verb: task.verb,
     konjunktion: task.konjunktion,
     hilfsverb: "",
+    subjekt: task.subjekt,
   };
   if (task.modus === "platz") {
     const vermutung = !TABELLE[task.platz].includes(task.zeitform);
@@ -508,14 +578,17 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   if (task.konjunktion) return text(props, `grund.gefuege.${task.zeitform}`, werte);
   if (f?.art === "hilfsverb") return text(props, "grund.hilfsverb", werte);
   if (f?.art === "partizip") return text(props, "grund.partizip", werte);
-  if (f?.art === "praeteritum") return text(props, "grund.praeteritum", werte);
-  return text(props, `grund.form.${task.platz}`, werte);
+  const a = norm(answer);
+  if (f?.art === "praeteritum" || task.schwach.includes(a)) return text(props, "grund.praeteritum", werte);
+  if (task.personen.includes(a)) return text(props, "grund.person", werte);
+  if (task.optionen.length === 0 && task.bekannt.length > 0 && !a.split(" ").some((w) => task.bekannt.includes(w)))
+    return text(props, "grund.anderesverb", werte);
+  return text(props, task.nurPraeteritum ? "grund.form.vergangen.praeteritum" : `grund.form.${task.platz}`, werte);
 }
 export function unanswered(props: Props, _lang?: string): string {
-  return text(
-    props,
-    props.modus === "platz" ? "leer.platz" : props.modus === "reihenfolge" ? "leer.reihenfolge" : "leer.zeitform",
-  );
+  if (props.modus === "platz") return text(props, "leer.platz");
+  if (props.modus === "reihenfolge") return text(props, "leer.reihenfolge");
+  return text(props, props.eingabe === "tippen" || props.gefuege ? "leer.tippen" : "leer.zeitform");
 }
 
 // ---------- Für Leser ohne Bild und den Tutor ----------
@@ -543,7 +616,7 @@ export function describe(task: Task, props: Props, _lang: string): { task: strin
               .filter((o) => task.richtig.includes(o.id))
               .map((o) => o.text)
               .join(" oder ")
-          : task.richtig.join(" oder ");
+          : (task.anzeige.length > 0 ? task.anzeige : task.richtig).join(" oder ");
   return { task: `${task.auftrag}\n\n${satzText(task)}${dann}${wahl}`, solution: loesung };
 }
 

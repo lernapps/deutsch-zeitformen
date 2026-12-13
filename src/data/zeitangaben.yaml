@@ -8,7 +8,6 @@
 - { id: letzten-sommer, text: letzten Sommer, woerter: [adjektiv, nomen], platz: vergangen }
 - { id: jetzt, text: jetzt, woerter: [adverb], platz: jetzt }
 - { id: gerade, text: gerade, woerter: [adverb], platz: jetzt }
-- { id: im-moment, text: im Moment, woerter: [praeposition, nomen], platz: jetzt }
 - { id: morgen, text: morgen, woerter: [adverb], platz: zukunft }
 - { id: uebermorgen, text: übermorgen, woerter: [adverb], platz: zukunft }
 - { id: naechste-woche, text: nächste Woche, woerter: [adjektiv, nomen], platz: zukunft }

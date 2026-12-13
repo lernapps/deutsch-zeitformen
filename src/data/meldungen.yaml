@@ -41,11 +41,11 @@
 - { id: luecke, text: Lücke }
 
 # Aufträge
-- { id: auftrag.platz, text: "Wo liegt das Geschehen? Wähl den Platz auf dem Strahl." }
-- { id: auftrag.platz.dann, text: "Wo liegt das Geschehen? Der Pfeil „dann“ zeigt auf {dann}." }
+- { id: auftrag.platz, text: "Wo liegt der Satz auf dem Strahl? Wähl den Platz." }
+- { id: auftrag.platz.dann, text: "Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf {dann}." }
 - {
     id: auftrag.platz.dannsatz,
-    text: "Wo liegt das Geschehen im unteren Satz? Der Pfeil „dann“ zeigt auf den oberen Satz.",
+    text: "Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz.",
   }
 - { id: auftrag.zeitform, text: "Der Platz ist markiert. In welcher Zeitform steht „{verb}“ in der Lücke?" }
 - { id: auftrag.form, text: "Der Platz ist markiert. Welche Form von „{verb}“ passt in die Lücke?" }
@@ -113,15 +113,15 @@
 - { id: grund.partizip, text: "„{verb}“ ist ein starkes Verb. Sein Partizip II endet auf „-en“, nicht auf „-t“." }
 - {
     id: grund.praeteritum,
-    text: "„{verb}“ ist ein starkes Verb. Im Präteritum hängt es kein „-te“ an, es ändert den Vokal.",
+    text: "„{verb}“ bildet das Präteritum nicht mit „-te“ allein. Es ändert seinen Stamm. Schau in die Stammformen.",
   }
 - {
     id: grund.form.vergangen,
-    text: "Der Platz liegt vor dem Jetzt. Dort passen Präteritum und Perfekt. Bilde eine davon von „{verb}“.",
+    text: "Der Platz liegt vor dem Jetzt. Dort passen Präteritum und Perfekt. Bilde eine der beiden Formen von „{verb}“.",
   }
 - {
     id: grund.form.jetzt,
-    text: "Der Platz ist jetzt. Dort passt das Präsens. Bilde das Präsens von „{verb}“ zum Subjekt.",
+    text: "Der Platz ist jetzt. Dort passt das Präsens. Bilde das Präsens von „{verb}“, passend zu „{subjekt}“.",
   }
 - {
     id: grund.form.zukunft,
@@ -135,9 +135,25 @@
     id: grund.form.vorzukunft,
     text: "Der Platz liegt vor dem Pfeil „dann“ in der Zukunft. Dort passt das Futur II: werden, Partizip II und haben oder sein.",
   }
-- { id: grund.form.immer, text: "Was immer gilt, steht im Präsens. Bilde das Präsens von „{verb}“ zum Subjekt." }
+- {
+    id: grund.form.immer,
+    text: "Was immer gilt, steht im Präsens. Bilde das Präsens von „{verb}“, passend zu „{subjekt}“.",
+  }
+- {
+    id: grund.form.vergangen.praeteritum,
+    text: "Der Platz liegt vor dem Jetzt. Dort passt das Präteritum. Bilde das Präteritum von „{verb}“, passend zu „{subjekt}“.",
+  }
+- {
+    id: grund.person,
+    text: "Die Zeitform stimmt. Aber die Endung passt nicht zu „{subjekt}“. Sprich es leise mit „{subjekt}“ davor.",
+  }
+- {
+    id: grund.anderesverb,
+    text: "In die Lücke gehört eine Form von „{verb}“. Dieses Verb steht in Klammern hinter dem Satz.",
+  }
 
 # Keine Antwort
 - { id: leer.platz, text: Wähl zuerst einen Platz auf dem Strahl. }
-- { id: leer.zeitform, text: Wähl oder schreib zuerst eine Form. }
+- { id: leer.zeitform, text: Wähl zuerst eine Antwort. }
+- { id: leer.tippen, text: Schreib zuerst eine Form in das Feld. }
 - { id: leer.reihenfolge, text: "Wähl zuerst: vorher, gleichzeitig oder nachher." }

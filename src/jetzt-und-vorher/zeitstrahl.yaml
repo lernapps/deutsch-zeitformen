@@ -21,7 +21,7 @@ blocks:
           modus: platz
           plaetze: [vergangen, jetzt]
           zeitformen: [praesens, praeteritum]
-          plaene: [zeit-akk, zeit-ohne]
+          plaene: [zeit-ohne, zeit-bewegung]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }
           verben: { data: verben }
@@ -42,29 +42,32 @@ blocks:
     blocks:
       - type: text
         text: |
-          Der Strahl läuft von links nach rechts, von früher nach später. Der Pfeil **jetzt** zeigt den Moment, in dem
-          jemand den Satz sagt. Was gerade passiert, liegt beim Pfeil. Was schon vorbei ist, liegt links davon: **vor
-          dem Jetzt**.
+          Der Strahl läuft von links nach rechts, von früher nach später. Über ihm steht ein Dreieck mit dem Wort
+          **jetzt**. Das ist der Pfeil „jetzt“: der Moment, in dem jemand den Satz sagt. Was gerade passiert, liegt beim
+          Pfeil. Was schon vorbei ist, liegt links davon: **vor dem Jetzt**.
 
-          Zwei Dinge im Satz zeigen dir den Platz: die **Zeitangabe** (gestern, jetzt) und die **Verbform** (sang,
-          singt). Steht das Verb im **Präsens**, liegt der Satz beim Jetzt. Steht es im **Präteritum**, liegt er vor
-          dem Jetzt.
+          Zwei Dinge im Satz zeigen dir den Platz. Das eine ist die **Zeitangabe**: ein Wort wie „gestern“ oder
+          „jetzt“, das sagt, wann etwas passiert. Das andere ist die **Verbform**: sang oder singt. Steht das Verb im
+          **Präsens**, liegt der Satz meist beim Jetzt. Steht es im **Präteritum**, liegt er vor dem Jetzt.
       - type: table
-        caption: Zeitangabe und Verbform zeigen auf denselben Platz.
+        caption: Sätze und ihre Plätze
         header: [Satz, Zeitangabe und Verbform, Platz]
         rows:
           - [Gerade singt die Ente., "gerade, singt (Präsens)", jetzt]
           - [Gestern sang die Ente., "gestern, sang (Präteritum)", vor dem Jetzt]
-          - [Die Ente sang., "sang (Präteritum)", vor dem Jetzt]
+          - [Die Ente lief weg., "keine Zeitangabe, lief (Präteritum)", vor dem Jetzt]
       - type: definition
         term: Präsens
-        explanation: Die Zeitform für das, was jetzt geschieht. Merkwort Gegenwart. Beispiel „sie singt“.
+        explanation: Eine Zeitform. Mit ihr sagt man vor allem, was jetzt geschieht, zum Beispiel „sie singt“. Andere Namen sind Gegenwart oder Gegenwartsform.
       - type: definition
         term: Präteritum
-        explanation: Eine Zeitform für das, was vorbei ist. Merkwort Vergangenheit. Beispiel „sie sang“.
+        explanation: Eine Zeitform für das, was vorbei ist, zum Beispiel „sie sang“. Andere Namen sind Vergangenheit oder Vergangenheitsform.
       - type: definition
         term: Zeitstrahl
         explanation: Eine Linie von früher nach später. Der Pfeil „jetzt“ zeigt, wann jemand spricht. Jede Zeitform hat einen Platz darauf.
+      - type: definition
+        term: Zeitangabe
+        explanation: Ein Wort oder eine Wortgruppe, die sagt, wann etwas geschieht, zum Beispiel „gestern“, „jetzt“ oder „letzte Woche“.
   - type: section
     id: merke
     title: Wenn die Zeitangabe fehlt
@@ -74,26 +77,18 @@ blocks:
         blocks:
           - type: text
             text: |
-              Nicht jeder Satz hat eine Zeitangabe. Dann entscheidet die Verbform allein: „Die Ente sang.“ liegt vor
-              dem Jetzt. Die Verbform zeigt den Platz immer, die Zeitangabe nur manchmal.
+              Das Präteritum zeigt auch allein: vorbei. Achte auf die Form: „-te“ bei schwachen Verben (kochte), ein
+              neuer Vokal bei starken Verben (lief, sang). Beim Präsens ist das anders: Mit einer Zeitangabe kann es
+              auch Späteres meinen. Das kommt auf einer späteren Seite dieses Kapitels.
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: true-false
-        id: zeitangabe-allein
-        text: "Stimmt das? Ohne Zeitangabe kann man nicht sagen, wo ein Satz auf dem Strahl liegt."
-        answer: false
-        explanation: "Die Verbform zeigt den Platz auch allein. „Die Ente sang.“ steht im Präteritum, also vor dem Jetzt."
-      - type: matching
-        id: satz-und-platz
-        text: Welcher Platz gehört zu welchem Satz?
-        pairs:
-          - left: Der Igel schläft gerade.
-            right: jetzt
-          - left: Der Igel schlief.
-            right: vor dem Jetzt
-        explanation: "„schläft“ ist Präsens und liegt beim Jetzt. „schlief“ ist Präteritum und liegt vor dem Jetzt."
+        id: ohne-zeitangabe
+        text: "„Die Katze lief über den Tisch.“ Der Satz hat keine Zeitangabe. Stimmt das: Trotzdem kannst du sagen, wo er auf dem Strahl liegt?"
+        answer: true
+        explanation: "„lief“ ist das Präteritum von „laufen“: Der Vokal hat sich geändert. Also liegt der Satz vor dem Jetzt."
       - type: vue-component
         id: strahl-platz
         component: Zeitstrahl
@@ -101,7 +96,7 @@ blocks:
           modus: platz
           plaetze: [vergangen, jetzt]
           zeitformen: [praesens, praeteritum]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          plaene: [zeit-akk, zeit-zustand, zeit-bewegung]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }
           verben: { data: verben }
@@ -116,6 +111,26 @@ blocks:
             - { answer: "jetzt", seed: 1 }
           rejected:
             - { answer: "vergangen", seed: 1 }
+      - type: multiple-choice
+        id: ohne-angabe-vorbei
+        text: Keiner dieser Sätze hat eine Zeitangabe. Welche Sätze liegen vor dem Jetzt?
+        options:
+          - text: Der Igel schlief.
+            correct: true
+            info: "„schlief“ ist Präteritum von „schlafen“: neuer Vokal. Vor dem Jetzt."
+          - text: Die Ente singt.
+            correct: false
+            info: "„singt“ ist Präsens. Der Satz liegt beim Jetzt."
+          - text: Der Opa kochte.
+            correct: true
+            info: "„kochte“ hat „-te“: Präteritum eines schwachen Verbs. Vor dem Jetzt."
+          - text: Ihr gebt mir ein Buch.
+            correct: false
+            info: "„gebt“ ist Präsens. Im Präteritum hieße es „ihr gabt“."
+          - text: Wir fanden einen Schuh.
+            correct: true
+            info: "„fanden“ ist Präteritum von „finden“: neuer Vokal. Vor dem Jetzt."
+        explanation: Schlief, kochte und fanden stehen im Präteritum. Auch ohne Zeitangabe liegen diese Sätze vor dem Jetzt.
       - type: vue-component
         id: strahl-zeitform
         component: Zeitstrahl
@@ -136,25 +151,23 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: "lachte", seed: 1 }
-            - { answer: "hat gelacht", seed: 1 }
+            - { answer: "x", seed: 1 }
           rejected:
-            - { answer: "lacht", seed: 1 }
-            - { answer: "ist gelacht", seed: 1 }
+            - { answer: "y", seed: 1 }
       - type: single-choice
-        id: welcher-platz
-        text: "„Letzte Woche kochte der Opa eine Suppe.“ Wo liegt der Satz?"
+        id: fehler-finden
+        text: "„Gestern singt die Ente im Garten.“ Was stimmt an dem Satz nicht?"
         options:
-          - text: vor dem Jetzt
+          - text: Zeitangabe und Verbform zeigen auf verschiedene Plätze.
             correct: true
-            info: "Richtig. „letzte Woche“ und „kochte“ (Präteritum) zeigen beide: Das ist vorbei."
-          - text: jetzt
+            info: "Richtig. „gestern“ zeigt vor das Jetzt, „singt“ (Präsens) zeigt auf das Jetzt. Richtig wäre: „Gestern sang die Ente.“"
+          - text: Nichts, der Satz ist richtig.
             correct: false
-            info: "Beim Jetzt stünde das Präsens: „kocht“. „kochte“ hat die Endung „-te“ wie das Präteritum."
-          - text: Man kann es nicht sagen.
+            info: "Vergleich Zeitangabe und Verbform: „gestern“ heißt vorbei, „singt“ ist Präsens. Sie passen nicht zusammen."
+          - text: „singt“ ist Präteritum, es müsste Präsens sein.
             correct: false
-            info: "Doch: Zeitangabe und Verbform zeigen den Platz. Beide sagen hier: vorbei."
-        explanation: "„letzte Woche“ und „kochte“ zeigen auf denselben Platz: vor dem Jetzt."
+            info: "„singt“ ist Präsens. Das Präteritum von „singen“ heißt „sang“. Und genau das passt zu „gestern“."
+        explanation: Zeitangabe und Verbform müssen auf denselben Platz zeigen. Zu „gestern“ passt das Präteritum „sang“.
       - type: text
         text: |
           Jetzt kennst du zwei Plätze auf dem Strahl. Auf der nächsten Seite bildest du Präsens und Präteritum in

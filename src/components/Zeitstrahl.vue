@@ -128,6 +128,8 @@ const dannSpalte = computed(() =>
 );
 const fest = computed(() => task.value.modus === "zeitform");
 const offen = (p: string) => (fest.value ? p === task.value.platz : task.value.plaetze.includes(p as never));
+/** Im Modus zeitform: die anderen Plätze des Kapitels, sichtbar, aber nicht markiert. */
+const sichtbar = (p: string) => fest.value && p !== task.value.platz && task.value.offen.includes(p as never);
 const band = computed(() => (fest.value ? task.value.platz === "immer" : task.value.plaetze.includes("immer")));
 /** Die wählbaren Plätze in der Reihenfolge der Tastatur: links nach rechts, dann das Band. */
 const reihe = computed(() => [...spalten.value.filter((p) => offen(p)), ...(band.value ? ["immer"] : [])]);
@@ -210,6 +212,7 @@ const tab = (liste: string[], x: string) =>
             >
               <span v-if="gewaehlt === p" aria-hidden="true">✓ </span>{{ t(`platz.${p}`) }}
             </button>
+            <span v-else-if="sichtbar(p)" class="zs-platz zs-anderer" aria-hidden="true">{{ t(`platz.${p}`) }}</span>
             <span v-else class="zs-platz zs-zu" aria-hidden="true"></span>
           </template>
         </div>
@@ -279,10 +282,10 @@ const tab = (liste: string[], x: string) =>
         autocomplete="off"
         autocapitalize="off"
         spellcheck="false"
-        :aria-describedby="`${id}-hinweis`"
+        :aria-describedby="task.mehrteilig ? `${id}-hinweis` : undefined"
         @input="melde"
       />
-      <p :id="`${id}-hinweis`" class="zs-hinweis">{{ t("eingabe.hinweis") }}</p>
+      <p v-if="task.mehrteilig" :id="`${id}-hinweis`" class="zs-hinweis">{{ t("eingabe.hinweis") }}</p>
     </div>
   </div>
 </template>
@@ -407,6 +410,14 @@ const tab = (liste: string[], x: string) =>
 }
 .zs-zu {
   visibility: hidden;
+}
+.zs-anderer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--page-muted);
+  border-style: dashed;
+  cursor: default;
 }
 .zs-band {
   display: grid;
