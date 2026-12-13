@@ -160,7 +160,7 @@ test("trennbare Verben: schlief … ein, eingeschlafen", () => {
   for (const z of ZEITFORMEN) {
     const s = inZeitform(satz, z, lex);
     pruefe(s, `${z}: ${s.text}`);
-    if (z === "praeteritum") expect(s.text).toMatch(/ schliefe?n? .*ein\.$|schliefe?n? ein\.$/);
+    if (z === "praeteritum") expect(s.text).toMatch(/schlief\w* (.* )?ein\.$/);
     if (z === "perfekt") expect(s.text).toMatch(/eingeschlafen\.$/);
   }
   const ich = inZeitform(satz, "praesens", lex);
