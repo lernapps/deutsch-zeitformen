@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "strand": "deutsch/sprache",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "jetzt-und-vorher/zeitstrahl/",
+      "title": "Der Zeitstrahl",
+      "competencies": [
+        "tempus-praesens-praeteritum"
+      ]
+    }
+  ]
+}
