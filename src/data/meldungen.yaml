@@ -186,3 +186,116 @@
     text: "{anzahl} Stellen fehlen noch. Lies jeden Satz und frag: Steht das Verb im {zeitform}?",
   }
 - { id: fehlertext.loesung, text: "Satz {satz}: statt „{wort}“ richtig „{richtig}“." }
+
+# Verbtabelle: {verb} Infinitiv, {zeitform} Name der Zeitform, {person} Person
+- { id: spalte.inf, text: Infinitiv }
+- { id: spalte.praet, text: "Präteritum (er, sie, es)" }
+- { id: spalte.partizip2, text: Partizip II }
+- { id: spalte.hilfsverb, text: Hilfsverb }
+- { id: spalte.person, text: Person }
+- { id: klasse.stark, text: stark }
+- { id: klasse.schwach, text: schwach }
+- { id: person.1.sg, text: ich }
+- { id: person.2.sg, text: du }
+- { id: person.3.sg, text: "er, sie, es" }
+- { id: person.1.pl, text: wir }
+- { id: person.2.pl, text: ihr }
+- { id: person.3.pl, text: "sie (Plural)" }
+- { id: verbtabelle.feld, text: "Fehlende Form: {spalte}" }
+- { id: verbtabelle.auftrag.sortieren, text: "Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum." }
+- { id: verbtabelle.auftrag.konjugieren, text: "Schreib die fehlenden Formen von „{verb}“ im {zeitform}." }
+- { id: verbtabelle.auftrag.praet, text: "Schreib das Präteritum von „{verb}“ in die Lücke: gestern er, sie, es …" }
+- {
+    id: verbtabelle.auftrag.partizip2,
+    text: "Schreib das Partizip II von „{verb}“ in die Lücke: Ich habe … oder Ich bin …",
+  }
+- { id: verbtabelle.auftrag.hilfsverb, text: "Welches Hilfsverb hat „{verb}“ im Perfekt: hat oder ist?" }
+- { id: verbtabelle.auftrag.inf, text: "Schreib den Infinitiv in die Lücke." }
+- {
+    id: verbtabelle.grund.sortieren.stark,
+    text: "Vergleiche den Vokal von „{verb}“ mit dem im Präteritum. Ist er gleich geblieben? Und hängt „-te“ dran?",
+  }
+- {
+    id: verbtabelle.grund.sortieren.schwach,
+    text: "Schau auf das Ende der Präteritumform. Was hängt dort an? Und hat sich der Vokal von „{verb}“ geändert?",
+  }
+- {
+    id: verbtabelle.grund.stark.te,
+    text: "„{verb}“ ist ein starkes Verb. Es bildet das Präteritum nicht mit „-te“, sondern mit einem neuen Vokal. Sprich: Heute …, gestern …",
+  }
+- {
+    id: verbtabelle.grund.schwach.te,
+    text: "„{verb}“ ist ein schwaches Verb. Der Vokal bleibt gleich, und im Präteritum kommt „-te“ an den Stamm.",
+  }
+- {
+    id: verbtabelle.grund.gemischt,
+    text: "„{verb}“ ist ein besonderes Verb: Es ändert seinen Stamm und hat trotzdem „-te“ oder „-t“. Schau in den Merkkasten.",
+  }
+- { id: verbtabelle.grund.ge, text: "Das Partizip II von „{verb}“ beginnt mit „ge-“. Sprich: Ich habe …" }
+- {
+    id: verbtabelle.grund.ohnege,
+    text: "Verben auf „-ieren“ und Verben, die mit be-, er-, ver-, zer- beginnen, bekommen kein „ge-“.",
+  }
+- {
+    id: verbtabelle.grund.stark.en,
+    text: "„{verb}“ ist ein starkes Verb. Sein Partizip II endet auf „-en“, oft mit neuem Vokal.",
+  }
+- {
+    id: verbtabelle.grund.schwach.t,
+    text: "„{verb}“ ist ein schwaches Verb. Sein Partizip II hat die Form ge-…-t, der Vokal bleibt gleich.",
+  }
+- {
+    id: verbtabelle.grund.hilfsverb,
+    text: "Frag nach dem Hilfsverb: Bewegt sich etwas von einem Ort zum anderen, oder ändert sich ein Zustand? Dann „ist“. Sonst „hat“.",
+  }
+- { id: verbtabelle.grund.praet, text: "Sprich die Probe: Heute …, gestern … Wie heißt „{verb}“ mit „gestern er“?" }
+- { id: verbtabelle.grund.partizip2, text: "Sprich die Probe: Ich habe … oder Ich bin … Wie heißt „{verb}“ dort?" }
+- {
+    id: verbtabelle.grund.inf,
+    text: "Der Infinitiv ist die Grundform, wie im Wörterbuch: Er endet auf „-en“ oder „-n“.",
+  }
+- { id: verbtabelle.grund.leer, text: Schreib in jede Lücke eine Form. }
+- { id: verbtabelle.grund.endung.praesens.1.sg, text: "Bei „ich“ endet das Präsens meist auf „-e“: ich spiele." }
+- {
+    id: verbtabelle.grund.endung.praesens.2.sg,
+    text: "Bei „du“ endet das Präsens auf „-st“: du spielst. Manche starken Verben ändern dabei den Vokal.",
+  }
+- {
+    id: verbtabelle.grund.endung.praesens.3.sg,
+    text: "Bei „er, sie, es“ endet das Präsens auf „-t“: sie spielt. Manche starken Verben ändern dabei den Vokal.",
+  }
+- {
+    id: verbtabelle.grund.endung.praesens.1.pl,
+    text: "Bei „wir“ sieht das Präsens aus wie der Infinitiv: wir spielen.",
+  }
+- { id: verbtabelle.grund.endung.praesens.2.pl, text: "Bei „ihr“ endet das Präsens auf „-t“: ihr spielt." }
+- {
+    id: verbtabelle.grund.endung.praesens.3.pl,
+    text: "Bei „sie (Plural)“ sieht das Präsens aus wie der Infinitiv: sie spielen.",
+  }
+- {
+    id: verbtabelle.grund.endung.praeteritum.1.sg,
+    text: "Bei „ich“ hat das Präteritum keine Endung außer „-te“: ich spielte, ich sang.",
+  }
+- {
+    id: verbtabelle.grund.endung.praeteritum.2.sg,
+    text: "Bei „du“ hängt im Präteritum „-st“ an: du spieltest, du sangst. Nach d, t, s, ß: „-est“ (du fandest).",
+  }
+- {
+    id: verbtabelle.grund.endung.praeteritum.3.sg,
+    text: "Bei „er, sie, es“ ist das Präteritum gleich wie bei „ich“: er spielte, er sang.",
+  }
+- {
+    id: verbtabelle.grund.endung.praeteritum.1.pl,
+    text: "Bei „wir“ hängt im Präteritum „-n“ oder „-en“ an: wir spielten, wir sangen.",
+  }
+- {
+    id: verbtabelle.grund.endung.praeteritum.2.pl,
+    text: "Bei „ihr“ hängt im Präteritum „-t“ an: ihr spieltet, ihr sangt. Nach d, t: „-et“ (ihr fandet).",
+  }
+- {
+    id: verbtabelle.grund.endung.praeteritum.3.pl,
+    text: "Bei „sie (Plural)“ hängt im Präteritum „-n“ oder „-en“ an: sie spielten, sie sangen.",
+  }
+- { id: verbtabelle.leer, text: Schreib zuerst eine Form in die Lücke. }
+- { id: verbtabelle.leer.sortieren, text: "Wähl zuerst: stark oder schwach." }

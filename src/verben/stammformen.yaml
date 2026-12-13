@@ -1,0 +1,124 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Stammformen
+description: "Infinitiv, Präteritum, Partizip II: die drei Stammformen eines Verbs, auch bei Verben mit ungewohntem Wechsel."
+competencies: [starke-und-schwache-verben]
+blocks:
+  - type: section
+    id: einstieg
+    title: Drei Formen in einer Reihe
+    blocks:
+      - type: text
+        text: |
+          Du kennst jetzt drei Formen eines Verbs: den Infinitiv, das Präteritum und das Partizip II. Zusammen heißen
+          sie die **Stammformen**. Bring sie in die richtige Reihenfolge:
+      - type: ordering
+        id: gehen-reihe
+        text: "Ordne die Stammformen von „gehen“: zuerst der Infinitiv, dann das Präteritum, dann das Partizip II."
+        items: [gehen, ging, gegangen]
+        explanation: "gehen, ging, gegangen. Hier ändert sich nicht nur der Vokal, sondern auch ein Konsonant."
+  - type: section
+    id: regel
+    title: Verben mit ungewohntem Wechsel
+    blocks:
+      - type: text
+        text: |
+          Bei schwachen Verben ist die Reihe immer gleich gebaut: spielen, spielte, gespielt. Bei starken Verben
+          musst du die Reihe kennen. Manche häufigen Verben wechseln mehr als einen Vokal. Diese Reihen lernst du am
+          besten auswendig.
+      - type: table
+        caption: Häufige starke Verben mit ungewohntem Wechsel
+        header: [Infinitiv, Präteritum, Partizip II]
+        rows:
+          - [gehen, ging, gegangen]
+          - [sitzen, saß, gesessen]
+          - [stehen, stand, gestanden]
+          - [sein, war, gewesen]
+      - type: definition
+        term: Stammformen
+        explanation: "Die drei Formen eines Verbs, aus denen man alle anderen bilden kann: Infinitiv, Präteritum, Partizip II (singen, sang, gesungen)."
+  - type: section
+    id: merke
+    title: Besondere Verben
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Einige Verben mischen beide Wege. Sie ändern den Stamm, hängen aber „-te“ oder „-t“ an:
+              bringen, brachte, gebracht; denken, dachte, gedacht; rennen, rannte, gerannt; wissen, wusste, gewusst.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: reihe-ergaenzen
+        component: Verbtabelle
+        props:
+          modus: luecke
+          spalten: [inf, praet, partizip2]
+          klassen: [stark, schwach, gemischt]
+          verben: { data: verben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["gesucht"], seed: 1 }
+          rejected:
+            - { answer: ["gesuchen"], seed: 1 }
+      - type: generated
+        id: reihe-waehlen
+        given:
+          k: { oneOf: [0, 1, 2] }
+          v: { pick: 1, from: { data: verben } }
+          a: { pick: 1, from: { data: verben } }
+          b: { pick: 1, from: { data: verben } }
+        where: ["v.klasse == 'stark'", "v.praet != a.praet", "v.praet != b.praet", "a.praet != b.praet"]
+        task:
+          text: "Welche Form fehlt in der Reihe „{{v.inf}}, ___, {{v.partizip2}}“?"
+        answer:
+          {
+            value: "v.praet",
+            compare:
+              { choice: "[[v.praet, a.praet, b.praet], [a.praet, v.praet, b.praet], [a.praet, b.praet, v.praet]][k]" },
+          }
+        mistakes:
+          - {
+              value: "a.praet",
+              message: "Das ist das Präteritum von „{{a.inf}}“. Sprich: Heute …, gestern … mit „{{v.inf}}“.",
+            }
+          - {
+              value: "b.praet",
+              message: "Das ist das Präteritum von „{{b.inf}}“. Sprich: Heute …, gestern … mit „{{v.inf}}“.",
+            }
+        hint: "Sprich: Heute …, gestern …"
+      - type: single-choice
+        id: sitzen
+        text: "„Gestern ___ die Ente lange auf dem Sofa.“ (sitzen) Was passt?"
+        options:
+          - text: saß
+            correct: true
+            info: "Richtig: sitzen, saß, gesessen. Hier wechseln Vokal und Konsonant."
+          - text: sitzte
+            correct: false
+            info: "„sitzen“ ist stark und hängt kein „-te“ an. Die Reihe heißt sitzen, saß, gesessen."
+          - text: gesessen
+            correct: false
+            info: "Das ist das Partizip II. Es steht nach „hat“: Die Ente hat gesessen."
+        explanation: "Das Präteritum von „sitzen“ heißt „saß“."
+      - type: vue-component
+        id: stark-oder-schwach
+        component: Verbtabelle
+        props:
+          modus: sortieren
+          klassen: [stark, schwach]
+          verben: { data: verben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["schwach"], seed: 1 }
+          rejected:
+            - { answer: ["stark"], seed: 1 }
+      - type: text
+        text: |
+          Geschafft: Du kannst die Stammformen bilden. Im nächsten Kapitel bekommen sie einen Platz auf dem
+          Zeitstrahl.
