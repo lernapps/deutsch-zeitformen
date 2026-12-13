@@ -315,9 +315,9 @@ futur/wiederholung. Erinnerungsabsatz am Anfang von Kap. 2, 3, 5.
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Satzbaukasten aus deutsch-wortarten kopieren (Herkunft im Kopf), Verben um praet, partizip2, hilfsverb, klasse ergänzen, Zeitangaben anlegen; SatzbaukastenZeitformen.ts mit inZeitform und Test mit 1000 Seeds; Größe gzip messen
-- [ ] Zeitstrahl (K-12) mit Logikmodul und Test: Modus platz, Plätze und Pfeile, Tabelle Platz → Zeitformen
-- [ ] Musterseite jetzt-und-vorher/zeitstrahl: Text, Strahl mit Pfeil jetzt, Zeitstrahl platz, feste Frage; als Lernender prüfen
+- [x] Satzbaukasten aus deutsch-wortarten kopieren (Herkunft im Kopf), Verben um praet, partizip2, hilfsverb, klasse ergänzen, Zeitangaben anlegen; SatzbaukastenZeitformen.ts mit inZeitform und Test mit 1000 Seeds; Größe gzip messen
+- [x] Zeitstrahl (K-12) mit Logikmodul und Test: Modus platz, Plätze und Pfeile, Tabelle Platz → Zeitformen
+- [x] Musterseite jetzt-und-vorher/zeitstrahl: Text, Strahl mit Pfeil jetzt, Zeitstrahl platz, feste Frage; als Lernender prüfen
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
