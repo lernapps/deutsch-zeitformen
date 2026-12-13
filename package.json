@@ -1,0 +1,11 @@
+{
+  "name": "deutsch-zeitformen",
+  "version": "0.0.0",
+  "private": true,
+  "lernapps": {
+    "init": true
+  },
+  "devDependencies": {
+    "@lernapps/tooling": "^0.26.4"
+  }
+}
