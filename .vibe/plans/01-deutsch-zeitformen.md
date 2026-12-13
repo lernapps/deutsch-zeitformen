@@ -108,6 +108,25 @@ Hilfsverb braucht. Erlaubt (`prerequisites-in-order` verlangt nur „vorher“).
   geprüft (Duden, DWDS, Wiktionary).
 - Sprache: nur Deutsch.
 
+### Prüfung der Musterseite (2026-12-13)
+
+Lernender (Klasse 5) und Fachprüfung (Deutsch). Behoben:
+- Merke „Die Verbform zeigt den Platz immer“ war falsch fürs Präsens (DWDS „Präsens“). Neu: Das Präteritum zeigt allein
+  „vorbei“; das Präsens kann mit Zeitangabe Späteres meinen (spätere Seite). Definitionen Präsens/Präteritum ohne
+  „Merkwort“, Präsens „vor allem jetzt“; Definition Zeitangabe ergänzt; „Pfeil jetzt“ = Dreieck über dem Strahl.
+- Triviale Fragen ersetzt: true-false zu einem Satz ohne Zeitangabe mit starkem Verb, multiple-choice „Welche Sätze
+  ohne Zeitangabe liegen vor dem Jetzt?“, single-choice „Fehler finden“ (Gestern singt …). Platz-Aufgaben: 60 % der
+  Präteritum-Sätze ohne Zeitangabe.
+- Generator: Richtung nur „auf“ + Möbel, „in“ + Ort (ohne Wiese, See); keine Dativobjekte (las sich als Genitiv);
+  Akkusativobjekt und Ortsangabe im Singular; „wandern“ und „backen“ aus den Bauplänen; Zustandsverben ohne absurde
+  Subjekte (keine platzenden Tiere), wachsen nur Pflanzen; neu erschrecken, zerbrechen, erblühen; „im Moment“ gestrichen.
+- Rückmeldung nach Fehlerart beim Tippen: falsche Person („Die Zeitform stimmt. Aber die Endung passt nicht zu …“),
+  starkes Verb schwach gebildet (alle Personen, auch gemischte Verben), anderes Verb, sonst Platz; ohne „Subjekt“.
+  Perfekt nicht mehr in Lösung und Meldung, wo nur Präteritum geübt ist; Hinweis „zwei Teile“ nur bei mehrteiligen Formen.
+- Modus zeitform: die anderen Plätze des Kapitels bleiben gestrichelt sichtbar.
+Offen gelassen: „✓“ am gewählten Platz liest ein Kind vor „Prüfen“ als „richtig“; K-12 verlangt das Häkchen (an den
+Orchestrator gemeldet). Doppelte Lösung nach „Richtig!“ zeichnet die Runtime.
+
 ### Quellen (geöffnet)
 
 - Auftrag: Issue lernapps/apps#1479, Epic #488 mit Kommentar „Gemeinsame Regeln“ (Nachträge 1–3); Konzepte K-12 und
@@ -319,8 +338,8 @@ futur/wiederholung. Erinnerungsabsatz am Anfang von Kap. 2, 3, 5.
 - [x] Zeitstrahl (K-12) mit Logikmodul und Test: Modus platz, Plätze und Pfeile, Tabelle Platz → Zeitformen
 - [x] Musterseite jetzt-und-vorher/zeitstrahl: Text, Strahl mit Pfeil jetzt, Zeitstrahl platz, feste Frage; als Lernender prüfen
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel 1: Verbtabelle (luecke, sortieren), generated über verben; Seiten verben/wiederholung, praeteritum, partizip, stammformen
