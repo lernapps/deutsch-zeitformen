@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -163,9 +163,10 @@ Hilfsverb braucht. Erlaubt (`prerequisites-in-order` verlangt nur „vorher“).
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator für den Creator, 2026-12-13: Schnitt mit 5 Kapiteln und 19 Seiten und die drei Entscheidungen einverstanden; generated-Block über verben in Kap. 1 gut. 1) SatzbaukastenZeitformen.ts ja, allgemein für spätere Apps (E17, E20). 2) Nebensatz hinten reicht. 3) K-12: optionaler sechster Platz immer als Band; Vermutung mit wohl/sicher, reason nennt das Signalwort. 4) Eigene Komponente Fehlertext, allgemein; fehlertext(...) ins Modul. Auf den Seiten Zeitform statt Tempus.
 
 ### Answers
 
@@ -198,28 +199,101 @@ Die Antworten stehen im Auftrag (Issue #1479), den der Orchestrator für den Cre
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Bausteine der App (Code)**
+- `Satzbaukasten.ts` (K-15, Kopie aus lernapps/deutsch-wortarten, Branch `work`, mit Herkunft im Dateikopf): Kern
+  unverändert. Daten in `src/data/` (`nomen`, `verben`, `adjektive`, `adverbien`, `praepositionen`, `konjunktionen`,
+  `bauplaene`), neu `zeitangaben.yaml` und `meldungen.yaml` (Texte und `reason`-Vorlagen).
+- `SatzbaukastenZeitformen.ts` (neu, zuerst hier gebaut, allgemein für E17/E20): `inZeitform(satz, zeitform, lex,
+  { zeitangabe? })` setzt einen gebauten `Satz` in eine der sechs Zeitformen (finites Verb tauschen; Partizip II oder
+  Infinitiv als zweite Prädikatskarte ans Ende des Teilsatzes, im Nebensatz vor das finite Verb; Indizes neu;
+  `Karte.zeit` und `merkmale.zeitform`). `verbformen(verb)` liefert Präteritum aller Personen, Partizip II, Hilfsverb,
+  Klasse aus den Lexikonfeldern. `fehlertext(saetze, fehler, seed)` setzt 1–2 Sätze eines Präteritum-Textes ins
+  Präsens und kennt die Stellen. Zeitangaben mit Platz und Pfeil „dann“. Test mit 1000 Seeds je Bauplan.
+- `Zeitstrahl` (K-12, zuerst hier gebaut, nach der Beschreibung): Props `plaetze`, `bezug`, `modus` und Data-Props.
+  Modi `platz` (Satz → Platz), `zeitform` (Platz und Satzrahmen → Zeitform wählen oder Verbform wählen/tippen),
+  `reihenfolge` (zwei Geschehen → vorher/gleichzeitig/nachher). Sechster Platz `immer` als Band, nur wenn `plaetze`
+  ihn nennt. Feste Tabelle Platz → Zeitformen im Logikmodul. Prüft gegen Bauplan und Tabelle; kann nicht: freie
+  Sätze des Kindes.
+- `Verbtabelle` (eigene Komponente): Modi `luecke` (Stammformen mit einer Lücke: Infinitiv, Präteritum, Partizip II,
+  Hilfsverb; Antwort getippt), `sortieren` (Verb mit Präteritum → stark oder schwach), `konjugieren` (Präsens oder
+  Präteritum in allen Personen, Lücken getippt). `reason` zeigt das Muster (schwach: „-te“, „ge-…-t“; stark: neuer
+  Vokal, „ge-…-en“). Gemischte Verben (bringen, denken) nie in `sortieren`.
+- `Fehlertext` (eigene Komponente, allgemein für E04/E18): ein Text aus Sätzen; das Kind tippt ein Wort an und
+  schreibt die richtige Form. Was falsch ist, kommt aus der Aufgabe (`fehlertext` im Modul). Prüft: alle Stellen
+  gefunden, keine richtige Stelle geändert, Form richtig.
+- Warum Komponenten (`prefer-built-in-block`): Ein `generated`-Block kann keine Sätze bauen und keinen Strahl zeigen;
+  Fragen-Typen kennen keinen Platz auf einem Strahl und kein Antippen im Text.
+
+**Pflichtübung je Seite:** eine feste Frage zur Probe oder zum typischen Fehler (single-choice, multiple-choice,
+true-false, matching, ordering), mit `info` je Option. In Kap. 1 zusätzlich `generated` über `{ data: verben }`
+(Präteritum oder Partizip II eines Verbs tippen) als echte generierte Pflichtübung.
+
+**Muster (exercise-patterns)**
+- Erkennen/zuordnen: Zeitstrahl `platz`; Verbtabelle `sortieren`; matching Zeitform → Platz.
+- Bilden: Verbtabelle `luecke`, `konjugieren`; Zeitstrahl `zeitform` (Form tippen); `generated` Stammform.
+- Ordnen: Zeitstrahl `reihenfolge`; ordering der Plätze.
+- Entscheiden mit Grund: feste Fragen mit `info`; Fehlertext.
+- Falsche Antwort: `reason` nennt Zeitangabe, Verbform und den Platz, auf den sie zeigen; bei Hilfsverb die Frage
+  „Bewegt sich etwas von einem Ort zum anderen, oder ändert sich ein Zustand?“; bei Vermutung das Signalwort.
+
+**Baupläne (in `bauplaene.yaml`, zu denen aus E01):** `zeit-einfach` (Subjekt, Prädikat, Objekt, Zeitangabe),
+`zeit-bewegung` (Verb der Bewegung oder Zustandsänderung, Hilfsverb sein), `zeit-immer` (Allgemeingültiges ohne
+Zeitangabe; kuratierte Aussagen), `zeit-vermutung` (wohl/sicher), `zeit-gefuege` (Hauptsatz + nachdem/als/während/
+bevor, festes Zeitverhältnis), `zeit-text` (3–5 Sätze im Präteritum für Fehlertexte). Zeitangaben: gestern, letzte
+Woche, früher (vergangen); jetzt, gerade, heute (jetzt); morgen, nächste Woche, bald (zukunft); bis Freitag, bis
+morgen Abend (vorzukunft, Pfeil „dann“); vorher, schon (vorvergangen, mit „dann“).
+
+**Je Seite (Engagement):** Einstieg = erste Aufgabe vor der Erklärung; Wechsel = sehen/tun/lesen; Lohn = ein Platz
+mehr auf dem Strahl (Kap. 2: 2 Plätze, Kap. 3: 3, Kap. 4: 5, Kap. 5: alle mit zwei Geschehen); Geschichte = keine
+(Anker: die Sprache ist der Gegenstand).
+- verben/wiederholung (recap): Selbstcheck „Kannst du konjugieren?“, Tabelle Infinitiv/Personalform, 1–2 Fragen.
+- verben/praeteritum: Einstieg „Gestern ___ der Toaster (schwimmen).“; Regel -te / Vokal; Verbtabelle sortieren;
+  generated Präteritum tippen; Frage „schwimmte?“.
+- verben/partizip: Einstieg „Ich habe ___ (singen).“; Verbtabelle luecke Partizip; generated Partizip; matching.
+- verben/stammformen: Stammformenreihen, Merkkasten gemischt (bringen, denken); Verbtabelle luecke alle Spalten;
+  ordering einer Reihe; Lohn: deine Stammformentabelle.
+- jetzt-und-vorher/zeitstrahl: Einstieg Satz mit „gestern“; Strahl mit Pfeil „jetzt“; Zeitstrahl platz (vergangen,
+  jetzt); true-false „Die Zeitangabe allein entscheidet“.
+- jetzt-und-vorher/konjugieren: Verbtabelle konjugieren (Präsens, Präteritum); single-choice „du sangst/sangest“.
+- jetzt-und-vorher/gebrauch: Platz `immer` und `zukunft` mit Präsens; Zeitstrahl platz mit 4 Plätzen; matching.
+- jetzt-und-vorher/erzaehlen: Text im Präsens → Zeitstrahl zeitform (Präteritum tippen); Frage zur Textsorte.
+- perfekt/perfekt-bilden: Einstieg „Die Ente hat … gegossen“: zwei Teile; Zeitstrahl zeitform (Perfekt tippen);
+  Prädikat farbig in zwei Teilen; ordering „hat / gegossen“.
+- perfekt/haben-oder-sein: Frage „Bewegt sich etwas …?“; Zeitstrahl zeitform mit Wahl haben/sein; multiple-choice.
+- perfekt/plusquamperfekt: Pfeil „dann“ erscheint; Zeitstrahl platz (vorvergangen, vergangen, jetzt); bilden.
+- perfekt/gespraech-und-text: Perfekt im Gespräch, Präteritum im Text; Zeitstrahl zeitform mit Textsorte;
+  single-choice; Lohn: drei Plätze links vom Jetzt verstanden.
+- futur/wiederholung (recap): „werden“ in allen Personen, Selbstcheck.
+- futur/futur-eins: rechts vom Jetzt; Zeitstrahl platz/zeitform (Futur I tippen); Frage „Präsens mit morgen?“.
+- futur/futur-zwei: Pfeil „dann“ in der Zukunft; Zeitstrahl platz (zukunft, vorzukunft); bilden.
+- futur/vermutung: Signalwort „wohl“; Zeitstrahl platz (jetzt oder Zukunft?); true-false; Lohn: der volle Strahl.
+- zeitverhaeltnisse/vorher-gleichzeitig: Zeitstrahl reihenfolge; matching Konjunktion → Zeitverhältnis.
+- zeitverhaeltnisse/zeitformen-paare: Zeitstrahl zeitform im Satzgefüge (Plusquamperfekt nach „nachdem“);
+  single-choice „Nachdem er aß“.
+- zeitverhaeltnisse/durchhalten: Fehlertext; Frage; Rückblick auf alle Plätze.
+
+**Voraussetzungen außerhalb der App:** nur `verb-konjugieren` (E01) → Recap-Seiten verben/wiederholung und
+futur/wiederholung. Erinnerungsabsatz am Anfang von Kap. 2, 3, 5.
+
+**Später ergänzen:** neuer Bauplan in `bauplaene.yaml` und in die Liste des Tests; neues Verb mit allen Feldern
+(`praet`, `partizip2`, `hilfsverb`, `klasse`) in `verben.yaml`, am Wörterbuch geprüft.
 
 ## Code
 
@@ -239,12 +313,22 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Satzbaukasten aus deutsch-wortarten kopieren (Herkunft im Kopf), Verben um praet, partizip2, hilfsverb, klasse ergänzen, Zeitangaben anlegen; SatzbaukastenZeitformen.ts mit inZeitform und Test mit 1000 Seeds; Größe gzip messen
+- [ ] Zeitstrahl (K-12) mit Logikmodul und Test: Modus platz, Plätze und Pfeile, Tabelle Platz → Zeitformen
+- [ ] Musterseite jetzt-und-vorher/zeitstrahl: Text, Strahl mit Pfeil jetzt, Zeitstrahl platz, feste Frage; als Lernender prüfen
+<!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 1: Verbtabelle (luecke, sortieren), generated über verben; Seiten verben/wiederholung, praeteritum, partizip, stammformen
+- [ ] Kapitel 2 fertig: Verbtabelle konjugieren, Platz immer, Zeitstrahl zeitform; Seiten konjugieren, gebrauch, erzaehlen
+- [ ] Kapitel 3: Perfekt und Plusquamperfekt in inZeitform, Pfeil dann; Seiten perfekt-bilden, haben-oder-sein, plusquamperfekt, gespraech-und-text
+- [ ] Kapitel 4: Futur I und II, Vermutung; Seiten futur/wiederholung, futur-eins, futur-zwei, vermutung
+- [ ] Kapitel 5: Zeitstrahl reihenfolge, Bauplan zeit-gefuege, Fehlertext mit fehlertext(); Seiten vorher-gleichzeitig, zeitformen-paare, durchhalten
+- [ ] Jede Verbform und jedes Hilfsverb der Wortlisten an Duden, DWDS oder Wiktionary prüfen; Zahl unter Notes
+- [ ] Zwei Prüfer starten (Kind der Klasse 5-6, fachlich Deutsch mit Regelwerk), Funde beheben und unter Notes festhalten
+<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
