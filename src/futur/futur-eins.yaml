@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Futur I
+description: "Futur I: „werden“ und der Infinitiv. Es liegt rechts vom Jetzt, in der Zukunft."
+competencies: [tempus-futur]
+blocks:
+  - type: section
+    id: einstieg
+    title: Rechts vom Jetzt
+    blocks:
+      - type: text
+        text: |
+          Rechts vom Jetzt kennst du bisher nur das Präsens mit einer Zeitangabe wie „morgen“. Jetzt kommt eine eigene
+          Zeitform für die Zukunft. Lies: „Der Igel **wird** morgen **tanzen**.“ Wann tanzt der Igel?
+      - type: single-choice
+        id: igel-tanzt
+        text: "„Der Igel wird morgen tanzen.“ Wo liegt der Satz auf dem Strahl?"
+        options:
+          - text: nach dem Jetzt
+            correct: true
+            info: "Richtig. „morgen“ und „wird tanzen“ zeigen beide in die Zukunft."
+          - text: jetzt
+            correct: false
+            info: "Das Tanzen hat noch nicht angefangen: „morgen“."
+          - text: vor dem Jetzt
+            correct: false
+            info: "Nichts davon ist vorbei. „wird tanzen“ zeigt nach vorn."
+        explanation: "„wird tanzen“ ist Futur I. Es liegt nach dem Jetzt."
+  - type: section
+    id: regel
+    title: So bildest du das Futur I
+    blocks:
+      - type: text
+        text: |
+          Das **Futur I** hat zwei Teile: **werden** in der Personalform und den **Infinitiv** des Verbs am Ende des
+          Satzes. Ich werde tanzen, du wirst tanzen, sie wird tanzen. Auf dem Strahl liegt es rechts vom Jetzt.
+
+          Für die Zukunft reicht oft auch das Präsens mit einer Zeitangabe: „Morgen tanzt der Igel.“ Das kennst du
+          schon.
+      - type: definition
+        term: Futur I
+        explanation: "Eine Zeitform für das, was noch kommt: „werden“ und der Infinitiv (sie wird tanzen)."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: futur-platz
+        component: Zeitstrahl
+        props:
+          modus: platz
+          plaetze: [vergangen, jetzt, zukunft]
+          zeitformen: [praesens, praeteritum, perfekt, futur1]
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "vergangen", seed: 1 }
+          rejected:
+            - { answer: "jetzt", seed: 1 }
+      - type: vue-component
+        id: futur-tippen
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          plaetze: [zukunft]
+          zeitformen: [futur1]
+          streng: true
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "wird lachen", seed: 1 }
+          rejected:
+            - { answer: "lacht", seed: 1 }
+      - type: single-choice
+        id: futur-falsch
+        text: "Mia schreibt: „Morgen werde ich mein Zimmer aufgeräumt.“ Was stimmt nicht?"
+        options:
+          - text: "Nach „werde“ gehört der Infinitiv: aufräumen."
+            correct: true
+            info: "Richtig. Futur I ist „werden“ und der Infinitiv: Ich werde mein Zimmer aufräumen."
+          - text: "„werde“ müsste „wird“ heißen."
+            correct: false
+            info: "Zu „ich“ passt „werde“. Der Fehler steckt im zweiten Teil."
+          - text: Nichts, der Satz ist richtig.
+            correct: false
+            info: "„aufgeräumt“ ist ein Partizip II. Ins Futur I gehört der Infinitiv."
+        explanation: "Im Futur I steht nach „werden“ der Infinitiv, nicht das Partizip II."
+      - type: true-false
+        id: praesens-zukunft
+        text: "Stimmt das? „Nächste Woche fahre ich ans Meer“ drückt auch Zukunft aus, obwohl das Verb im Präsens steht."
+        answer: true
+        explanation: "Die Zeitangabe „nächste Woche“ legt den Satz in die Zukunft. Für die Zukunft reicht oft das Präsens."
+      - type: text
+        text: |
+          Du kannst jetzt über die Zukunft sprechen. Auf der nächsten Seite kommt der Pfeil „dann“ in die Zukunft.

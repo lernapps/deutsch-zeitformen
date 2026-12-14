@@ -1,0 +1,126 @@
+---
+name: app-content
+description: Use for any content work in this app - researching, writing, extending, correcting or reviewing its competencies, chapters, pages, rounds, questions, exercises, figures, terms or sources. This app's own content decisions; they take precedence over the generic lernapps content skills. Load it before you change any content.
+---
+
+# Content guide of this app
+
+Explainer „Zeitformen“ (Deutsch), Auftrag lernapps/apps#1479 (E03 im Epic #488). Format 2, `strand: deutsch/sprache`.
+Leitidee: Ich lege jede Zeitform auf einen Zeitstrahl: Was ist jetzt, was war vorher, was war noch früher, was kommt?
+So bilde ich die Formen und wähle die passende.
+
+## Curriculum
+
+- Richtstufe 5-6 (Lernlandkarte Deutsch). Texte nennen keine Klassenstufe (Regeln #488, Nachtrag 1).
+- Ordnung nach der Lernlandkarte `https://lernapps.net/apps/map/deutsch.json`, kein Landeslehrplan. Die Recherche
+  des Fachs (`.vibe/research-deutsch.md` in lernapps/apps, Z. 214–218) zeigt KMK (4.5 Tempus, S. 41), HE, BY und NW
+  für alle 5 Bausteine in 5-6.
+- Fachausdrücke nach den KMK-Bildungsstandards Deutsch und dem VGGF (grammis.ids-mannheim.de/vggf).
+
+## Competencies
+
+| Kapitel (Ordner) | Seiten (Dateien) | Baustein (`competencies`) |
+|---|---|---|
+| 1 `verben` Starke und schwache Verben | `wiederholung` (recap `verb-konjugieren`), `praeteritum`, `partizip`, `stammformen` | `starke-und-schwache-verben` |
+| 2 `jetzt-und-vorher` Präsens und Präteritum | `zeitstrahl`, `konjugieren`, `gebrauch`, `erzaehlen` | `tempus-praesens-praeteritum` |
+| 3 `perfekt` Perfekt und Plusquamperfekt | `perfekt-bilden`, `haben-oder-sein`, `plusquamperfekt`, `gespraech-und-text` | `tempus-perfekt-plusquamperfekt` |
+| 4 `futur` Futur I und II | `wiederholung` (recap `verb-konjugieren`: „werden“), `futur-eins`, `futur-zwei`, `vermutung` | `tempus-futur` |
+| 5 `zeitverhaeltnisse` Zeitverhältnisse | `vorher-gleichzeitig`, `zeitformen-paare`, `durchhalten` | `zeitverhaeltnisse` |
+
+Die „Ich kann“-Sätze stehen wörtlich in der Karte; nie umformulieren. Recap-Seiten nur für `verb-konjugieren` (E01).
+Am Anfang von Kapitel 2, 3 und 5 steht ein Absatz „Erinnerung“ an das Kapitel davor (keine Recap-Seite, weil die App
+den Baustein selbst übt).
+
+## Content structure
+
+- Das Modell ist der **Zeitstrahl** (K-12): Pfeil „jetzt“ fest, Pfeil „dann“ ab Kapitel 3. Feste Plätze, von links:
+  `vorvergangen` („vor dem Dann“ in der Vergangenheit, Name „noch früher“), `vergangen` („vor dem Jetzt“), `jetzt`,
+  `vorzukunft` („vor dem Dann“ in der Zukunft), `zukunft` („nach dem Jetzt“), dazu das Band `immer`. Der Strahl wächst:
+  Kap. 2 vergangen/jetzt/zukunft/immer, Kap. 3 + vorvergangen, Kap. 4 + vorzukunft, Kap. 5 zwei Geschehen.
+- Sektionen je Seite (ids gleich, Titel passend zur Seite): `einstieg` (erste Aufgabe vor der Erklärung), `regel`
+  (die Regel, mit Beispiel), `merke` (wo nötig: typischer Fehler), `uebung` (Komponenten und feste Frage).
+- Höchstens 350 Wörter Text je Seite, mindestens vier Übungen, nicht alle von einer Art.
+- Anker: keiner. Die Sprache ist der Gegenstand. Keine Figuren, keine Geschichte. Ab und zu ein absurder Satz
+  („Gestern schwamm der Toaster durch die Suppe.“), nie Gewalt, Beleidigung, echte Personen.
+
+## Terminology
+
+- Zeitformen: Präsens, Präteritum, Perfekt, Plusquamperfekt, Futur I, Futur II (immer „Zeitform“, nie „Tempus“).
+  Infinitiv (Grundform), Personalform, Partizip II, Hilfsverb (haben, sein, werden), starkes Verb, schwaches Verb,
+  Stammformen, Prädikat (zweiteilig). Beim ersten Auftreten mit Merkwort, ins Glossar (`definition`).
+- Zeitverhältnisse: vorher (vorzeitig), gleichzeitig, nachher. Zeitangabe, Signalwort („wohl“, „sicher“).
+- App-Wörter: „Zeitstrahl“, „Pfeil jetzt“, „Pfeil dann“, „Platz“, „Verbtabelle“.
+- Anrede „du“, einfache Sprache, kurze Sätze. Keine Klassenstufe.
+
+## Exercise patterns
+
+Komponenten in `src/components/` (Logik in `<Name>.ts`, Test in `<Name>.test.ts`). Jeder Block bekommt die Data-Props
+`{ data: … }` (siehe eine bestehende Seite); `texte: { data: meldungen }` liefert alle Texte für Kinder.
+
+- **Satz auf den Strahl** (`Zeitstrahl`, `modus: platz`): Props `plaetze` (offene Plätze), `bezug` (vergangen,
+  zukunft: Pfeil „dann“), `zeitformen` (Zeitformen der Sätze), `vermutung` (Futur mit „wohl“, „sicher“), `plaene`.
+  Die neue Zeitform des Kapitels (Plusquamperfekt, Futur II) kommt zu 40 % dran. Präsens nie ohne Zeitangabe.
+  Beispiel: `src/perfekt/plusquamperfekt.yaml`, `strahl-dann`.
+- **Form für einen Platz** (`Zeitstrahl`, `modus: zeitform`): `eingabe: tippen` (Form schreiben; Groß- und
+  Kleinschreibung egal), `form` (Form wählen) oder `zeitform` (Namen wählen); `textsorte: geschichte` (nur Präteritum)
+  oder `gespraech` (nur Perfekt); `gefuege: true` (Lücke im Nebensatz nach nachdem, als, während, bevor). Präteritum und
+  Perfekt gelten beide vor dem Jetzt, außer mit Textsorte. Beispiel: `src/perfekt/haben-oder-sein.yaml`, `hilfsverb-satz`.
+- **Zwei Geschehen ordnen** (`Zeitstrahl`, `modus: reihenfolge`): Satzgefüge, Antwort vorher, gleichzeitig, nachher.
+- **Stammformen** (`Verbtabelle`): `modus: luecke` (eine Spalte aus `luecken` fehlt; `spalten`: inf, praet, partizip2,
+  hilfsverb), `sortieren` (stark oder schwach; nie gemischte Verben), `konjugieren` (`zeitformen`: Spalten, die letzte
+  mit drei Lücken). Props nur `verben`, `texte`.
+- **Baupläne von E03** (`src/data/bauplaene.yaml`, Abschnitt „E03 Zeitformen“): `zeit-akk` (haben), `zeit-ohne`
+  (haben), `zeit-bewegung` und `zeit-zustand` (sein), `zeit-dauer` (Vermutung im Futur I), `zeit-erzaehlen`
+  (Fehlertexte: Nomen im Singular mit Artikel). `streng: true` am Zeitstrahl wertet nur die Zeitformen aus `zeitformen`
+  (Futur-Seiten). Fehlertext mit `plusquam: true`: ein Satz im Plusquamperfekt mit „vorher“ bleibt richtig.
+- **Fehlertext** (`Fehlertext`, `quelle: zeitform`): Text aus `saetze` Sätzen im Präteritum; `fehler: 1` oder `2`
+  setzt so viele Sätze ins Präsens, `fehler` größer als 2 alle außer dem ersten (Text umsetzen, Kap. 2).
+- **Stammform wählen** (`generated` über `{ data: verben }`, Kap. 1): `compare: { choice: … }`; die Reihenfolge der
+  Optionen wird über `k: { oneOf: [0, 1, 2] }` gemischt (die Runtime mischt Auswahl-Optionen nicht).
+- **Pflichtfrage** je Seite: feste Frage zum typischen Fehler, jede Option mit `info`; die Art wechselt.
+- Rückmeldung (`reason`) nennt, worauf das Kind achten soll (Zeitangabe, Verbform, Signalwort, Frage nach dem
+  Hilfsverb, Endung zur Person), nie die Lösung (Orchestrator 2026-12-13). Gewählte Knöpfe tragen „➜“, nie „✓“.
+- Die Logik der Zeitformen steht in `SatzbaukastenZeitformen.ts` (`inZeitform`, `mitZeitangabe`, `gefuege`,
+  `fehlertext`, `praedikat`), Erweiterung des Satzbaukastens (K-15), dessen Kern nie geändert wird.
+- `examples` der Komponenten-Blöcke: Lösung und typischer Fehler von Aufgabe 1 (`solution`, `wrong` mit Seed 1).
+
+## Figures
+
+- Der Strahl ist die Komponente `Zeitstrahl`, gezeichnet wie im Mockup K-12, nur mit den Variablen der Runtime.
+  Plätze sind Knöpfe mit Namen, gewählter Platz mit Rahmen, Häkchen und Marke (nie nur Farbe). Statische Figuren nur
+  als eigenes SVG in `src/images/`, mit `alt`.
+
+## Sources
+
+- Auftrag: lernapps/apps#1479, Regeln und Überblick #488; Konzepte K-12, K-15 im Branch `konzepte/deutsch` von
+  lernapps/app-templates.
+- Satzbaukasten: lernapps/deutsch-wortarten, Branch `work`, `src/components/Satzbaukasten.ts` (Kopie, Herkunft im
+  Dateikopf).
+- Verbformen und Hilfsverben je Verb geprüft an duden.de, dwds.de oder de.wiktionary.org (Zahl unter Notes im Plan).
+
+## Adding a chapter or round
+
+1. Baustein-id aus der Karte, Kapitel-Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten.
+2. Neue Baupläne in `src/data/bauplaene.yaml` und in die Liste des Tests `SatzbaukastenZeitformen.test.ts`.
+3. Neue Verben mit allen Feldern (`praet`, `partizip2`, `hilfsverb`, `klasse`) in `src/data/verben.yaml`, am
+   Wörterbuch geprüft. Liegen, sitzen, stehen nie (`hilfsverb: schwankt`).
+4. Übungen aus den Mustern oben.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. In
+   dieser App: je Kapitel zwei Seiten, je Seite zwei Übungen (Zeitstrahl- oder Verbtabelle-Komponente, sonst ein
+   `generated`); eine Seite mit nur einer passenden Komponente steht zweimal drin.
+6. `npx --no -- lernapps check`, Commit.
+
+## Rules learned from mistakes
+
+- Präsens nie ohne Zeitangabe auf den Strahl legen (jetzt, später, immer wären möglich); der Merke-Kasten sagt nicht
+  „die Verbform zeigt den Platz immer“ (Fachprüfung der Musterseite).
+- Richtungsangaben nur „auf“ + Möbel und „in“ + Ort (ohne Wiese, See); keine Dativobjekte in Zeitsätzen (lasen sich als
+  Genitivattribut); Zustandsverben ohne absurde Subjekte (keine platzenden Tiere).
+- Rückmeldung nach Fehlerart (Person, starkes Verb schwach gebildet, anderes Verb), ohne das Wort „Subjekt“.
+- Ein `generated`-Block mischt Auswahl-Optionen nicht: Reihenfolge selbst mischen.
+- `ß` wird mit `toUpperCase` zu „SS“: in Tests nur den ersten Buchstaben groß schreiben.
+- Eine Komponente setzt Eingabe und Wahl nur mit `watch(() => props.seed, …)` zurück, nie mit `watch(task, …)`, und
+  `generate` liest kein `checked`: sonst löscht „Prüfen“ die Wahl (Fund aus E04, Regel im README der Konzepte).
+- Erst das Modell, dann die Karten: Im Zeitstrahl steht der Strahl unter dem Auftrag, darunter der „dann“-Satz, der
+  Satz und die Eingabe (Rückmeldung des Menschen, Regel im README der Konzepte). Beschriftungen über dem Strahl dürfen
+  bei 360 px nicht über den Rand ragen.

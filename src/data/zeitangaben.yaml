@@ -1,0 +1,35 @@
+# Zeitangaben für den Zeitstrahl (K-12) und den Satzbaukasten (K-15), zuerst gebaut in E03 Zeitformen.
+# Felder: id, text (wie im Satz, klein), woerter (Wortart je Wort, in derselben Reihenfolge), platz (vorvergangen,
+# vergangen, jetzt, zukunft, vorzukunft, immer), dann (true: die Angabe setzt den Pfeil „dann“), signal (true: ein
+# Signalwort der Vermutung, steht hinter dem finiten Verb, nicht am Satzanfang).
+- { id: gestern, text: gestern, woerter: [adverb], platz: vergangen }
+- { id: vorgestern, text: vorgestern, woerter: [adverb], platz: vergangen }
+- { id: letzte-woche, text: letzte Woche, woerter: [adjektiv, nomen], platz: vergangen }
+- { id: letzten-sommer, text: letzten Sommer, woerter: [adjektiv, nomen], platz: vergangen }
+- { id: jetzt, text: jetzt, woerter: [adverb], platz: jetzt }
+- { id: gerade, text: gerade, woerter: [adverb], platz: jetzt }
+- { id: morgen, text: morgen, woerter: [adverb], platz: zukunft }
+- { id: uebermorgen, text: übermorgen, woerter: [adverb], platz: zukunft }
+- { id: naechste-woche, text: nächste Woche, woerter: [adjektiv, nomen], platz: zukunft }
+- { id: bald, text: bald, woerter: [adverb], platz: zukunft }
+- { id: jeden-tag, text: jeden Tag, woerter: [pronomen, nomen], platz: immer }
+- { id: jeden-morgen, text: jeden Morgen, woerter: [pronomen, nomen], platz: immer }
+- { id: vorher, text: vorher, woerter: [adverb], platz: vorvergangen, dann: true }
+- { id: schon-vorher, text: schon vorher, woerter: [adverb, adverb], platz: vorvergangen, dann: true }
+- { id: bis-freitag, text: bis Freitag, woerter: [praeposition, nomen], platz: vorzukunft, dann: true }
+- {
+    id: bis-morgen-abend,
+    text: bis morgen Abend,
+    woerter: [praeposition, adverb, nomen],
+    platz: vorzukunft,
+    dann: true,
+  }
+- {
+    id: bis-zum-sommer,
+    text: bis zum Sommer,
+    woerter: [praeposition, praeposition, nomen],
+    platz: vorzukunft,
+    dann: true,
+  }
+- { id: wohl, text: wohl, woerter: [adverb], platz: jetzt, signal: true }
+- { id: sicher, text: sicher, woerter: [adverb], platz: jetzt, signal: true }

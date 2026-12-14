@@ -1,0 +1,137 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Stammformen
+description: "Infinitiv, Präteritum, Partizip II: die drei Stammformen eines Verbs, auch bei Verben mit ungewohntem Wechsel."
+competencies: [starke-und-schwache-verben]
+blocks:
+  - type: section
+    id: einstieg
+    title: Drei Formen in einer Reihe
+    blocks:
+      - type: text
+        text: |
+          Du kennst jetzt drei Formen eines Verbs: den Infinitiv, das Präteritum und das Partizip II. Zusammen heißen
+          sie die **Stammformen**. Bring sie in die richtige Reihenfolge:
+      - type: single-choice
+        id: trinken-reihe
+        text: Welche Reihe zeigt die Stammformen von „trinken“ richtig?
+        options:
+          - text: "trinken, trank, getrunken"
+            correct: true
+            info: "Richtig. „trinken“ ist stark: i, a, u."
+          - text: "trinken, trinkte, getrinkt"
+            correct: false
+            info: "So bilden schwache Verben ihre Formen. „trinken“ ändert den Vokal."
+          - text: "trinken, trank, getrankt"
+            correct: false
+            info: "Das Präteritum stimmt. Das Partizip II eines starken Verbs endet aber auf „-en“, mit u: getrunken."
+        explanation: "Die Stammformen von „trinken“: trinken, trank, getrunken."
+  - type: section
+    id: regel
+    title: Verben mit ungewohntem Wechsel
+    blocks:
+      - type: text
+        text: |
+          Bei schwachen Verben ist die Reihe immer gleich gebaut: spielen, spielte, gespielt. Bei starken Verben
+          musst du die Reihe kennen. Manche häufigen Verben wechseln mehr als einen Vokal. Diese Reihen lernst du am
+          besten auswendig.
+      - type: table
+        caption: Häufige Verben mit ungewohntem Wechsel
+        header: [Infinitiv, Präteritum, Partizip II]
+        rows:
+          - [gehen, ging, gegangen]
+          - [sitzen, saß, gesessen]
+          - [stehen, stand, gestanden]
+          - [sein, war, gewesen]
+      - type: text
+        text: "„sein“ ist ein ganz unregelmäßiges Verb: ich bin, ich war, ich bin gewesen."
+      - type: definition
+        term: Stammformen
+        explanation: "Die drei wichtigsten Formen eines Verbs, aus denen man die Zeitformen bildet: Infinitiv, Präteritum, Partizip II (singen, sang, gesungen)."
+  - type: section
+    id: merke
+    title: Besondere Verben
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Einige Verben mischen beide Wege. Sie ändern den Stamm, hängen aber „-te“ oder „-t“ an:
+              bringen, brachte, gebracht; denken, dachte, gedacht; rennen, rannte, gerannt; wissen, wusste, gewusst.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: reihe-ergaenzen
+        component: Verbtabelle
+        props:
+          modus: luecke
+          spalten: [inf, praet, partizip2]
+          klassen: [stark, schwach, gemischt]
+          verben: { data: verben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["gesucht"], seed: 1 }
+          rejected:
+            - { answer: ["gesuchen"], seed: 1 }
+      - type: generated
+        id: reihe-waehlen
+        given:
+          k: { oneOf: [0, 1, 2] }
+          v: { pick: 1, from: { data: verben } }
+          a: { pick: 1, from: { data: verben } }
+          b: { pick: 1, from: { data: verben } }
+        where: ["v.klasse == 'stark'", "v.praet != a.praet", "v.praet != b.praet", "a.praet != b.praet"]
+        task:
+          text: "Welche Form fehlt in der Reihe „{{v.inf}}, ___, {{v.partizip2}}“?"
+        answer:
+          {
+            value: "v.praet",
+            compare:
+              { choice: "[[v.praet, a.praet, b.praet], [a.praet, v.praet, b.praet], [a.praet, b.praet, v.praet]][k]" },
+          }
+        mistakes:
+          - {
+              value: "a.praet",
+              message: "Das ist das Präteritum von „{{a.inf}}“. Sprich: Heute …, gestern … mit „{{v.inf}}“.",
+            }
+          - {
+              value: "b.praet",
+              message: "Das ist das Präteritum von „{{b.inf}}“. Sprich: Heute …, gestern … mit „{{v.inf}}“.",
+            }
+        hint: "Sprich: Heute …, gestern …"
+      - type: single-choice
+        id: liegen
+        text: "„Gestern ___ der Hund lange vor der Tür.“ (liegen) Was passt?"
+        options:
+          - text: lag
+            correct: true
+            info: "Richtig: liegen, lag, gelegen. Der Vokal wechselt von ie zu a."
+          - text: liegte
+            correct: false
+            info: "„liegen“ ist stark und hängt kein „-te“ an. Es ändert den Vokal."
+          - text: gelegen
+            correct: false
+            info: "Das ist das Partizip II. Es steht nach „hat“ oder „ist“: Der Hund hat gelegen."
+        explanation: "Das Präteritum von „liegen“ heißt „lag“."
+      - type: vue-component
+        id: besondere-verben
+        component: Verbtabelle
+        props:
+          modus: luecke
+          spalten: [inf, praet, partizip2]
+          luecken: [praet, partizip2]
+          klassen: [gemischt, stark]
+          verben: { data: verben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["gewaschen"], seed: 1 }
+          rejected:
+            - { answer: ["gewascht"], seed: 1 }
+      - type: text
+        text: |
+          Geschafft: Du kannst die Stammformen bilden. Im nächsten Kapitel bekommen sie einen Platz auf dem
+          Zeitstrahl.

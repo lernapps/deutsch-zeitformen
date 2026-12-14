@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Starke und schwache Verben
+summary: |
+  Bevor ein Verb auf den Zeitstrahl kommt, lernst du seine Formen für das, was vorbei ist. Schwache Verben hängen
+  „-te“ an, starke wechseln den Vokal. Am Ende kennst du die drei Stammformen eines Verbs.
+pages: [wiederholung, praeteritum, partizip, stammformen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /verben/praeteritum/#praeteritum-waehlen
+        - /verben/praeteritum/#praeteritum-schreiben
+    - exercises:
+        - /verben/partizip/#partizip-waehlen
+        - /verben/partizip/#partizip-schreiben

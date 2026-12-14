@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Im Präteritum erzählen
+description: "Geschichten und Berichte schreibt man im Präteritum: einen kurzen Text vom Präsens ins Präteritum setzen."
+competencies: [tempus-praesens-praeteritum]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie klingt eine Geschichte?
+    blocks:
+      - type: text
+        text: |
+          Märchen beginnen oft so: „Es war einmal …“. Das „war“ ist Präteritum. Wer etwas Vergangenes aufschreibt,
+          eine Geschichte oder einen Bericht, nimmt meist das Präteritum.
+      - type: single-choice
+        id: welcher-anfang
+        text: Welcher Anfang klingt wie eine aufgeschriebene Geschichte?
+        options:
+          - text: "„Es war einmal ein Igel. Er wohnte in einem Garten.“"
+            correct: true
+            info: "Richtig. „war“ und „wohnte“ sind Präteritum, die Zeitform für Geschichten."
+          - text: "„Es ist einmal ein Igel. Er wohnt in einem Garten.“"
+            correct: false
+            info: "Das ist Präsens. „Es ist einmal“ sagt man nicht, wenn man von früher erzählt."
+          - text: "„Es war einmal ein Igel. Er wohnt in einem Garten.“"
+            correct: false
+            info: "Hier springt die Geschichte vom Präteritum ins Präsens. Bleib in einer Zeitform."
+        explanation: Geschichten schreibt man im Präteritum und bleibt dann dabei.
+  - type: section
+    id: regel
+    title: Eine Zeitform für den ganzen Text
+    blocks:
+      - type: text
+        text: |
+          Eine Geschichte im Präteritum bleibt im Präteritum, von Satz zu Satz. So weiß der Leser: Das alles ist
+          vorbei. Willst du einen Text aus dem Präsens ins Präteritum setzen, suchst du in jedem Satz die Verbform und
+          bildest das Präteritum dazu, passend zur Person.
+
+          Nur die **wörtliche Rede** darf im Präsens stehen, denn so spricht die Figur: Die Ente rief: „Ich komme!“
+      - type: table
+        caption: Ein Text im Präsens und im Präteritum
+        header: [Präsens, Präteritum]
+        rows:
+          - [Der Igel wacht auf., Der Igel wachte auf.]
+          - [Er sucht sein Frühstück., Er suchte sein Frühstück.]
+          - [Dann findet er einen Apfel., Dann fand er einen Apfel.]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: strahl-geschichte
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          textsorte: geschichte
+          plaetze: [vergangen]
+          zeitformen: [praeteritum]
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "lachte", seed: 1 }
+          rejected:
+            - { answer: "hat gelacht", seed: 1 }
+      - type: vue-component
+        id: text-umsetzen
+        component: Fehlertext
+        props:
+          quelle: zeitform
+          richtig: praeteritum
+          falsch: praesens
+          saetze: 4
+          fehler: 4
+          plaene: [zeit-erzaehlen]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                answer:
+                  [{ "wort": 7, "text": "wusch" }, { "wort": 11, "text": "rannte" }, { "wort": 16, "text": "suchte" }],
+                seed: 1,
+              }
+          rejected:
+            - {
+                answer:
+                  [{ "wort": 7, "text": "wäscht" }, { "wort": 11, "text": "rennt" }, { "wort": 16, "text": "sucht" }],
+                seed: 1,
+              }
+      - type: true-false
+        id: springen
+        text: "Stimmt das? In einer Geschichte im Präteritum kann man ruhig aus Versehen zwischendurch ins Präsens wechseln."
+        answer: false
+        explanation: "Eine Geschichte bleibt in ihrer Zeitform. Ein Wechsel aus Versehen verwirrt: Ist das jetzt oder vorbei?"
+      - type: ordering
+        id: geschichte-ordnen
+        text: Bring die Sätze der kleinen Geschichte in eine sinnvolle Reihenfolge.
+        items:
+          - Es war einmal eine Ente.
+          - Sie wohnte an einem See.
+          - Eines Tages fand sie einen Hut.
+          - Seitdem trug sie den Hut jeden Sonntag.
+        explanation: "Die Geschichte beginnt mit „Es war einmal“ und erzählt dann der Reihe nach. Alle Verben stehen im Präteritum."
+      - type: text
+        text: |
+          Geschafft: Präsens und Präteritum hast du jetzt sicher. Im nächsten Kapitel kommen zwei Zeitformen dazu, die
+          auch vorbei sind: Perfekt und Plusquamperfekt.

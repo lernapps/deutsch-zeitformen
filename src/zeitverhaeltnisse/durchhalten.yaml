@@ -1,0 +1,118 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine Zeitform durchhalten
+description: "Eine Geschichte im Präteritum rutscht ins Präsens: die Stellen finden und berichtigen."
+competencies: [zeitverhaeltnisse]
+blocks:
+  - type: section
+    id: einstieg
+    title: Hier stimmt etwas nicht
+    blocks:
+      - type: text
+        text: |
+          Lies diese kleine Geschichte: „Gestern ging die Ente zum See. Dort traf sie einen Frosch. Er springt ins
+          Wasser. Die Ente lachte.“ Ein Satz passt nicht zu den anderen.
+      - type: single-choice
+        id: welcher-satz
+        text: Welcher Satz passt nicht in die Geschichte?
+        options:
+          - text: Er springt ins Wasser.
+            correct: true
+            info: "Richtig. „springt“ ist Präsens. Die Geschichte steht im Präteritum: Er sprang ins Wasser."
+          - text: Dort traf sie einen Frosch.
+            correct: false
+            info: "„traf“ ist Präteritum, wie die Geschichte."
+          - text: Die Ente lachte.
+            correct: false
+            info: "„lachte“ ist Präteritum, wie die Geschichte."
+        explanation: Die Geschichte steht im Präteritum. „springt“ rutscht ins Präsens.
+  - type: section
+    id: regel
+    title: Bleib in der Zeitform
+    blocks:
+      - type: text
+        text: |
+          Ein Text wählt eine Zeitform und bleibt dabei. Eine Geschichte im Präteritum bleibt im Präteritum. Nur was
+          vorher war, rückt einen Platz nach links, ins Plusquamperfekt.
+
+          So prüfst du einen Text: Such in jedem Satz das Verb. Frag: Steht es im Präteritum? Wenn nicht, und es war
+          nicht vorher, berichtige es.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: fehlertext
+        component: Fehlertext
+        props:
+          quelle: zeitform
+          richtig: praeteritum
+          falsch: praesens
+          saetze: 4
+          fehler: 2
+          plusquam: true
+          plaene: [zeit-erzaehlen]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [{ "wort": 17, "text": "suchte" }], seed: 1 }
+          rejected:
+            - { answer: [{ "wort": 17, "text": "sucht" }], seed: 1 }
+      - type: vue-component
+        id: fehlertext-lang
+        component: Fehlertext
+        props:
+          quelle: zeitform
+          richtig: praeteritum
+          falsch: praesens
+          saetze: 5
+          fehler: 2
+          plusquam: true
+          plaene: [zeit-erzaehlen]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [{ "wort": 21, "text": "goss" }], seed: 1 }
+          rejected:
+            - { answer: [{ "wort": 21, "text": "gießt" }], seed: 1 }
+      - type: true-false
+        id: plusquam-erlaubt
+        text: "„Gestern fand die Ente einen Hut. Sie hatte ihn vorher noch nie gesehen.“ Stimmt das: Der zweite Satz rutscht aus der Zeitform?"
+        answer: false
+        explanation: "„hatte gesehen“ ist Plusquamperfekt: Es war vorher. Das passt in eine Geschichte im Präteritum."
+      - type: multiple-choice
+        id: geschichte-pruefen
+        text: "Eine Geschichte steht im Präteritum. Welche dieser Sätze passen hinein?"
+        options:
+          - text: Der Opa kochte eine Suppe.
+            correct: true
+            info: "„kochte“ ist Präteritum."
+          - text: Die Katze schläft auf dem Sofa.
+            correct: false
+            info: "„schläft“ ist Präsens. In der Geschichte hieße es „schlief“."
+          - text: Vorher hatte er Tomaten gekauft.
+            correct: true
+            info: "Plusquamperfekt für das, was vorher war: Das passt."
+          - text: Danach essen alle zusammen.
+            correct: false
+            info: "„essen“ ist Präsens. In der Geschichte hieße es „aßen“."
+        explanation: Präteritum und, für das Frühere, Plusquamperfekt passen in eine Geschichte im Präteritum.
+      - type: text
+        text: |
+          Geschafft! Du kennst alle sechs Zeitformen, ihre Plätze auf dem Zeitstrahl und wie du sie zusammen benutzt.
+          Leg den nächsten Satz, den du liest, einmal im Kopf auf den Strahl.

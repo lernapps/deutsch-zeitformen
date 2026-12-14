@@ -1,0 +1,124 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Präsens und Präteritum konjugieren
+description: "Präsens und Präteritum in allen Personen bilden: ich sang, du sangst, wir sangen."
+competencies: [tempus-praesens-praeteritum]
+blocks:
+  - type: section
+    id: einstieg
+    title: Du sangst oder du sangest?
+    blocks:
+      - type: text
+        text: |
+          Im Präsens kannst du Verben schon konjugieren: ich singe, du singst. Auch das Präteritum hat eine Form für
+          jede Person. Probier es, bevor du die Regel liest:
+      - type: single-choice
+        id: du-sangst
+        text: "„Gestern ___ du so schön.“ (singen) Was passt?"
+        options:
+          - text: sangst
+            correct: true
+            info: "Richtig. Im Präteritum hängt bei „du“ „-st“ an: du sangst."
+          - text: sangest
+            correct: false
+            info: "Ein „e“ vor „-st“ kommt nach d oder t und nach Zischlauten wie s oder z: du fandest, du lasest. Nach „ng“ nicht."
+          - text: singst
+            correct: false
+            info: "„singst“ ist Präsens. Zu „gestern“ passt das Präteritum."
+        explanation: "Präteritum von „singen“ mit „du“: du sangst."
+  - type: section
+    id: regel
+    title: Die Endungen im Präteritum
+    blocks:
+      - type: text
+        text: |
+          Im Präteritum bekommen „ich“ und „er, sie, es“ keine eigene Endung: ich sang, sie sang; ich spielte, sie
+          spielte. Die anderen Personen bekommen Endungen, fast wie im Präsens.
+
+          Steht der Stamm auf d oder t, kommt bei „du“ und „ihr“ ein „e“ dazu: du fandest, ihr fandet. Nach s, ß, z,
+          x oder sch steht bei „du“ meist auch ein „e“: du lasest, du wuchsest (auch: du last, du wuchst).
+      - type: table
+        caption: Präsens und Präteritum von „singen“ (stark) und „spielen“ (schwach)
+        header: [Person, Präsens, Präteritum]
+        rows:
+          - [ich, "singe, spiele", "sang, spielte"]
+          - [du, "singst, spielst", "sangst, spieltest"]
+          - ["er, sie, es", "singt, spielt", "sang, spielte"]
+          - [wir, "singen, spielen", "sangen, spielten"]
+          - [ihr, "singt, spielt", "sangt, spieltet"]
+          - ["sie (Plural)", "singen, spielen", "sangen, spielten"]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: tabelle-praesens
+        component: Verbtabelle
+        props:
+          modus: konjugieren
+          zeitformen: [praesens]
+          klassen: [stark, schwach]
+          verben: { data: verben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["suche", "suchen", "suchen"], seed: 1 }
+          rejected:
+            - { answer: ["suchest", "suchene", "suchene"], seed: 1 }
+      - type: true-false
+        id: ich-er-gleich
+        text: "Stimmt das? Im Präteritum sind die Formen für „ich“ und „er, sie, es“ immer gleich."
+        answer: true
+        explanation: "Ich sang, er sang; ich kochte, sie kochte. Beide haben keine eigene Endung."
+      - type: vue-component
+        id: strahl-person
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          plaetze: [vergangen]
+          zeitformen: [praeteritum]
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "lachte", seed: 1 }
+          rejected:
+            - { answer: "lacht", seed: 1 }
+      - type: vue-component
+        id: tabelle-praeteritum
+        component: Verbtabelle
+        props:
+          modus: konjugieren
+          zeitformen: [praesens, praeteritum]
+          klassen: [stark, schwach]
+          verben: { data: verben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["suchte", "suchten", "suchten"], seed: 1 }
+          rejected:
+            - { answer: ["suchtest", "suchtene", "suchtene"], seed: 1 }
+      - type: matching
+        id: endungen
+        text: Welche Präteritumform von „lesen“ gehört zu welcher Person?
+        pairs:
+          - left: du
+            right: lasest
+          - left: ihr
+            right: last
+          - left: wir
+            right: lasen
+        distractors: [laset]
+        explanation: "Du lasest (auch: du last), ihr last, wir lasen. Bei „ihr“ kommt nach s kein „e“ dazu."
+      - type: text
+        text: |
+          Jetzt kannst du beide Zeitformen in allen Personen bilden. Auf der nächsten Seite siehst du, dass das
+          Präsens mehr kann als „jetzt“.

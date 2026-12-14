@@ -1,0 +1,116 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Partizip II bilden
+description: "Schwache Verben bilden das Partizip II mit „ge-…-t“, starke mit „ge-…-en“ und oft einem neuen Vokal."
+competencies: [starke-und-schwache-verben]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ich habe …
+    blocks:
+      - type: text
+        text: |
+          **Erinnerung:** Schwache Verben hängen im Präteritum „-te“ an, starke ändern den Vokal.
+
+          Verben haben noch eine Form für das, was vorbei ist. Sie steht nach „ich habe“ oder „ich bin“. Probier es:
+      - type: single-choice
+        id: lied
+        text: "„Ich habe ein Lied ___.“ (singen) Was passt?"
+        options:
+          - text: gesungen
+            correct: true
+            info: "Richtig. „singen“ ist stark: ge- vorn, -en hinten, und i wird zu u."
+          - text: gesingt
+            correct: false
+            info: "So bilden schwache Verben die Form: gespielt. „singen“ ist stark."
+          - text: gesangen
+            correct: false
+            info: "Fast. Der Vokal ist hier aber nicht a wie im Präteritum, sondern u."
+        explanation: "Nach „ich habe“ steht das Partizip II: gesungen."
+  - type: section
+    id: regel
+    title: ge-…-t oder ge-…-en
+    blocks:
+      - type: text
+        text: |
+          Die Form nach „ich habe“ oder „ich bin“ heißt **Partizip II**. Schwache Verben bilden sie mit „ge-“ vorn
+          und „-t“ hinten: spielen, gespielt. Starke Verben nehmen „ge-“ vorn und „-en“ hinten. Oft ändert sich
+          auch der Vokal: singen, gesungen; fliegen, geflogen. Manchmal bleibt er: laufen, gelaufen.
+
+          Kein zusätzliches „ge-“ bekommen Verben auf „-ieren“ (repariert) und Verben, die mit be-, emp-, ent-, er-, ge-,
+          miss-, ver- oder zer- beginnen (erwacht, gehört, verschwunden).
+      - type: table
+        caption: Das Partizip II schwacher und starker Verben
+        header: [Infinitiv, Partizip II, Weg]
+        rows:
+          - [spielen, gespielt, "ge-…-t: schwach"]
+          - [singen, gesungen, "ge-…-en, neuer Vokal: stark"]
+          - [laufen, gelaufen, "ge-…-en, Vokal bleibt: stark"]
+          - [reparieren, repariert, "ohne ge-"]
+      - type: definition
+        term: Partizip II
+        explanation: "Eine Form des Verbs, die nach „ich habe“ oder „ich bin“ steht: gespielt, gesungen."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: partizip-schreiben
+        component: Verbtabelle
+        props:
+          modus: luecke
+          spalten: [inf, praet, partizip2]
+          luecken: [partizip2]
+          klassen: [stark, schwach]
+          verben: { data: verben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["gesucht"], seed: 1 }
+          rejected:
+            - { answer: ["gesuchen"], seed: 1 }
+      - type: generated
+        id: partizip-waehlen
+        given:
+          k: { oneOf: [0, 1, 2] }
+          v: { pick: 1, from: { data: verben } }
+        where: ["v.klasse == 'stark' or v.klasse == 'schwach'", "v.inf != v.partizip2"]
+        task:
+          text: "Welche Form ist das Partizip II von „{{v.inf}}“? Denk an: Ich habe … oder Ich bin …"
+        answer:
+          {
+            value: "v.partizip2",
+            compare:
+              {
+                choice: "[[v.partizip2, v.inf, v.praet], [v.inf, v.partizip2, v.praet], [v.inf, v.praet, v.partizip2]][k]",
+              },
+          }
+        mistakes:
+          - {
+              value: "v.praet",
+              message: "Das ist das Präteritum: gestern er … Gesucht ist die Form nach „ich habe“ oder „ich bin“.",
+            }
+          - { value: "v.inf", message: "Das ist der Infinitiv. Gesucht ist die Form nach „ich habe“ oder „ich bin“." }
+        hint: "Sprich: Ich habe … oder Ich bin …"
+      - type: true-false
+        id: ohne-ge
+        text: "Stimmt das? Das Partizip II von „reparieren“ heißt „gerepariert“."
+        answer: false
+        explanation: "Verben auf „-ieren“ bekommen kein „ge-“: Ich habe das Fahrrad repariert."
+      - type: matching
+        id: partizip-paare
+        text: Welches Partizip II gehört zu welchem Verb?
+        pairs:
+          - left: trinken
+            right: getrunken
+          - left: kaufen
+            right: gekauft
+          - left: werfen
+            right: geworfen
+          - left: verschwinden
+            right: verschwunden
+        distractors: [gekaufen]
+        explanation: "Starke Verben: getrunken, geworfen, verschwunden (ohne ge-). Schwach: gekauft."
+      - type: text
+        text: |
+          Jetzt kennst du zwei Formen für das, was vorbei ist. Auf der nächsten Seite stellst du alle drei Formen
+          eines Verbs in eine Reihe: die Stammformen.

@@ -1,0 +1,105 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Passende Zeitformen für zwei Geschehen
+description: "Was vorher geschah, steht einen Platz weiter links: Präteritum mit Plusquamperfekt, Präsens mit Perfekt."
+competencies: [zeitverhaeltnisse]
+blocks:
+  - type: section
+    id: einstieg
+    title: Nachdem er aß?
+    blocks:
+      - type: single-choice
+        id: nachdem-ass
+        text: Welcher Satz ist richtig gebaut?
+        options:
+          - text: "Nachdem der Igel gegessen hatte, schlief er ein."
+            correct: true
+            info: "Richtig. Das Essen war vorher: Plusquamperfekt. Das Einschlafen: Präteritum."
+          - text: "Nachdem der Igel aß, schlief er ein."
+            correct: false
+            info: "Hier stehen beide Geschehen im Präteritum, als wären sie gleichzeitig. Nach „nachdem“ gehört das Frühere einen Platz weiter links."
+          - text: "Nachdem der Igel gegessen hat, schlief er ein."
+            correct: false
+            info: "„hat gegessen“ ist Perfekt. Zu „schlief“ (Präteritum) passt für das Frühere das Plusquamperfekt: hatte gegessen."
+        explanation: Steht der Hauptsatz im Präteritum, steht das Frühere nach „nachdem“ im Plusquamperfekt.
+  - type: section
+    id: regel
+    title: Einen Platz weiter links
+    blocks:
+      - type: text
+        text: |
+          Was vorher geschah, steht auf dem Strahl eine **Platz weiter links**. Erzählt der Hauptsatz im
+          **Präteritum**, steht das Frühere im **Plusquamperfekt**. Steht der Hauptsatz im **Präsens**, steht das
+          Frühere im **Perfekt**.
+
+          Geschieht beides **gleichzeitig** (während, als), stehen beide Teile in **derselben** Zeitform. Das gilt
+          auch bei „bevor“.
+
+          Achte auf die Wortstellung: Im **Nebensatz** steht der Teil mit der Personalform ganz am Ende. Also nicht
+          „nachdem er hatte gegessen“, sondern „nachdem er **gegessen hatte**“.
+      - type: table
+        caption: Zeitformen-Paare
+        header: [Hauptsatz, Nebensatz mit „nachdem“, Beispiel]
+        rows:
+          - [Präteritum, Plusquamperfekt, "Sie lachte, nachdem sie das Bild gesehen hatte."]
+          - [Präsens, Perfekt, "Sie lacht, nachdem sie das Bild gesehen hat."]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: paar-tippen
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          gefuege: true
+          plaetze: [vergangen]
+          zeitformen: []
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "gewartet hatte", seed: 1 }
+          rejected:
+            - { answer: "wartete", seed: 1 }
+      - type: matching
+        id: paare
+        text: Welche Zeitform gehört nach „nachdem“, wenn der Hauptsatz so steht?
+        pairs:
+          - left: Hauptsatz im Präteritum
+            right: Plusquamperfekt
+          - left: Hauptsatz im Präsens
+            right: Perfekt
+        distractors: [Futur II]
+        explanation: "Einen Platz weiter links: vor dem Präteritum das Plusquamperfekt, vor dem Präsens das Perfekt."
+      - type: single-choice
+        id: waehrend
+        text: "„Der Opa las die Zeitung, während die Oma ___.“ (singen) Was passt?"
+        options:
+          - text: sang
+            correct: true
+            info: "Richtig. „während“: gleichzeitig. Beide Teile stehen im Präteritum."
+          - text: gesungen hatte
+            correct: false
+            info: "Das Plusquamperfekt wäre vorher. „während“ zeigt: gleichzeitig."
+          - text: singt
+            correct: false
+            info: "Der Hauptsatz steht im Präteritum („las“). Gleichzeitig heißt: dieselbe Zeitform."
+        explanation: Bei „während“ stehen beide Teile in derselben Zeitform.
+      - type: true-false
+        id: perfekt-praesens
+        text: "Stimmt das? „Nachdem die Katze gefressen hat, schläft sie.“ ist richtig gebaut."
+        answer: true
+        explanation: "Der Hauptsatz steht im Präsens („schläft“). Das Frühere steht einen Platz weiter links: im Perfekt („hat gefressen“)."
+      - type: text
+        text: |
+          Jetzt passen deine Zeitformen zueinander. Auf der letzten Seite hältst du eine Zeitform in einer ganzen
+          Geschichte durch.

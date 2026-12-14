@@ -1,0 +1,127 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Perfekt bilden
+description: "Das Perfekt hat zwei Teile: „haben“ oder „sein“ im Präsens und das Partizip II."
+competencies: [tempus-perfekt-plusquamperfekt]
+blocks:
+  - type: section
+    id: einstieg
+    title: Eine Verbform aus zwei Teilen
+    blocks:
+      - type: text
+        text: |
+          **Erinnerung:** Das Partizip II kennst du schon: gespielt, gesungen. Im Präsens und Präteritum steht das
+          Verb im Satz als ein Wort. Lies jetzt: „Die Ente **hat** das Klavier **gegossen**.“ Hier besteht die Verbform
+          aus zwei Teilen.
+      - type: single-choice
+        id: zwei-teile
+        text: "„Die Ente hat das Klavier gegossen.“ Welche zwei Wörter bilden zusammen die Verbform?"
+        options:
+          - text: hat … gegossen
+            correct: true
+            info: "Richtig. „hat“ ist das Hilfsverb, „gegossen“ das Partizip II von „gießen“."
+          - text: Ente … hat
+            correct: false
+            info: "„Ente“ ist ein Nomen. Es sagt, wer etwas tut, nicht was getan wird."
+          - text: das Klavier
+            correct: false
+            info: "„das Klavier“ ist das, was gegossen wurde, kein Teil der Verbform."
+        explanation: "Die Verbform „hat gegossen“ hat zwei Teile. Zusammen bilden sie das Perfekt."
+  - type: section
+    id: regel
+    title: So baust du das Perfekt
+    blocks:
+      - type: text
+        text: |
+          Das **Perfekt** bildest du aus zwei Teilen. Der erste Teil ist ein **Hilfsverb**: „haben“ oder „sein“ im
+          Präsens, passend zur Person (ich habe, du hast, er ist). Der zweite Teil ist das **Partizip II**. Es steht
+          am Ende des Satzes. Die Verbform rahmt den Satz ein: „Der Igel **hat** heute Morgen einen Apfel
+          **gegessen**.“
+
+          Auf dem Zeitstrahl liegt das Perfekt am selben Platz wie das Präteritum: vor dem Jetzt.
+      - type: table
+        caption: Das Perfekt von „essen“ und „klettern“
+        header: [Person, essen, klettern]
+        rows:
+          - [ich, habe gegessen, bin geklettert]
+          - [du, hast gegessen, bist geklettert]
+          - ["er, sie, es", hat gegessen, ist geklettert]
+          - [wir, haben gegessen, sind geklettert]
+      - type: definition
+        term: Perfekt
+        explanation: "Eine Zeitform für das, was vorbei ist. Sie hat zwei Teile: „haben“ oder „sein“ im Präsens und das Partizip II (hat gegessen, ist geklettert)."
+      - type: definition
+        term: Hilfsverb
+        explanation: "Ein Verb, das hilft, eine Zeitform zu bilden: haben, sein, werden."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: perfekt-tippen
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          textsorte: gespraech
+          plaetze: [vergangen]
+          zeitformen: [perfekt]
+          plaene: [zeit-akk, zeit-ohne]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "hat gesucht", seed: 1 }
+          rejected:
+            - { answer: "suchte", seed: 1 }
+      - type: single-choice
+        id: rahmen
+        text: Welcher Satz im Perfekt ist richtig gebaut?
+        options:
+          - text: Der Opa hat gestern eine Suppe gekocht.
+            correct: true
+            info: "Richtig. „hat“ steht an zweiter Stelle, „gekocht“ am Ende: Die Verbform rahmt den Satz ein."
+          - text: Der Opa hat gekocht gestern eine Suppe.
+            correct: false
+            info: "Das Partizip II gehört ans Ende des Satzes, nicht direkt hinter „hat“."
+          - text: Der Opa gestern eine Suppe gekocht hat.
+            correct: false
+            info: "In einem Aussagesatz steht „hat“ an zweiter Stelle, nicht am Ende."
+        explanation: "Im Aussagesatz steht das Hilfsverb an zweiter Stelle und das Partizip II am Ende."
+      - type: vue-component
+        id: perfekt-platz-strahl
+        component: Zeitstrahl
+        props:
+          modus: platz
+          plaetze: [vergangen, jetzt]
+          zeitformen: [praesens, praeteritum, perfekt]
+          plaene: [zeit-akk, zeit-ohne]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "jetzt", seed: 1 }
+          rejected:
+            - { answer: "vergangen", seed: 1 }
+      - type: true-false
+        id: perfekt-platz
+        text: "Stimmt das? Das Perfekt liegt auf dem Zeitstrahl weiter links als das Präteritum."
+        answer: false
+        explanation: "Präteritum und Perfekt liegen am selben Platz: vor dem Jetzt. Sie unterscheiden sich im Gebrauch, nicht im Platz."
+      - type: text
+        text: |
+          Du kannst jetzt das Perfekt bauen. Auf der nächsten Seite klärst du die wichtigste Frage dabei: „haben“
+          oder „sein“?

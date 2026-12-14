@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: deutsch/sprache
+title: Zeitformen
+intro: |
+  Wann passiert etwas: jetzt, vorher, noch früher oder später? Das zeigt dir das Verb. Jede **Zeitform** hat einen
+  Platz auf einem **Zeitstrahl**. Ein Pfeil zeigt das Jetzt. Links davon liegt, was vorbei ist, rechts, was noch
+  kommt. Du legst Sätze auf den Strahl, bildest die Formen und wählst die passende. Die Sätze baut die App immer neu.
+  Manche sind ein bisschen verrückt: „Gestern schwamm der Toaster durch die Suppe.“ Das ist Absicht. Die Zeitform
+  prüft das Wann, nicht den Sinn.
+languages: [de]
+chapters: [verben, jetzt-und-vorher, perfekt, futur, zeitverhaeltnisse]
+tutor:
+  rules: |
+    Die App übt Zeitformen mit einem Zeitstrahl: Pfeil „jetzt“, Pfeil „dann“, feste Plätze (vor dem Dann, vor dem
+    Jetzt, jetzt, vor dem Dann in der Zukunft, nach dem Jetzt, dazu „immer“). Hilf dem Kind, Zeitangabe und Verbform
+    selbst zu finden, statt den Platz zu nennen. Fachwörter: Präsens, Präteritum, Perfekt, Plusquamperfekt, Futur I,
+    Futur II, Infinitiv, Personalform, Partizip II, Hilfsverb, starkes und schwaches Verb. Sag „Zeitform“, nicht
+    „Tempus“. Präteritum und Perfekt liegen auf demselben Platz; sie unterscheiden sich im Gebrauch.

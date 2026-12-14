@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Verben konjugieren, Infinitiv und Personalform."
+recap: deutsch/verb-konjugieren
+blocks:
+  - type: section
+    id: selbstcheck
+    title: Kannst du das schon?
+    blocks:
+      - type: text
+        text: |
+          Dieses Kapitel braucht den Baustein **Verben konjugieren**: „Ich kann Verben konjugieren und Grundform
+          (Infinitiv) und Personalform unterscheiden.“ Prüf kurz, ob du das noch kannst.
+
+          Der **Infinitiv** ist die Grundform eines Verbs, so wie im Wörterbuch: singen, spielen. Die **Personalform**
+          passt zur Person: ich singe, du singst, sie singt. Wenn du ein Verb in alle Personen setzt, **konjugierst**
+          du es.
+      - type: table
+        caption: Das Verb „singen“ im Präsens konjugiert
+        header: [Person, Personalform]
+        rows:
+          - [ich, singe]
+          - [du, singst]
+          - ["er, sie, es", singt]
+          - [wir, singen]
+          - [ihr, singt]
+          - ["sie (Plural)", singen]
+      - type: definition
+        term: Infinitiv
+        explanation: Die Grundform eines Verbs, wie sie im Wörterbuch steht, zum Beispiel „singen“.
+      - type: definition
+        term: Personalform
+        explanation: Die Form des Verbs, die zur Person passt, zum Beispiel „du singst“.
+      - type: single-choice
+        id: personalform-finden
+        text: "„Die Kinder wollen heute lange spielen.“ Welches Wort ist die Personalform?"
+        options:
+          - text: wollen
+            correct: true
+            info: "Richtig. „wollen“ passt zu „die Kinder“ (sie, Plural). Mit „das Kind“ hieße es „will“."
+          - text: spielen
+            correct: false
+            info: "„spielen“ ändert sich nicht, wenn du die Person änderst: „Das Kind will spielen.“ Es ist der Infinitiv."
+          - text: heute
+            correct: false
+            info: "„heute“ ist kein Verb. Es lässt sich nicht konjugieren."
+        explanation: Die Personalform ändert sich mit der Person. „wollen“ wird zu „will“, wenn nur ein Kind spielt.

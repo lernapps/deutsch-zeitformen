@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Futur I und II
+summary: |
+  Jetzt geht es rechts vom Jetzt weiter. Futur I liegt in der Zukunft. Futur II liegt vor einem Zeitpunkt der
+  Zukunft: Dann ist etwas schon geschehen. Und beide Formen können auch eine Vermutung ausdrücken.
+pages: [wiederholung, futur-eins, futur-zwei, vermutung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /futur/futur-eins/#futur-platz
+        - /futur/futur-eins/#futur-tippen
+    - exercises:
+        - /futur/futur-zwei/#futur2-platz
+        - /futur/futur-zwei/#futur2-tippen
