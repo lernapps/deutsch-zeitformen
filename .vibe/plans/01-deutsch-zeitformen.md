@@ -447,12 +447,20 @@ futur/wiederholung. Erinnerungsabsatz am Anfang von Kap. 2, 3, 5.
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Checkpoints Recherche, Plan, Musterseite und Veröffentlichen bestanden; online seit main 8baad3a (Squash-Merge
+durch den Orchestrator, weil die Berechtigungsprüfung dieser Session den Merge ablehnte). Katalogeintrag legt der
+Orchestrator an.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Der Creator schrieb einmal „Weiter“. Über den Orchestrator kamen nach dem Plan: Freigabe der Musterseite (mit „➜“ statt
+„✓“ und Rückmeldung ohne Lösung), Übernahme der E01-Fixes, Fix aus E04 (Zurücksetzen nur bei neuer Aufgabennummer),
+„erst das Modell, dann die Karten“, Freigabe zum Veröffentlichen.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Auswahl der Selbsteinschätzung: je Kapitel zwei Hauptseiten, sieben Seiten nicht abgefragt (Begrenzung auf 20
+  Aufgaben).
+- Hilfsverb von zerbrechen und rollen als „sein“ (Wörterbücher uneinig, App nutzt sie ohne Objekt).
+- Anteile im Generator (neue Zeitform 40 %, vorvergangen ohne „vorher“ 60 %, „nachdem“ 50 %).
+- Pages-Einstellung nicht über die API prüfbar (Pfad gesperrt); die Vorschau und die Live-Adresse laufen.
