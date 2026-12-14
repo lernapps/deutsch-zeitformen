@@ -121,3 +121,6 @@ Komponenten in `src/components/` (Logik in `<Name>.ts`, Test in `<Name>.test.ts`
 - `ß` wird mit `toUpperCase` zu „SS“: in Tests nur den ersten Buchstaben groß schreiben.
 - Eine Komponente setzt Eingabe und Wahl nur mit `watch(() => props.seed, …)` zurück, nie mit `watch(task, …)`, und
   `generate` liest kein `checked`: sonst löscht „Prüfen“ die Wahl (Fund aus E04, Regel im README der Konzepte).
+- Erst das Modell, dann die Karten: Im Zeitstrahl steht der Strahl unter dem Auftrag, darunter der „dann“-Satz, der
+  Satz und die Eingabe (Rückmeldung des Menschen, Regel im README der Konzepte). Beschriftungen über dem Strahl dürfen
+  bei 360 px nicht über den Rand ragen.

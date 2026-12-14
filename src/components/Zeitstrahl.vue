@@ -173,26 +173,15 @@ const tab = (liste: string[], x: string) =>
 <template>
   <div class="zeitstrahl">
     <p class="zs-auftrag">{{ task.auftrag }}</p>
-    <p v-if="task.dannSatz" class="zs-dann">
-      <span class="zs-dann-marke">{{ t("pfeil.dann") }}</span> {{ task.dannSatz }}
-    </p>
-    <p class="zs-satz">
-      <template v-for="(s, i) in task.stuecke" :key="i"
-        ><template v-if="i > 0 && !/^[.,!?]$/.test(s.text)">{{ " " }}</template
-        ><span v-if="s.luecke" class="zs-luecke"
-          ><span class="zs-sr">{{ t("luecke") }}</span
-          ><span aria-hidden="true">______</span></span
-        ><span v-else-if="s.signal && checked" class="zs-signal">{{ s.text }}</span
-        ><template v-else>{{ s.text }}</template></template
-      ><template v-if="task.verb && task.modus === 'zeitform'">{{ " " }}({{ task.verb }})</template>
-    </p>
-
     <div v-if="task.modus !== 'reihenfolge'" class="zs-strahl" :style="{ '--n': spalten.length }">
       <div class="zs-reihe zs-pfeile" aria-hidden="true">
         <span v-for="p in spalten" :key="p" class="zs-pfeilplatz">
           <span v-if="p === 'jetzt'" class="zs-pfeil">{{ t("pfeil.jetzt") }}</span>
           <span v-else-if="p === dannSpalte" class="zs-pfeil zs-dannpfeil"
-            >{{ t("pfeil.dann") }}<template v-if="task.dannName"><br />({{ task.dannName }})</template></span
+            >{{ t("pfeil.dann")
+            }}<template v-if="task.dannName"
+              ><br /><span class="zs-dannname">({{ task.dannName }})</span></template
+            ></span
           >
         </span>
       </div>
@@ -246,6 +235,20 @@ const tab = (liste: string[], x: string) =>
         ><span>{{ t("strahl.spaeter") }}</span>
       </div>
     </div>
+
+    <p v-if="task.dannSatz" class="zs-dann">
+      <span class="zs-dann-marke">{{ t("pfeil.dann") }}</span> {{ task.dannSatz }}
+    </p>
+    <p class="zs-satz">
+      <template v-for="(s, i) in task.stuecke" :key="i"
+        ><template v-if="i > 0 && !/^[.,!?]$/.test(s.text)">{{ " " }}</template
+        ><span v-if="s.luecke" class="zs-luecke"
+          ><span class="zs-sr">{{ t("luecke") }}</span
+          ><span aria-hidden="true">______</span></span
+        ><span v-else-if="s.signal && checked" class="zs-signal">{{ s.text }}</span
+        ><template v-else>{{ s.text }}</template></template
+      ><template v-if="task.verb && task.modus === 'zeitform'">{{ " " }}({{ task.verb }})</template>
+    </p>
 
     <div
       v-if="task.optionen.length > 0"
@@ -364,6 +367,15 @@ const tab = (liste: string[], x: string) =>
 }
 .zs-dannpfeil {
   color: var(--page-muted);
+}
+.zs-pfeil {
+  max-width: 100%;
+}
+.zs-dannname {
+  font-size: 0.75rem;
+  font-weight: 400;
+  hyphens: auto;
+  overflow-wrap: anywhere;
 }
 .zs-linie {
   position: relative;
