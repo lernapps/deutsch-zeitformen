@@ -164,6 +164,10 @@
     id: fehlertext.auftrag.zeitform,
     text: "Die Geschichte steht im {zeitform}. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form.",
   }
+- {
+    id: fehlertext.auftrag.umsetzen,
+    text: "Diese Geschichte soll im {zeitform} stehen. Nur der erste Satz ist schon fertig. Tipp in jedem anderen Satz das Verb an und schreib es im {zeitform}.",
+  }
 - { id: fehlertext.text, text: Text }
 - { id: fehlertext.angetippt, text: angetippt }
 - { id: fehlertext.feld, text: "Richtige Form für „{wort}“ (Satz {satz})" }

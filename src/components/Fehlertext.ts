@@ -72,7 +72,9 @@ function zeitformText(seed: number, d: Props): Task {
   }
   const richtig = (d.richtig ?? "praeteritum") as Zeitform;
   const falsch = (d.falsch ?? "praesens") as Zeitform;
-  const fehlerZahl = 1 + z.ganz(Math.max(1, Math.min(2, d.fehler ?? 2)));
+  // fehler 1 oder 2: so viele Stellen höchstens (zufällig); mehr: alle Sätze außer dem ersten (Text umsetzen).
+  const umsetzen = (d.fehler ?? 2) > 2;
+  const fehlerZahl = umsetzen ? anzahl - 1 : 1 + z.ganz(Math.max(1, Math.min(2, d.fehler ?? 2)));
   const r = fehlertext(saetze, { richtig, falsch, anzahl: fehlerZahl, seed }, lex);
   const woerter = ausSaetzen(r.saetze);
   // Index des ersten Wortes jedes Satzes
@@ -94,7 +96,9 @@ function zeitformText(seed: number, d: Props): Task {
     };
   });
   return {
-    auftrag: text(d, "fehlertext.auftrag.zeitform", { zeitform: text(d, `zeitform.${richtig}`) }),
+    auftrag: text(d, umsetzen ? "fehlertext.auftrag.umsetzen" : "fehlertext.auftrag.zeitform", {
+      zeitform: text(d, `zeitform.${richtig}`),
+    }),
     woerter,
     stellen,
     werte: { zeitform: text(d, `zeitform.${richtig}`) },

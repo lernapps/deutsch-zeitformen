@@ -86,6 +86,15 @@ const faelle: Props[] = [
   },
   { ...basis, modus: "zeitform", plaetze: ["vergangen"], zeitformen: [], eingabe: "tippen", gefuege: true },
   { ...basis, modus: "reihenfolge", plaetze: [], zeitformen: [] },
+  {
+    ...basis,
+    modus: "zeitform",
+    plaetze: ["vergangen"],
+    zeitformen: ["praeteritum"],
+    eingabe: "tippen",
+    textsorte: "geschichte",
+  },
+  { ...basis, modus: "zeitform", plaetze: ["jetzt", "zukunft", "immer"], zeitformen: ["praesens"], eingabe: "tippen" },
 ];
 
 test("jeder Modus: Lösung richtig, Fehler falsch, Meldungen fertig, gleicher Seed gleiche Aufgabe", () => {

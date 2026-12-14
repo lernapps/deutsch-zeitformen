@@ -275,7 +275,8 @@ export function generate(seed: number, d: Props): Task {
     } else {
       richtig = erlaubt.flatMap((x) => praedikatTexte(verb, x, p, n)).map(norm);
       const falsche: { antwort: string; art: string }[] = [];
-      for (const x of d.zeitformen as Zeitform[])
+      // Formen anderer Zeitformen: die geübten, dazu Präsens und Perfekt als häufige Verwechslung
+      for (const x of [...new Set([...(d.zeitformen as Zeitform[]), "praesens", "perfekt"] as Zeitform[])])
         if (!erlaubt.includes(x))
           for (const f of formen(x)) if (!richtig.includes(norm(f))) falsche.push({ antwort: f, art: "zeitform" });
       // Typische Fehler der Form: falsches Hilfsverb, Partizip nach falschem Muster
