@@ -96,29 +96,20 @@ blocks:
         text: "Stimmt das? Ein Satz im Futur spricht immer über die Zukunft."
         answer: false
         explanation: "Mit „wohl“ oder „sicher“ drückt das Futur oft eine Vermutung über jetzt oder über Vergangenes aus."
-      - type: vue-component
-        id: vermutung-tippen
-        component: Zeitstrahl
-        props:
-          modus: zeitform
-          eingabe: tippen
-          plaetze: [zukunft]
-          zeitformen: [futur1]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: "wird lachen", seed: 1 }
-          rejected:
-            - { answer: "hat gelacht", seed: 1 }
+      - type: single-choice
+        id: zukunft-oder-vermutung
+        text: "„Es ist schon spät. Die Oma wird jetzt wohl schlafen.“ Was drückt das Futur hier aus?"
+        options:
+          - text: eine Vermutung über jetzt
+            correct: true
+            info: "Richtig. „jetzt“ und „wohl“ zeigen: Es geht um jetzt, und es ist nicht sicher."
+          - text: etwas, das später kommt
+            correct: false
+            info: "„jetzt“ zeigt: Es geht nicht um später. „wohl“ zeigt eine Vermutung."
+          - text: etwas, das schon vorbei ist
+            correct: false
+            info: "Dafür bräuchte man das Futur II (wird geschlafen haben). Hier steht das Futur I."
+        explanation: "Futur I mit „wohl“ und „jetzt“: eine Vermutung über das Jetzt."
       - type: text
         text: |
           Geschafft: Du kennst alle sechs Zeitformen und ihre Plätze. Im letzten Kapitel legst du zwei Geschehen auf

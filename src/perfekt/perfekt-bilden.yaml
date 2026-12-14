@@ -5,7 +5,7 @@ competencies: [tempus-perfekt-plusquamperfekt]
 blocks:
   - type: section
     id: einstieg
-    title: Ein Prädikat aus zwei Teilen
+    title: Eine Verbform aus zwei Teilen
     blocks:
       - type: text
         text: |
@@ -65,7 +65,7 @@ blocks:
           textsorte: gespraech
           plaetze: [vergangen]
           zeitformen: [perfekt]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung]
+          plaene: [zeit-akk, zeit-ohne]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }
           verben: { data: verben }
@@ -77,29 +77,45 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: "hat gelacht", seed: 1 }
+            - { answer: "hat gesucht", seed: 1 }
           rejected:
-            - { answer: "ist gelacht", seed: 1 }
-      - type: ordering
+            - { answer: "suchte", seed: 1 }
+      - type: single-choice
         id: rahmen
-        text: Bring die Satzteile in die richtige Reihenfolge, so dass ein Satz im Perfekt entsteht.
-        items: [Der Opa, hat, gestern, eine Suppe, gekocht]
-        explanation: "Das Hilfsverb „hat“ steht an zweiter Stelle, das Partizip II „gekocht“ am Ende."
+        text: Welcher Satz im Perfekt ist richtig gebaut?
+        options:
+          - text: Der Opa hat gestern eine Suppe gekocht.
+            correct: true
+            info: "Richtig. „hat“ steht an zweiter Stelle, „gekocht“ am Ende: Die Verbform rahmt den Satz ein."
+          - text: Der Opa hat gekocht gestern eine Suppe.
+            correct: false
+            info: "Das Partizip II gehört ans Ende des Satzes, nicht direkt hinter „hat“."
+          - text: Der Opa gestern eine Suppe gekocht hat.
+            correct: false
+            info: "In einem Aussagesatz steht „hat“ an zweiter Stelle, nicht am Ende."
+        explanation: "Im Aussagesatz steht das Hilfsverb an zweiter Stelle und das Partizip II am Ende."
       - type: vue-component
-        id: perfekt-tabelle
-        component: Verbtabelle
+        id: perfekt-platz-strahl
+        component: Zeitstrahl
         props:
-          modus: luecke
-          spalten: [inf, praet, partizip2]
-          luecken: [partizip2]
-          klassen: [stark, schwach]
+          modus: platz
+          plaetze: [vergangen, jetzt]
+          zeitformen: [praesens, praeteritum, perfekt]
+          plaene: [zeit-akk, zeit-ohne]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
           verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["gesucht"], seed: 1 }
+            - { answer: "jetzt", seed: 1 }
           rejected:
-            - { answer: ["gesuchen"], seed: 1 }
+            - { answer: "vergangen", seed: 1 }
       - type: true-false
         id: perfekt-platz
         text: "Stimmt das? Das Perfekt liegt auf dem Zeitstrahl weiter links als das Präteritum."

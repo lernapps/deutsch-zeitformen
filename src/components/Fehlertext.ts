@@ -19,6 +19,8 @@ export interface Props extends Daten {
   /** Wie viele Sätze der Text hat (3 bis 5) und wie viele Stellen falsch sind (höchstens). */
   saetze?: number | undefined;
   fehler?: number | undefined;
+  /** Quelle zeitform: ein Satz (nie der erste, nie eine Fehlerstelle) steht im Plusquamperfekt mit „vorher“. */
+  plusquam?: boolean | undefined;
   /** Zeitangaben mit Platz (src/data/zeitangaben.yaml), für den ersten Satz. */
   zeitangaben: Zeitangabe[];
 }
@@ -59,23 +61,35 @@ function zeitformText(seed: number, d: Props): Task {
   const lex: Lexikon = lexZeit(d);
   const anzahl = Math.max(3, Math.min(5, d.saetze ?? 4));
   const saetze: Satz[] = [];
+  const benutzt = new Set<string>();
+  const verbId = (s: Satz) => s.woerter[s.teilsaetze[0]?.finit ?? 0]?.lex ?? "";
+  const vorherIdx = d.plusquam ? 1 + z.ganz(anzahl - 1) : -1;
+  const vorher = d.zeitangaben.find((a) => a.id === "vorher");
   for (let i = 0; i < anzahl; i++) {
     const id = z.wahl(d.plaene);
     const plan = d.bauplaene.find((p) => p.id === id);
     if (!plan) throw new Error(`Bauplan ${id} fehlt in den Daten`);
+    // kein Verb zweimal im selben Text
     let s = baue(plan, seed * 17 + i * 7919 + 3, lex, d.bauplaene);
+    for (let versuch = 1; versuch < 12 && benutzt.has(verbId(s)); versuch++)
+      s = baue(plan, seed * 17 + i * 7919 + 3 + versuch * 104729, lex, d.bauplaene);
+    benutzt.add(verbId(s));
     if (i === 0) {
       const angaben = d.zeitangaben.filter((a) => a.platz === "vergangen" && !a.signal);
       if (angaben.length > 0) s = mitZeitangabe(s, z.wahl(angaben));
-    } else if (z.zahl() < 0.6) s = mitZeitangabe(s, z.wahl(ANSCHLUSS));
+    } else if (i === vorherIdx && vorher) s = mitZeitangabe(s, vorher);
+    else if (z.zahl() < 0.6) s = mitZeitangabe(s, z.wahl(ANSCHLUSS));
     saetze.push(s);
   }
   const richtig = (d.richtig ?? "praeteritum") as Zeitform;
   const falsch = (d.falsch ?? "praesens") as Zeitform;
   // fehler 1 oder 2: so viele Stellen höchstens (zufällig); mehr: alle Sätze außer dem ersten (Text umsetzen).
   const umsetzen = (d.fehler ?? 2) > 2;
-  const fehlerZahl = umsetzen ? anzahl - 1 : 1 + z.ganz(Math.max(1, Math.min(2, d.fehler ?? 2)));
-  const r = fehlertext(saetze, { richtig, falsch, anzahl: fehlerZahl, seed }, lex);
+  const fest: Record<number, Zeitform> = vorherIdx > 0 ? { [vorherIdx]: "plusquamperfekt" } : {};
+  const fehlerZahl = umsetzen
+    ? anzahl - 1 - Object.keys(fest).length
+    : 1 + z.ganz(Math.max(1, Math.min(2, d.fehler ?? 2)));
+  const r = fehlertext(saetze, { richtig, falsch, anzahl: fehlerZahl, seed, fest }, lex);
   const woerter = ausSaetzen(r.saetze);
   // Index des ersten Wortes jedes Satzes
   const start: number[] = [];

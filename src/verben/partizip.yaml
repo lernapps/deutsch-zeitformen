@@ -36,8 +36,8 @@ blocks:
           und „-t“ hinten: spielen, gespielt. Starke Verben nehmen „ge-“ vorn und „-en“ hinten. Oft ändert sich
           auch der Vokal: singen, gesungen; fliegen, geflogen. Manchmal bleibt er: laufen, gelaufen.
 
-          Kein „ge-“ bekommen Verben auf „-ieren“ (repariert) und Verben, die mit be-, er-, ver- oder zer- beginnen
-          (erwacht, verschwunden).
+          Kein zusätzliches „ge-“ bekommen Verben auf „-ieren“ (repariert) und Verben, die mit be-, emp-, ent-, er-, ge-,
+          miss-, ver- oder zer- beginnen (erwacht, gehört, verschwunden).
       - type: table
         caption: Das Partizip II schwacher und starker Verben
         header: [Infinitiv, Partizip II, Weg]
@@ -89,7 +89,7 @@ blocks:
               value: "v.praet",
               message: "Das ist das Präteritum: gestern er … Gesucht ist die Form nach „ich habe“ oder „ich bin“.",
             }
-          - { value: "v.inf", message: "Das ist der Infinitiv. Das Partizip II beginnt meist mit „ge-“." }
+          - { value: "v.inf", message: "Das ist der Infinitiv. Gesucht ist die Form nach „ich habe“ oder „ich bin“." }
         hint: "Sprich: Ich habe … oder Ich bin …"
       - type: true-false
         id: ohne-ge

@@ -58,7 +58,7 @@ blocks:
           - [Die Ente lief weg., "keine Zeitangabe, lief (Präteritum)", vor dem Jetzt]
       - type: definition
         term: Präsens
-        explanation: Eine Zeitform. Mit ihr sagt man vor allem, was jetzt geschieht, zum Beispiel „sie singt“. Andere Namen sind Gegenwart oder Gegenwartsform.
+        explanation: Eine Zeitform. Mit ihr sagt man vor allem, was jetzt geschieht, zum Beispiel „sie singt“. Ein anderer Name ist Gegenwartsform.
       - type: definition
         term: Zeitstrahl
         explanation: Eine Linie von früher nach später. Der Pfeil „jetzt“ zeigt, wann jemand spricht. Jede Zeitform hat einen Platz darauf.

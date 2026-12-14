@@ -37,12 +37,15 @@
 - { id: fester.platz, text: Der Platz ist markiert }
 - { id: gewaehlt, text: gewählt }
 - { id: eingabe.form, text: Verbform }
-- { id: eingabe.hinweis, text: "Schreib die ganze Verbform in die Lücke, auch wenn sie aus zwei Teilen besteht." }
+- {
+    id: eingabe.hinweis,
+    text: "Hat die Form zwei Teile, schreib beide in das Feld, der Reihe nach wie im Satz, mit einem Leerzeichen dazwischen.",
+  }
 - { id: luecke, text: Lücke }
 
 # Aufträge
 - { id: auftrag.platz, text: "Wo liegt der Satz auf dem Strahl? Wähl den Platz." }
-- { id: auftrag.platz.dann, text: "Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf {dann}." }
+- { id: auftrag.platz.dann, text: "Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: {dann}." }
 - {
     id: auftrag.platz.dannsatz,
     text: "Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz.",
@@ -51,7 +54,10 @@
 - { id: auftrag.form, text: "Der Platz ist markiert. Welche Form von „{verb}“ passt in die Lücke?" }
 - { id: auftrag.tippen, text: "Der Platz ist markiert. Schreib die passende Form von „{verb}“ in die Lücke." }
 - { id: auftrag.gefuege, text: "Welche Form von „{verb}“ passt in die Lücke? Schreib sie auf." }
-- { id: auftrag.reihenfolge, text: "Wann geschah „{haupt}“, verglichen mit „{neben}“?" }
+- {
+    id: auftrag.reihenfolge,
+    text: "Wann geschah „{neben}“, verglichen mit „{haupt}“: vorher, gleichzeitig oder nachher?",
+  }
 
 # Meldungen bei falscher Antwort (reason)
 - {
@@ -80,31 +86,31 @@
   }
 - {
     id: grund.reihenfolge.nachher,
-    text: "Lies „{konjunktion}“ genau: Welches Geschehen war zuerst fertig? Was vorher geschah, steht eine Stufe weiter links.",
+    text: "Lies „{konjunktion}“ genau: Was nach „{konjunktion}“ steht, kommt erst danach.",
   }
 - {
     id: grund.reihenfolge.gleichzeitig,
-    text: "Lies „{konjunktion}“ genau und vergleich die Zeitformen „{verbform}“ und „{angabe}“. Stehen sie auf derselben Stufe?",
+    text: "Lies „{konjunktion}“ genau: Zeigt es eine Reihenfolge, oder laufen beide Geschehen zur selben Zeit?",
   }
 - {
     id: grund.reihenfolge.vorher,
-    text: "Lies „{konjunktion}“ genau: Kommt das Geschehen nach „{konjunktion}“ („{angabe}“) zuerst oder danach?",
+    text: "Lies „{konjunktion}“ genau: Was nach „{konjunktion}“ steht, war schon fertig, als das andere geschah. Was vorher geschah, steht einen Platz weiter links.",
   }
 - {
     id: grund.gefuege.plusquamperfekt,
-    text: "Der Hauptsatz steht im Präteritum („{angabe}“). Nach „nachdem“ steht, was vorher geschah: eine Stufe weiter links. Welche Zeitform liegt vor dem Präteritum?",
+    text: "Der Hauptsatz steht im Präteritum („{angabe}“). Nach „nachdem“ steht, was vorher geschah: einen Platz weiter links. Welche Zeitform liegt vor dem Präteritum?",
   }
 - {
     id: grund.gefuege.perfekt,
-    text: "Der Hauptsatz steht im Präsens („{angabe}“). Nach „nachdem“ steht, was vorher geschah: eine Stufe weiter links. Welche Zeitform liegt vor dem Präsens?",
+    text: "Der Hauptsatz steht im Präsens („{angabe}“). Nach „nachdem“ steht, was vorher geschah: einen Platz weiter links. Welche Zeitform liegt vor dem Präsens?",
   }
 - {
     id: grund.gefuege.praeteritum,
-    text: "Bei „{konjunktion}“ liegen beide Geschehen auf derselben Stufe. In welcher Zeitform steht der Hauptsatz („{angabe}“)?",
+    text: "Bei „{konjunktion}“ laufen beide Geschehen zur selben Zeit. In welcher Zeitform steht der Hauptsatz („{angabe}“)?",
   }
 - {
     id: grund.gefuege.praesens,
-    text: "Bei „{konjunktion}“ liegen beide Geschehen auf derselben Stufe. In welcher Zeitform steht der Hauptsatz („{angabe}“)?",
+    text: "Bei „{konjunktion}“ laufen beide Geschehen zur selben Zeit. In welcher Zeitform steht der Hauptsatz („{angabe}“)?",
   }
 - {
     id: grund.hilfsverb,
@@ -141,7 +147,7 @@
   }
 - {
     id: grund.form.vergangen.praeteritum,
-    text: "Der Platz liegt vor dem Jetzt. Welche Zeitform hast du dafür auf dieser Seite gelernt? Bilde sie von „{verb}“, passend zu „{subjekt}“.",
+    text: "Der Platz liegt vor dem Jetzt. Welche Zeitform passt dorthin? Bilde sie von „{verb}“, passend zu „{subjekt}“.",
   }
 - {
     id: grund.person,
@@ -174,7 +180,7 @@
 - { id: fehlertext.keine, text: "Tipp zuerst ein Wort an, das nicht passt." }
 - {
     id: fehlertext.richtig,
-    text: "Satz {satz}: „{wort}“ passt zum {zeitform} der Geschichte. Lass es stehen und tipp es noch einmal an.",
+    text: "Satz {satz}: „{wort}“ ist richtig so. Gesucht sind Verben, die nicht im {zeitform} stehen. Tipp „{wort}“ noch einmal an.",
   }
 - {
     id: fehlertext.leer,
@@ -182,7 +188,7 @@
   }
 - {
     id: fehlertext.form,
-    text: "Satz {satz}: „{wort}“ ist die richtige Stelle. „{antwort}“ ist aber noch nicht das {zeitform} von „{verb}“. Achte auf die Endung zur Person.",
+    text: "Satz {satz}: „{wort}“ ist die richtige Stelle. „{antwort}“ ist aber noch nicht das {zeitform} von „{verb}“. Sprich: Heute …, gestern …",
   }
 - { id: fehlertext.fehlt.eine, text: "Eine Stelle fehlt noch. Lies jeden Satz und frag: Steht das Verb im {zeitform}?" }
 - {
@@ -238,7 +244,7 @@
 - { id: verbtabelle.grund.ge, text: "Das Partizip II von „{verb}“ beginnt mit „ge-“. Sprich: Ich habe …" }
 - {
     id: verbtabelle.grund.ohnege,
-    text: "Verben auf „-ieren“ und Verben, die mit be-, er-, ver-, zer- beginnen, bekommen kein „ge-“.",
+    text: "Verben auf „-ieren“ und Verben, die mit be-, emp-, ent-, er-, ge-, miss-, ver- oder zer- beginnen, bekommen kein zusätzliches „ge-“.",
   }
 - {
     id: verbtabelle.grund.stark.en,
@@ -283,7 +289,7 @@
   }
 - {
     id: verbtabelle.grund.endung.praeteritum.2.sg,
-    text: "Bei „du“ hängt im Präteritum „-st“ an: du spieltest, du sangst. Nach d, t, s, ß: „-est“ (du fandest).",
+    text: "Bei „du“ hängt im Präteritum „-st“ an: du spieltest, du sangst. Nach d und t: „-est“ (du fandest). Nach s, ß, z, x, sch meist auch: du lasest, du wuchsest.",
   }
 - {
     id: verbtabelle.grund.endung.praeteritum.3.sg,
@@ -303,3 +309,23 @@
   }
 - { id: verbtabelle.leer, text: Schreib zuerst eine Form in die Lücke. }
 - { id: verbtabelle.leer.sortieren, text: "Wähl zuerst: stark oder schwach." }
+- {
+    id: grund.gefuege.bevor,
+    text: "Bei „bevor“ steht der Nebensatz in derselben Zeitform wie der Hauptsatz („{angabe}“), auch wenn er erst danach geschah. In welcher Zeitform steht der Hauptsatz?",
+  }
+- {
+    id: grund.vermutung.futur2,
+    text: "Achte auf „{angabe}“. Der Satz sagt nicht, was später kommt. Er vermutet etwas, das schon geschehen ist. Wo liegt das, was schon geschehen ist?",
+  }
+- {
+    id: grund.gefuege.stellung,
+    text: "Die Zeitform stimmt. Aber im Nebensatz steht der Teil mit der Personalform ganz am Ende: „…, nachdem er gegessen hatte.“ Stell die beiden Teile um.",
+  }
+- {
+    id: grund.textsorte.geschichte,
+    text: "Diese Form ist nicht falsch, sie liegt auch vor dem Jetzt. Aber in einer geschriebenen Geschichte nimmt man meist eine andere Zeitform. Welche?",
+  }
+- {
+    id: grund.textsorte.gespraech,
+    text: "Diese Form ist nicht falsch, sie liegt auch vor dem Jetzt. Aber im Gespräch erzählt man meist mit einer anderen Zeitform. Welche?",
+  }

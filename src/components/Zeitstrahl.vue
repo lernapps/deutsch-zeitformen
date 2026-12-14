@@ -22,6 +22,8 @@ const props = defineProps<{
   textsorte?: string;
   /** Sätze mit „wohl“ oder „sicher“ mischen. */
   vermutung?: boolean;
+  /** Modus zeitform: nur die Zeitformen aus `zeitformen` gelten. */
+  streng?: boolean;
   /** Modus zeitform: Lücke im Nebensatz eines Satzgefüges. */
   gefuege?: boolean;
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */

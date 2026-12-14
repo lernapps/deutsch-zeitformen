@@ -9,8 +9,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Bisher lagen alle Plätze links vom Jetzt oder beim Jetzt. Jetzt geht es nach rechts. Lies: „Der Igel
-          **wird** morgen **tanzen**.“ Wann tanzt der Igel?
+          Rechts vom Jetzt kennst du bisher nur das Präsens mit einer Zeitangabe wie „morgen“. Jetzt kommt eine eigene
+          Zeitform für die Zukunft. Lies: „Der Igel **wird** morgen **tanzen**.“ Wann tanzt der Igel?
       - type: single-choice
         id: igel-tanzt
         text: "„Der Igel wird morgen tanzen.“ Wo liegt der Satz auf dem Strahl?"
@@ -73,6 +73,7 @@ blocks:
           eingabe: tippen
           plaetze: [zukunft]
           zeitformen: [futur1]
+          streng: true
           plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }
@@ -87,7 +88,7 @@ blocks:
           accepted:
             - { answer: "wird lachen", seed: 1 }
           rejected:
-            - { answer: "hat gelacht", seed: 1 }
+            - { answer: "lacht", seed: 1 }
       - type: single-choice
         id: futur-falsch
         text: "Mia schreibt: „Morgen werde ich mein Zimmer aufgeräumt.“ Was stimmt nicht?"

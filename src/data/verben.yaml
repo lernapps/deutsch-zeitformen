@@ -846,17 +846,6 @@
     klasse: stark,
   }
 - {
-    id: backen,
-    inf: backen,
-    valenz: [akk],
-    subjekt: [person],
-    akk: [essen],
-    praet: backte,
-    partizip2: gebacken,
-    hilfsverb: "haben",
-    klasse: gemischt,
-  }
-- {
     id: denken,
     inf: denken,
     valenz: [],

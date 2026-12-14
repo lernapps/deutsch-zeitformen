@@ -46,6 +46,12 @@ blocks:
           - [während, gleichzeitig, "…, während sie sang."]
           - [als, gleichzeitig, "…, als es klingelte."]
       - type: definition
+        term: Nebensatz
+        explanation: "Ein Teilsatz, der nicht allein stehen kann. Er beginnt oft mit einem Wort wie „nachdem“ oder „während“, und das Verb mit der Personalform steht am Ende: …, nachdem er gegessen hatte."
+      - type: definition
+        term: Hauptsatz
+        explanation: "Ein Satz, der allein stehen kann. Das Verb mit der Personalform steht an zweiter Stelle: Die Tomaten applaudierten."
+      - type: definition
         term: Zeitverhältnis
         explanation: "Wie zwei Geschehen zeitlich zueinander stehen: vorher, gleichzeitig oder nachher."
   - type: section

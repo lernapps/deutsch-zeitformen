@@ -17,6 +17,8 @@ const props = defineProps<{
   saetze?: number;
   /** Höchstens so viele falsche Stellen. */
   fehler?: number;
+  /** Ein Satz im Plusquamperfekt mit „vorher“, der richtig ist. */
+  plusquam?: boolean;
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
   /** Zeitangaben mit Platz (src/data/zeitangaben.yaml). */

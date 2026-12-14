@@ -32,7 +32,7 @@ blocks:
       - type: text
         text: |
           Ein Text wählt eine Zeitform und bleibt dabei. Eine Geschichte im Präteritum bleibt im Präteritum. Nur was
-          vorher war, rückt eine Stufe nach links, ins Plusquamperfekt.
+          vorher war, rückt einen Platz nach links, ins Plusquamperfekt.
 
           So prüfst du einen Text: Such in jedem Satz das Verb. Frag: Steht es im Präteritum? Wenn nicht, und es war
           nicht vorher, berichtige es.
@@ -49,7 +49,8 @@ blocks:
           falsch: praesens
           saetze: 4
           fehler: 2
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          plusquam: true
+          plaene: [zeit-erzaehlen]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }
           verben: { data: verben }
@@ -61,9 +62,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [{ "wort": 13, "text": "warfen" }], seed: 1 }
+            - { answer: [{ "wort": 17, "text": "suchte" }], seed: 1 }
           rejected:
-            - { answer: [{ "wort": 13, "text": "werfen" }], seed: 1 }
+            - { answer: [{ "wort": 17, "text": "sucht" }], seed: 1 }
       - type: vue-component
         id: fehlertext-lang
         component: Fehlertext
@@ -73,7 +74,8 @@ blocks:
           falsch: praesens
           saetze: 5
           fehler: 2
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          plusquam: true
+          plaene: [zeit-erzaehlen]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }
           verben: { data: verben }
@@ -85,9 +87,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [{ "wort": 17, "text": "schlief" }], seed: 1 }
+            - { answer: [{ "wort": 21, "text": "goss" }], seed: 1 }
           rejected:
-            - { answer: [{ "wort": 17, "text": "schläft" }], seed: 1 }
+            - { answer: [{ "wort": 21, "text": "gießt" }], seed: 1 }
       - type: true-false
         id: plusquam-erlaubt
         text: "„Gestern fand die Ente einen Hut. Sie hatte ihn vorher noch nie gesehen.“ Stimmt das: Der zweite Satz rutscht aus der Zeitform?"

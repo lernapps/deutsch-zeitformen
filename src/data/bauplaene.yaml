@@ -417,7 +417,6 @@
           bringen,
           leihen,
           schicken,
-          trinken,
           schreiben,
           rufen,
         ],
@@ -479,3 +478,67 @@
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], adjektiv: 0.4 }
     - { rolle: praedikat, form: [verb] }
+# Dauer oder Zustand mit einem Nomen als Subjekt (für die Vermutung im Futur I: „Jetzt wird der Igel wohl schlafen.“)
+- id: zeit-dauer
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0
+  verb: { ids: [schlafen, warten, spielen, traeumen] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], adjektiv: 0.5 }
+    - { rolle: praedikat, form: [verb] }
+# Für Geschichten: Subjekt im Singular mit bestimmtem Artikel, keine Pronomen (Fehlertext)
+- id: zeit-erzaehlen
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.1
+  verb:
+    {
+      ids:
+        [
+          putzen,
+          suchen,
+          malen,
+          kaufen,
+          waschen,
+          tragen,
+          lesen,
+          essen,
+          kochen,
+          finden,
+          sehen,
+          holen,
+          bauen,
+          reparieren,
+          fangen,
+          werfen,
+          giessen,
+          schreiben,
+          rufen,
+          lachen,
+          singen,
+          tanzen,
+          spielen,
+          schlafen,
+          springen,
+          klettern,
+          laufen,
+          rennen,
+          fallen,
+          huepfen,
+          kommen,
+        ],
+    }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt], numerus: [sg], adjektiv: 0.2 }
+    - { rolle: praedikat, form: [verb] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        numerus: [sg],
+        begleiter: [bestimmt, unbestimmt],
+        vielleicht: 0.7,
+      }

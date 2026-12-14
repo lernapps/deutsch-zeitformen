@@ -70,7 +70,7 @@ test("Stammformen und Endungen: feste Beispiele", () => {
     spalten: ["inf", "praet", "partizip2"],
     luecken: ["partizip2"],
   });
-  expect(reason(r, ["gerepariert"], props)).toContain("kein „ge-“");
+  expect(reason(r, ["gerepariert"], props)).toContain("kein zusätzliches „ge-“");
   const k = generate(2, { ...basis, modus: "konjugieren", zeitformen: ["praeteritum"], auswahl: ["finden"] });
   const du = k.gefragt.indexOf("praeteritum.2.sg");
   if (du >= 0) expect(k.richtig[du]).toEqual(["fandest"]);

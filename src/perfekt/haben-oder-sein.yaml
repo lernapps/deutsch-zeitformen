@@ -87,7 +87,7 @@ blocks:
           accepted:
             - { answer: "ist gewachsen", seed: 1 }
           rejected:
-            - { answer: "hat gewachsen", seed: 1 }
+            - { answer: "wuchs", seed: 1 }
       - type: multiple-choice
         id: mit-sein
         text: Welche Verben bilden das Perfekt mit „sein“?

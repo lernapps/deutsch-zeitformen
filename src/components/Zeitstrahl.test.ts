@@ -127,7 +127,9 @@ test("jeder Modus: Lösung richtig, Fehler falsch, Meldungen fertig, gleicher Se
         if (task.zeitform === "praesens") expect(task.angabe, ort).not.toBe("");
       }
       if (task.modus === "zeitform" && !props.gefuege) {
-        expect(task.stuecke.filter((s) => s.luecke).length, ort).toBe(1);
+        expect(task.stuecke.filter((s) => s.luecke).length, ort).toBe(
+          task.mehrteilig && props.eingabe === "tippen" ? 2 : 1,
+        );
         if (props.textsorte === "geschichte" && task.platz === "vergangen")
           expect(task.zeitform, ort).toBe("praeteritum");
       }

@@ -88,7 +88,7 @@ function stammVerb(v: VerbEintrag): VerbEintrag {
 /**
  * Präteritum einer Person, aus `praet` (1. und 3. Person Singular) nach Regel; Varianten mit |. Schwach (endet auf
  * -e): du strickte-st, wir strickte-n. Stark: du sang-st, wir sang-en; Stamm auf d, t: du fand-est, ihr fand-et;
- * Stamm auf s, ß, z, x, sch: du las-est. Bei trennbaren Verben ohne den trennbaren Teil.
+ * Stamm auf s, ß, z, x, sch: du las-est, auch du las-t. Bei trennbaren Verben ohne den trennbaren Teil.
  */
 export function praeteritum(v: VerbEintrag, p: Person, n: Numerus): string {
   const liste = v.extra?.["praeteritum"];
@@ -101,7 +101,9 @@ export function praeteritum(v: VerbEintrag, p: Person, n: Numerus): string {
   const dt = /[dt]$/.test(x);
   const zisch = /(s|ß|z|x|sch)$/.test(x);
   if (n === "pl") return p === 2 ? x + (dt ? "et" : "t") : `${x}en`;
-  return x + (dt || zisch ? "est" : "st");
+  if (dt) return `${x}est`;
+  // Nach s, ß, z, x, sch: „-est“, daneben auch „-t“ (du lasest|last, du wuchsest|wuchst; Wiktionary, Duden)
+  return zisch ? `${x}est|${x}t` : `${x}st`;
 }
 
 /** Die erlaubten Hilfsverben des Perfekts (haben, sein, beide). „schwankt“: keins, der Bauplan meidet das Verb. */
@@ -493,15 +495,20 @@ export type Fehlerstelle = { satz: number; woerter: number[]; richtig: string[];
 /**
  * Ein Fehlertext: Alle Sätze stehen in `richtig` (z. B. Präteritum); `anzahl` Sätze (nie der erste) setzt es in
  * `falsch` (z. B. Präsens). Jede Stelle nennt den Satz, die Wörter des Prädikats, die abweichen, und die richtigen
- * Formen (alle Varianten). Die Sätze müssen Hauptsätze sein.
+ * Formen (alle Varianten). Die Sätze müssen Hauptsätze sein. `fest`: Sätze, die eine eigene Zeitform behalten (z. B.
+ * Plusquamperfekt für das, was vorher war) und nie eine Fehlerstelle sind.
  */
 export function fehlertext(
   saetze: Satz[],
-  opt: { richtig: Zeitform; falsch: Zeitform; anzahl: number; seed: number },
+  opt: { richtig: Zeitform; falsch: Zeitform; anzahl: number; seed: number; fest?: Record<number, Zeitform> },
   lex: Lexikon,
 ): { saetze: Satz[]; fehler: Fehlerstelle[] } {
   const z = zufall(opt.seed * 53 + 11);
-  const kandidaten = saetze.map((_, i) => i).slice(1);
+  const fest = opt.fest ?? {};
+  const kandidaten = saetze
+    .map((_, i) => i)
+    .slice(1)
+    .filter((i) => fest[i] === undefined);
   const wahl: number[] = [];
   while (wahl.length < Math.min(opt.anzahl, kandidaten.length)) {
     const i = z.wahl(kandidaten.filter((k) => !wahl.includes(k)));
@@ -510,6 +517,8 @@ export function fehlertext(
   wahl.sort((a, b) => a - b);
   const fehler: Fehlerstelle[] = [];
   const neu = saetze.map((s, si) => {
+    const eigene = fest[si];
+    if (eigene) return inZeitform(s, eigene, lex);
     const richtig = inZeitform(s, opt.richtig, lex);
     if (!wahl.includes(si)) return richtig;
     const f = inZeitform(s, opt.falsch, lex);

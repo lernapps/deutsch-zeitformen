@@ -11,11 +11,20 @@ blocks:
         text: |
           Du kennst jetzt drei Formen eines Verbs: den Infinitiv, das Präteritum und das Partizip II. Zusammen heißen
           sie die **Stammformen**. Bring sie in die richtige Reihenfolge:
-      - type: ordering
-        id: gehen-reihe
-        text: "Ordne die Stammformen von „gehen“: zuerst der Infinitiv, dann das Präteritum, dann das Partizip II."
-        items: [gehen, ging, gegangen]
-        explanation: "gehen, ging, gegangen. Hier ändert sich nicht nur der Vokal, sondern auch ein Konsonant."
+      - type: single-choice
+        id: trinken-reihe
+        text: Welche Reihe zeigt die Stammformen von „trinken“ richtig?
+        options:
+          - text: "trinken, trank, getrunken"
+            correct: true
+            info: "Richtig. „trinken“ ist stark: i, a, u."
+          - text: "trinken, trinkte, getrinkt"
+            correct: false
+            info: "So bilden schwache Verben ihre Formen. „trinken“ ändert den Vokal."
+          - text: "trinken, trank, getrankt"
+            correct: false
+            info: "Das Präteritum stimmt. Das Partizip II eines starken Verbs endet aber auf „-en“, mit u: getrunken."
+        explanation: "Die Stammformen von „trinken“: trinken, trank, getrunken."
   - type: section
     id: regel
     title: Verben mit ungewohntem Wechsel
@@ -26,16 +35,18 @@ blocks:
           musst du die Reihe kennen. Manche häufigen Verben wechseln mehr als einen Vokal. Diese Reihen lernst du am
           besten auswendig.
       - type: table
-        caption: Häufige starke Verben mit ungewohntem Wechsel
+        caption: Häufige Verben mit ungewohntem Wechsel
         header: [Infinitiv, Präteritum, Partizip II]
         rows:
           - [gehen, ging, gegangen]
           - [sitzen, saß, gesessen]
           - [stehen, stand, gestanden]
           - [sein, war, gewesen]
+      - type: text
+        text: "„sein“ ist ein ganz unregelmäßiges Verb: ich bin, ich war, ich bin gewesen."
       - type: definition
         term: Stammformen
-        explanation: "Die drei Formen eines Verbs, aus denen man alle anderen bilden kann: Infinitiv, Präteritum, Partizip II (singen, sang, gesungen)."
+        explanation: "Die drei wichtigsten Formen eines Verbs, aus denen man die Zeitformen bildet: Infinitiv, Präteritum, Partizip II (singen, sang, gesungen)."
   - type: section
     id: merke
     title: Besondere Verben
@@ -92,32 +103,34 @@ blocks:
             }
         hint: "Sprich: Heute …, gestern …"
       - type: single-choice
-        id: sitzen
-        text: "„Gestern ___ die Ente lange auf dem Sofa.“ (sitzen) Was passt?"
+        id: liegen
+        text: "„Gestern ___ der Hund lange vor der Tür.“ (liegen) Was passt?"
         options:
-          - text: saß
+          - text: lag
             correct: true
-            info: "Richtig: sitzen, saß, gesessen. Hier wechseln Vokal und Konsonant."
-          - text: sitzte
+            info: "Richtig: liegen, lag, gelegen. Der Vokal wechselt von ie zu a."
+          - text: liegte
             correct: false
-            info: "„sitzen“ ist stark und hängt kein „-te“ an. Die Reihe heißt sitzen, saß, gesessen."
-          - text: gesessen
+            info: "„liegen“ ist stark und hängt kein „-te“ an. Es ändert den Vokal."
+          - text: gelegen
             correct: false
-            info: "Das ist das Partizip II. Es steht nach „hat“: Die Ente hat gesessen."
-        explanation: "Das Präteritum von „sitzen“ heißt „saß“."
+            info: "Das ist das Partizip II. Es steht nach „hat“ oder „ist“: Der Hund hat gelegen."
+        explanation: "Das Präteritum von „liegen“ heißt „lag“."
       - type: vue-component
-        id: stark-oder-schwach
+        id: besondere-verben
         component: Verbtabelle
         props:
-          modus: sortieren
-          klassen: [stark, schwach]
+          modus: luecke
+          spalten: [inf, praet, partizip2]
+          luecken: [praet, partizip2]
+          klassen: [gemischt, stark]
           verben: { data: verben }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["schwach"], seed: 1 }
+            - { answer: ["gewaschen"], seed: 1 }
           rejected:
-            - { answer: ["stark"], seed: 1 }
+            - { answer: ["gewascht"], seed: 1 }
       - type: text
         text: |
           Geschafft: Du kannst die Stammformen bilden. Im nächsten Kapitel bekommen sie einen Platz auf dem

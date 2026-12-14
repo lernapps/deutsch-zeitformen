@@ -20,7 +20,7 @@ blocks:
             info: "Richtig. Im Präteritum hängt bei „du“ „-st“ an: du sangst."
           - text: sangest
             correct: false
-            info: "Das „e“ vor „-st“ gibt es nur nach d, t, s oder ß: du fandest, du lasest. Nach „ng“ nicht."
+            info: "Ein „e“ vor „-st“ kommt nach d oder t und nach Zischlauten wie s oder z: du fandest, du lasest. Nach „ng“ nicht."
           - text: singst
             correct: false
             info: "„singst“ ist Präsens. Zu „gestern“ passt das Präteritum."
@@ -34,8 +34,8 @@ blocks:
           Im Präteritum bekommen „ich“ und „er, sie, es“ keine eigene Endung: ich sang, sie sang; ich spielte, sie
           spielte. Die anderen Personen bekommen Endungen, fast wie im Präsens.
 
-          Steht der Stamm auf d, t, s oder ß, kommt bei „du“ ein „e“ dazu: du fandest, du lasest. Bei „ihr“ gilt das
-          nach d und t: ihr fandet.
+          Steht der Stamm auf d oder t, kommt bei „du“ und „ihr“ ein „e“ dazu: du fandest, ihr fandet. Nach s, ß, z,
+          x oder sch steht bei „du“ meist auch ein „e“: du lasest, du wuchsest (auch: du last, du wuchst).
       - type: table
         caption: Präsens und Präteritum von „singen“ (stark) und „spielen“ (schwach)
         header: [Person, Präsens, Präteritum]
@@ -51,19 +51,19 @@ blocks:
     title: Übung
     blocks:
       - type: vue-component
-        id: tabelle-praeteritum
+        id: tabelle-praesens
         component: Verbtabelle
         props:
           modus: konjugieren
-          zeitformen: [praesens, praeteritum]
+          zeitformen: [praesens]
           klassen: [stark, schwach]
           verben: { data: verben }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["suchte", "suchten", "suchten"], seed: 1 }
+            - { answer: ["suche", "suchen", "suchen"], seed: 1 }
           rejected:
-            - { answer: ["suchtest", "suchtene", "suchtene"], seed: 1 }
+            - { answer: ["suchest", "suchene", "suchene"], seed: 1 }
       - type: true-false
         id: ich-er-gleich
         text: "Stimmt das? Im Präteritum sind die Formen für „ich“ und „er, sie, es“ immer gleich."
@@ -93,31 +93,31 @@ blocks:
           rejected:
             - { answer: "lacht", seed: 1 }
       - type: vue-component
-        id: tabelle-praesens
+        id: tabelle-praeteritum
         component: Verbtabelle
         props:
           modus: konjugieren
-          zeitformen: [praesens]
+          zeitformen: [praesens, praeteritum]
           klassen: [stark, schwach]
           verben: { data: verben }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["suche", "suchen", "suchen"], seed: 1 }
+            - { answer: ["suchte", "suchten", "suchten"], seed: 1 }
           rejected:
-            - { answer: ["suchest", "suchene", "suchene"], seed: 1 }
+            - { answer: ["suchtest", "suchtene", "suchtene"], seed: 1 }
       - type: matching
         id: endungen
-        text: Welche Präteritumform von „finden“ gehört zu welcher Person?
+        text: Welche Präteritumform von „lesen“ gehört zu welcher Person?
         pairs:
           - left: du
-            right: fandest
+            right: lasest
           - left: ihr
-            right: fandet
+            right: last
           - left: wir
-            right: fanden
-        distractors: [fandst]
-        explanation: "Nach d kommt ein „e“ dazu: du fandest, ihr fandet. Wir fanden."
+            right: lasen
+        distractors: [laset]
+        explanation: "Du lasest (auch: du last), ihr last, wir lasen. Bei „ihr“ kommt nach s kein „e“ dazu."
       - type: text
         text: |
           Jetzt kannst du beide Zeitformen in allen Personen bilden. Auf der nächsten Seite siehst du, dass das

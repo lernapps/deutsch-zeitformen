@@ -48,7 +48,7 @@ blocks:
           - [laufen, lief, "neuer Vokal: stark"]
       - type: definition
         term: Präteritum
-        explanation: Eine Zeitform für das, was vorbei ist, zum Beispiel „sie sang“, „er spielte“. Andere Namen sind Vergangenheit oder Vergangenheitsform.
+        explanation: Eine Zeitform für das, was vorbei ist, zum Beispiel „sie sang“, „er spielte“. Ein anderer Name ist Vergangenheitsform.
       - type: definition
         term: schwaches Verb
         explanation: "Ein Verb, das im Präteritum „-te“ anhängt und seinen Vokal behält: spielen, spielte."
@@ -112,7 +112,7 @@ blocks:
         component: Verbtabelle
         props:
           modus: luecke
-          spalten: [inf, praet, partizip2]
+          spalten: [inf, praet]
           luecken: [praet]
           klassen: [stark, schwach]
           verben: { data: verben }

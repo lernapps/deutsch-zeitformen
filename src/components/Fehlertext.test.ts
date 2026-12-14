@@ -71,6 +71,6 @@ test("Quelle zeitform: Lösung richtig, typische Fehler falsch, Meldungen fertig
     fertig(d.task);
     fertig(d.solution);
   }
-  expect([...anzahlen].sort()).toEqual([1, 2]);
+  expect([...anzahlen].sort((a, b) => a - b)).toEqual([1, 2]);
   expect(about.mistakes.length).toBe(3);
 });

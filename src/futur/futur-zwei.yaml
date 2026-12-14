@@ -75,6 +75,7 @@ blocks:
           bezug: zukunft
           plaetze: [vorzukunft]
           zeitformen: [futur2]
+          streng: true
           plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }
@@ -90,11 +91,20 @@ blocks:
             - { answer: "wird gelacht haben", seed: 1 }
           rejected:
             - { answer: "wird gelacht sein", seed: 1 }
-      - type: ordering
-        id: futur2-teile
-        text: Bring die Teile in die richtige Reihenfolge, so dass ein Satz im Futur II entsteht.
-        items: [Bis morgen Abend, wird, der Opa, den Kuchen, gebacken, haben]
-        explanation: "„wird“ steht an zweiter Stelle. Am Ende stehen Partizip II und „haben“: gebacken haben."
+      - type: single-choice
+        id: futur2-bau
+        text: Welcher Satz im Futur II ist richtig gebaut?
+        options:
+          - text: Bis morgen Abend wird der Opa den Kuchen gebacken haben.
+            correct: true
+            info: "Richtig. „wird“ an zweiter Stelle, am Ende Partizip II und „haben“."
+          - text: Bis morgen Abend wird der Opa den Kuchen haben gebacken.
+            correct: false
+            info: "Am Ende steht zuerst das Partizip II, dann „haben“: gebacken haben."
+          - text: Bis morgen Abend wird der Opa den Kuchen backen haben.
+            correct: false
+            info: "Im Futur II steht das Partizip II (gebacken), nicht der Infinitiv."
+        explanation: "Futur II: werden an zweiter Stelle, am Ende Partizip II und haben oder sein."
       - type: matching
         id: futur-formen
         text: Welche Zeitform ist das?
@@ -108,5 +118,5 @@ blocks:
         explanation: "Futur II: werden, Partizip II, sein. Futur I: werden und Infinitiv. Perfekt: ist und Partizip II."
       - type: text
         text: |
-          Jetzt ist der Strahl voll: fünf Plätze. Auf der nächsten Seite lernst du, dass das Futur manchmal gar nicht
-          über die Zukunft spricht.
+          Jetzt kennst du alle Plätze auf dem Strahl. Auf der nächsten Seite lernst du, dass das Futur manchmal gar
+          nicht über die Zukunft spricht.

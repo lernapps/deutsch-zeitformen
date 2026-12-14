@@ -62,7 +62,7 @@ blocks:
           accepted:
             - { answer: "hat gelacht", seed: 1 }
           rejected:
-            - { answer: "ist gelacht", seed: 1 }
+            - { answer: "lachte", seed: 1 }
       - type: vue-component
         id: geschichte
         component: Zeitstrahl
@@ -86,7 +86,7 @@ blocks:
           accepted:
             - { answer: "lachte", seed: 1 }
           rejected:
-            - { answer: "lacht", seed: 1 }
+            - { answer: "hat gelacht", seed: 1 }
       - type: multiple-choice
         id: wo-perfekt
         text: Wo erzählt man Vergangenes meist im Perfekt?

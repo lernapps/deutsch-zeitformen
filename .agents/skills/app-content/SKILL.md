@@ -69,6 +69,10 @@ Komponenten in `src/components/` (Logik in `<Name>.ts`, Test in `<Name>.test.ts`
 - **Stammformen** (`Verbtabelle`): `modus: luecke` (eine Spalte aus `luecken` fehlt; `spalten`: inf, praet, partizip2,
   hilfsverb), `sortieren` (stark oder schwach; nie gemischte Verben), `konjugieren` (`zeitformen`: Spalten, die letzte
   mit drei Lücken). Props nur `verben`, `texte`.
+- **Baupläne von E03** (`src/data/bauplaene.yaml`, Abschnitt „E03 Zeitformen“): `zeit-akk` (haben), `zeit-ohne`
+  (haben), `zeit-bewegung` und `zeit-zustand` (sein), `zeit-dauer` (Vermutung im Futur I), `zeit-erzaehlen`
+  (Fehlertexte: Nomen im Singular mit Artikel). `streng: true` am Zeitstrahl wertet nur die Zeitformen aus `zeitformen`
+  (Futur-Seiten). Fehlertext mit `plusquam: true`: ein Satz im Plusquamperfekt mit „vorher“ bleibt richtig.
 - **Fehlertext** (`Fehlertext`, `quelle: zeitform`): Text aus `saetze` Sätzen im Präteritum; `fehler: 1` oder `2`
   setzt so viele Sätze ins Präsens, `fehler` größer als 2 alle außer dem ersten (Text umsetzen, Kap. 2).
 - **Stammform wählen** (`generated` über `{ data: verben }`, Kap. 1): `compare: { choice: … }`; die Reihenfolge der

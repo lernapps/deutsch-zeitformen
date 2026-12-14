@@ -34,6 +34,8 @@ blocks:
           Eine Geschichte im Präteritum bleibt im Präteritum, von Satz zu Satz. So weiß der Leser: Das alles ist
           vorbei. Willst du einen Text aus dem Präsens ins Präteritum setzen, suchst du in jedem Satz die Verbform und
           bildest das Präteritum dazu, passend zur Person.
+
+          Nur die **wörtliche Rede** darf im Präsens stehen, denn so spricht die Figur: Die Ente rief: „Ich komme!“
       - type: table
         caption: Ein Text im Präsens und im Präteritum
         header: [Präsens, Präteritum]
@@ -68,7 +70,7 @@ blocks:
           accepted:
             - { answer: "lachte", seed: 1 }
           rejected:
-            - { answer: "lacht", seed: 1 }
+            - { answer: "hat gelacht", seed: 1 }
       - type: vue-component
         id: text-umsetzen
         component: Fehlertext
@@ -78,7 +80,7 @@ blocks:
           falsch: praesens
           saetze: 4
           fehler: 4
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          plaene: [zeit-erzaehlen]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }
           verben: { data: verben }
@@ -92,24 +94,20 @@ blocks:
           accepted:
             - {
                 answer:
-                  [
-                    { "wort": 8, "text": "sang" },
-                    { "wort": 10, "text": "träumtest" },
-                    { "wort": 13, "text": "warfen" },
-                  ],
+                  [{ "wort": 7, "text": "wusch" }, { "wort": 11, "text": "rannte" }, { "wort": 16, "text": "suchte" }],
                 seed: 1,
               }
           rejected:
             - {
                 answer:
-                  [{ "wort": 8, "text": "singt" }, { "wort": 10, "text": "träumst" }, { "wort": 13, "text": "werfen" }],
+                  [{ "wort": 7, "text": "wäscht" }, { "wort": 11, "text": "rennt" }, { "wort": 16, "text": "sucht" }],
                 seed: 1,
               }
       - type: true-false
         id: springen
-        text: "Stimmt das? In einer Geschichte im Präteritum darf zwischendurch ein Satz im Präsens stehen, wenn er spannend ist."
+        text: "Stimmt das? In einer Geschichte im Präteritum kann man ruhig aus Versehen zwischendurch ins Präsens wechseln."
         answer: false
-        explanation: "Eine Geschichte bleibt in ihrer Zeitform. Ein Sprung ins Präsens verwirrt: Ist das jetzt oder vorbei?"
+        explanation: "Eine Geschichte bleibt in ihrer Zeitform. Ein Wechsel aus Versehen verwirrt: Ist das jetzt oder vorbei?"
       - type: ordering
         id: geschichte-ordnen
         text: Bring die Sätze der kleinen Geschichte in eine sinnvolle Reihenfolge.

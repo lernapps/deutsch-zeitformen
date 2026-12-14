@@ -55,7 +55,7 @@ blocks:
         props:
           modus: platz
           plaetze: [vergangen, jetzt, zukunft, immer]
-          zeitformen: [praesens, praeteritum]
+          zeitformen: [praesens]
           plaene: [zeit-akk, zeit-ohne, zeit-bewegung]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }

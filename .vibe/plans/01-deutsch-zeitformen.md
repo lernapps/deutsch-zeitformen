@@ -136,6 +136,40 @@ bleiben „sein“, weil die App sie nur ohne Objekt braucht (die Tasse ist zerb
 schwimmen bleibt „sein|haben“ (Duden laut Wiktionary: beim Vorgang beides). fliegen, fahren, laufen, schmelzen: „sein“
 in der Bedeutung der App (Fortbewegung, flüssig werden). liegen, sitzen, stehen: beides, darum „schwankt“.
 
+### Prüfung der ganzen App (2026-12-14): Lernender (Klasse 5-6) und Fachprüfung (Deutsch)
+
+Behoben:
+- Zweiteilige Formen beim Tippen: zwei Lücken (Satzklammer: „Bis Freitag ___ die Ente das Klavier ___.“); der Satz
+  steht in der geübten Zeitform. Nebensatz: falsche Stellung („hatte gegessen“) bekommt eine eigene Meldung, die Seite
+  „Zeitformen-Paare“ erklärt die Wortstellung im Nebensatz; Hauptsatz und Nebensatz im Glossar.
+- Reihenfolge fragt jetzt nach dem Nebensatz (nachdem → vorher, bevor → nachher), wie Tabelle und Zuordnung der Seite;
+  nach „als“ gilt auch das Plusquamperfekt; Meldungen zu „bevor“ und „gleichzeitig“ ohne „derselben Stufe“.
+- Textsorte: Die andere Zeitform vor dem Jetzt gilt als „nicht falsch, passt aber nicht zur Textsorte“ (eigene Meldung).
+- Vermutung: Futur I nur mit Verben der Dauer und „jetzt … wohl“ (Bauplan `zeit-dauer`), Futur II mit Zustandswechsel;
+  Subjekt immer ein Nomen; eigene Meldung für Futur II; der Pfeil „dann“ zeigt bei Vermutungen auf nichts.
+- „Der Pfeil „dann“ zeigt auf .“ behoben; Text „steht bei: Freitag“.
+- Plusquamperfekt in 60 % der Sätze ohne „vorher“; die neue Zeitform des Kapitels kommt öfter dran.
+- Futur-Seiten werten nur das Futur (`streng`); auf „Das Perfekt bilden“ nur Verben mit „haben“.
+- Präteritum: nach s, ß, z, x, sch auch „-est“ und „-t“ (du lasest|last, du wuchsest|wuchst, Wiktionary); Regel auf der
+  Seite und Meldung ergänzt. Partizip ohne zusätzliches ge-: be-, emp-, ent-, er-, ge-, miss-, ver-, zer- (gehört).
+- „backen“ entfernt (passte nicht zur Definition „gemischt“); „trinken“ aus den Bauplänen (trank einen Kuchen).
+- Fehlertexte als kleine Geschichte: Bauplan `zeit-erzaehlen` (Nomen im Singular mit Artikel), kein Verb doppelt;
+  auf „durchhalten“ ein Satz im Plusquamperfekt mit „vorher“, der stehen bleiben muss. Meldungen ohne „Endung zur
+  Person“, Nomen angetippt: „ist richtig so“.
+- Seiten: „Prädikat“ ersetzt; „Stufe“ überall „Platz“; Plätze-Zählung in Plusquamperfekt und Futur II richtig; Futur I
+  knüpft an das Präsens mit Zeitangabe an; „sein“ nicht mehr bei den starken Verben; Stammformen-Definition
+  abgeschwächt; Richtig/Falsch zur Geschichte ohne szenisches Präsens; wörtliche Rede im Präsens erwähnt; doppelte
+  Übungen ersetzt (Perfekt: Strahl; Stammformen: besondere Verben; Vermutung: feste Frage); mehrdeutige Ordnungsaufgaben
+  durch „Welcher Satz ist richtig gebaut?“ ersetzt; „sitzen“ (Lösung in der Tabelle) durch „liegen“, „finden“ durch
+  „lesen“; Präsens-Tabelle vor Präteritum-Tabelle; Kap. 2 „Gebrauch“ legt nur Präsens-Sätze auf den Strahl.
+
+Offen gelassen (Gründe):
+- Ablenker der `generated`-Auswahl sind Formen anderer Verben oder der Infinitiv, keine falsch gebildeten Formen
+  (singte): `generated` kann keine Texte zusammensetzen. Falsch gebildete Formen übt die Verbtabelle.
+- Futur II steht immer mit „bis …“ (ohne Zeitangabe wäre es eine Vermutung).
+- Rückmeldung von Richtig/Falsch, Zuordnen und Ordnen zeichnet die Runtime („Lies dazu noch einmal …“).
+- Plural ohne Artikel kommt vor („Hamster tanzten“); grammatisch richtig.
+
 ### Quellen (geöffnet)
 
 - Auftrag: Issue lernapps/apps#1479, Epic #488 mit Kommentar „Gemeinsame Regeln“ (Nachträge 1–3); Konzepte K-12 und
@@ -358,10 +392,10 @@ futur/wiederholung. Erinnerungsabsatz am Anfang von Kap. 2, 3, 5.
 - [x] Kapitel 4: Futur I und II, Vermutung; Seiten futur/wiederholung, futur-eins, futur-zwei, vermutung
 - [x] Kapitel 5: Zeitstrahl reihenfolge, Bauplan zeit-gefuege, Fehlertext mit fehlertext(); Seiten vorher-gleichzeitig, zeitformen-paare, durchhalten
 - [x] Jede Verbform und jedes Hilfsverb der Wortlisten an Duden, DWDS oder Wiktionary prüfen; Zahl unter Notes
-- [ ] Zwei Prüfer starten (Kind der Klasse 5-6, fachlich Deutsch mit Regelwerk), Funde beheben und unter Notes festhalten
+- [x] Zwei Prüfer starten (Kind der Klasse 5-6, fachlich Deutsch mit Regelwerk), Funde beheben und unter Notes festhalten
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
 - [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.

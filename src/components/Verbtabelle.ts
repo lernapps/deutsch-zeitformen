@@ -116,7 +116,9 @@ export function generate(seed: number, d: Props): Task {
   if (d.modus === "konjugieren") {
     const zfs = (d.zeitformen ?? ["praesens", "praeteritum"]) as Zeitform[];
     const frage = zfs[zfs.length - 1] ?? "praeteritum";
-    const luecken = mische([0, 1, 2, 3, 4, 5], seed).slice(0, 3).sort();
+    const luecken = mische([0, 1, 2, 3, 4, 5], seed)
+      .slice(0, 3)
+      .sort((a, b) => a - b);
     const richtig: string[][] = [];
     const gefragt: string[] = [];
     const zeilen = PERSONEN.map(([p, n], i) => {
@@ -211,7 +213,8 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
       if (task.klasse === "gemischt") return text(props, "verbtabelle.grund.gemischt", werte);
     }
     if (g === "partizip2") {
-      const ohneGe = !(r[0] ?? "").startsWith("ge");
+      // kein zusätzliches ge-: Partizip ohne ge- (repariert) oder Verb, das schon mit ge- beginnt (gehört)
+      const ohneGe = !(r[0] ?? "").startsWith("ge") || task.verb.startsWith("ge");
       if (!ohneGe && !a.startsWith("ge")) return text(props, "verbtabelle.grund.ge", werte);
       if (ohneGe && a.startsWith("ge")) return text(props, "verbtabelle.grund.ohnege", werte);
       if (task.klasse === "stark" && a.endsWith("t")) return text(props, "verbtabelle.grund.stark.en", werte);
