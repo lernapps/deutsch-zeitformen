@@ -127,6 +127,15 @@ Lernender (Klasse 5) und Fachprüfung (Deutsch). Behoben:
 Offen gelassen: „✓“ am gewählten Platz liest ein Kind vor „Prüfen“ als „richtig“; K-12 verlangt das Häkchen (an den
 Orchestrator gemeldet). Doppelte Lösung nach „Richtig!“ zeichnet die Runtime.
 
+### Wortlisten am Wörterbuch geprüft (2026-12-14)
+
+78 Verben, 384 Formen (praet, partizip2, hilfsverb, klasse je 78; du, er je 18) an de.wiktionary.org (Vorlage „Deutsch
+Verb Übersicht“), bei rollen und zerbrechen zusätzlich dwds.de. Keine Abweichung bei Formen und Klasse. Hilfsverb:
+zerbrechen (Wiktionary nur „haben“, DWDS „hat/ist“) und rollen (Wiktionary „haben“, Nebenform „sein“; DWDS „ist/hat“)
+bleiben „sein“, weil die App sie nur ohne Objekt braucht (die Tasse ist zerbrochen, der Ball ist gerollt).
+schwimmen bleibt „sein|haben“ (Duden laut Wiktionary: beim Vorgang beides). fliegen, fahren, laufen, schmelzen: „sein“
+in der Bedeutung der App (Fortbewegung, flüssig werden). liegen, sitzen, stehen: beides, darum „schwankt“.
+
 ### Quellen (geöffnet)
 
 - Auftrag: Issue lernapps/apps#1479, Epic #488 mit Kommentar „Gemeinsame Regeln“ (Nachträge 1–3); Konzepte K-12 und
@@ -348,7 +357,7 @@ futur/wiederholung. Erinnerungsabsatz am Anfang von Kap. 2, 3, 5.
 - [x] Kapitel 3: Perfekt und Plusquamperfekt in inZeitform, Pfeil dann; Seiten perfekt-bilden, haben-oder-sein, plusquamperfekt, gespraech-und-text
 - [x] Kapitel 4: Futur I und II, Vermutung; Seiten futur/wiederholung, futur-eins, futur-zwei, vermutung
 - [x] Kapitel 5: Zeitstrahl reihenfolge, Bauplan zeit-gefuege, Fehlertext mit fehlertext(); Seiten vorher-gleichzeitig, zeitformen-paare, durchhalten
-- [ ] Jede Verbform und jedes Hilfsverb der Wortlisten an Duden, DWDS oder Wiktionary prüfen; Zahl unter Notes
+- [x] Jede Verbform und jedes Hilfsverb der Wortlisten an Duden, DWDS oder Wiktionary prüfen; Zahl unter Notes
 - [ ] Zwei Prüfer starten (Kind der Klasse 5-6, fachlich Deutsch mit Regelwerk), Funde beheben und unter Notes festhalten
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
