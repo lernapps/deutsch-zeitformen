@@ -110,6 +110,27 @@
       "competencies": [
         "tempus-futur"
       ]
+    },
+    {
+      "path": "zeitverhaeltnisse/vorher-gleichzeitig/",
+      "title": "Vorher, gleichzeitig, nachher",
+      "competencies": [
+        "zeitverhaeltnisse"
+      ]
+    },
+    {
+      "path": "zeitverhaeltnisse/zeitformen-paare/",
+      "title": "Passende Zeitformen für zwei Geschehen",
+      "competencies": [
+        "zeitverhaeltnisse"
+      ]
+    },
+    {
+      "path": "zeitverhaeltnisse/durchhalten/",
+      "title": "Eine Zeitform durchhalten",
+      "competencies": [
+        "zeitverhaeltnisse"
+      ]
     }
   ]
 }
