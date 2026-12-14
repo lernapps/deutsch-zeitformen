@@ -75,7 +75,7 @@ Sätze und ihre Plätze:
 - Gestern sang die Ente. | gestern, sang (Präteritum) | vor dem Jetzt
 - Die Ente lief weg. | keine Zeitangabe, lief (Präteritum) | vor dem Jetzt
 
-- **Präsens**: Eine Zeitform. Mit ihr sagt man vor allem, was jetzt geschieht, zum Beispiel „sie singt“. Andere Namen sind Gegenwart oder Gegenwartsform.
+- **Präsens**: Eine Zeitform. Mit ihr sagt man vor allem, was jetzt geschieht, zum Beispiel „sie singt“. Ein anderer Name ist Gegenwartsform.
 
 - **Zeitstrahl**: Eine Linie von früher nach später. Der Pfeil „jetzt“ zeigt, wann jemand spricht. Jede Zeitform hat einen Platz darauf.
 
@@ -206,18 +206,18 @@ allen Personen: ich sang, du sangst, wir sangen.
   - Nr. 2: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Der Elefant rief eine Schnecke. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 3: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt wächst ein Baum. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 4: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ihr klettertet auf einen Stuhl. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 5: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Kind schrieb einen bunten Brief. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 5: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Schwester rief ein junges Krokodil. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 6: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ihr lieft in die Küche. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 7: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade erschrecken schnelle Kühe. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 8: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Baum erblühte. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 9: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt repariert das Baby einen Kühlschrank. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
-  - Nr. 10: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ich baute den Schrank. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 9: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt baut das Baby eine Badewanne. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 10: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ich holte die Tasse. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 11: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Blumen wuchsen. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 12: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die starke Lehrerin erschrak. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 13: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade fliegt ihr auf den Stuhl. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 14: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein frecher Pinguin erwachte. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 15: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade erblüht der Kaktus. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
-  - Nr. 16: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt werft ihr das Kissen. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 16: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt fangt ihr das Kissen. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 17: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Lehrerinnen suchten ein Pferd. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 18: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade schmilzt ein Eiswürfel. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 19: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade putzt eine Maus ein Bett. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
@@ -225,7 +225,7 @@ allen Personen: ich sang, du sangst, wir sangen.
   - Nr. 21: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche sprang das Pferd in eine Schule. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 22: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gestern kauften die Schuhe die Banane. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 23: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt springt ein Hund in ein Haus. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
-  - Nr. 24: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzten Sommer warfen die Lehrer die Lampe. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 24: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzten Sommer fingen die Omas die Lampe. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 25: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine kurze Mütze aß eine Möhre. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 26: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Hut platzte. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 27: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade kommen die Pinguine in eine Küche. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
@@ -253,7 +253,7 @@ allen Personen: ich sang, du sangst, wir sangen.
   - Nr. 49: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ich suchte einen Rucksack. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 50: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade zerbricht die blaue Mütze. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 51: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Igel hüpfte in einen Keller. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 52: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche reparierte ein Lehrer das Bett. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 52: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche baute ein Lehrer den Kühlschrank. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 53: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Du flogst auf den Schrank. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 54: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt schmelzen die Schneemänner. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 55: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade verschwindet ein Brief. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
@@ -299,18 +299,18 @@ allen Personen: ich sang, du sangst, wir sangen.
   - Nr. 2: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Gerade ___ der Elefant eine Schnecke. Der Platz ist markiert: jetzt → Lösung: ruft
   - Nr. 3: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Letzte Woche ___ du. Der Platz ist markiert: vor dem Jetzt → Lösung: spieltest
   - Nr. 4: Der Platz ist markiert. Schreib die passende Form von „klettern“ in die Lücke. Jetzt ___ ihr auf einen Stuhl. Der Platz ist markiert: jetzt → Lösung: klettert
-  - Nr. 5: Der Platz ist markiert. Schreib die passende Form von „schreiben“ in die Lücke. Jetzt ___ ein Kind einen bunten Brief. Der Platz ist markiert: jetzt → Lösung: schreibt
+  - Nr. 5: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Jetzt ___ eine Schwester ein junges Krokodil. Der Platz ist markiert: jetzt → Lösung: ruft
   - Nr. 6: Der Platz ist markiert. Schreib die passende Form von „laufen“ in die Lücke. Gerade ___ ihr in die Küche. Der Platz ist markiert: jetzt → Lösung: lauft
   - Nr. 7: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Letzten Sommer ___ wir. Der Platz ist markiert: vor dem Jetzt → Lösung: spielten
   - Nr. 8: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Gerade ___ ein Opa. Der Platz ist markiert: jetzt → Lösung: wartet
-  - Nr. 9: Der Platz ist markiert. Schreib die passende Form von „reparieren“ in die Lücke. Letzten Sommer ___ das Baby einen Kühlschrank. Der Platz ist markiert: vor dem Jetzt → Lösung: reparierte
-  - Nr. 10: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Jetzt ___ ich den Schrank. Der Platz ist markiert: jetzt → Lösung: baue
+  - Nr. 9: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Letzten Sommer ___ das Baby eine Badewanne. Der Platz ist markiert: vor dem Jetzt → Lösung: baute
+  - Nr. 10: Der Platz ist markiert. Schreib die passende Form von „holen“ in die Lücke. Jetzt ___ ich die Tasse. Der Platz ist markiert: jetzt → Lösung: hole
   - Nr. 11: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Gerade ___ die Nachbarn. Der Platz ist markiert: jetzt → Lösung: lachen
   - Nr. 12: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Gerade ___ die starke Lehrerin. Der Platz ist markiert: jetzt → Lösung: träumt
   - Nr. 13: Der Platz ist markiert. Schreib die passende Form von „fliegen“ in die Lücke. Letzten Sommer ___ ihr auf den Stuhl. Der Platz ist markiert: vor dem Jetzt → Lösung: flogt
   - Nr. 14: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Jetzt ___ du. Der Platz ist markiert: jetzt → Lösung: wartest
   - Nr. 15: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Gestern ___ die Katze. Der Platz ist markiert: vor dem Jetzt → Lösung: wartete
-  - Nr. 16: Der Platz ist markiert. Schreib die passende Form von „werfen“ in die Lücke. Letzten Sommer ___ ihr das Kissen. Der Platz ist markiert: vor dem Jetzt → Lösung: warft
+  - Nr. 16: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Letzten Sommer ___ ihr das Kissen. Der Platz ist markiert: vor dem Jetzt → Lösung: fingt
   - Nr. 17: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Gerade ___ die Lehrerinnen ein Pferd. Der Platz ist markiert: jetzt → Lösung: suchen
   - Nr. 18: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Letzte Woche ___ eine Lehrerin. Der Platz ist markiert: vor dem Jetzt → Lösung: sang
   - Nr. 19: Der Platz ist markiert. Schreib die passende Form von „putzen“ in die Lücke. Gestern ___ eine Maus ein Bett. Der Platz ist markiert: vor dem Jetzt → Lösung: putzte
@@ -318,7 +318,7 @@ allen Personen: ich sang, du sangst, wir sangen.
   - Nr. 21: Der Platz ist markiert. Schreib die passende Form von „springen“ in die Lücke. Gerade ___ das Pferd in eine Schule. Der Platz ist markiert: jetzt → Lösung: springt
   - Nr. 22: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Jetzt ___ die Schuhe die Banane. Der Platz ist markiert: jetzt → Lösung: kaufen
   - Nr. 23: Der Platz ist markiert. Schreib die passende Form von „springen“ in die Lücke. Vorgestern ___ ein Hund in ein Haus. Der Platz ist markiert: vor dem Jetzt → Lösung: sprang
-  - Nr. 24: Der Platz ist markiert. Schreib die passende Form von „werfen“ in die Lücke. Jetzt ___ die Lehrer die Lampe. Der Platz ist markiert: jetzt → Lösung: werfen
+  - Nr. 24: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Jetzt ___ die Omas die Lampe. Der Platz ist markiert: jetzt → Lösung: fangen
   - Nr. 25: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Jetzt ___ eine kurze Mütze eine Möhre. Der Platz ist markiert: jetzt → Lösung: isst
   - Nr. 26: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Gerade ___ ein Nachbar. Der Platz ist markiert: jetzt → Lösung: spielt
   - Nr. 27: Der Platz ist markiert. Schreib die passende Form von „kommen“ in die Lücke. Vorgestern ___ die Pinguine in eine Küche. Der Platz ist markiert: vor dem Jetzt → Lösung: kamen
@@ -346,7 +346,7 @@ allen Personen: ich sang, du sangst, wir sangen.
   - Nr. 49: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Gerade ___ ich einen Rucksack. Der Platz ist markiert: jetzt → Lösung: suche
   - Nr. 50: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Letzten Sommer ___ der große Esel. Der Platz ist markiert: vor dem Jetzt → Lösung: schlief
   - Nr. 51: Der Platz ist markiert. Schreib die passende Form von „hüpfen“ in die Lücke. Jetzt ___ ein Igel in einen Keller. Der Platz ist markiert: jetzt → Lösung: hüpft
-  - Nr. 52: Der Platz ist markiert. Schreib die passende Form von „reparieren“ in die Lücke. Jetzt ___ ein Lehrer das Bett. Der Platz ist markiert: jetzt → Lösung: repariert
+  - Nr. 52: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Jetzt ___ ein Lehrer den Kühlschrank. Der Platz ist markiert: jetzt → Lösung: baut
   - Nr. 53: Der Platz ist markiert. Schreib die passende Form von „fliegen“ in die Lücke. Jetzt ___ du auf den Schrank. Der Platz ist markiert: jetzt → Lösung: fliegst
   - Nr. 54: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Letzte Woche ___ du. Der Platz ist markiert: vor dem Jetzt → Lösung: sangst
   - Nr. 55: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Letzten Sommer ___ ein Nachbar. Der Platz ist markiert: vor dem Jetzt → Lösung: tanzte

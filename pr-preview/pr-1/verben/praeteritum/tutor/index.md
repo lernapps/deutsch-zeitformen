@@ -73,7 +73,7 @@ Schwach oder stark? Vergleiche Infinitiv und Präteritum.:
 - singen | sang | neuer Vokal: stark
 - laufen | lief | neuer Vokal: stark
 
-- **Präteritum**: Eine Zeitform für das, was vorbei ist, zum Beispiel „sie sang“, „er spielte“. Andere Namen sind Vergangenheit oder Vergangenheitsform.
+- **Präteritum**: Eine Zeitform für das, was vorbei ist, zum Beispiel „sie sang“, „er spielte“. Ein anderer Name ist Vergangenheitsform.
 
 - **schwaches Verb**: Ein Verb, das im Präteritum „-te“ anhängt und seinen Vokal behält: spielen, spielte.
 
@@ -204,73 +204,73 @@ das Partizip II.
 
 ```
 Nr. | v.inf | Zur Wahl | Lösung | F1 | F2
-1 | spielen | spielen; gespielt; spielte | spielte | spielen | gespielt
+1 | wandern | wandern; gewandert; wanderte | wanderte | wandern | gewandert
 2 | füttern | füttern; gefüttert; fütterte | fütterte | füttern | gefüttert
 3 | waschen | waschen; gewaschen; wusch | wusch | waschen | gewaschen
-4 | rollen | rollte; rollen; gerollt | rollte | rollen | gerollt
-5 | glauben | glauben; geglaubt; glaubte | glaubte | glauben | geglaubt
-6 | hüpfen | hüpfte; hüpfen; gehüpft | hüpfte | hüpfen | gehüpft
-7 | wachsen | wachsen; gewachsen; wuchs | wuchs | wachsen | gewachsen
+4 | hüpfen | hüpfte; hüpfen; gehüpft | hüpfte | hüpfen | gehüpft
+5 | gehen | gehen; gegangen; ging | ging | gehen | gegangen
+6 | fallen | fiel; fallen; gefallen | fiel | fallen | gefallen
+7 | bleiben | bleiben; geblieben; blieb | blieb | bleiben | geblieben
 8 | gießen | gießen; goss; gegossen | goss | gießen | gegossen
 9 | erblühen | erblühen; erblühte; erblüht | erblühte | erblühen | erblüht
 10 | füttern | füttern; fütterte; gefüttert | fütterte | füttern | gefüttert
 11 | leihen | leihen; geliehen; lieh | lieh | leihen | geliehen
 12 | zerbrechen | zerbrechen; zerbrach; zerbrochen | zerbrach | zerbrechen | zerbrochen
-13 | erwachen | erwachen; erwacht; erwachte | erwachte | erwachen | erwacht
-14 | rollen | rollen; rollte; gerollt | rollte | rollen | gerollt
+13 | verschwinden | verschwinden; verschwunden; verschwand | verschwand | verschwinden | verschwunden
+14 | hüpfen | hüpfen; hüpfte; gehüpft | hüpfte | hüpfen | gehüpft
 15 | streicheln | streicheln; gestreichelt; streichelte | streichelte | streicheln | gestreichelt
-16 | fliegen | flog; fliegen; geflogen | flog | fliegen | geflogen
-17 | bleiben | bleiben; blieb; geblieben | blieb | bleiben | geblieben
-18 | liegen | liegen; gelegen; lag | lag | liegen | gelegen
+16 | lachen | lachen; gelacht; lachte | lachte | lachen | gelacht
+17 | fahren | fahren; fuhr; gefahren | fuhr | fahren | gefahren
+18 | rufen | rufen; gerufen; rief | rief | rufen | gerufen
 19 | kaufen | kaufen; gekauft; kaufte | kaufte | kaufen | gekauft
 20 | malen | malen; gemalt; malte | malte | malen | gemalt
 21 | suchen | suchen; gesucht; suchte | suchte | suchen | gesucht
-22 | fahren | fahren; fuhr; gefahren | fuhr | fahren | gefahren
-23 | wachsen | wuchs; wachsen; gewachsen | wuchs | wachsen | gewachsen
-24 | waschen | waschen; wusch; gewaschen | wusch | waschen | gewaschen
-25 | singen | sang; singen; gesungen | sang | singen | gesungen
-26 | lachen | lachte; lachen; gelacht | lachte | lachen | gelacht
-27 | kochen | kochte; kochen; gekocht | kochte | kochen | gekocht
-28 | schenken | schenken; schenkte; geschenkt | schenkte | schenken | geschenkt
-29 | helfen | helfen; geholfen; half | half | helfen | geholfen
-30 | suchen | suchte; suchen; gesucht | suchte | suchen | gesucht
-31 | träumen | träumen; träumte; geträumt | träumte | träumen | geträumt
-32 | verschwinden | verschwand; verschwinden; verschwunden | verschwand | verschwinden | verschwunden
-33 | putzen | putzen; geputzt; putzte | putzte | putzen | geputzt
-34 | erschrecken | erschrecken; erschrocken; erschrak | erschrak | erschrecken | erschrocken
-35 | zerbrechen | zerbrach; zerbrechen; zerbrochen | zerbrach | zerbrechen | zerbrochen
-36 | reparieren | reparierte; reparieren; repariert | reparierte | reparieren | repariert
-37 | fallen | fallen; fiel; gefallen | fiel | fallen | gefallen
-38 | danken | dankte; danken; gedankt | dankte | danken | gedankt
-39 | gießen | gießen; gegossen; goss | goss | gießen | gegossen
+22 | wachsen | wuchs; wachsen; gewachsen | wuchs | wachsen | gewachsen
+23 | waschen | waschen; wusch; gewaschen | wusch | waschen | gewaschen
+24 | singen | sang; singen; gesungen | sang | singen | gesungen
+25 | winken | winkte; winken; gewinkt | winkte | winken | gewinkt
+26 | kochen | kochte; kochen; gekocht | kochte | kochen | gekocht
+27 | sagen | sagen; sagte; gesagt | sagte | sagen | gesagt
+28 | helfen | helfen; geholfen; half | half | helfen | geholfen
+29 | suchen | suchte; suchen; gesucht | suchte | suchen | gesucht
+30 | schwimmen | schwimmen; schwamm; geschwommen | schwamm | schwimmen | geschwommen
+31 | schmelzen | schmolz; schmelzen; geschmolzen | schmolz | schmelzen | geschmolzen
+32 | putzen | putzen; geputzt; putzte | putzte | putzen | geputzt
+33 | erschrecken | erschrecken; erschrocken; erschrak | erschrak | erschrecken | erschrocken
+34 | zerbrechen | zerbrach; zerbrechen; zerbrochen | zerbrach | zerbrechen | zerbrochen
+35 | reparieren | reparierte; reparieren; repariert | reparierte | reparieren | repariert
+36 | lachen | lachte; lachen; gelacht | lachte | lachen | gelacht
+37 | lächeln | lächeln; lächelte; gelächelt | lächelte | lächeln | gelächelt
+38 | gehören | gehören; gehört; gehörte | gehörte | gehören | gehört
+39 | werfen | werfen; geworfen; warf | warf | werfen | geworfen
 40 | essen | essen; gegessen; aß | aß | essen | gegessen
 41 | holen | holte; holen; geholt | holte | holen | geholt
-42 | lächeln | lächelte; lächeln; gelächelt | lächelte | lächeln | gelächelt
+42 | tanzen | tanzte; tanzen; getanzt | tanzte | tanzen | getanzt
 43 | helfen | half; helfen; geholfen | half | helfen | geholfen
 44 | legen | legen; legte; gelegt | legte | legen | gelegt
 45 | fangen | fangen; fing; gefangen | fing | fangen | gefangen
-46 | laufen | laufen; lief; gelaufen | lief | laufen | gelaufen
-47 | streicheln | streicheln; streichelte; gestreichelt | streichelte | streicheln | gestreichelt
-48 | spielen | spielen; spielte; gespielt | spielte | spielen | gespielt
-49 | schreiben | schreiben; schrieb; geschrieben | schrieb | schreiben | geschrieben
-50 | werfen | warf; werfen; geworfen | warf | werfen | geworfen
-51 | geben | gab; geben; gegeben | gab | geben | gegeben
-52 | erwachen | erwachte; erwachen; erwacht | erwachte | erwachen | erwacht
-53 | rufen | rufen; rief; gerufen | rief | rufen | gerufen
-54 | zeigen | zeigen; gezeigt; zeigte | zeigte | zeigen | gezeigt
-55 | bleiben | blieb; bleiben; geblieben | blieb | bleiben | geblieben
-56 | reparieren | reparieren; reparierte; repariert | reparierte | reparieren | repariert
-57 | verschwinden | verschwinden; verschwand; verschwunden | verschwand | verschwinden | verschwunden
-58 | lesen | lesen; gelesen; las | las | lesen | gelesen
-59 | sehen | sehen; sah; gesehen | sah | sehen | gesehen
-60 | sitzen | sitzen; saß; gesessen | saß | sitzen | gesessen
-61 | trinken | trinken; getrunken; trank | trank | trinken | getrunken
+46 | klettern | klettern; kletterte; geklettert | kletterte | klettern | geklettert
+47 | reparieren | reparieren; reparierte; repariert | reparierte | reparieren | repariert
+48 | wandern | wandern; wanderte; gewandert | wanderte | wandern | gewandert
+49 | trinken | trinken; trank; getrunken | trank | trinken | getrunken
+50 | schicken | schickte; schicken; geschickt | schickte | schicken | geschickt
+51 | werfen | warf; werfen; geworfen | warf | werfen | geworfen
+52 | schenken | schenkte; schenken; geschenkt | schenkte | schenken | geschenkt
+53 | bleiben | blieb; bleiben; geblieben | blieb | bleiben | geblieben
+54 | verschwinden | verschwand; verschwinden; verschwunden | verschwand | verschwinden | verschwunden
+55 | schreiben | schreiben; schrieb; geschrieben | schrieb | schreiben | geschrieben
+56 | geben | geben; gegeben; gab | gab | geben | gegeben
+57 | zeigen | zeigte; zeigen; gezeigt | zeigte | zeigen | gezeigt
+58 | schmelzen | schmelzen; schmolz; geschmolzen | schmolz | schmelzen | geschmolzen
+59 | lesen | lesen; gelesen; las | las | lesen | gelesen
+60 | sehen | sehen; sah; gesehen | sah | sehen | gesehen
+61 | stehen | stehen; stand; gestanden | stand | stehen | gestanden
 62 | kochen | kochen; kochte; gekocht | kochte | kochen | gekocht
-63 | sitzen | sitzen; gesessen; saß | saß | sitzen | gesessen
-64 | trinken | trinken; trank; getrunken | trank | trinken | getrunken
-65 | trinken | trank; trinken; getrunken | trank | trinken | getrunken
-66 | fangen | fing; fangen; gefangen | fing | fangen | gefangen
-67 | schlafen | schlief; schlafen; geschlafen | schlief | schlafen | geschlafen
+63 | sagen | sagen; gesagt; sagte | sagte | sagen | gesagt
+64 | platzen | platzen; platzte; geplatzt | platzte | platzen | geplatzt
+65 | kommen | kommen; kam; gekommen | kam | kommen | gekommen
+66 | platzen | platzte; platzen; geplatzt | platzte | platzen | geplatzt
+67 | fangen | fing; fangen; gefangen | fing | fangen | gefangen
 ```
 
 ### Aufgabe praeteritum-schreiben
@@ -284,73 +284,73 @@ Nr. | v.inf | Zur Wahl | Lösung | F1 | F2
   - F3: Die Endung zur Person falsch: du sangest statt du sangst.
 - Link zu Nummer n: `../?praeteritum-schreiben=n&via=tutor#praeteritum-schreiben`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Schreib das Präteritum von „suchen“ in die Lücke: gestern er, sie, es … Infinitiv: suchen · Präteritum (er, sie, es): ___ · Partizip II: gesucht → Lösung: suchte
-  - Nr. 2: Schreib das Präteritum von „schenken“ in die Lücke: gestern er, sie, es … Infinitiv: schenken · Präteritum (er, sie, es): ___ · Partizip II: geschenkt → Lösung: schenkte
-  - Nr. 3: Schreib das Präteritum von „gießen“ in die Lücke: gestern er, sie, es … Infinitiv: gießen · Präteritum (er, sie, es): ___ · Partizip II: gegossen → Lösung: goss
-  - Nr. 4: Schreib das Präteritum von „sitzen“ in die Lücke: gestern er, sie, es … Infinitiv: sitzen · Präteritum (er, sie, es): ___ · Partizip II: gesessen → Lösung: saß
-  - Nr. 5: Schreib das Präteritum von „erwachen“ in die Lücke: gestern er, sie, es … Infinitiv: erwachen · Präteritum (er, sie, es): ___ · Partizip II: erwacht → Lösung: erwachte
-  - Nr. 6: Schreib das Präteritum von „kommen“ in die Lücke: gestern er, sie, es … Infinitiv: kommen · Präteritum (er, sie, es): ___ · Partizip II: gekommen → Lösung: kam
-  - Nr. 7: Schreib das Präteritum von „glauben“ in die Lücke: gestern er, sie, es … Infinitiv: glauben · Präteritum (er, sie, es): ___ · Partizip II: geglaubt → Lösung: glaubte
-  - Nr. 8: Schreib das Präteritum von „sehen“ in die Lücke: gestern er, sie, es … Infinitiv: sehen · Präteritum (er, sie, es): ___ · Partizip II: gesehen → Lösung: sah
-  - Nr. 9: Schreib das Präteritum von „gehören“ in die Lücke: gestern er, sie, es … Infinitiv: gehören · Präteritum (er, sie, es): ___ · Partizip II: gehört → Lösung: gehörte
-  - Nr. 10: Schreib das Präteritum von „trinken“ in die Lücke: gestern er, sie, es … Infinitiv: trinken · Präteritum (er, sie, es): ___ · Partizip II: getrunken → Lösung: trank
-  - Nr. 11: Schreib das Präteritum von „gehen“ in die Lücke: gestern er, sie, es … Infinitiv: gehen · Präteritum (er, sie, es): ___ · Partizip II: gegangen → Lösung: ging
-  - Nr. 12: Schreib das Präteritum von „kochen“ in die Lücke: gestern er, sie, es … Infinitiv: kochen · Präteritum (er, sie, es): ___ · Partizip II: gekocht → Lösung: kochte
-  - Nr. 13: Schreib das Präteritum von „warten“ in die Lücke: gestern er, sie, es … Infinitiv: warten · Präteritum (er, sie, es): ___ · Partizip II: gewartet → Lösung: wartete
-  - Nr. 14: Schreib das Präteritum von „wachsen“ in die Lücke: gestern er, sie, es … Infinitiv: wachsen · Präteritum (er, sie, es): ___ · Partizip II: gewachsen → Lösung: wuchs
-  - Nr. 15: Schreib das Präteritum von „holen“ in die Lücke: gestern er, sie, es … Infinitiv: holen · Präteritum (er, sie, es): ___ · Partizip II: geholt → Lösung: holte
-  - Nr. 16: Schreib das Präteritum von „putzen“ in die Lücke: gestern er, sie, es … Infinitiv: putzen · Präteritum (er, sie, es): ___ · Partizip II: geputzt → Lösung: putzte
-  - Nr. 17: Schreib das Präteritum von „bauen“ in die Lücke: gestern er, sie, es … Infinitiv: bauen · Präteritum (er, sie, es): ___ · Partizip II: gebaut → Lösung: baute
-  - Nr. 18: Schreib das Präteritum von „schmelzen“ in die Lücke: gestern er, sie, es … Infinitiv: schmelzen · Präteritum (er, sie, es): ___ · Partizip II: geschmolzen → Lösung: schmolz
-  - Nr. 19: Schreib das Präteritum von „tragen“ in die Lücke: gestern er, sie, es … Infinitiv: tragen · Präteritum (er, sie, es): ___ · Partizip II: getragen → Lösung: trug
-  - Nr. 20: Schreib das Präteritum von „sagen“ in die Lücke: gestern er, sie, es … Infinitiv: sagen · Präteritum (er, sie, es): ___ · Partizip II: gesagt → Lösung: sagte
-  - Nr. 21: Schreib das Präteritum von „verschwinden“ in die Lücke: gestern er, sie, es … Infinitiv: verschwinden · Präteritum (er, sie, es): ___ · Partizip II: verschwunden → Lösung: verschwand
-  - Nr. 22: Schreib das Präteritum von „rollen“ in die Lücke: gestern er, sie, es … Infinitiv: rollen · Präteritum (er, sie, es): ___ · Partizip II: gerollt → Lösung: rollte
-  - Nr. 23: Schreib das Präteritum von „erblühen“ in die Lücke: gestern er, sie, es … Infinitiv: erblühen · Präteritum (er, sie, es): ___ · Partizip II: erblüht → Lösung: erblühte
-  - Nr. 24: Schreib das Präteritum von „essen“ in die Lücke: gestern er, sie, es … Infinitiv: essen · Präteritum (er, sie, es): ___ · Partizip II: gegessen → Lösung: aß
-  - Nr. 25: Schreib das Präteritum von „spielen“ in die Lücke: gestern er, sie, es … Infinitiv: spielen · Präteritum (er, sie, es): ___ · Partizip II: gespielt → Lösung: spielte
-  - Nr. 26: Schreib das Präteritum von „waschen“ in die Lücke: gestern er, sie, es … Infinitiv: waschen · Präteritum (er, sie, es): ___ · Partizip II: gewaschen → Lösung: wusch
-  - Nr. 27: Schreib das Präteritum von „streicheln“ in die Lücke: gestern er, sie, es … Infinitiv: streicheln · Präteritum (er, sie, es): ___ · Partizip II: gestreichelt → Lösung: streichelte
-  - Nr. 28: Schreib das Präteritum von „füttern“ in die Lücke: gestern er, sie, es … Infinitiv: füttern · Präteritum (er, sie, es): ___ · Partizip II: gefüttert → Lösung: fütterte
-  - Nr. 29: Schreib das Präteritum von „laufen“ in die Lücke: gestern er, sie, es … Infinitiv: laufen · Präteritum (er, sie, es): ___ · Partizip II: gelaufen → Lösung: lief
-  - Nr. 30: Schreib das Präteritum von „schlafen“ in die Lücke: gestern er, sie, es … Infinitiv: schlafen · Präteritum (er, sie, es): ___ · Partizip II: geschlafen → Lösung: schlief
-  - Nr. 31: Schreib das Präteritum von „winken“ in die Lücke: gestern er, sie, es … Infinitiv: winken · Präteritum (er, sie, es): ___ · Partizip II: gewinkt → Lösung: winkte
-  - Nr. 32: Schreib das Präteritum von „klettern“ in die Lücke: gestern er, sie, es … Infinitiv: klettern · Präteritum (er, sie, es): ___ · Partizip II: geklettert → Lösung: kletterte
-  - Nr. 33: Schreib das Präteritum von „kaufen“ in die Lücke: gestern er, sie, es … Infinitiv: kaufen · Präteritum (er, sie, es): ___ · Partizip II: gekauft → Lösung: kaufte
-  - Nr. 34: Schreib das Präteritum von „fangen“ in die Lücke: gestern er, sie, es … Infinitiv: fangen · Präteritum (er, sie, es): ___ · Partizip II: gefangen → Lösung: fing
-  - Nr. 35: Schreib das Präteritum von „stellen“ in die Lücke: gestern er, sie, es … Infinitiv: stellen · Präteritum (er, sie, es): ___ · Partizip II: gestellt → Lösung: stellte
-  - Nr. 36: Schreib das Präteritum von „springen“ in die Lücke: gestern er, sie, es … Infinitiv: springen · Präteritum (er, sie, es): ___ · Partizip II: gesprungen → Lösung: sprang
-  - Nr. 37: Schreib das Präteritum von „rufen“ in die Lücke: gestern er, sie, es … Infinitiv: rufen · Präteritum (er, sie, es): ___ · Partizip II: gerufen → Lösung: rief
-  - Nr. 38: Schreib das Präteritum von „danken“ in die Lücke: gestern er, sie, es … Infinitiv: danken · Präteritum (er, sie, es): ___ · Partizip II: gedankt → Lösung: dankte
-  - Nr. 39: Schreib das Präteritum von „lesen“ in die Lücke: gestern er, sie, es … Infinitiv: lesen · Präteritum (er, sie, es): ___ · Partizip II: gelesen → Lösung: las
-  - Nr. 40: Schreib das Präteritum von „zeigen“ in die Lücke: gestern er, sie, es … Infinitiv: zeigen · Präteritum (er, sie, es): ___ · Partizip II: gezeigt → Lösung: zeigte
-  - Nr. 41: Schreib das Präteritum von „gefallen“ in die Lücke: gestern er, sie, es … Infinitiv: gefallen · Präteritum (er, sie, es): ___ · Partizip II: gefallen → Lösung: gefiel
-  - Nr. 42: Schreib das Präteritum von „reparieren“ in die Lücke: gestern er, sie, es … Infinitiv: reparieren · Präteritum (er, sie, es): ___ · Partizip II: repariert → Lösung: reparierte
-  - Nr. 43: Schreib das Präteritum von „schicken“ in die Lücke: gestern er, sie, es … Infinitiv: schicken · Präteritum (er, sie, es): ___ · Partizip II: geschickt → Lösung: schickte
-  - Nr. 44: Schreib das Präteritum von „stehen“ in die Lücke: gestern er, sie, es … Infinitiv: stehen · Präteritum (er, sie, es): ___ · Partizip II: gestanden → Lösung: stand
-  - Nr. 45: Schreib das Präteritum von „werfen“ in die Lücke: gestern er, sie, es … Infinitiv: werfen · Präteritum (er, sie, es): ___ · Partizip II: geworfen → Lösung: warf
-  - Nr. 46: Schreib das Präteritum von „wandern“ in die Lücke: gestern er, sie, es … Infinitiv: wandern · Präteritum (er, sie, es): ___ · Partizip II: gewandert → Lösung: wanderte
-  - Nr. 47: Schreib das Präteritum von „träumen“ in die Lücke: gestern er, sie, es … Infinitiv: träumen · Präteritum (er, sie, es): ___ · Partizip II: geträumt → Lösung: träumte
-  - Nr. 48: Schreib das Präteritum von „fragen“ in die Lücke: gestern er, sie, es … Infinitiv: fragen · Präteritum (er, sie, es): ___ · Partizip II: gefragt → Lösung: fragte
-  - Nr. 49: Schreib das Präteritum von „schwimmen“ in die Lücke: gestern er, sie, es … Infinitiv: schwimmen · Präteritum (er, sie, es): ___ · Partizip II: geschwommen → Lösung: schwamm
-  - Nr. 50: Schreib das Präteritum von „leihen“ in die Lücke: gestern er, sie, es … Infinitiv: leihen · Präteritum (er, sie, es): ___ · Partizip II: geliehen → Lösung: lieh
-  - Nr. 51: Schreib das Präteritum von „liegen“ in die Lücke: gestern er, sie, es … Infinitiv: liegen · Präteritum (er, sie, es): ___ · Partizip II: gelegen → Lösung: lag
-  - Nr. 52: Schreib das Präteritum von „wohnen“ in die Lücke: gestern er, sie, es … Infinitiv: wohnen · Präteritum (er, sie, es): ___ · Partizip II: gewohnt → Lösung: wohnte
-  - Nr. 53: Schreib das Präteritum von „singen“ in die Lücke: gestern er, sie, es … Infinitiv: singen · Präteritum (er, sie, es): ___ · Partizip II: gesungen → Lösung: sang
-  - Nr. 54: Schreib das Präteritum von „legen“ in die Lücke: gestern er, sie, es … Infinitiv: legen · Präteritum (er, sie, es): ___ · Partizip II: gelegt → Lösung: legte
-  - Nr. 55: Schreib das Präteritum von „platzen“ in die Lücke: gestern er, sie, es … Infinitiv: platzen · Präteritum (er, sie, es): ___ · Partizip II: geplatzt → Lösung: platzte
-  - Nr. 56: Schreib das Präteritum von „verwelken“ in die Lücke: gestern er, sie, es … Infinitiv: verwelken · Präteritum (er, sie, es): ___ · Partizip II: verwelkt → Lösung: verwelkte
-  - Nr. 57: Schreib das Präteritum von „lachen“ in die Lücke: gestern er, sie, es … Infinitiv: lachen · Präteritum (er, sie, es): ___ · Partizip II: gelacht → Lösung: lachte
-  - Nr. 58: Schreib das Präteritum von „hüpfen“ in die Lücke: gestern er, sie, es … Infinitiv: hüpfen · Präteritum (er, sie, es): ___ · Partizip II: gehüpft → Lösung: hüpfte
-  - Nr. 59: Schreib das Präteritum von „tanzen“ in die Lücke: gestern er, sie, es … Infinitiv: tanzen · Präteritum (er, sie, es): ___ · Partizip II: getanzt → Lösung: tanzte
-  - Nr. 60: Schreib das Präteritum von „zerbrechen“ in die Lücke: gestern er, sie, es … Infinitiv: zerbrechen · Präteritum (er, sie, es): ___ · Partizip II: zerbrochen → Lösung: zerbrach
-  - Nr. 61: Schreib das Präteritum von „malen“ in die Lücke: gestern er, sie, es … Infinitiv: malen · Präteritum (er, sie, es): ___ · Partizip II: gemalt → Lösung: malte
-  - Nr. 62: Schreib das Präteritum von „lächeln“ in die Lücke: gestern er, sie, es … Infinitiv: lächeln · Präteritum (er, sie, es): ___ · Partizip II: gelächelt → Lösung: lächelte
-  - Nr. 63: Schreib das Präteritum von „hoffen“ in die Lücke: gestern er, sie, es … Infinitiv: hoffen · Präteritum (er, sie, es): ___ · Partizip II: gehofft → Lösung: hoffte
-  - Nr. 64: Schreib das Präteritum von „fallen“ in die Lücke: gestern er, sie, es … Infinitiv: fallen · Präteritum (er, sie, es): ___ · Partizip II: gefallen → Lösung: fiel
-  - Nr. 65: Schreib das Präteritum von „geben“ in die Lücke: gestern er, sie, es … Infinitiv: geben · Präteritum (er, sie, es): ___ · Partizip II: gegeben → Lösung: gab
-  - Nr. 66: Schreib das Präteritum von „fahren“ in die Lücke: gestern er, sie, es … Infinitiv: fahren · Präteritum (er, sie, es): ___ · Partizip II: gefahren → Lösung: fuhr
-  - Nr. 67: Schreib das Präteritum von „erschrecken“ in die Lücke: gestern er, sie, es … Infinitiv: erschrecken · Präteritum (er, sie, es): ___ · Partizip II: erschrocken → Lösung: erschrak
+  - Nr. 1: Schreib das Präteritum von „suchen“ in die Lücke: gestern er, sie, es … Infinitiv: suchen · Präteritum (er, sie, es): ___ → Lösung: suchte
+  - Nr. 2: Schreib das Präteritum von „schenken“ in die Lücke: gestern er, sie, es … Infinitiv: schenken · Präteritum (er, sie, es): ___ → Lösung: schenkte
+  - Nr. 3: Schreib das Präteritum von „gießen“ in die Lücke: gestern er, sie, es … Infinitiv: gießen · Präteritum (er, sie, es): ___ → Lösung: goss
+  - Nr. 4: Schreib das Präteritum von „sitzen“ in die Lücke: gestern er, sie, es … Infinitiv: sitzen · Präteritum (er, sie, es): ___ → Lösung: saß
+  - Nr. 5: Schreib das Präteritum von „erwachen“ in die Lücke: gestern er, sie, es … Infinitiv: erwachen · Präteritum (er, sie, es): ___ → Lösung: erwachte
+  - Nr. 6: Schreib das Präteritum von „kommen“ in die Lücke: gestern er, sie, es … Infinitiv: kommen · Präteritum (er, sie, es): ___ → Lösung: kam
+  - Nr. 7: Schreib das Präteritum von „glauben“ in die Lücke: gestern er, sie, es … Infinitiv: glauben · Präteritum (er, sie, es): ___ → Lösung: glaubte
+  - Nr. 8: Schreib das Präteritum von „sehen“ in die Lücke: gestern er, sie, es … Infinitiv: sehen · Präteritum (er, sie, es): ___ → Lösung: sah
+  - Nr. 9: Schreib das Präteritum von „gehören“ in die Lücke: gestern er, sie, es … Infinitiv: gehören · Präteritum (er, sie, es): ___ → Lösung: gehörte
+  - Nr. 10: Schreib das Präteritum von „trinken“ in die Lücke: gestern er, sie, es … Infinitiv: trinken · Präteritum (er, sie, es): ___ → Lösung: trank
+  - Nr. 11: Schreib das Präteritum von „gehen“ in die Lücke: gestern er, sie, es … Infinitiv: gehen · Präteritum (er, sie, es): ___ → Lösung: ging
+  - Nr. 12: Schreib das Präteritum von „kochen“ in die Lücke: gestern er, sie, es … Infinitiv: kochen · Präteritum (er, sie, es): ___ → Lösung: kochte
+  - Nr. 13: Schreib das Präteritum von „warten“ in die Lücke: gestern er, sie, es … Infinitiv: warten · Präteritum (er, sie, es): ___ → Lösung: wartete
+  - Nr. 14: Schreib das Präteritum von „wachsen“ in die Lücke: gestern er, sie, es … Infinitiv: wachsen · Präteritum (er, sie, es): ___ → Lösung: wuchs
+  - Nr. 15: Schreib das Präteritum von „holen“ in die Lücke: gestern er, sie, es … Infinitiv: holen · Präteritum (er, sie, es): ___ → Lösung: holte
+  - Nr. 16: Schreib das Präteritum von „putzen“ in die Lücke: gestern er, sie, es … Infinitiv: putzen · Präteritum (er, sie, es): ___ → Lösung: putzte
+  - Nr. 17: Schreib das Präteritum von „bauen“ in die Lücke: gestern er, sie, es … Infinitiv: bauen · Präteritum (er, sie, es): ___ → Lösung: baute
+  - Nr. 18: Schreib das Präteritum von „schmelzen“ in die Lücke: gestern er, sie, es … Infinitiv: schmelzen · Präteritum (er, sie, es): ___ → Lösung: schmolz
+  - Nr. 19: Schreib das Präteritum von „tragen“ in die Lücke: gestern er, sie, es … Infinitiv: tragen · Präteritum (er, sie, es): ___ → Lösung: trug
+  - Nr. 20: Schreib das Präteritum von „sagen“ in die Lücke: gestern er, sie, es … Infinitiv: sagen · Präteritum (er, sie, es): ___ → Lösung: sagte
+  - Nr. 21: Schreib das Präteritum von „verschwinden“ in die Lücke: gestern er, sie, es … Infinitiv: verschwinden · Präteritum (er, sie, es): ___ → Lösung: verschwand
+  - Nr. 22: Schreib das Präteritum von „rollen“ in die Lücke: gestern er, sie, es … Infinitiv: rollen · Präteritum (er, sie, es): ___ → Lösung: rollte
+  - Nr. 23: Schreib das Präteritum von „erblühen“ in die Lücke: gestern er, sie, es … Infinitiv: erblühen · Präteritum (er, sie, es): ___ → Lösung: erblühte
+  - Nr. 24: Schreib das Präteritum von „essen“ in die Lücke: gestern er, sie, es … Infinitiv: essen · Präteritum (er, sie, es): ___ → Lösung: aß
+  - Nr. 25: Schreib das Präteritum von „spielen“ in die Lücke: gestern er, sie, es … Infinitiv: spielen · Präteritum (er, sie, es): ___ → Lösung: spielte
+  - Nr. 26: Schreib das Präteritum von „waschen“ in die Lücke: gestern er, sie, es … Infinitiv: waschen · Präteritum (er, sie, es): ___ → Lösung: wusch
+  - Nr. 27: Schreib das Präteritum von „streicheln“ in die Lücke: gestern er, sie, es … Infinitiv: streicheln · Präteritum (er, sie, es): ___ → Lösung: streichelte
+  - Nr. 28: Schreib das Präteritum von „füttern“ in die Lücke: gestern er, sie, es … Infinitiv: füttern · Präteritum (er, sie, es): ___ → Lösung: fütterte
+  - Nr. 29: Schreib das Präteritum von „laufen“ in die Lücke: gestern er, sie, es … Infinitiv: laufen · Präteritum (er, sie, es): ___ → Lösung: lief
+  - Nr. 30: Schreib das Präteritum von „schlafen“ in die Lücke: gestern er, sie, es … Infinitiv: schlafen · Präteritum (er, sie, es): ___ → Lösung: schlief
+  - Nr. 31: Schreib das Präteritum von „winken“ in die Lücke: gestern er, sie, es … Infinitiv: winken · Präteritum (er, sie, es): ___ → Lösung: winkte
+  - Nr. 32: Schreib das Präteritum von „klettern“ in die Lücke: gestern er, sie, es … Infinitiv: klettern · Präteritum (er, sie, es): ___ → Lösung: kletterte
+  - Nr. 33: Schreib das Präteritum von „kaufen“ in die Lücke: gestern er, sie, es … Infinitiv: kaufen · Präteritum (er, sie, es): ___ → Lösung: kaufte
+  - Nr. 34: Schreib das Präteritum von „fangen“ in die Lücke: gestern er, sie, es … Infinitiv: fangen · Präteritum (er, sie, es): ___ → Lösung: fing
+  - Nr. 35: Schreib das Präteritum von „stellen“ in die Lücke: gestern er, sie, es … Infinitiv: stellen · Präteritum (er, sie, es): ___ → Lösung: stellte
+  - Nr. 36: Schreib das Präteritum von „springen“ in die Lücke: gestern er, sie, es … Infinitiv: springen · Präteritum (er, sie, es): ___ → Lösung: sprang
+  - Nr. 37: Schreib das Präteritum von „rufen“ in die Lücke: gestern er, sie, es … Infinitiv: rufen · Präteritum (er, sie, es): ___ → Lösung: rief
+  - Nr. 38: Schreib das Präteritum von „danken“ in die Lücke: gestern er, sie, es … Infinitiv: danken · Präteritum (er, sie, es): ___ → Lösung: dankte
+  - Nr. 39: Schreib das Präteritum von „lesen“ in die Lücke: gestern er, sie, es … Infinitiv: lesen · Präteritum (er, sie, es): ___ → Lösung: las
+  - Nr. 40: Schreib das Präteritum von „zeigen“ in die Lücke: gestern er, sie, es … Infinitiv: zeigen · Präteritum (er, sie, es): ___ → Lösung: zeigte
+  - Nr. 41: Schreib das Präteritum von „gefallen“ in die Lücke: gestern er, sie, es … Infinitiv: gefallen · Präteritum (er, sie, es): ___ → Lösung: gefiel
+  - Nr. 42: Schreib das Präteritum von „reparieren“ in die Lücke: gestern er, sie, es … Infinitiv: reparieren · Präteritum (er, sie, es): ___ → Lösung: reparierte
+  - Nr. 43: Schreib das Präteritum von „schicken“ in die Lücke: gestern er, sie, es … Infinitiv: schicken · Präteritum (er, sie, es): ___ → Lösung: schickte
+  - Nr. 44: Schreib das Präteritum von „stehen“ in die Lücke: gestern er, sie, es … Infinitiv: stehen · Präteritum (er, sie, es): ___ → Lösung: stand
+  - Nr. 45: Schreib das Präteritum von „werfen“ in die Lücke: gestern er, sie, es … Infinitiv: werfen · Präteritum (er, sie, es): ___ → Lösung: warf
+  - Nr. 46: Schreib das Präteritum von „wandern“ in die Lücke: gestern er, sie, es … Infinitiv: wandern · Präteritum (er, sie, es): ___ → Lösung: wanderte
+  - Nr. 47: Schreib das Präteritum von „träumen“ in die Lücke: gestern er, sie, es … Infinitiv: träumen · Präteritum (er, sie, es): ___ → Lösung: träumte
+  - Nr. 48: Schreib das Präteritum von „fragen“ in die Lücke: gestern er, sie, es … Infinitiv: fragen · Präteritum (er, sie, es): ___ → Lösung: fragte
+  - Nr. 49: Schreib das Präteritum von „schwimmen“ in die Lücke: gestern er, sie, es … Infinitiv: schwimmen · Präteritum (er, sie, es): ___ → Lösung: schwamm
+  - Nr. 50: Schreib das Präteritum von „leihen“ in die Lücke: gestern er, sie, es … Infinitiv: leihen · Präteritum (er, sie, es): ___ → Lösung: lieh
+  - Nr. 51: Schreib das Präteritum von „liegen“ in die Lücke: gestern er, sie, es … Infinitiv: liegen · Präteritum (er, sie, es): ___ → Lösung: lag
+  - Nr. 52: Schreib das Präteritum von „wohnen“ in die Lücke: gestern er, sie, es … Infinitiv: wohnen · Präteritum (er, sie, es): ___ → Lösung: wohnte
+  - Nr. 53: Schreib das Präteritum von „singen“ in die Lücke: gestern er, sie, es … Infinitiv: singen · Präteritum (er, sie, es): ___ → Lösung: sang
+  - Nr. 54: Schreib das Präteritum von „legen“ in die Lücke: gestern er, sie, es … Infinitiv: legen · Präteritum (er, sie, es): ___ → Lösung: legte
+  - Nr. 55: Schreib das Präteritum von „platzen“ in die Lücke: gestern er, sie, es … Infinitiv: platzen · Präteritum (er, sie, es): ___ → Lösung: platzte
+  - Nr. 56: Schreib das Präteritum von „verwelken“ in die Lücke: gestern er, sie, es … Infinitiv: verwelken · Präteritum (er, sie, es): ___ → Lösung: verwelkte
+  - Nr. 57: Schreib das Präteritum von „lachen“ in die Lücke: gestern er, sie, es … Infinitiv: lachen · Präteritum (er, sie, es): ___ → Lösung: lachte
+  - Nr. 58: Schreib das Präteritum von „hüpfen“ in die Lücke: gestern er, sie, es … Infinitiv: hüpfen · Präteritum (er, sie, es): ___ → Lösung: hüpfte
+  - Nr. 59: Schreib das Präteritum von „tanzen“ in die Lücke: gestern er, sie, es … Infinitiv: tanzen · Präteritum (er, sie, es): ___ → Lösung: tanzte
+  - Nr. 60: Schreib das Präteritum von „zerbrechen“ in die Lücke: gestern er, sie, es … Infinitiv: zerbrechen · Präteritum (er, sie, es): ___ → Lösung: zerbrach
+  - Nr. 61: Schreib das Präteritum von „malen“ in die Lücke: gestern er, sie, es … Infinitiv: malen · Präteritum (er, sie, es): ___ → Lösung: malte
+  - Nr. 62: Schreib das Präteritum von „lächeln“ in die Lücke: gestern er, sie, es … Infinitiv: lächeln · Präteritum (er, sie, es): ___ → Lösung: lächelte
+  - Nr. 63: Schreib das Präteritum von „hoffen“ in die Lücke: gestern er, sie, es … Infinitiv: hoffen · Präteritum (er, sie, es): ___ → Lösung: hoffte
+  - Nr. 64: Schreib das Präteritum von „fallen“ in die Lücke: gestern er, sie, es … Infinitiv: fallen · Präteritum (er, sie, es): ___ → Lösung: fiel
+  - Nr. 65: Schreib das Präteritum von „geben“ in die Lücke: gestern er, sie, es … Infinitiv: geben · Präteritum (er, sie, es): ___ → Lösung: gab
+  - Nr. 66: Schreib das Präteritum von „fahren“ in die Lücke: gestern er, sie, es … Infinitiv: fahren · Präteritum (er, sie, es): ___ → Lösung: fuhr
+  - Nr. 67: Schreib das Präteritum von „erschrecken“ in die Lücke: gestern er, sie, es … Infinitiv: erschrecken · Präteritum (er, sie, es): ___ → Lösung: erschrak
 
 ### Aufgabe welche-stark
 

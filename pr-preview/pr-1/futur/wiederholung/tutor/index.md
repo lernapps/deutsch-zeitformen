@@ -67,6 +67,8 @@ Das Verb „werden“ im Präsens:
 
 - Aufgabe `du-wirst` (unten)
 
+Mit „werden“ bildest du auf der nächsten Seite das Futur I.
+
 ### Aufgabe du-wirst
 
 - Aufgabe: „Morgen ___ du zwölf.“ Welche Form von „werden“ passt?

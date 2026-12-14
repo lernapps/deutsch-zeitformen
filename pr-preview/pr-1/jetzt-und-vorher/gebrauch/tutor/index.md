@@ -111,71 +111,71 @@ Präteritum.
 - Link zu Nummer n: `../?strahl-gebrauch=n&via=tutor#strahl-gebrauch`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Nächste Woche lacht die schnelle Tante. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
-  - Nr. 2: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Der Elefant rief eine Schnecke. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 2: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Tag ruft der Elefant eine Schnecke. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
   - Nr. 3: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Morgen spielst du. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
-  - Nr. 4: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ihr klettertet auf einen Stuhl. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 5: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Kind schrieb einen bunten Brief. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 6: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ihr lieft in die Küche. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 4: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Morgen klettert ihr auf einen Stuhl. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
+  - Nr. 5: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt ruft eine Schwester ein junges Krokodil. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
+  - Nr. 6: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Tag lauft ihr in die Küche. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
   - Nr. 7: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Morgen spielen wir. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
-  - Nr. 8: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Opa wartete. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 9: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Tag repariert das Baby einen Kühlschrank. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
-  - Nr. 10: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ich baute den Schrank. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 11: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Nachbarn lachten. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 12: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die starke Lehrerin träumte. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 8: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Morgen wartet ein Opa. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
+  - Nr. 9: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Tag baut das Baby eine Badewanne. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
+  - Nr. 10: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Morgen hole ich die Tasse. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
+  - Nr. 11: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Morgen lachen die Nachbarn. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
+  - Nr. 12: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Übermorgen träumt die starke Lehrerin. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 13: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Morgen fliegt ihr auf den Stuhl. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
-  - Nr. 14: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Du wartetest. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 14: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Übermorgen wartest du. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 15: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade wartet die Katze. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
-  - Nr. 16: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Tag werft ihr das Kissen. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
-  - Nr. 17: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Lehrerinnen suchten ein Pferd. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 16: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Tag fangt ihr das Kissen. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
+  - Nr. 17: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Morgen suchen die Lehrerinnen ein Pferd. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 18: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Morgen singt eine Lehrerin. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
   - Nr. 19: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade putzt eine Maus ein Bett. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
   - Nr. 20: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Bald kommt ihr auf das Regal. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
-  - Nr. 21: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche sprang das Pferd in eine Schule. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 22: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gestern kauften die Schuhe die Banane. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 21: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Bald springt das Pferd in eine Schule. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
+  - Nr. 22: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Bald kaufen die Schuhe die Banane. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 23: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Morgen springt ein Hund in ein Haus. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
-  - Nr. 24: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzten Sommer warfen die Lehrer die Lampe. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 25: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine kurze Mütze aß eine Möhre. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 26: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Nachbar spielte. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 24: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Nächste Woche fangen die Omas die Lampe. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
+  - Nr. 25: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt isst eine kurze Mütze eine Möhre. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
+  - Nr. 26: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Tag spielt ein Nachbar. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
   - Nr. 27: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Bald kommen die Pinguine in eine Küche. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 28: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Morgen fütterst du eine Schnecke. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
-  - Nr. 29: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Kakteen liefen in die Küche. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 30: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Frosch sprang auf den Schrank. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 31: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Oma spielte. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 29: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Morgen laufen die Kakteen in die Küche. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
+  - Nr. 30: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Übermorgen springt ein Frosch auf den Schrank. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
+  - Nr. 31: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Übermorgen spielt die Oma. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 32: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade klettern die Hunde in ein Zimmer. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
   - Nr. 33: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Nächste Woche gieße ich den Kaktus. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
-  - Nr. 34: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Der Löwe hüpfte in die Küche. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 34: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt hüpft der Löwe in die Küche. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
   - Nr. 35: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Bald malt ein Bruder den Hamster. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 36: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade läuft eine Schwester auf einen Stuhl. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
   - Nr. 37: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade sieht ein Löwe den Hamster. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
-  - Nr. 38: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Freundinnen sahen den Kaktus. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 38: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Übermorgen sehen die Freundinnen den Kaktus. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 39: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Nächste Woche essen die Tanten die Tomate. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 40: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt lacht der Nachbar. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
-  - Nr. 41: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ihr wartetet. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 41: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Nächste Woche wartet ihr. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 42: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade liest eine Nachbarin den Brief. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
-  - Nr. 43: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ich flog auf das Regal. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 43: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Morgen fliege ich auf das Regal. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 44: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Tag schläft eine Tante. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
   - Nr. 45: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade hüpft die Mütze in den Keller. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
-  - Nr. 46: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Katze wartete. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 47: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche lächelten Nachbarinnen. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 46: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Nächste Woche wartet eine Katze. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
+  - Nr. 47: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Morgen lächeln Nachbarinnen. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
   - Nr. 48: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Nächste Woche fallen wir in den Keller. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
-  - Nr. 49: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ich suchte einen Rucksack. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 49: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Tag suche ich einen Rucksack. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
   - Nr. 50: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Morgen schläft der große Esel. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
-  - Nr. 51: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Igel hüpfte in einen Keller. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 52: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche reparierte ein Lehrer das Bett. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 53: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Du flogst auf den Schrank. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 51: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Übermorgen hüpft ein Igel in einen Keller. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
+  - Nr. 52: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade baut ein Lehrer den Kühlschrank. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
+  - Nr. 53: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Übermorgen fliegst du auf den Schrank. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 54: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Tag singst du. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
   - Nr. 55: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Morgen tanzt ein Nachbar. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
   - Nr. 56: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Übermorgen träumt ihr. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
-  - Nr. 57: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzten Sommer kauften Mädchen einen Rucksack. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 58: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche sangen freche Freunde. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 57: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade kaufen Mädchen einen Rucksack. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
+  - Nr. 58: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Bald singen freche Freunde. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 59: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade lächle ich. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
-  - Nr. 60: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Vorgestern lachte die Oma. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 60: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Morgen lacht die Oma. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
   - Nr. 61: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Tag singt die Nachbarin. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
-  - Nr. 62: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Onkel lächelte. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 62: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jeden Morgen lächelt ein Onkel. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: immer
   - Nr. 63: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade warten Fahrräder. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
   - Nr. 64: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Bald klettere ich in einen Garten. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
-  - Nr. 65: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche schlief die Maus. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
-  - Nr. 66: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Affen schliefen. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: vor dem Jetzt
+  - Nr. 65: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Nächste Woche schläft die Maus. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
+  - Nr. 66: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Übermorgen schlafen Affen. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: nach dem Jetzt
   - Nr. 67: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade träumt ein Opa. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt · immer → Lösung: jetzt
 
 ### Aufgabe aufgaben-praesens
@@ -209,18 +209,18 @@ Präteritum.
   - Nr. 2: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Bald ___ der Elefant eine Schnecke. Der Platz ist markiert: nach dem Jetzt → Lösung: ruft
   - Nr. 3: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Gerade ___ du. Der Platz ist markiert: jetzt → Lösung: spielst
   - Nr. 4: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Übermorgen ___ ihr. Der Platz ist markiert: nach dem Jetzt → Lösung: singt
-  - Nr. 5: Der Platz ist markiert. Schreib die passende Form von „schreiben“ in die Lücke. Übermorgen ___ ein Kind einen bunten Brief. Der Platz ist markiert: nach dem Jetzt → Lösung: schreibt
+  - Nr. 5: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Übermorgen ___ eine Schwester ein junges Krokodil. Der Platz ist markiert: nach dem Jetzt → Lösung: ruft
   - Nr. 6: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Bald ___ ihr. Der Platz ist markiert: nach dem Jetzt → Lösung: tanzt
   - Nr. 7: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Gerade ___ wir. Der Platz ist markiert: jetzt → Lösung: spielen
   - Nr. 8: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Jeden Morgen ___ ein Opa. Der Platz ist markiert: immer → Lösung: wartet
-  - Nr. 9: Der Platz ist markiert. Schreib die passende Form von „reparieren“ in die Lücke. Bald ___ das Baby einen Kühlschrank. Der Platz ist markiert: nach dem Jetzt → Lösung: repariert
-  - Nr. 10: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Jeden Tag ___ ich den Schrank. Der Platz ist markiert: immer → Lösung: baue
+  - Nr. 9: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Bald ___ das Baby eine Badewanne. Der Platz ist markiert: nach dem Jetzt → Lösung: baut
+  - Nr. 10: Der Platz ist markiert. Schreib die passende Form von „holen“ in die Lücke. Jeden Tag ___ ich die Tasse. Der Platz ist markiert: immer → Lösung: hole
   - Nr. 11: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Jeden Morgen ___ die Nachbarn. Der Platz ist markiert: immer → Lösung: lachen
   - Nr. 12: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Nächste Woche ___ die starke Lehrerin. Der Platz ist markiert: nach dem Jetzt → Lösung: träumt
   - Nr. 13: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Gerade ___ ihr. Der Platz ist markiert: jetzt → Lösung: spielt
   - Nr. 14: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Jeden Tag ___ du. Der Platz ist markiert: immer → Lösung: wartest
   - Nr. 15: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Morgen ___ die Katze ein Pferd. Der Platz ist markiert: nach dem Jetzt → Lösung: ruft
-  - Nr. 16: Der Platz ist markiert. Schreib die passende Form von „werfen“ in die Lücke. Gerade ___ ihr das Kissen. Der Platz ist markiert: jetzt → Lösung: werft
+  - Nr. 16: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Gerade ___ ihr das Kissen. Der Platz ist markiert: jetzt → Lösung: fangt
   - Nr. 17: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Nächste Woche ___ die Lehrerinnen ein Pferd. Der Platz ist markiert: nach dem Jetzt → Lösung: suchen
   - Nr. 18: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Nächste Woche ___ eine Lehrerin eine Tasse. Der Platz ist markiert: nach dem Jetzt → Lösung: kauft
   - Nr. 19: Der Platz ist markiert. Schreib die passende Form von „putzen“ in die Lücke. Jetzt ___ eine Maus ein Bett. Der Platz ist markiert: jetzt → Lösung: putzt
@@ -228,7 +228,7 @@ Präteritum.
   - Nr. 21: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Jeden Morgen ___ die Oma. Der Platz ist markiert: immer → Lösung: lacht
   - Nr. 22: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Übermorgen ___ die Schuhe die Banane. Der Platz ist markiert: nach dem Jetzt → Lösung: kaufen
   - Nr. 23: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Jetzt ___ eine Oma. Der Platz ist markiert: jetzt → Lösung: lacht
-  - Nr. 24: Der Platz ist markiert. Schreib die passende Form von „werfen“ in die Lücke. Jeden Tag ___ die Lehrer die Lampe. Der Platz ist markiert: immer → Lösung: werfen
+  - Nr. 24: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Jeden Tag ___ die Omas die Lampe. Der Platz ist markiert: immer → Lösung: fangen
   - Nr. 25: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Jeden Tag ___ eine kurze Mütze eine Möhre. Der Platz ist markiert: immer → Lösung: isst
   - Nr. 26: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Jeden Morgen ___ ein Mädchen einen Stuhl. Der Platz ist markiert: immer → Lösung: baut
   - Nr. 27: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Jetzt ___ die Pinguine. Der Platz ist markiert: jetzt → Lösung: warten
@@ -248,7 +248,7 @@ Präteritum.
   - Nr. 41: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Nächste Woche ___ ihr. Der Platz ist markiert: nach dem Jetzt → Lösung: wartet
   - Nr. 42: Der Platz ist markiert. Schreib die passende Form von „lesen“ in die Lücke. Jetzt ___ eine Nachbarin den Brief. Der Platz ist markiert: jetzt → Lösung: liest
   - Nr. 43: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Jeden Tag ___ ich. Der Platz ist markiert: immer → Lösung: spiele
-  - Nr. 44: Der Platz ist markiert. Schreib die passende Form von „werfen“ in die Lücke. Bald ___ eine Lehrerin eine bunte Gitarre. Der Platz ist markiert: nach dem Jetzt → Lösung: wirft
+  - Nr. 44: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Bald ___ eine Tante eine bunte Gitarre. Der Platz ist markiert: nach dem Jetzt → Lösung: fängt
   - Nr. 45: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Jetzt ___ die grüne Mütze. Der Platz ist markiert: jetzt → Lösung: schläft
   - Nr. 46: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Übermorgen ___ eine Katze. Der Platz ist markiert: nach dem Jetzt → Lösung: wartet
   - Nr. 47: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Jeden Morgen ___ Nachbarinnen. Der Platz ist markiert: immer → Lösung: lächeln
@@ -256,14 +256,14 @@ Präteritum.
   - Nr. 49: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Bald ___ ich einen Rucksack. Der Platz ist markiert: nach dem Jetzt → Lösung: suche
   - Nr. 50: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Bald ___ der große Esel. Der Platz ist markiert: nach dem Jetzt → Lösung: schläft
   - Nr. 51: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Jeden Tag ___ ein Igel. Der Platz ist markiert: immer → Lösung: schläft
-  - Nr. 52: Der Platz ist markiert. Schreib die passende Form von „reparieren“ in die Lücke. Jeden Tag ___ ein Lehrer das Bett. Der Platz ist markiert: immer → Lösung: repariert
+  - Nr. 52: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Jeden Tag ___ ein Lehrer den Kühlschrank. Der Platz ist markiert: immer → Lösung: baut
   - Nr. 53: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Übermorgen ___ du. Der Platz ist markiert: nach dem Jetzt → Lösung: lächelst
   - Nr. 54: Der Platz ist markiert. Schreib die passende Form von „tragen“ in die Lücke. Gerade ___ du das Klavier. Der Platz ist markiert: jetzt → Lösung: trägst
   - Nr. 55: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Bald ___ ein Nachbar. Der Platz ist markiert: nach dem Jetzt → Lösung: tanzt
   - Nr. 56: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Gerade ___ ihr. Der Platz ist markiert: jetzt → Lösung: träumt
   - Nr. 57: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Jeden Tag ___ Mädchen einen Rucksack. Der Platz ist markiert: immer → Lösung: kaufen
   - Nr. 58: Der Platz ist markiert. Schreib die passende Form von „waschen“ in die Lücke. Jeden Tag ___ freche Freunde den Hamster. Der Platz ist markiert: immer → Lösung: waschen
-  - Nr. 59: Der Platz ist markiert. Schreib die passende Form von „kochen“ in die Lücke. Jetzt ___ ich eine Möhre. Der Platz ist markiert: jetzt → Lösung: koche
+  - Nr. 59: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Jetzt ___ ich eine Möhre. Der Platz ist markiert: jetzt → Lösung: esse
   - Nr. 60: Der Platz ist markiert. Schreib die passende Form von „putzen“ in die Lücke. Bald ___ der Hund das alte Bild. Der Platz ist markiert: nach dem Jetzt → Lösung: putzt
   - Nr. 61: Der Platz ist markiert. Schreib die passende Form von „waschen“ in die Lücke. Gerade ___ die Nachbarin den Hamster. Der Platz ist markiert: jetzt → Lösung: wäscht
   - Nr. 62: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Jeden Morgen ___ ein Onkel. Der Platz ist markiert: immer → Lösung: lächelt

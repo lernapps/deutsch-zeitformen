@@ -49,7 +49,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Das Perfekt hat zwei Teile: „haben“ oder „sein“ im Präsens und das Partizip II.
 
-### Ein Prädikat aus zwei Teilen
+### Eine Verbform aus zwei Teilen
 
 **Erinnerung:** Das Partizip II kennst du schon: gespielt, gesungen. Im Präsens und Präteritum steht das
 Verb im Satz als ein Wort. Lies jetzt: „Die Ente **hat** das Klavier **gegossen**.“ Hier besteht die Verbform
@@ -83,7 +83,7 @@ Das Perfekt von „essen“ und „klettern“:
 
 - Aufgabe `rahmen` (unten)
 
-- Aufgabe `perfekt-tabelle` (unten)
+- Aufgabe `perfekt-platz-strahl` (unten)
 
 - Aufgabe `perfekt-platz` (unten)
 
@@ -113,160 +113,164 @@ oder „sein“?
   - F3: Nach „nachdem“ das Präteritum statt des Plusquamperfekts gesetzt.
 - Link zu Nummer n: `../?perfekt-tippen=n&via=tutor#perfekt-tippen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die schnelle Tante. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gelacht
-  - Nr. 2: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ der Elefant eine Schnecke. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gerufen
-  - Nr. 3: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ du. Der Platz ist markiert: vor dem Jetzt → Lösung: hast gespielt
-  - Nr. 4: Der Platz ist markiert. Schreib die passende Form von „klettern“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ihr auf einen Stuhl. Der Platz ist markiert: vor dem Jetzt → Lösung: seid geklettert
-  - Nr. 5: Der Platz ist markiert. Schreib die passende Form von „schreiben“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ein Kind einen bunten Brief. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geschrieben
-  - Nr. 6: Der Platz ist markiert. Schreib die passende Form von „laufen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ihr in die Küche. Der Platz ist markiert: vor dem Jetzt → Lösung: seid gelaufen
-  - Nr. 7: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ wir. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gespielt
-  - Nr. 8: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ ein Opa. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gewartet
-  - Nr. 9: Der Platz ist markiert. Schreib die passende Form von „reparieren“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ das Baby einen Kühlschrank. Der Platz ist markiert: vor dem Jetzt → Lösung: hat repariert
-  - Nr. 10: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ich den Schrank. Der Platz ist markiert: vor dem Jetzt → Lösung: habe gebaut
-  - Nr. 11: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Nachbarn. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gelacht
-  - Nr. 12: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die starke Lehrerin. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geträumt
-  - Nr. 13: Der Platz ist markiert. Schreib die passende Form von „fliegen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ihr auf den Stuhl. Der Platz ist markiert: vor dem Jetzt → Lösung: seid geflogen
-  - Nr. 14: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ du. Der Platz ist markiert: vor dem Jetzt → Lösung: hast gewartet
-  - Nr. 15: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ die Katze. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gewartet
-  - Nr. 16: Der Platz ist markiert. Schreib die passende Form von „werfen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ihr das Kissen. Der Platz ist markiert: vor dem Jetzt → Lösung: habt geworfen
-  - Nr. 17: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Lehrerinnen ein Pferd. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gesucht
-  - Nr. 18: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ eine Lehrerin. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gesungen
-  - Nr. 19: Der Platz ist markiert. Schreib die passende Form von „putzen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ eine Maus ein Bett. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geputzt
-  - Nr. 20: Der Platz ist markiert. Schreib die passende Form von „kommen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ ihr auf das Regal. Der Platz ist markiert: vor dem Jetzt → Lösung: seid gekommen
-  - Nr. 21: Der Platz ist markiert. Schreib die passende Form von „springen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ das Pferd in eine Schule. Der Platz ist markiert: vor dem Jetzt → Lösung: ist gesprungen
-  - Nr. 22: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ die Schuhe die Banane. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gekauft
-  - Nr. 23: Der Platz ist markiert. Schreib die passende Form von „springen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ein Hund in ein Haus. Der Platz ist markiert: vor dem Jetzt → Lösung: ist gesprungen
-  - Nr. 24: Der Platz ist markiert. Schreib die passende Form von „werfen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ die Lehrer die Lampe. Der Platz ist markiert: vor dem Jetzt → Lösung: haben geworfen
-  - Nr. 25: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ eine kurze Mütze eine Möhre. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gegessen
-  - Nr. 26: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ein Nachbar. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gespielt
-  - Nr. 27: Der Platz ist markiert. Schreib die passende Form von „kommen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ die Pinguine in eine Küche. Der Platz ist markiert: vor dem Jetzt → Lösung: sind gekommen
-  - Nr. 28: Der Platz ist markiert. Schreib die passende Form von „füttern“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ du eine Schnecke. Der Platz ist markiert: vor dem Jetzt → Lösung: hast gefüttert
-  - Nr. 29: Der Platz ist markiert. Schreib die passende Form von „laufen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Kakteen in die Küche. Der Platz ist markiert: vor dem Jetzt → Lösung: sind gelaufen
-  - Nr. 30: Der Platz ist markiert. Schreib die passende Form von „springen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ ein Frosch auf den Schrank. Der Platz ist markiert: vor dem Jetzt → Lösung: ist gesprungen
-  - Nr. 31: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Oma. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gespielt
-  - Nr. 32: Der Platz ist markiert. Schreib die passende Form von „klettern“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ die Hunde in ein Zimmer. Der Platz ist markiert: vor dem Jetzt → Lösung: sind geklettert
-  - Nr. 33: Der Platz ist markiert. Schreib die passende Form von „gießen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ich den Kaktus. Der Platz ist markiert: vor dem Jetzt → Lösung: habe gegossen
-  - Nr. 34: Der Platz ist markiert. Schreib die passende Form von „hüpfen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ der Löwe in die Küche. Der Platz ist markiert: vor dem Jetzt → Lösung: ist gehüpft
-  - Nr. 35: Der Platz ist markiert. Schreib die passende Form von „malen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ein Bruder den Hamster. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gemalt
-  - Nr. 36: Der Platz ist markiert. Schreib die passende Form von „laufen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ eine Schwester auf einen Stuhl. Der Platz ist markiert: vor dem Jetzt → Lösung: ist gelaufen
-  - Nr. 37: Der Platz ist markiert. Schreib die passende Form von „sehen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ein Löwe den Hamster. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gesehen
-  - Nr. 38: Der Platz ist markiert. Schreib die passende Form von „sehen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Freundinnen den Kaktus. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gesehen
-  - Nr. 39: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ die Tanten die Tomate. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gegessen
-  - Nr. 40: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ der Nachbar. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gelacht
-  - Nr. 41: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ ihr. Der Platz ist markiert: vor dem Jetzt → Lösung: habt gewartet
-  - Nr. 42: Der Platz ist markiert. Schreib die passende Form von „lesen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ eine Nachbarin den Brief. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gelesen
-  - Nr. 43: Der Platz ist markiert. Schreib die passende Form von „fliegen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ich auf das Regal. Der Platz ist markiert: vor dem Jetzt → Lösung: bin geflogen
-  - Nr. 44: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ eine Tante. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geschlafen
-  - Nr. 45: Der Platz ist markiert. Schreib die passende Form von „hüpfen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ die Mütze in den Keller. Der Platz ist markiert: vor dem Jetzt → Lösung: ist gehüpft
-  - Nr. 46: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ eine Katze. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gewartet
-  - Nr. 47: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ Nachbarinnen. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gelächelt
-  - Nr. 48: Der Platz ist markiert. Schreib die passende Form von „fallen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ wir in den Keller. Der Platz ist markiert: vor dem Jetzt → Lösung: sind gefallen
-  - Nr. 49: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ich einen Rucksack. Der Platz ist markiert: vor dem Jetzt → Lösung: habe gesucht
-  - Nr. 50: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ der große Esel. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geschlafen
-  - Nr. 51: Der Platz ist markiert. Schreib die passende Form von „hüpfen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ein Igel in einen Keller. Der Platz ist markiert: vor dem Jetzt → Lösung: ist gehüpft
-  - Nr. 52: Der Platz ist markiert. Schreib die passende Form von „reparieren“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ ein Lehrer das Bett. Der Platz ist markiert: vor dem Jetzt → Lösung: hat repariert
-  - Nr. 53: Der Platz ist markiert. Schreib die passende Form von „fliegen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ du auf den Schrank. Der Platz ist markiert: vor dem Jetzt → Lösung: bist geflogen
-  - Nr. 54: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ du. Der Platz ist markiert: vor dem Jetzt → Lösung: hast gesungen
-  - Nr. 55: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ein Nachbar. Der Platz ist markiert: vor dem Jetzt → Lösung: hat getanzt
-  - Nr. 56: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ ihr. Der Platz ist markiert: vor dem Jetzt → Lösung: habt geträumt
-  - Nr. 57: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ Mädchen einen Rucksack. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gekauft
-  - Nr. 58: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ freche Freunde. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gesungen
-  - Nr. 59: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ ich. Der Platz ist markiert: vor dem Jetzt → Lösung: habe gelächelt
-  - Nr. 60: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ die Oma. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gelacht
-  - Nr. 61: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Nachbarin. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gesungen
-  - Nr. 62: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ein Onkel. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gelächelt
-  - Nr. 63: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ Fahrräder. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gewartet
-  - Nr. 64: Der Platz ist markiert. Schreib die passende Form von „klettern“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ich in einen Garten. Der Platz ist markiert: vor dem Jetzt → Lösung: bin geklettert
-  - Nr. 65: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Maus. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geschlafen
-  - Nr. 66: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ Affen. Der Platz ist markiert: vor dem Jetzt → Lösung: haben geschlafen
-  - Nr. 67: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ ein Opa. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geträumt
+  - Nr. 1: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die schnelle Kuh den Regenschirm ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gesucht
+  - Nr. 2: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ der Elefant eine Schnecke ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gerufen
+  - Nr. 3: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ du ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hast gespielt
+  - Nr. 4: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ihr ___. Der Platz ist markiert: vor dem Jetzt → Lösung: habt gesungen
+  - Nr. 5: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ eine Schwester ein junges Krokodil ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gerufen
+  - Nr. 6: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ihr ___. Der Platz ist markiert: vor dem Jetzt → Lösung: habt getanzt
+  - Nr. 7: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ wir ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gespielt
+  - Nr. 8: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ ein Opa ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gewartet
+  - Nr. 9: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ das Baby eine Badewanne ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gebaut
+  - Nr. 10: Der Platz ist markiert. Schreib die passende Form von „holen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ich die Tasse ___. Der Platz ist markiert: vor dem Jetzt → Lösung: habe geholt
+  - Nr. 11: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Nachbarn ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gelacht
+  - Nr. 12: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die starke Lehrerin ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geträumt
+  - Nr. 13: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ihr ___. Der Platz ist markiert: vor dem Jetzt → Lösung: habt gespielt
+  - Nr. 14: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ du ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hast gewartet
+  - Nr. 15: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ die Katze ein Pferd ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gerufen
+  - Nr. 16: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ihr das Kissen ___. Der Platz ist markiert: vor dem Jetzt → Lösung: habt gefangen
+  - Nr. 17: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Lehrerinnen ein Pferd ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gesucht
+  - Nr. 18: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ eine Lehrerin eine Tasse ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gekauft
+  - Nr. 19: Der Platz ist markiert. Schreib die passende Form von „putzen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ eine Maus ein Bett ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geputzt
+  - Nr. 20: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ ihr ___. Der Platz ist markiert: vor dem Jetzt → Lösung: habt gewartet
+  - Nr. 21: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Oma ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gelacht
+  - Nr. 22: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ die Schuhe die Banane ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gekauft
+  - Nr. 23: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ eine Oma ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gelacht
+  - Nr. 24: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ die Omas die Lampe ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gefangen
+  - Nr. 25: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ eine kurze Mütze eine Möhre ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gegessen
+  - Nr. 26: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ein Mädchen einen Stuhl ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gebaut
+  - Nr. 27: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ die Pinguine ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gewartet
+  - Nr. 28: Der Platz ist markiert. Schreib die passende Form von „füttern“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ du eine Schnecke ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hast gefüttert
+  - Nr. 29: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die frechen Giraffen ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gesungen
+  - Nr. 30: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ eine Nachbarin ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gelacht
+  - Nr. 31: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Oma ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gespielt
+  - Nr. 32: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ die Omas ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gelacht
+  - Nr. 33: Der Platz ist markiert. Schreib die passende Form von „gießen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ich den Kaktus ___. Der Platz ist markiert: vor dem Jetzt → Lösung: habe gegossen
+  - Nr. 34: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ der Löwe ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geschlafen
+  - Nr. 35: Der Platz ist markiert. Schreib die passende Form von „malen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ein Bruder den Hamster ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gemalt
+  - Nr. 36: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ ein Kind ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat getanzt
+  - Nr. 37: Der Platz ist markiert. Schreib die passende Form von „sehen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ein Löwe den Hamster ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gesehen
+  - Nr. 38: Der Platz ist markiert. Schreib die passende Form von „sehen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Freundinnen den Kaktus ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gesehen
+  - Nr. 39: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ die Tanten die Tomate ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gegessen
+  - Nr. 40: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ der Affe eine Eule ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gesucht
+  - Nr. 41: Der Platz ist markiert. Schreib die passende Form von „lesen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ eine Nachbarin den Brief ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gelesen
+  - Nr. 42: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ich ___. Der Platz ist markiert: vor dem Jetzt → Lösung: habe gespielt
+  - Nr. 43: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ eine Tante eine bunte Gitarre ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gefangen
+  - Nr. 44: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ die grüne Mütze ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geschlafen
+  - Nr. 45: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ eine Katze ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gewartet
+  - Nr. 46: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ Nachbarinnen ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gelächelt
+  - Nr. 47: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ wir ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gespielt
+  - Nr. 48: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ich einen Rucksack ___. Der Platz ist markiert: vor dem Jetzt → Lösung: habe gesucht
+  - Nr. 49: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ der große Esel ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geschlafen
+  - Nr. 50: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ein Igel ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geschlafen
+  - Nr. 51: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ ein Lehrer den Kühlschrank ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gebaut
+  - Nr. 52: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ du ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hast gelächelt
+  - Nr. 53: Der Platz ist markiert. Schreib die passende Form von „tragen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ du das Klavier ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hast getragen
+  - Nr. 54: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ein Nachbar ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat getanzt
+  - Nr. 55: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ ihr ___. Der Platz ist markiert: vor dem Jetzt → Lösung: habt geträumt
+  - Nr. 56: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ Mädchen einen Rucksack ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gekauft
+  - Nr. 57: Der Platz ist markiert. Schreib die passende Form von „waschen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ freche Freunde den Hamster ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gewaschen
+  - Nr. 58: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ ich eine Möhre ___. Der Platz ist markiert: vor dem Jetzt → Lösung: habe gegessen
+  - Nr. 59: Der Platz ist markiert. Schreib die passende Form von „putzen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ der Hund das alte Bild ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geputzt
+  - Nr. 60: Der Platz ist markiert. Schreib die passende Form von „waschen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Nachbarin den Hamster ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gewaschen
+  - Nr. 61: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ ein Onkel ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat gelächelt
+  - Nr. 62: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ Fahrräder ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gewartet
+  - Nr. 63: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ ich ___. Der Platz ist markiert: vor dem Jetzt → Lösung: habe gesungen
+  - Nr. 64: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzte Woche ___ die Maus ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geschlafen
+  - Nr. 65: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Vorgestern ___ Affen ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben geschlafen
+  - Nr. 66: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Gestern ___ ein Opa ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hat geträumt
+  - Nr. 67: Der Platz ist markiert. Schreib die passende Form von „gießen“ in die Lücke. Schreib es so, wie man es einer Freundin erzählt. Letzten Sommer ___ die Babys eine Rose ___. Der Platz ist markiert: vor dem Jetzt → Lösung: haben gegossen
 
 ### Aufgabe rahmen
 
-- Aufgabe: Bring die Satzteile in die richtige Reihenfolge, so dass ein Satz im Perfekt entsteht.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Opa, 2. hat, 3. gestern, 4. eine Suppe, 5. gekocht
-- Erklärung: Das Hilfsverb „hat“ steht an zweiter Stelle, das Partizip II „gekocht“ am Ende.
+- Aufgabe: Welcher Satz im Perfekt ist richtig gebaut?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der Opa hat gestern eine Suppe gekocht. – Richtig. „hat“ steht an zweiter Stelle, „gekocht“ am Ende: Die Verbform rahmt den Satz ein.
+  - ✗ Der Opa hat gekocht gestern eine Suppe. – Das Partizip II gehört ans Ende des Satzes, nicht direkt hinter „hat“.
+  - ✗ Der Opa gestern eine Suppe gekocht hat. – In einem Aussagesatz steht „hat“ an zweiter Stelle, nicht am Ende.
+- Lösung: Der Opa hat gestern eine Suppe gekocht.
+- Erklärung: Im Aussagesatz steht das Hilfsverb an zweiter Stelle und das Partizip II am Ende.
 - Link: [../?via=tutor#rahmen](../?via=tutor#rahmen)
 
-### Aufgabe perfekt-tabelle
+### Aufgabe perfekt-platz-strahl
 
-- Was zu tun ist: Eine Tabelle mit den Stammformen eines Verbs (Infinitiv, Präteritum, Partizip II, Hilfsverb) oder mit seinen Formen in allen Personen. Je nach Modus schreibt das Kind die fehlende Form, entscheidet stark oder schwach, oder füllt drei Personalformen aus. Danach drückt es „Prüfen“.
-- Antwortformat: Die geschriebenen Formen der Lücken, oder die Wahl stark oder schwach.
-- Was als richtig zählt: Richtig, wenn jede Form der Wortliste entspricht (erlaubte Varianten zählen, Groß- und Kleinschreibung nicht) oder die Klasse stimmt.
+- Was zu tun ist: Ein Satz aus dem Satzbaukasten und ein Zeitstrahl mit festen Plätzen (noch früher, vor dem Jetzt, jetzt, vor dem Dann in der Zukunft, nach dem Jetzt, dazu das Band „immer“). Je nach Modus legt das Kind den Satz auf einen Platz, setzt für einen festen Platz die passende Zeitform oder Verbform ein, oder sagt, ob ein Geschehen vorher, gleichzeitig oder nachher war. Danach drückt es „Prüfen“.
+- Antwortformat: Ein Platz auf dem Strahl, eine Zeitform oder Verbform (gewählt oder getippt), oder vorher, gleichzeitig, nachher.
+- Was als richtig zählt: Richtig, wenn der Platz zu Zeitangabe und Zeitform passt (feste Tabelle: Präteritum und Perfekt liegen beide vor dem Jetzt), wenn die Form zum Platz passt, oder wenn das Zeitverhältnis zur Konjunktion passt.
 - Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Ein starkes Verb schwach gebildet: schwimmte, geschwimmt.
-  - F2: Ein schwaches Verb stark gebildet, oder das „ge-“ vergessen.
-  - F3: Die Endung zur Person falsch: du sangest statt du sangst.
-- Link zu Nummer n: `../?perfekt-tabelle=n&via=tutor#perfekt-tabelle`
+  - F1: Plusquamperfekt auf den Platz vor dem Jetzt gelegt statt vor das „dann“; Futur II nach dem Jetzt statt vor das „dann“.
+  - F2: Die Form falsch gebildet: falsches Hilfsverb (hat geflogen), schwaches Muster bei einem starken Verb (schwimmte, gesingt).
+  - F3: Nach „nachdem“ das Präteritum statt des Plusquamperfekts gesetzt.
+- Link zu Nummer n: `../?perfekt-platz-strahl=n&via=tutor#perfekt-platz-strahl`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Schreib das Partizip II von „suchen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: suchen · Präteritum (er, sie, es): suchte · Partizip II: ___ → Lösung: gesucht
-  - Nr. 2: Schreib das Partizip II von „schenken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schenken · Präteritum (er, sie, es): schenkte · Partizip II: ___ → Lösung: geschenkt
-  - Nr. 3: Schreib das Partizip II von „gießen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gießen · Präteritum (er, sie, es): goss · Partizip II: ___ → Lösung: gegossen
-  - Nr. 4: Schreib das Partizip II von „sitzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sitzen · Präteritum (er, sie, es): saß · Partizip II: ___ → Lösung: gesessen
-  - Nr. 5: Schreib das Partizip II von „erwachen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: erwachen · Präteritum (er, sie, es): erwachte · Partizip II: ___ → Lösung: erwacht
-  - Nr. 6: Schreib das Partizip II von „kommen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: kommen · Präteritum (er, sie, es): kam · Partizip II: ___ → Lösung: gekommen
-  - Nr. 7: Schreib das Partizip II von „glauben“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: glauben · Präteritum (er, sie, es): glaubte · Partizip II: ___ → Lösung: geglaubt
-  - Nr. 8: Schreib das Partizip II von „sehen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sehen · Präteritum (er, sie, es): sah · Partizip II: ___ → Lösung: gesehen
-  - Nr. 9: Schreib das Partizip II von „gehören“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gehören · Präteritum (er, sie, es): gehörte · Partizip II: ___ → Lösung: gehört
-  - Nr. 10: Schreib das Partizip II von „trinken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: trinken · Präteritum (er, sie, es): trank · Partizip II: ___ → Lösung: getrunken
-  - Nr. 11: Schreib das Partizip II von „gehen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gehen · Präteritum (er, sie, es): ging · Partizip II: ___ → Lösung: gegangen
-  - Nr. 12: Schreib das Partizip II von „kochen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: kochen · Präteritum (er, sie, es): kochte · Partizip II: ___ → Lösung: gekocht
-  - Nr. 13: Schreib das Partizip II von „warten“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: warten · Präteritum (er, sie, es): wartete · Partizip II: ___ → Lösung: gewartet
-  - Nr. 14: Schreib das Partizip II von „wachsen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: wachsen · Präteritum (er, sie, es): wuchs · Partizip II: ___ → Lösung: gewachsen
-  - Nr. 15: Schreib das Partizip II von „holen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: holen · Präteritum (er, sie, es): holte · Partizip II: ___ → Lösung: geholt
-  - Nr. 16: Schreib das Partizip II von „putzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: putzen · Präteritum (er, sie, es): putzte · Partizip II: ___ → Lösung: geputzt
-  - Nr. 17: Schreib das Partizip II von „bauen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: bauen · Präteritum (er, sie, es): baute · Partizip II: ___ → Lösung: gebaut
-  - Nr. 18: Schreib das Partizip II von „schmelzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schmelzen · Präteritum (er, sie, es): schmolz · Partizip II: ___ → Lösung: geschmolzen
-  - Nr. 19: Schreib das Partizip II von „tragen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: tragen · Präteritum (er, sie, es): trug · Partizip II: ___ → Lösung: getragen
-  - Nr. 20: Schreib das Partizip II von „sagen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sagen · Präteritum (er, sie, es): sagte · Partizip II: ___ → Lösung: gesagt
-  - Nr. 21: Schreib das Partizip II von „verschwinden“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: verschwinden · Präteritum (er, sie, es): verschwand · Partizip II: ___ → Lösung: verschwunden
-  - Nr. 22: Schreib das Partizip II von „rollen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: rollen · Präteritum (er, sie, es): rollte · Partizip II: ___ → Lösung: gerollt
-  - Nr. 23: Schreib das Partizip II von „erblühen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: erblühen · Präteritum (er, sie, es): erblühte · Partizip II: ___ → Lösung: erblüht
-  - Nr. 24: Schreib das Partizip II von „essen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: essen · Präteritum (er, sie, es): aß · Partizip II: ___ → Lösung: gegessen
-  - Nr. 25: Schreib das Partizip II von „spielen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: spielen · Präteritum (er, sie, es): spielte · Partizip II: ___ → Lösung: gespielt
-  - Nr. 26: Schreib das Partizip II von „waschen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: waschen · Präteritum (er, sie, es): wusch · Partizip II: ___ → Lösung: gewaschen
-  - Nr. 27: Schreib das Partizip II von „streicheln“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: streicheln · Präteritum (er, sie, es): streichelte · Partizip II: ___ → Lösung: gestreichelt
-  - Nr. 28: Schreib das Partizip II von „füttern“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: füttern · Präteritum (er, sie, es): fütterte · Partizip II: ___ → Lösung: gefüttert
-  - Nr. 29: Schreib das Partizip II von „laufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: laufen · Präteritum (er, sie, es): lief · Partizip II: ___ → Lösung: gelaufen
-  - Nr. 30: Schreib das Partizip II von „schlafen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schlafen · Präteritum (er, sie, es): schlief · Partizip II: ___ → Lösung: geschlafen
-  - Nr. 31: Schreib das Partizip II von „winken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: winken · Präteritum (er, sie, es): winkte · Partizip II: ___ → Lösung: gewinkt
-  - Nr. 32: Schreib das Partizip II von „klettern“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: klettern · Präteritum (er, sie, es): kletterte · Partizip II: ___ → Lösung: geklettert
-  - Nr. 33: Schreib das Partizip II von „kaufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: kaufen · Präteritum (er, sie, es): kaufte · Partizip II: ___ → Lösung: gekauft
-  - Nr. 34: Schreib das Partizip II von „fangen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: fangen · Präteritum (er, sie, es): fing · Partizip II: ___ → Lösung: gefangen
-  - Nr. 35: Schreib das Partizip II von „stellen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: stellen · Präteritum (er, sie, es): stellte · Partizip II: ___ → Lösung: gestellt
-  - Nr. 36: Schreib das Partizip II von „springen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: springen · Präteritum (er, sie, es): sprang · Partizip II: ___ → Lösung: gesprungen
-  - Nr. 37: Schreib das Partizip II von „rufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: rufen · Präteritum (er, sie, es): rief · Partizip II: ___ → Lösung: gerufen
-  - Nr. 38: Schreib das Partizip II von „danken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: danken · Präteritum (er, sie, es): dankte · Partizip II: ___ → Lösung: gedankt
-  - Nr. 39: Schreib das Partizip II von „lesen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: lesen · Präteritum (er, sie, es): las · Partizip II: ___ → Lösung: gelesen
-  - Nr. 40: Schreib das Partizip II von „zeigen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: zeigen · Präteritum (er, sie, es): zeigte · Partizip II: ___ → Lösung: gezeigt
-  - Nr. 41: Schreib das Partizip II von „gefallen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gefallen · Präteritum (er, sie, es): gefiel · Partizip II: ___ → Lösung: gefallen
-  - Nr. 42: Schreib das Partizip II von „reparieren“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: reparieren · Präteritum (er, sie, es): reparierte · Partizip II: ___ → Lösung: repariert
-  - Nr. 43: Schreib das Partizip II von „schicken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schicken · Präteritum (er, sie, es): schickte · Partizip II: ___ → Lösung: geschickt
-  - Nr. 44: Schreib das Partizip II von „stehen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: stehen · Präteritum (er, sie, es): stand · Partizip II: ___ → Lösung: gestanden
-  - Nr. 45: Schreib das Partizip II von „werfen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: werfen · Präteritum (er, sie, es): warf · Partizip II: ___ → Lösung: geworfen
-  - Nr. 46: Schreib das Partizip II von „wandern“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: wandern · Präteritum (er, sie, es): wanderte · Partizip II: ___ → Lösung: gewandert
-  - Nr. 47: Schreib das Partizip II von „träumen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: träumen · Präteritum (er, sie, es): träumte · Partizip II: ___ → Lösung: geträumt
-  - Nr. 48: Schreib das Partizip II von „fragen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: fragen · Präteritum (er, sie, es): fragte · Partizip II: ___ → Lösung: gefragt
-  - Nr. 49: Schreib das Partizip II von „schwimmen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schwimmen · Präteritum (er, sie, es): schwamm · Partizip II: ___ → Lösung: geschwommen
-  - Nr. 50: Schreib das Partizip II von „leihen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: leihen · Präteritum (er, sie, es): lieh · Partizip II: ___ → Lösung: geliehen
-  - Nr. 51: Schreib das Partizip II von „liegen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: liegen · Präteritum (er, sie, es): lag · Partizip II: ___ → Lösung: gelegen
-  - Nr. 52: Schreib das Partizip II von „wohnen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: wohnen · Präteritum (er, sie, es): wohnte · Partizip II: ___ → Lösung: gewohnt
-  - Nr. 53: Schreib das Partizip II von „singen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: singen · Präteritum (er, sie, es): sang · Partizip II: ___ → Lösung: gesungen
-  - Nr. 54: Schreib das Partizip II von „legen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: legen · Präteritum (er, sie, es): legte · Partizip II: ___ → Lösung: gelegt
-  - Nr. 55: Schreib das Partizip II von „platzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: platzen · Präteritum (er, sie, es): platzte · Partizip II: ___ → Lösung: geplatzt
-  - Nr. 56: Schreib das Partizip II von „verwelken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: verwelken · Präteritum (er, sie, es): verwelkte · Partizip II: ___ → Lösung: verwelkt
-  - Nr. 57: Schreib das Partizip II von „lachen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: lachen · Präteritum (er, sie, es): lachte · Partizip II: ___ → Lösung: gelacht
-  - Nr. 58: Schreib das Partizip II von „hüpfen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: hüpfen · Präteritum (er, sie, es): hüpfte · Partizip II: ___ → Lösung: gehüpft
-  - Nr. 59: Schreib das Partizip II von „tanzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: tanzen · Präteritum (er, sie, es): tanzte · Partizip II: ___ → Lösung: getanzt
-  - Nr. 60: Schreib das Partizip II von „zerbrechen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: zerbrechen · Präteritum (er, sie, es): zerbrach · Partizip II: ___ → Lösung: zerbrochen
-  - Nr. 61: Schreib das Partizip II von „malen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: malen · Präteritum (er, sie, es): malte · Partizip II: ___ → Lösung: gemalt
-  - Nr. 62: Schreib das Partizip II von „lächeln“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: lächeln · Präteritum (er, sie, es): lächelte · Partizip II: ___ → Lösung: gelächelt
-  - Nr. 63: Schreib das Partizip II von „hoffen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: hoffen · Präteritum (er, sie, es): hoffte · Partizip II: ___ → Lösung: gehofft
-  - Nr. 64: Schreib das Partizip II von „fallen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: fallen · Präteritum (er, sie, es): fiel · Partizip II: ___ → Lösung: gefallen
-  - Nr. 65: Schreib das Partizip II von „geben“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: geben · Präteritum (er, sie, es): gab · Partizip II: ___ → Lösung: gegeben
-  - Nr. 66: Schreib das Partizip II von „fahren“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: fahren · Präteritum (er, sie, es): fuhr · Partizip II: ___ → Lösung: gefahren
-  - Nr. 67: Schreib das Partizip II von „erschrecken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: erschrecken · Präteritum (er, sie, es): erschrak · Partizip II: ___ → Lösung: erschrocken
+  - Nr. 1: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade sucht die schnelle Kuh den Regenschirm. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 2: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Der Elefant rief eine Schnecke. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 3: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt spielst du. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 4: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ihr sangt. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 5: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Schwester rief ein junges Krokodil. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 6: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ihr tanztet. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 7: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade spielen wir. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 8: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Opa hat gewartet. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 9: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Das Baby baute eine Badewanne. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 10: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ich habe die Tasse geholt. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 11: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Nachbarn haben gelacht. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 12: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die starke Lehrerin träumte. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 13: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade spielt ihr. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 14: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Du hast gewartet. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 15: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Vorgestern rief die Katze ein Pferd. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 16: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt fangt ihr das Kissen. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 17: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Lehrerinnen suchten ein Pferd. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 18: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Lehrerin kaufte eine Tasse. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 19: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade putzt eine Maus ein Bett. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 20: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade wartet ihr. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 21: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche hat die Oma gelacht. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 22: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gestern kauften die Schuhe die Banane. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 23: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt lacht eine Oma. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 24: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzten Sommer haben die Omas die Lampe gefangen. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 25: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine kurze Mütze hat eine Möhre gegessen. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 26: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Mädchen hat einen Stuhl gebaut. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 27: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade warten die Pinguine. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 28: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade fütterst du eine Schnecke. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 29: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die frechen Giraffen sangen. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 30: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Nachbarin lachte. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 31: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Oma spielte. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 32: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzten Sommer lachten die Omas. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 33: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade gieße ich den Kaktus. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 34: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Der Löwe hat geschlafen. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 35: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche malte ein Bruder den Hamster. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 36: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade tanzt ein Kind. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 37: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Löwe sah den Hamster. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 38: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Freundinnen sahen den Kaktus. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 39: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade essen die Tanten die Tomate. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 40: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Der Affe suchte eine Eule. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 41: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ihr wartetet. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 42: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade liest eine Nachbarin den Brief. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 43: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ich habe gespielt. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 44: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Tante fing eine bunte Gitarre. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 45: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade schläft die grüne Mütze. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 46: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Katze wartete. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 47: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche haben Nachbarinnen gelächelt. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 48: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzten Sommer spielten wir. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 49: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ich suchte einen Rucksack. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 50: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche schlief der große Esel. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 51: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Igel hat geschlafen. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 52: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche hat ein Lehrer den Kühlschrank gebaut. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 53: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Du lächeltest. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 54: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt trägst du das Klavier. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 55: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzten Sommer tanzte ein Nachbar. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 56: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt träumt ihr. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 57: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzten Sommer haben Mädchen einen Rucksack gekauft. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 58: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche haben freche Freunde den Hamster gewaschen. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 59: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade esse ich eine Möhre. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 60: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Vorgestern putzte der Hund das alte Bild. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 61: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt wäscht die Nachbarin den Hamster. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 62: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Onkel hat gelächelt. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 63: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gestern warteten Fahrräder. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 64: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzten Sommer sang ich. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 65: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche schlief die Maus. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 66: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Affen schliefen. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 67: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade träumt ein Opa. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
 
 ### Aufgabe perfekt-platz
 
