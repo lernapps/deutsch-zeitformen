@@ -53,10 +53,11 @@ const eingaben = ref<string[]>([]);
 const wahl = ref("");
 const knoepfe = ref<HTMLButtonElement[]>([]);
 
+// Nur eine neue Aufgabennummer setzt die Eingabe zurück, nicht jede Neuberechnung von task (Regel K-README).
 watch(
-  task,
-  (neu) => {
-    eingaben.value = neu.richtig.map(() => "");
+  () => props.seed,
+  () => {
+    eingaben.value = task.value.richtig.map(() => "");
     wahl.value = "";
   },
   { immediate: true },

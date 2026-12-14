@@ -114,10 +114,14 @@ const gewaehlt = ref("");
 const getippt = ref("");
 const knoepfe = ref<HTMLButtonElement[]>([]);
 
-watch(task, () => {
-  gewaehlt.value = "";
-  getippt.value = "";
-});
+// Nur eine neue Aufgabennummer setzt die Eingabe zurück, nicht jede Neuberechnung von task (Regel K-README).
+watch(
+  () => props.seed,
+  () => {
+    gewaehlt.value = "";
+    getippt.value = "";
+  },
+);
 
 /** Die Spalten des Strahls: drei ohne „dann“, sonst fünf. */
 const spalten = computed(() => {

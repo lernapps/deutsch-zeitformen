@@ -119,3 +119,5 @@ Komponenten in `src/components/` (Logik in `<Name>.ts`, Test in `<Name>.test.ts`
 - Rückmeldung nach Fehlerart (Person, starkes Verb schwach gebildet, anderes Verb), ohne das Wort „Subjekt“.
 - Ein `generated`-Block mischt Auswahl-Optionen nicht: Reihenfolge selbst mischen.
 - `ß` wird mit `toUpperCase` zu „SS“: in Tests nur den ersten Buchstaben groß schreiben.
+- Eine Komponente setzt Eingabe und Wahl nur mit `watch(() => props.seed, …)` zurück, nie mit `watch(task, …)`, und
+  `generate` liest kein `checked`: sonst löscht „Prüfen“ die Wahl (Fund aus E04, Regel im README der Konzepte).
