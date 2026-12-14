@@ -35,6 +35,27 @@
       "competencies": [
         "tempus-praesens-praeteritum"
       ]
+    },
+    {
+      "path": "jetzt-und-vorher/konjugieren/",
+      "title": "Präsens und Präteritum konjugieren",
+      "competencies": [
+        "tempus-praesens-praeteritum"
+      ]
+    },
+    {
+      "path": "jetzt-und-vorher/gebrauch/",
+      "title": "Wofür man das Präsens braucht",
+      "competencies": [
+        "tempus-praesens-praeteritum"
+      ]
+    },
+    {
+      "path": "jetzt-und-vorher/erzaehlen/",
+      "title": "Im Präteritum erzählen",
+      "competencies": [
+        "tempus-praesens-praeteritum"
+      ]
     }
   ]
 }
