@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zeitverhältnisse
+summary: |
+  Zwei Geschehen auf einem Strahl: Was geschah vorher, was gleichzeitig? Was früher war, steht eine Zeitstufe weiter
+  links. Am Ende hältst du eine Zeitform in einem ganzen Text durch.
+pages: [vorher-gleichzeitig, zeitformen-paare, durchhalten]
