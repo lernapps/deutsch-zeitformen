@@ -56,6 +56,34 @@
       "competencies": [
         "tempus-praesens-praeteritum"
       ]
+    },
+    {
+      "path": "perfekt/perfekt-bilden/",
+      "title": "Das Perfekt bilden",
+      "competencies": [
+        "tempus-perfekt-plusquamperfekt"
+      ]
+    },
+    {
+      "path": "perfekt/haben-oder-sein/",
+      "title": "Haben oder sein?",
+      "competencies": [
+        "tempus-perfekt-plusquamperfekt"
+      ]
+    },
+    {
+      "path": "perfekt/plusquamperfekt/",
+      "title": "Das Plusquamperfekt",
+      "competencies": [
+        "tempus-perfekt-plusquamperfekt"
+      ]
+    },
+    {
+      "path": "perfekt/gespraech-und-text/",
+      "title": "Erzählen im Gespräch und im Text",
+      "competencies": [
+        "tempus-perfekt-plusquamperfekt"
+      ]
     }
   ]
 }

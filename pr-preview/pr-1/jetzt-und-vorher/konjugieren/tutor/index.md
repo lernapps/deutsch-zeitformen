@@ -209,40 +209,40 @@ Präsens mehr kann als „jetzt“.
   - Nr. 17: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Letzte Woche ___ die Lehrerinnen ein Pferd. Der Platz ist markiert: vor dem Jetzt → Lösung: suchten
   - Nr. 18: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Letzte Woche ___ eine Lehrerin. Der Platz ist markiert: vor dem Jetzt → Lösung: sang
   - Nr. 19: Der Platz ist markiert. Schreib die passende Form von „putzen“ in die Lücke. Gestern ___ eine Maus ein Bett. Der Platz ist markiert: vor dem Jetzt → Lösung: putzte
-  - Nr. 20: Der Platz ist markiert. Schreib die passende Form von „fahren“ in die Lücke. Letzte Woche ___ ihr auf das Regal. Der Platz ist markiert: vor dem Jetzt → Lösung: fuhrt
+  - Nr. 20: Der Platz ist markiert. Schreib die passende Form von „kommen“ in die Lücke. Letzte Woche ___ ihr auf das Regal. Der Platz ist markiert: vor dem Jetzt → Lösung: kamt
   - Nr. 21: Der Platz ist markiert. Schreib die passende Form von „springen“ in die Lücke. Letzte Woche ___ das Pferd in eine Schule. Der Platz ist markiert: vor dem Jetzt → Lösung: sprang
   - Nr. 22: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Vorgestern ___ die Schuhe die Banane. Der Platz ist markiert: vor dem Jetzt → Lösung: kauften
   - Nr. 23: Der Platz ist markiert. Schreib die passende Form von „springen“ in die Lücke. Vorgestern ___ ein Hund in ein Haus. Der Platz ist markiert: vor dem Jetzt → Lösung: sprang
   - Nr. 24: Der Platz ist markiert. Schreib die passende Form von „werfen“ in die Lücke. Vorgestern ___ die Lehrer die Lampe. Der Platz ist markiert: vor dem Jetzt → Lösung: warfen
   - Nr. 25: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Vorgestern ___ eine kurze Mütze eine Möhre. Der Platz ist markiert: vor dem Jetzt → Lösung: aß
   - Nr. 26: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Letzten Sommer ___ ein Nachbar. Der Platz ist markiert: vor dem Jetzt → Lösung: spielte
-  - Nr. 27: Der Platz ist markiert. Schreib die passende Form von „fahren“ in die Lücke. Vorgestern ___ die Tanten in eine Küche. Der Platz ist markiert: vor dem Jetzt → Lösung: fuhren
+  - Nr. 27: Der Platz ist markiert. Schreib die passende Form von „kommen“ in die Lücke. Vorgestern ___ die Pinguine in eine Küche. Der Platz ist markiert: vor dem Jetzt → Lösung: kamen
   - Nr. 28: Der Platz ist markiert. Schreib die passende Form von „füttern“ in die Lücke. Letzten Sommer ___ du eine Schnecke. Der Platz ist markiert: vor dem Jetzt → Lösung: füttertest
   - Nr. 29: Der Platz ist markiert. Schreib die passende Form von „laufen“ in die Lücke. Letzte Woche ___ die Kakteen in die Küche. Der Platz ist markiert: vor dem Jetzt → Lösung: liefen
-  - Nr. 30: Der Platz ist markiert. Schreib die passende Form von „klettern“ in die Lücke. Letzte Woche ___ ein Frosch auf den Schrank. Der Platz ist markiert: vor dem Jetzt → Lösung: kletterte
+  - Nr. 30: Der Platz ist markiert. Schreib die passende Form von „springen“ in die Lücke. Letzte Woche ___ ein Frosch auf den Schrank. Der Platz ist markiert: vor dem Jetzt → Lösung: sprang
   - Nr. 31: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Letzte Woche ___ die Oma. Der Platz ist markiert: vor dem Jetzt → Lösung: spielte
   - Nr. 32: Der Platz ist markiert. Schreib die passende Form von „klettern“ in die Lücke. Gestern ___ die Hunde in ein Zimmer. Der Platz ist markiert: vor dem Jetzt → Lösung: kletterten
   - Nr. 33: Der Platz ist markiert. Schreib die passende Form von „gießen“ in die Lücke. Vorgestern ___ ich den Kaktus. Der Platz ist markiert: vor dem Jetzt → Lösung: goss
-  - Nr. 34: Der Platz ist markiert. Schreib die passende Form von „rollen“ in die Lücke. Gestern ___ die Kiste in die Küche. Der Platz ist markiert: vor dem Jetzt → Lösung: rollte
+  - Nr. 34: Der Platz ist markiert. Schreib die passende Form von „hüpfen“ in die Lücke. Gestern ___ der Löwe in die Küche. Der Platz ist markiert: vor dem Jetzt → Lösung: hüpfte
   - Nr. 35: Der Platz ist markiert. Schreib die passende Form von „malen“ in die Lücke. Vorgestern ___ ein Bruder den Hamster. Der Platz ist markiert: vor dem Jetzt → Lösung: malte
-  - Nr. 36: Der Platz ist markiert. Schreib die passende Form von „gehen“ in die Lücke. Gestern ___ eine Schwester auf einen Stuhl. Der Platz ist markiert: vor dem Jetzt → Lösung: ging
+  - Nr. 36: Der Platz ist markiert. Schreib die passende Form von „laufen“ in die Lücke. Gestern ___ eine Schwester auf einen Stuhl. Der Platz ist markiert: vor dem Jetzt → Lösung: lief
   - Nr. 37: Der Platz ist markiert. Schreib die passende Form von „sehen“ in die Lücke. Vorgestern ___ ein Löwe den Hamster. Der Platz ist markiert: vor dem Jetzt → Lösung: sah
   - Nr. 38: Der Platz ist markiert. Schreib die passende Form von „sehen“ in die Lücke. Letzte Woche ___ die Freundinnen den Kaktus. Der Platz ist markiert: vor dem Jetzt → Lösung: sahen
   - Nr. 39: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Vorgestern ___ die Tanten die Tomate. Der Platz ist markiert: vor dem Jetzt → Lösung: aßen
   - Nr. 40: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Gestern ___ der Nachbar. Der Platz ist markiert: vor dem Jetzt → Lösung: lachte
   - Nr. 41: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Letzte Woche ___ ihr. Der Platz ist markiert: vor dem Jetzt → Lösung: wartetet
   - Nr. 42: Der Platz ist markiert. Schreib die passende Form von „lesen“ in die Lücke. Gestern ___ eine Nachbarin den Brief. Der Platz ist markiert: vor dem Jetzt → Lösung: las
-  - Nr. 43: Der Platz ist markiert. Schreib die passende Form von „rennen“ in die Lücke. Vorgestern ___ ich auf das Regal. Der Platz ist markiert: vor dem Jetzt → Lösung: rannte
+  - Nr. 43: Der Platz ist markiert. Schreib die passende Form von „fliegen“ in die Lücke. Vorgestern ___ ich auf das Regal. Der Platz ist markiert: vor dem Jetzt → Lösung: flog
   - Nr. 44: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Letzten Sommer ___ eine Tante. Der Platz ist markiert: vor dem Jetzt → Lösung: schlief
-  - Nr. 45: Der Platz ist markiert. Schreib die passende Form von „rollen“ in die Lücke. Gestern ___ der Igel in den Keller. Der Platz ist markiert: vor dem Jetzt → Lösung: rollte
+  - Nr. 45: Der Platz ist markiert. Schreib die passende Form von „hüpfen“ in die Lücke. Gestern ___ die Mütze in den Keller. Der Platz ist markiert: vor dem Jetzt → Lösung: hüpfte
   - Nr. 46: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Vorgestern ___ eine Katze. Der Platz ist markiert: vor dem Jetzt → Lösung: wartete
   - Nr. 47: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Letzte Woche ___ Nachbarinnen. Der Platz ist markiert: vor dem Jetzt → Lösung: lächelten
   - Nr. 48: Der Platz ist markiert. Schreib die passende Form von „fallen“ in die Lücke. Letzte Woche ___ wir in den Keller. Der Platz ist markiert: vor dem Jetzt → Lösung: fielen
   - Nr. 49: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Letzten Sommer ___ ich einen Rucksack. Der Platz ist markiert: vor dem Jetzt → Lösung: suchte
   - Nr. 50: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Letzten Sommer ___ der große Esel. Der Platz ist markiert: vor dem Jetzt → Lösung: schlief
-  - Nr. 51: Der Platz ist markiert. Schreib die passende Form von „rollen“ in die Lücke. Vorgestern ___ ein Regenschirm in einen Keller. Der Platz ist markiert: vor dem Jetzt → Lösung: rollte
+  - Nr. 51: Der Platz ist markiert. Schreib die passende Form von „hüpfen“ in die Lücke. Vorgestern ___ ein Igel in einen Keller. Der Platz ist markiert: vor dem Jetzt → Lösung: hüpfte
   - Nr. 52: Der Platz ist markiert. Schreib die passende Form von „reparieren“ in die Lücke. Gestern ___ ein Lehrer das Bett. Der Platz ist markiert: vor dem Jetzt → Lösung: reparierte
-  - Nr. 53: Der Platz ist markiert. Schreib die passende Form von „rennen“ in die Lücke. Vorgestern ___ du auf den Schrank. Der Platz ist markiert: vor dem Jetzt → Lösung: ranntest
+  - Nr. 53: Der Platz ist markiert. Schreib die passende Form von „fliegen“ in die Lücke. Vorgestern ___ du auf den Schrank. Der Platz ist markiert: vor dem Jetzt → Lösung: flogst
   - Nr. 54: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Letzte Woche ___ du. Der Platz ist markiert: vor dem Jetzt → Lösung: sangst
   - Nr. 55: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Letzten Sommer ___ ein Nachbar. Der Platz ist markiert: vor dem Jetzt → Lösung: tanzte
   - Nr. 56: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Letzte Woche ___ ihr. Der Platz ist markiert: vor dem Jetzt → Lösung: träumtet
