@@ -4,3 +4,11 @@ summary: |
   Der Zeitstrahl kommt dazu: ein Pfeil zeigt das Jetzt. Das Präsens steht beim Jetzt, das Präteritum davor. Du legst
   Sätze auf den Strahl, bildest beide Zeitformen und lernst, wofür man sie braucht.
 pages: [zeitstrahl, konjugieren, gebrauch, erzaehlen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /jetzt-und-vorher/zeitstrahl/#strahl-platz
+        - /jetzt-und-vorher/zeitstrahl/#strahl-zeitform
+    - exercises:
+        - /jetzt-und-vorher/konjugieren/#tabelle-praeteritum
+        - /jetzt-und-vorher/konjugieren/#strahl-person

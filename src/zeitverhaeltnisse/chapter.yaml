@@ -4,3 +4,11 @@ summary: |
   Zwei Geschehen auf einem Strahl: Was geschah vorher, was gleichzeitig? Was früher war, steht einen Platz weiter
   links. Am Ende hältst du eine Zeitform in einem ganzen Text durch.
 pages: [vorher-gleichzeitig, zeitformen-paare, durchhalten]
+selfAssessment:
+  pages:
+    - exercises:
+        - /zeitverhaeltnisse/vorher-gleichzeitig/#reihenfolge
+        - /zeitverhaeltnisse/vorher-gleichzeitig/#reihenfolge
+    - exercises:
+        - /zeitverhaeltnisse/zeitformen-paare/#paar-tippen
+        - /zeitverhaeltnisse/zeitformen-paare/#paar-tippen

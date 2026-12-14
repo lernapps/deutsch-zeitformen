@@ -104,7 +104,11 @@ Komponenten in `src/components/` (Logik in `<Name>.ts`, Test in `<Name>.test.ts`
 2. Neue Baupläne in `src/data/bauplaene.yaml` und in die Liste des Tests `SatzbaukastenZeitformen.test.ts`.
 3. Neue Verben mit allen Feldern (`praet`, `partizip2`, `hilfsverb`, `klasse`) in `src/data/verben.yaml`, am
    Wörterbuch geprüft. Liegen, sitzen, stehen nie (`hilfsverb: schwankt`).
-4. Übungen aus den Mustern oben, `npx --no -- lernapps check`, Commit.
+4. Übungen aus den Mustern oben.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. In
+   dieser App: je Kapitel zwei Seiten, je Seite zwei Übungen (Zeitstrahl- oder Verbtabelle-Komponente, sonst ein
+   `generated`); eine Seite mit nur einer passenden Komponente steht zweimal drin.
+6. `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
