@@ -84,6 +84,32 @@
       "competencies": [
         "tempus-perfekt-plusquamperfekt"
       ]
+    },
+    {
+      "path": "futur/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/verb-konjugieren"
+    },
+    {
+      "path": "futur/futur-eins/",
+      "title": "Das Futur I",
+      "competencies": [
+        "tempus-futur"
+      ]
+    },
+    {
+      "path": "futur/futur-zwei/",
+      "title": "Das Futur II",
+      "competencies": [
+        "tempus-futur"
+      ]
+    },
+    {
+      "path": "futur/vermutung/",
+      "title": "Futur für eine Vermutung",
+      "competencies": [
+        "tempus-futur"
+      ]
     }
   ]
 }
