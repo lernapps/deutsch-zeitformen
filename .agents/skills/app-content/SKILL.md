@@ -54,18 +54,31 @@ den Baustein selbst übt).
 
 ## Exercise patterns
 
-- **Satz auf den Strahl** (`Zeitstrahl`, Modus `platz`): Satz aus dem Satzbaukasten in einer Zeitform, das Kind
-  wählt den Platz. Props `plaetze`, `bezug`, `modus`, `auswahl` (Bauplan-ids), `zeitformen`.
-- **Zeitform für einen Platz** (`Zeitstrahl`, Modus `zeitform`): Platz fest, Satzrahmen mit Infinitiv; Zeitform
-  wählen oder Verbform tippen (`eingabe`). Präteritum und Perfekt gelten beide, außer die Aufgabe nennt eine
-  Textsorte.
-- **Zwei Geschehen ordnen** (`Zeitstrahl`, Modus `reihenfolge`): Satzgefüge mit nachdem, als, während, bevor.
-- **Stammformen** (`Verbtabelle`, Modi `luecke`, `sortieren`, `konjugieren`).
-- **Fehlertext** (`Fehlertext`): Text im Präteritum mit 1–2 Sätzen im Präsens; antippen und berichtigen.
-- **Stammform tippen** (`generated` über `{ data: verben }`, Kap. 1): Präteritum oder Partizip II eines Verbs.
+Komponenten in `src/components/` (Logik in `<Name>.ts`, Test in `<Name>.test.ts`). Jeder Block bekommt die Data-Props
+`{ data: … }` (siehe eine bestehende Seite); `texte: { data: meldungen }` liefert alle Texte für Kinder.
+
+- **Satz auf den Strahl** (`Zeitstrahl`, `modus: platz`): Props `plaetze` (offene Plätze), `bezug` (vergangen,
+  zukunft: Pfeil „dann“), `zeitformen` (Zeitformen der Sätze), `vermutung` (Futur mit „wohl“, „sicher“), `plaene`.
+  Die neue Zeitform des Kapitels (Plusquamperfekt, Futur II) kommt zu 40 % dran. Präsens nie ohne Zeitangabe.
+  Beispiel: `src/perfekt/plusquamperfekt.yaml`, `strahl-dann`.
+- **Form für einen Platz** (`Zeitstrahl`, `modus: zeitform`): `eingabe: tippen` (Form schreiben; Groß- und
+  Kleinschreibung egal), `form` (Form wählen) oder `zeitform` (Namen wählen); `textsorte: geschichte` (nur Präteritum)
+  oder `gespraech` (nur Perfekt); `gefuege: true` (Lücke im Nebensatz nach nachdem, als, während, bevor). Präteritum und
+  Perfekt gelten beide vor dem Jetzt, außer mit Textsorte. Beispiel: `src/perfekt/haben-oder-sein.yaml`, `hilfsverb-satz`.
+- **Zwei Geschehen ordnen** (`Zeitstrahl`, `modus: reihenfolge`): Satzgefüge, Antwort vorher, gleichzeitig, nachher.
+- **Stammformen** (`Verbtabelle`): `modus: luecke` (eine Spalte aus `luecken` fehlt; `spalten`: inf, praet, partizip2,
+  hilfsverb), `sortieren` (stark oder schwach; nie gemischte Verben), `konjugieren` (`zeitformen`: Spalten, die letzte
+  mit drei Lücken). Props nur `verben`, `texte`.
+- **Fehlertext** (`Fehlertext`, `quelle: zeitform`): Text aus `saetze` Sätzen im Präteritum; `fehler: 1` oder `2`
+  setzt so viele Sätze ins Präsens, `fehler` größer als 2 alle außer dem ersten (Text umsetzen, Kap. 2).
+- **Stammform wählen** (`generated` über `{ data: verben }`, Kap. 1): `compare: { choice: … }`; die Reihenfolge der
+  Optionen wird über `k: { oneOf: [0, 1, 2] }` gemischt (die Runtime mischt Auswahl-Optionen nicht).
 - **Pflichtfrage** je Seite: feste Frage zum typischen Fehler, jede Option mit `info`; die Art wechselt.
-- Rückmeldung nennt Zeitangabe, Verbform und Platz, oder Muster der Stammformen, oder die Frage nach dem Hilfsverb,
-  nie nur „falsch“. Texte aus `src/data/meldungen.yaml`.
+- Rückmeldung (`reason`) nennt, worauf das Kind achten soll (Zeitangabe, Verbform, Signalwort, Frage nach dem
+  Hilfsverb, Endung zur Person), nie die Lösung (Orchestrator 2026-12-13). Gewählte Knöpfe tragen „➜“, nie „✓“.
+- Die Logik der Zeitformen steht in `SatzbaukastenZeitformen.ts` (`inZeitform`, `mitZeitangabe`, `gefuege`,
+  `fehlertext`, `praedikat`), Erweiterung des Satzbaukastens (K-15), dessen Kern nie geändert wird.
+- `examples` der Komponenten-Blöcke: Lösung und typischer Fehler von Aufgabe 1 (`solution`, `wrong` mit Seed 1).
 
 ## Figures
 
@@ -91,4 +104,10 @@ den Baustein selbst übt).
 
 ## Rules learned from mistakes
 
-None yet.
+- Präsens nie ohne Zeitangabe auf den Strahl legen (jetzt, später, immer wären möglich); der Merke-Kasten sagt nicht
+  „die Verbform zeigt den Platz immer“ (Fachprüfung der Musterseite).
+- Richtungsangaben nur „auf“ + Möbel und „in“ + Ort (ohne Wiese, See); keine Dativobjekte in Zeitsätzen (lasen sich als
+  Genitivattribut); Zustandsverben ohne absurde Subjekte (keine platzenden Tiere).
+- Rückmeldung nach Fehlerart (Person, starkes Verb schwach gebildet, anderes Verb), ohne das Wort „Subjekt“.
+- Ein `generated`-Block mischt Auswahl-Optionen nicht: Reihenfolge selbst mischen.
+- `ß` wird mit `toUpperCase` zu „SS“: in Tests nur den ersten Buchstaben groß schreiben.
