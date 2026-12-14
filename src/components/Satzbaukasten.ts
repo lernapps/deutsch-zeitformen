@@ -490,10 +490,14 @@ class Bauer {
     this.plan = plan;
   }
 
-  nomen(gruppen: string[] | undefined, opt: { plural?: boolean; ohne?: string[] | undefined } = {}): NomenEintrag {
+  nomen(
+    gruppen: string[] | undefined,
+    opt: { plural?: boolean; ohne?: string[] | undefined; genera?: string[] } = {},
+  ): NomenEintrag {
     const kandidaten = this.lex.nomen.filter(
       (n) =>
         (!gruppen || gruppen.includes(n.gruppe)) &&
+        (!opt.genera || opt.genera.includes(n.genus)) &&
         (!opt.plural || n.plural !== undefined) &&
         !(opt.ohne ?? []).includes(n.id),
     );
@@ -506,14 +510,20 @@ class Bauer {
     g: Glied,
     kasus: Kasus,
     gruppen: string[] | undefined,
-    opt: { ohne?: string[]; begleiter?: string[]; numerus?: Numerus; praep?: PraepEintrag } = {},
+    opt: { ohne?: string[]; begleiter?: string[]; numerus?: Numerus; praep?: PraepEintrag; genera?: string[] } = {},
   ): Nomengruppe {
     const nurPlural = opt.praep?.plural === true;
-    const eintrag = this.nomen(gruppen, { plural: nurPlural || opt.numerus === "pl", ohne: opt.ohne });
+    const eintrag = this.nomen(gruppen, {
+      plural: nurPlural || opt.numerus === "pl",
+      ohne: opt.ohne,
+      ...(opt.genera ? { genera: opt.genera } : {}),
+    });
     const standard: Numerus[] = opt.praep ? ["sg", "sg", "sg", "sg", "pl"] : ["sg", "sg", "pl"];
     let numerus: Numerus =
       opt.numerus ?? (nurPlural ? "pl" : (this.z.wahl((g.numerus ?? standard) as Numerus[]) as Numerus));
     if (!eintrag.plural) numerus = "sg";
+    // nach Genitivpräpositionen (wegen, trotz, während) nur Singular: „während der Sommer“ läse sich wie ein Nominativ
+    if (opt.praep?.fall === "gen") numerus = "sg";
     const genus = eintrag.genus as Genus;
     let begleiter = this.z.wahl(opt.begleiter ?? g.begleiter ?? ["bestimmt", "unbestimmt"]);
     if (begleiter === "ohne" && numerus === "sg") begleiter = "bestimmt";
@@ -580,13 +590,18 @@ class Bauer {
     };
     for (const w of woerter) if (w.wortart === "pronomen") w.bezug = nomen;
     woerter.push(nomen);
-    if (g.genitiv && this.z.zahl() < g.genitiv) {
+    // Genitivattribut nur an einem Nomen im Singular („die Kiste des Bruders“, nicht „Elefanten des Pferdes“)
+    if (g.genitiv && numerus === "sg" && this.z.zahl() < g.genitiv) {
       const attr = this.nominalgruppe({ rolle: "attribut", form: [] }, "gen", ["person", "tier"], {
-        ohne: [...(opt.ohne ?? []), eintrag.id],
+        ohne: [...(opt.ohne ?? []), ...this.benutzt, eintrag.id],
         begleiter: ["bestimmt"],
         numerus: "sg",
+        // nur „des …“: ein Genitiv mit „der“ ließe sich als Dativobjekt lesen („baut ein Bett der Maus“)
+        genera: ["m", "n"],
       });
       woerter.push(...attr.woerter);
+      // auch das Nomen des Attributs kommt im Satz kein zweites Mal vor
+      this.benutzt.push(attr.eintrag.id);
     }
     return { woerter, nomen, eintrag, genus, numerus };
   }
@@ -1113,6 +1128,8 @@ export function gruppeInFall(satz: Satz, karte: number, kasus: Kasus, lex: Lexik
     } else if (w.wortart === "nomen") t = haupt(nomenForm(n, kasus, numerus));
     else if (w.wortart === "praeposition") continue;
     teile.push(erstes ? gross(t) : t);
+    // nur die Gruppe bis zum Nomen: ein Genitivattribut danach behält seinen Fall
+    if (w === nomen) break;
   }
   return teile.join(" ");
 }
@@ -1127,7 +1144,7 @@ export function falsch(satz: Satz, merkmal: string, seed: number, lex: Lexikon):
   for (const w of satz.woerter) {
     if (merkmal === "kasus" && w.wortart === "nomen" && w.merkmale.kasus) {
       const k = satz.karten[w.karte];
-      if (!k || k.form !== "nominalgruppe") continue;
+      if (!k || (k.form !== "nominalgruppe" && k.form !== "praepositionalgruppe")) continue;
       const richtig = gruppeInFall(satz, w.karte, w.merkmale.kasus, lex);
       for (const kasus of KASUS) {
         if (kasus === w.merkmale.kasus) continue;
@@ -1159,12 +1176,14 @@ export function falsch(satz: Satz, merkmal: string, seed: number, lex: Lexikon):
       const n = lex.nomen.find((x) => x.id === w.lex);
       if (!n?.plural) continue;
       const richtig = n.plural;
+      const ohneUmlaut = richtig.replace("ä", "a").replace("ö", "o").replace("ü", "u").replace("äu", "au");
+      const endetE = n.grund.endsWith("e");
       const kandidaten = new Set([
-        `${n.grund}s`,
-        `${n.grund}e`,
-        n.grund.endsWith("e") ? `${n.grund}n` : `${n.grund}en`,
+        ohneUmlaut, // Baume, Stuhle: Umlaut vergessen
+        `${n.grund}s`, // Bananes, Klaviers
+        endetE ? `${n.grund}n` : `${n.grund}e`,
+        endetE ? `${n.grund.slice(0, -1)}en` : `${n.grund}en`,
         n.grund,
-        `${n.grund}er`,
       ]);
       for (const t of kandidaten)
         if (t !== richtig && !(merkmal === "numerus" && t === n.grund))

@@ -50,7 +50,7 @@
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
-    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.5, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
     - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
 
 # Kapitel 3: Präsens mit Subjekt in jeder Person, manchmal ein zweites Verb im Infinitiv
@@ -87,7 +87,7 @@
   verbstellung: zweit
   zeitform: praesens
   glieder:
-    - { rolle: adverbiale, form: [adverb], adverbart: [zeit, ort, art] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit, ort, art, kommentar] }
     - { rolle: subjekt, form: [nominalgruppe], adjektiv: 0.4, begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
     - {
@@ -105,7 +105,7 @@
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], adjektiv: 0.5, begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
-    - { rolle: adverbiale, form: [adverb], adverbart: [zeit, ort, art] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit, ort, art, kommentar] }
     - {
         rolle: objekt,
         form: [nominalgruppe],
@@ -287,6 +287,97 @@
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [demonstrativ, bestimmt] }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [possessiv, bestimmt] }
+
+# Kapitel 2 ohne Präpositionen (Frageprobe), Kapitel 3 mit Verben mit Besonderheiten im Präsens
+- id: faelle-ohne
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, genitiv: 0.35, begleiter: [bestimmt, unbestimmt] }
+- id: konjugation-besonders
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb:
+    {
+      ids:
+        [
+          lesen,
+          essen,
+          tragen,
+          waschen,
+          sehen,
+          werfen,
+          fangen,
+          fuettern,
+          streicheln,
+          wandern,
+          laecheln,
+          schlafen,
+          helfen,
+          geben,
+        ],
+    }
+  glieder:
+    - {
+        rolle: subjekt,
+        form: [pronomen, pronomen, nominalgruppe],
+        person: [2, 3, 2, 3, 1],
+        begleiter: [bestimmt, unbestimmt],
+      }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.3, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.7, begleiter: [bestimmt, unbestimmt] }
+
+# Kapitel 5: Grund oder Gegensatz, damit die Stellung des Verbs zwischen weil und denn, obwohl und aber entscheidet
+- id: verbunden-gg-unter
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: unterordnend, bedeutung: [grund, gegensatz], teile: [einfach, einfach] }
+  glieder: []
+- id: verbunden-gg-neben
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: nebenordnend, bedeutung: [grund, gegensatz], teile: [einfach, einfach] }
+  glieder: []
+
+# Kapitel 3, Seite Person und Numerus: nur Verben ohne Vokalwechsel (der kommt erst auf der Seite danach)
+- id: konjugation-regel
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb:
+    {
+      ids:
+        [
+          putzen,
+          suchen,
+          malen,
+          kaufen,
+          kochen,
+          holen,
+          bauen,
+          reparieren,
+          finden,
+          spielen,
+          lachen,
+          singen,
+          tanzen,
+          traeumen,
+          schwimmen,
+          gehen,
+        ],
+    }
+  glieder:
+    - { rolle: subjekt, form: [pronomen, pronomen, nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb], infinitiv: 0.2 }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
 
 # ---------- E03 Zeitformen (lernapps/deutsch-zeitformen) ----------
 # Sätze für die Zeitformen. Der Kern baut sie im Präsens; SatzbaukastenZeitformen.ts setzt sie in die Zeitform

@@ -509,7 +509,7 @@
 - {
     id: sitzen,
     inf: sitzen,
-    valenz: [],
+    valenz: [ort],
     subjekt: [person, tier],
     lage: wo,
     praet: saß,

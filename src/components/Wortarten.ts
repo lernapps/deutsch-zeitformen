@@ -127,3 +127,27 @@ export function mische<T>(xs: T[], seed: number): T[] {
 }
 
 export { gruppeInFall };
+
+/**
+ * Ob der Fall eines Nomens im Nominativ oder Akkusativ eindeutig ist: Die Formen unterscheiden sich (der/den), oder
+ * die andere Gruppe im Nominativ oder Akkusativ unterscheidet sich darin oder im Numerus (das Verb zeigt das
+ * Subjekt). Sonst entscheidet nur die Wortstellung („Die Nudel streichelt eine Giraffe.“), und die Aufgabe meidet ihn.
+ */
+export function fallEindeutig(satz: Satz, w: Wort, lex: Lexikon): boolean {
+  const kasus = w.merkmale.kasus;
+  if (kasus !== "nom" && kasus !== "akk") return true;
+  const verschieden = (x: Wort) =>
+    gruppeInFall(satz, x.karte, "nom", lex).toLowerCase() !== gruppeInFall(satz, x.karte, "akk", lex).toLowerCase();
+  if (verschieden(w)) return true;
+  const teil = satz.karten[w.karte]?.teilsatz;
+  const andere = satz.woerter.filter(
+    (x) =>
+      x !== w &&
+      x.wortart === "nomen" &&
+      satz.karten[x.karte]?.teilsatz === teil &&
+      satz.karten[x.karte]?.form === "nominalgruppe" &&
+      (x.merkmale.kasus === "nom" || x.merkmale.kasus === "akk") &&
+      satz.karten[x.karte]?.woerter.find((i) => satz.woerter[i]?.wortart === "nomen") === x.i,
+  );
+  return andere.every((x) => x.merkmale.numerus !== w.merkmale.numerus || verschieden(x));
+}
