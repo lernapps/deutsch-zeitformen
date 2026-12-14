@@ -346,7 +346,7 @@ futur/wiederholung. Erinnerungsabsatz am Anfang von Kap. 2, 3, 5.
 - [x] Kapitel 1: Verbtabelle (luecke, sortieren), generated über verben; Seiten verben/wiederholung, praeteritum, partizip, stammformen
 - [x] Kapitel 2 fertig: Verbtabelle konjugieren, Platz immer, Zeitstrahl zeitform; Seiten konjugieren, gebrauch, erzaehlen
 - [x] Kapitel 3: Perfekt und Plusquamperfekt in inZeitform, Pfeil dann; Seiten perfekt-bilden, haben-oder-sein, plusquamperfekt, gespraech-und-text
-- [ ] Kapitel 4: Futur I und II, Vermutung; Seiten futur/wiederholung, futur-eins, futur-zwei, vermutung
+- [x] Kapitel 4: Futur I und II, Vermutung; Seiten futur/wiederholung, futur-eins, futur-zwei, vermutung
 - [ ] Kapitel 5: Zeitstrahl reihenfolge, Bauplan zeit-gefuege, Fehlertext mit fehlertext(); Seiten vorher-gleichzeitig, zeitformen-paare, durchhalten
 - [ ] Jede Verbform und jedes Hilfsverb der Wortlisten an Duden, DWDS oder Wiktionary prüfen; Zahl unter Notes
 - [ ] Zwei Prüfer starten (Kind der Klasse 5-6, fachlich Deutsch mit Regelwerk), Funde beheben und unter Notes festhalten

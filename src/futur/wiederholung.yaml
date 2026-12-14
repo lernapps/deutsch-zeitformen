@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: das Verb „werden“ in allen Personen."
+recap: deutsch/verb-konjugieren
+blocks:
+  - type: section
+    id: selbstcheck
+    title: Kannst du „werden“ konjugieren?
+    blocks:
+      - type: text
+        text: |
+          Für das Futur brauchst du den Baustein **Verben konjugieren**, vor allem bei einem Verb: **werden**. Es ist
+          unregelmäßig. Lies die Formen laut und prüf, ob du sie sicher kannst.
+      - type: table
+        caption: Das Verb „werden“ im Präsens
+        header: [Person, Form]
+        rows:
+          - [ich, werde]
+          - [du, wirst]
+          - ["er, sie, es", wird]
+          - [wir, werden]
+          - [ihr, werdet]
+          - ["sie (Plural)", werden]
+      - type: single-choice
+        id: du-wirst
+        text: "„Morgen ___ du zwölf.“ Welche Form von „werden“ passt?"
+        options:
+          - text: wirst
+            correct: true
+            info: "Richtig: du wirst. Bei „du“ wechselt der Vokal zu i."
+          - text: werdest
+            correct: false
+            info: "Diese Form gibt es im Präsens nicht. Bei „du“ heißt es „wirst“."
+          - text: wird
+            correct: false
+            info: "„wird“ passt zu „er, sie, es“. Zu „du“ gehört „wirst“."
+        explanation: "„werden“ mit „du“: du wirst."

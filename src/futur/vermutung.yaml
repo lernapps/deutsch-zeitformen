@@ -1,0 +1,125 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Futur für eine Vermutung
+description: "„Der Igel wird wohl schon schlafen“: Futur I und II mit „wohl“ oder „sicher“ drücken eine Vermutung aus."
+competencies: [tempus-futur]
+blocks:
+  - type: section
+    id: einstieg
+    title: Später oder jetzt?
+    blocks:
+      - type: text
+        text: |
+          Es ist neun Uhr abends. Die Tante sagt: „Der Igel **wird wohl** schon **schlafen**.“ Das ist Futur I. Aber
+          redet sie über morgen?
+      - type: single-choice
+        id: igel-schlaeft
+        text: "„Der Igel wird wohl schon schlafen.“ Was meint die Tante?"
+        options:
+          - text: Sie vermutet, dass der Igel jetzt schläft.
+            correct: true
+            info: "Richtig. „wohl“ zeigt: Sie weiß es nicht genau, sie vermutet es. Und zwar über jetzt."
+          - text: Der Igel wird später einschlafen.
+            correct: false
+            info: "„schon“ und „wohl“ zeigen: Es geht um jetzt, und es ist eine Vermutung."
+          - text: Der Igel schlief gestern.
+            correct: false
+            info: "Im Satz steht nichts von gestern. „wird schlafen“ ist kein Präteritum."
+        explanation: Mit „wohl“ drückt das Futur I eine Vermutung über das Jetzt aus.
+  - type: section
+    id: regel
+    title: Das Signalwort „wohl“
+    blocks:
+      - type: text
+        text: |
+          Futur I und Futur II können auch eine **Vermutung** ausdrücken. Dann steht oft ein **Signalwort** dabei:
+          „wohl“ oder „sicher“. Frag dich: Spricht der Satz über später, oder vermutet er etwas über jetzt?
+
+          „Der Igel wird wohl schlafen.“ ist eine Vermutung über **jetzt** (Futur I). „Der Igel wird wohl schon
+          gegessen haben.“ ist eine Vermutung über etwas, das **vor dem Jetzt** liegt (Futur II).
+      - type: table
+        caption: Zukunft oder Vermutung?
+        header: [Satz, Signal, Platz]
+        rows:
+          - [Morgen wird der Igel schlafen., morgen, nach dem Jetzt]
+          - [Der Igel wird wohl schlafen., wohl, "jetzt (Vermutung)"]
+          - [Der Igel wird wohl gegessen haben., wohl, "vor dem Jetzt (Vermutung)"]
+      - type: definition
+        term: Signalwort
+        explanation: "Ein Wort, das dir einen Hinweis gibt. „wohl“ und „sicher“ zeigen beim Futur oft eine Vermutung an."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: vermutung-platz
+        component: Zeitstrahl
+        props:
+          modus: platz
+          bezug: zukunft
+          vermutung: true
+          plaetze: [vergangen, jetzt, vorzukunft, zukunft]
+          zeitformen: [futur1, futur2]
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "vergangen", seed: 1 }
+          rejected:
+            - { answer: "vorzukunft", seed: 1 }
+      - type: multiple-choice
+        id: welche-vermutung
+        text: Welche Sätze drücken eine Vermutung aus?
+        options:
+          - text: Die Ente wird sicher schon zu Hause sein.
+            correct: true
+            info: "„sicher“ und „schon“: eine Vermutung über jetzt."
+          - text: Nächstes Jahr wird die Ente schwimmen lernen.
+            correct: false
+            info: "„nächstes Jahr“: Das spricht über später."
+          - text: Der Opa wird wohl den Kuchen gegessen haben.
+            correct: true
+            info: "„wohl“ mit Futur II: eine Vermutung über etwas, das schon vorbei ist."
+          - text: Bis Montag wird der Opa den Kuchen gegessen haben.
+            correct: false
+            info: "„bis Montag“ setzt den Pfeil „dann“ in die Zukunft: Das ist echte Zukunft."
+        explanation: "„wohl“ und „sicher“ zeigen oft eine Vermutung. Zeitangaben wie „nächstes Jahr“ oder „bis Montag“ zeigen echte Zukunft."
+      - type: true-false
+        id: futur-immer-zukunft
+        text: "Stimmt das? Ein Satz im Futur spricht immer über die Zukunft."
+        answer: false
+        explanation: "Mit „wohl“ oder „sicher“ drückt das Futur oft eine Vermutung über jetzt oder über Vergangenes aus."
+      - type: vue-component
+        id: vermutung-tippen
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          plaetze: [zukunft]
+          zeitformen: [futur1]
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "wird lachen", seed: 1 }
+          rejected:
+            - { answer: "hat gelacht", seed: 1 }
+      - type: text
+        text: |
+          Geschafft: Du kennst alle sechs Zeitformen und ihre Plätze. Im letzten Kapitel legst du zwei Geschehen auf
+          einen Strahl.
