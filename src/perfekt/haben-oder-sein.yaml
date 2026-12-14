@@ -1,0 +1,128 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Haben oder sein?
+description: "Das Hilfsverb im Perfekt wählen: „sein“ bei Bewegung von Ort zu Ort und bei Änderung eines Zustands, sonst „haben“."
+competencies: [tempus-perfekt-plusquamperfekt]
+blocks:
+  - type: section
+    id: einstieg
+    title: Was klingt richtig?
+    blocks:
+      - type: single-choice
+        id: geklettert
+        text: "„Die Schnecke ___ auf den Kühlschrank geklettert.“ Was passt?"
+        options:
+          - text: ist
+            correct: true
+            info: "Richtig. Die Schnecke bewegt sich von einem Ort zum anderen. Dann nimmt man „sein“."
+          - text: hat
+            correct: false
+            info: "Bei einer Bewegung von einem Ort zum anderen nimmt man „sein“: ist geklettert."
+        explanation: Klettern auf den Kühlschrank ist eine Bewegung von einem Ort zum anderen. Das Perfekt bildet man mit „sein“.
+  - type: section
+    id: regel
+    title: Die Frage nach dem Hilfsverb
+    blocks:
+      - type: text
+        text: |
+          Frag: **Bewegt sich etwas von einem Ort zum anderen?** (gehen, fliegen, klettern, fallen) Dann nimmt man
+          „sein“: Sie ist gegangen. **Ändert sich ein Zustand?** (wachsen, verschwinden, erwachen) Auch dann nimmt
+          man „sein“: Die Blume ist gewachsen. Außerdem bilden „sein“, „bleiben“ und „werden“ das Perfekt mit „sein“:
+          Er ist geblieben.
+
+          Bei allen anderen Verben nimmt man „haben“: Sie hat gelacht. Er hat ein Buch gelesen.
+      - type: table
+        caption: Hilfsverb im Perfekt
+        header: [Verb, Frage, Perfekt]
+        rows:
+          - [fliegen, "Ort zu Ort? ja", ist geflogen]
+          - [verschwinden, "Zustand ändert sich? ja", ist verschwunden]
+          - [lesen, "beides nein", hat gelesen]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Bei „liegen“, „sitzen“ und „stehen“ sagen die einen „hat“, die anderen „ist“. Das hängt davon ab, wo man
+              in Deutschland, Österreich oder der Schweiz lebt. Beides ist richtig. Darum kommen diese Verben hier in
+              den Übungen nicht vor.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: hilfsverb-tabelle
+        component: Verbtabelle
+        props:
+          modus: luecke
+          spalten: [inf, praet, partizip2, hilfsverb]
+          luecken: [hilfsverb]
+          klassen: [stark, schwach]
+          verben: { data: verben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["hat"], seed: 1 }
+          rejected:
+            - { answer: ["ist"], seed: 1 }
+      - type: vue-component
+        id: hilfsverb-satz
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          textsorte: gespraech
+          plaetze: [vergangen]
+          zeitformen: [perfekt]
+          plaene: [zeit-bewegung, zeit-zustand, zeit-akk]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "ist gewachsen", seed: 1 }
+          rejected:
+            - { answer: "hat gewachsen", seed: 1 }
+      - type: multiple-choice
+        id: mit-sein
+        text: Welche Verben bilden das Perfekt mit „sein“?
+        options:
+          - text: rennen
+            correct: true
+            info: "Bewegung von einem Ort zum anderen: ist gerannt."
+          - text: wachsen
+            correct: true
+            info: "Der Zustand ändert sich: ist gewachsen."
+          - text: malen
+            correct: false
+            info: "Weder Ortswechsel noch Zustandsänderung: hat gemalt."
+          - text: tanzen
+            correct: false
+            info: "Tanzen bewegt den Körper, aber nicht von einem Ort zum anderen: hat getanzt."
+          - text: bleiben
+            correct: true
+            info: "„bleiben“ bildet das Perfekt immer mit „sein“: ist geblieben."
+        explanation: "Mit „sein“: Ortswechsel (rennen), Zustandsänderung (wachsen), dazu sein, bleiben, werden."
+      - type: single-choice
+        id: hat-gegangen
+        text: "Tim sagt: „Ich habe in die Schule gegangen.“ Was stimmt?"
+        options:
+          - text: Es heißt „Ich bin in die Schule gegangen“, weil Tim den Ort wechselt.
+            correct: true
+            info: "Richtig. Gehen von einem Ort zum anderen bildet das Perfekt mit „sein“."
+          - text: Es ist richtig, weil „haben“ immer passt.
+            correct: false
+            info: "„haben“ passt nicht immer. Bei Bewegung von Ort zu Ort nimmt man „sein“."
+          - text: Es heißt „Ich habe in die Schule gegeht“.
+            correct: false
+            info: "„gehen“ ist stark: Das Partizip II heißt „gegangen“. Und das Hilfsverb ist „sein“."
+        explanation: "Bei „gehen“ wechselt man den Ort: Ich bin in die Schule gegangen."
+      - type: text
+        text: |
+          Jetzt weißt du, wann „sein“ und wann „haben“ kommt. Auf der nächsten Seite bekommt der Zeitstrahl einen
+          zweiten Pfeil: für das, was noch früher war.

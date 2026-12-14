@@ -91,7 +91,7 @@ blocks:
           accepted:
             - { answer: "lachte", seed: 1 }
           rejected:
-            - { answer: "", seed: 1 }
+            - { answer: "lacht", seed: 1 }
       - type: vue-component
         id: tabelle-praesens
         component: Verbtabelle

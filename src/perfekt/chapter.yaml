@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Perfekt und Plusquamperfekt
+summary: |
+  Zwei Zeitformen mit zwei Teilen: Hilfsverb und Partizip II. Das Perfekt liegt vor dem Jetzt, wie das Präteritum.
+  Das Plusquamperfekt liegt noch weiter links: vor einem Zeitpunkt in der Vergangenheit. Dafür bekommt der Strahl
+  einen zweiten Pfeil.
+pages: [perfekt-bilden, haben-oder-sein, plusquamperfekt, gespraech-und-text]

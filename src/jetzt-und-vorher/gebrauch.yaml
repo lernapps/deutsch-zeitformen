@@ -109,7 +109,7 @@ blocks:
           accepted:
             - { answer: "sucht", seed: 1 }
           rejected:
-            - { answer: "", seed: 1 }
+            - { answer: "hat gesucht", seed: 1 }
       - type: multiple-choice
         id: immer-saetze
         text: Welche Sätze sagen, was immer gilt oder immer wieder passiert?

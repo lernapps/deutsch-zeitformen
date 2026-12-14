@@ -459,7 +459,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verb: { ids: [springen, klettern, laufen, gehen, fliegen, rennen, fallen, huepfen, rollen, kommen, fahren] }
+  verb: { ids: [springen, klettern, laufen, gehen, fliegen, rennen, fallen, huepfen, rollen, kommen] }
   glieder:
     - {
         rolle: subjekt,

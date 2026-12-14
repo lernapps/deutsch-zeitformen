@@ -1,0 +1,115 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Erzählen im Gespräch und im Text
+description: "Gleicher Platz, anderer Gebrauch: Das Perfekt erzählt im Gespräch, das Präteritum im geschriebenen Text."
+competencies: [tempus-perfekt-plusquamperfekt]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie erzählst du?
+    blocks:
+      - type: text
+        text: |
+          Stell dir vor, du erzählst deiner Freundin von gestern. Sagst du eher „Ich ging ins Kino“ oder „Ich bin ins
+          Kino gegangen“? Beides liegt vor dem Jetzt. Aber es klingt verschieden.
+      - type: single-choice
+        id: freundin
+        text: Was sagst du eher, wenn du einer Freundin von gestern erzählst?
+        options:
+          - text: Ich bin ins Kino gegangen.
+            correct: true
+            info: "Richtig. Im Gespräch erzählt man meist im Perfekt."
+          - text: Ich ging ins Kino.
+            correct: false
+            info: "Das ist nicht falsch, klingt aber wie aus einem Buch. Im Gespräch nimmt man meist das Perfekt."
+        explanation: Im Gespräch erzählt man Vergangenes meist im Perfekt.
+  - type: section
+    id: regel
+    title: Gleicher Platz, anderer Gebrauch
+    blocks:
+      - type: text
+        text: |
+          Präteritum und Perfekt liegen am selben Platz: vor dem Jetzt. Sie unterscheiden sich darin, wo man sie
+          braucht. Im **Gespräch** erzählt man meist im **Perfekt**: „Ich habe gestern einen Igel gesehen.“ In einem
+          **geschriebenen Text**, einer Geschichte oder einem Bericht, steht meist das **Präteritum**: „Gestern sah ich
+          einen Igel.“
+
+          Bei „sein“ und „haben“ nimmt man auch im Gespräch gern das Präteritum: „Ich war im Kino.“ „Ich hatte
+          Glück.“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: gespraech
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          textsorte: gespraech
+          plaetze: [vergangen]
+          zeitformen: [perfekt]
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "hat gelacht", seed: 1 }
+          rejected:
+            - { answer: "ist gelacht", seed: 1 }
+      - type: vue-component
+        id: geschichte
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          textsorte: geschichte
+          plaetze: [vergangen]
+          zeitformen: [praeteritum]
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "lachte", seed: 1 }
+          rejected:
+            - { answer: "lacht", seed: 1 }
+      - type: multiple-choice
+        id: wo-perfekt
+        text: Wo erzählt man Vergangenes meist im Perfekt?
+        options:
+          - text: in einem Telefongespräch
+            correct: true
+            info: "Im Gespräch erzählt man meist im Perfekt."
+          - text: in einem Märchenbuch
+            correct: false
+            info: "Märchen sind geschrieben und erzählen: Präteritum („Es war einmal“)."
+          - text: in einer Sprachnachricht an einen Freund
+            correct: true
+            info: "Eine Sprachnachricht ist wie ein Gespräch: meist Perfekt."
+          - text: in einem Bericht für die Schülerzeitung
+            correct: false
+            info: "Ein geschriebener Bericht steht im Präteritum."
+        explanation: "Gesprochen: meist Perfekt. Geschrieben und erzählend oder berichtend: meist Präteritum."
+      - type: true-false
+        id: perfekt-falsch
+        text: "Stimmt das? „Ich bin gestern ins Kino gegangen“ ist in einer Geschichte ein Fehler, weil es auf einem anderen Platz liegt als „Ich ging ins Kino“."
+        answer: false
+        explanation: "Beide Sätze liegen am selben Platz. In einer Geschichte nimmt man meist das Präteritum, aber nicht wegen des Platzes, sondern wegen des Gebrauchs."
+      - type: text
+        text: |
+          Geschafft: Du kennst jetzt alle Plätze links vom Jetzt. Im nächsten Kapitel geht es nach rechts, in die
+          Zukunft.

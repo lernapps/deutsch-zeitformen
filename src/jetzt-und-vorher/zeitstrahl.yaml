@@ -151,7 +151,6 @@ blocks:
             - { answer: "lachte", seed: 1 }
           rejected:
             - { answer: "lacht", seed: 1 }
-            - { answer: "lachten", seed: 1 }
       - type: single-choice
         id: fehler-finden
         text: "„Gestern singt die Ente im Garten.“ Was stimmt an dem Satz nicht?"

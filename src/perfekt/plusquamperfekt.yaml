@@ -1,0 +1,122 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Plusquamperfekt
+description: "Das Plusquamperfekt liegt vor einem Zeitpunkt in der Vergangenheit: der zweite Pfeil „dann“ auf dem Strahl."
+competencies: [tempus-perfekt-plusquamperfekt]
+blocks:
+  - type: section
+    id: einstieg
+    title: Was war noch früher?
+    blocks:
+      - type: text
+        text: |
+          Lies zwei Sätze: „Die Tante kam nach Hause. Der Igel **hatte** vorher den Kuchen **gegessen**.“ Beide
+          Geschehen sind vorbei. Aber eines war noch früher als das andere. Welches?
+      - type: single-choice
+        id: frueher
+        text: Was geschah zuerst?
+        options:
+          - text: Der Igel aß den Kuchen.
+            correct: true
+            info: "Richtig. „hatte gegessen“ und „vorher“ zeigen: Das war vor dem Nachhausekommen der Tante."
+          - text: Die Tante kam nach Hause.
+            correct: false
+            info: "„vorher“ sagt: Das Essen kam zuerst. „hatte gegessen“ zeigt dasselbe."
+          - text: Beides geschah zur selben Zeit.
+            correct: false
+            info: "„vorher“ zeigt eine Reihenfolge. Das Essen war vor dem Nachhausekommen."
+        explanation: Der Kuchen war schon gegessen, als die Tante kam.
+  - type: section
+    id: regel
+    title: Der Pfeil „dann“
+    blocks:
+      - type: text
+        text: |
+          Der Zeitstrahl bekommt einen zweiten Pfeil: **dann**. Er zeigt auf ein Geschehen in der Vergangenheit, hier
+          „Die Tante kam nach Hause“. Was **vor diesem Dann** geschah, liegt noch weiter links. Dafür gibt es das
+          **Plusquamperfekt**.
+
+          Du bildest es wie das Perfekt, nur steht das Hilfsverb im Präteritum: „hatte“ oder „war“ und das Partizip II.
+          Der Igel hatte gegessen. Die Ente war geflogen.
+      - type: table
+        caption: Perfekt und Plusquamperfekt
+        header: [Zeitform, Hilfsverb, Beispiel]
+        rows:
+          - [Perfekt, "haben oder sein im Präsens", "hat gegessen, ist geflogen"]
+          - [Plusquamperfekt, "haben oder sein im Präteritum", "hatte gegessen, war geflogen"]
+      - type: definition
+        term: Plusquamperfekt
+        explanation: "Eine Zeitform für das, was vor einem anderen Geschehen in der Vergangenheit war: hatte gegessen, war geflogen."
+      - type: definition
+        term: Pfeil „dann“
+        explanation: Der zweite Pfeil auf dem Zeitstrahl. Er zeigt auf einen Zeitpunkt in der Vergangenheit oder Zukunft, auf den sich ein anderes Geschehen bezieht.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: strahl-dann
+        component: Zeitstrahl
+        props:
+          modus: platz
+          bezug: vergangen
+          plaetze: [vorvergangen, vergangen, jetzt]
+          zeitformen: [praesens, praeteritum, perfekt, plusquamperfekt]
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "vorvergangen", seed: 1 }
+          rejected:
+            - { answer: "vergangen", seed: 1 }
+      - type: vue-component
+        id: plusquam-tippen
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          bezug: vergangen
+          plaetze: [vorvergangen]
+          zeitformen: [plusquamperfekt]
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "hatte gelacht", seed: 1 }
+          rejected:
+            - { answer: "war gelacht", seed: 1 }
+      - type: matching
+        id: formen-zuordnen
+        text: Welche Zeitform ist das?
+        pairs:
+          - left: sie war gerannt
+            right: Plusquamperfekt
+          - left: sie ist gerannt
+            right: Perfekt
+          - left: sie rannte
+            right: Präteritum
+        explanation: "„war“ (Präteritum von sein) und Partizip II: Plusquamperfekt. „ist“ und Partizip II: Perfekt."
+      - type: true-false
+        id: plusquam-platz
+        text: "Stimmt das? Ein Satz im Plusquamperfekt liegt auf dem Strahl am selben Platz wie ein Satz im Präteritum."
+        answer: false
+        explanation: "Das Plusquamperfekt liegt vor dem Pfeil „dann“, also noch weiter links als das Präteritum."
+      - type: text
+        text: |
+          Jetzt kennst du drei Plätze links vom Jetzt. Auf der nächsten Seite klärst du, wann man das Perfekt und wann
+          das Präteritum nimmt.

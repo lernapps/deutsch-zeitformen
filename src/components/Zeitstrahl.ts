@@ -206,7 +206,9 @@ export function generate(seed: number, d: Props): Task {
     if (d.textsorte && platz === "vergangen") zeitform = TEXTSORTE[d.textsorte] ?? zeitform;
   } else {
     const moeglich = (d.zeitformen as Zeitform[]).filter((x) => plaetzeFuer(x, offen, vermutung).length > 0);
-    zeitform = z.wahl(moeglich);
+    // Die neue Zeitform des Kapitels (Plusquamperfekt, Futur II) kommt öfter dran.
+    const neu = moeglich.filter((x) => x === "plusquamperfekt" || x === "futur2");
+    zeitform = neu.length > 0 && z.zahl() < 0.4 ? z.wahl(neu) : z.wahl(moeglich);
     platz = z.wahl(plaetzeFuer(zeitform, offen, vermutung));
     istVermutung = VERMUTUNG[zeitform] === platz && !(TABELLE[platz] ?? []).includes(zeitform);
   }
