@@ -9,21 +9,21 @@ blocks:
     blocks:
       - type: text
         text: |
-          Lies zwei Sätze: „Die Tante kam nach Hause. Der Igel **hatte** vorher den Kuchen **gegessen**.“ Beide
-          Geschehen sind vorbei. Aber eines war noch früher als das andere. Welches?
+          Lies zwei Sätze: „Die Tante kam nach Hause. Der Igel **hatte** vorher den Kuchen **gegessen**.“ Beides
+          ist vorbei. Aber eines war noch früher als das andere. Welches?
       - type: single-choice
         id: frueher
         text: Was geschah zuerst?
         options:
           - text: Der Igel aß den Kuchen.
             correct: true
-            info: "Richtig. „hatte gegessen“ und „vorher“ zeigen: Das war vor dem Nachhausekommen der Tante."
+            info: "Richtig. „hatte gegessen“ und „vorher“ zeigen: Das war, bevor die Tante nach Hause kam."
           - text: Die Tante kam nach Hause.
             correct: false
-            info: "„vorher“ sagt: Das Essen kam zuerst. „hatte gegessen“ zeigt dasselbe."
+            info: "„vorher“ sagt: Der Igel aß zuerst. „hatte gegessen“ zeigt dasselbe."
           - text: Beides geschah zur selben Zeit.
             correct: false
-            info: "„vorher“ zeigt eine Reihenfolge. Das Essen war vor dem Nachhausekommen."
+            info: "„vorher“ zeigt eine Reihenfolge. Erst aß der Igel, dann kam die Tante nach Hause."
         explanation: Der Kuchen war schon gegessen, als die Tante kam.
   - type: section
     id: regel

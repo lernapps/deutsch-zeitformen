@@ -109,7 +109,7 @@ blocks:
           - left: verschwinden
             right: verschwunden
         distractors: [gekaufen]
-        explanation: "Starke Verben: getrunken, geworfen, verschwunden (ohne ge-). Schwach: gekauft."
+        explanation: "Starke Verben: getrunken, geworfen. „verschwunden“ bekommt kein „ge-“, weil es mit „ver-“ beginnt. Schwach: gekauft."
       - type: text
         text: |
           Jetzt kennst du zwei Formen für das, was vorbei ist. Auf der nächsten Seite stellst du alle drei Formen

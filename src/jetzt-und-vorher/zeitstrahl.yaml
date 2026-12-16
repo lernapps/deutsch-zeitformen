@@ -11,7 +11,7 @@ blocks:
         text: |
           **Erinnerung:** Im Kapitel davor hast du das Präteritum gebildet: sang, strickte, ging.
 
-          Lies zwei Sätze: „Jetzt **singt** der Toaster.“ und „Gestern **sang** der Toaster.“ Der Toaster ist gleich.
+          Lies zwei Sätze: „Jetzt **singt** der Toaster.“ und „Gestern **sang** der Toaster.“ Der Toaster ist derselbe.
           Was ist anders? Das **Wann**. Auf dieser Seite lernst du, das Wann auf einem **Zeitstrahl** zu zeigen.
           Probier es gleich aus: Wo liegt der Satz?
       - type: vue-component
@@ -76,7 +76,7 @@ blocks:
             text: |
               Das Präteritum zeigt auch allein: vorbei. Achte auf die Form: „-te“ bei schwachen Verben (kochte), ein
               neuer Vokal bei starken Verben (lief, sang). Beim Präsens ist das anders: Mit einer Zeitangabe kann es
-              auch Späteres meinen. Das kommt auf einer späteren Seite dieses Kapitels.
+              auch das meinen, was später kommt. Das lernst du auf einer späteren Seite dieses Kapitels.
   - type: section
     id: uebung
     title: Übung
@@ -157,7 +157,7 @@ blocks:
         options:
           - text: Zeitangabe und Verbform zeigen auf verschiedene Plätze.
             correct: true
-            info: "Richtig. „gestern“ zeigt vor das Jetzt, „singt“ (Präsens) zeigt auf das Jetzt. Richtig wäre: „Gestern sang die Ente.“"
+            info: "Richtig. „gestern“ liegt vor dem Jetzt, „singt“ (Präsens) liegt beim Jetzt. Richtig wäre: „Gestern sang die Ente.“"
           - text: Nichts, der Satz ist richtig.
             correct: false
             info: "Vergleich Zeitangabe und Verbform: „gestern“ heißt vorbei, „singt“ ist Präsens. Sie passen nicht zusammen."
