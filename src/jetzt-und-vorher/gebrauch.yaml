@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wofür man das Präsens braucht
-description: "Das Präsens steht für das Jetzt, für das, was immer gilt, und mit einer Zeitangabe für Späteres."
+description: "Das Präsens steht für das Jetzt, für das, was immer gilt, und mit einer Zeitangabe für das, was später kommt."
 competencies: [tempus-praesens-praeteritum]
 blocks:
   - type: section
@@ -17,7 +17,7 @@ blocks:
         options:
           - text: nach dem Jetzt
             correct: true
-            info: "Richtig. „morgen“ zeigt nach rechts. Das Präsens kann mit einer Zeitangabe Späteres ausdrücken."
+            info: "Richtig. „morgen“ zeigt nach rechts. Das Präsens kann mit einer Zeitangabe sagen, was später kommt."
           - text: jetzt
             correct: false
             info: "Die Verbform ist Präsens, aber „morgen“ sagt: noch nicht jetzt."
@@ -86,7 +86,7 @@ blocks:
         id: praesens-nur-jetzt
         text: "Stimmt das? Ein Satz im Präsens liegt immer beim Jetzt."
         answer: false
-        explanation: "Das Präsens kann auch für das stehen, was immer gilt, und mit einer Zeitangabe für Späteres."
+        explanation: "Das Präsens kann auch für das stehen, was immer gilt, und mit einer Zeitangabe für das, was später kommt."
       - type: vue-component
         id: strahl-form-zukunft
         component: Zeitstrahl

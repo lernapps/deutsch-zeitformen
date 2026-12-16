@@ -43,7 +43,7 @@ blocks:
           - [stehen, stand, gestanden]
           - [sein, war, gewesen]
       - type: text
-        text: "„sein“ ist ein ganz unregelmäßiges Verb: ich bin, ich war, ich bin gewesen."
+        text: "„sein“ ist ein unregelmäßiges Verb: ich bin, ich war, ich bin gewesen."
       - type: definition
         term: Stammformen
         explanation: "Die drei wichtigsten Formen eines Verbs, aus denen man die Zeitformen bildet: Infinitiv, Präteritum, Partizip II (singen, sang, gesungen)."
@@ -133,5 +133,5 @@ blocks:
             - { answer: ["gewascht"], seed: 1 }
       - type: text
         text: |
-          Geschafft: Du kannst die Stammformen bilden. Im nächsten Kapitel bekommen sie einen Platz auf dem
+          Geschafft: Du kannst die Stammformen bilden. Im nächsten Kapitel bekommt das Verb einen Platz auf dem
           Zeitstrahl.

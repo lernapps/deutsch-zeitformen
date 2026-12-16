@@ -9,8 +9,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Wenn etwas vorbei ist, ändert das Verb seine Form. Probier es aus, ganz ohne Regel. Auf dieser Seite lernst
-          du danach, wie Verben das machen.
+          Wenn etwas vorbei ist, ändert das Verb seine Form. Probier es aus, ganz ohne Regel. Danach lernst du, wie
+          Verben das machen.
       - type: single-choice
         id: toaster
         text: "„Gestern ___ der Toaster durch die Suppe.“ (schwimmen) Was passt in die Lücke?"
@@ -32,6 +32,9 @@ blocks:
       - type: text
         text: |
           Das **Präteritum** ist eine Zeitform für das, was vorbei ist. Verben bilden es auf zwei Wegen.
+
+          Vom Infinitiv fällt die Endung weg. Was übrig bleibt, ist der **Stamm**: aus „spielen“ wird „spiel-“, aus
+          „singen“ wird „sing-“.
 
           **Schwache Verben** hängen „-te“ an den Stamm. Der Vokal bleibt gleich: spielen, spielte; stricken,
           strickte. **Starke Verben** hängen kein „-te“ an. Sie ändern den Vokal im Stamm: singen, sang; laufen,

@@ -14,7 +14,7 @@ blocks:
 
           Der **Infinitiv** ist die Grundform eines Verbs, so wie im Wörterbuch: singen, spielen. Die **Personalform**
           passt zur Person: ich singe, du singst, sie singt. Wenn du ein Verb in alle Personen setzt, **konjugierst**
-          du es.
+          du es. Alle diese Formen stehen im **Präsens**. Mit ihm sagst du, was jetzt passiert.
       - type: table
         caption: Das Verb „singen“ im Präsens konjugiert
         header: [Person, Personalform]
@@ -45,3 +45,5 @@ blocks:
             correct: false
             info: "„heute“ ist kein Verb. Es lässt sich nicht konjugieren."
         explanation: Die Personalform ändert sich mit der Person. „wollen“ wird zu „will“, wenn nur ein Kind spielt.
+      - type: text
+        text: "Auf der nächsten Seite lernst du das Präteritum: die Form für das, was vorbei ist."

@@ -11,7 +11,7 @@ blocks:
         text: |
           **Erinnerung:** Das Partizip II kennst du schon: gespielt, gesungen. Im Präsens und Präteritum steht das
           Verb im Satz als ein Wort. Lies jetzt: „Die Ente **hat** das Klavier **gegossen**.“ Hier besteht die Verbform
-          aus zwei Teilen.
+          aus zwei Teilen. Der Helfer heißt Hilfsverb.
       - type: single-choice
         id: zwei-teile
         text: "„Die Ente hat das Klavier gegossen.“ Welche zwei Wörter bilden zusammen die Verbform?"
