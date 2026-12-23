@@ -259,7 +259,10 @@ export function generate(seed: number, d: Props): Task {
   let satz = inZeitform(basis, zeitform, lex);
   let angabe: Zeitangabe | undefined;
   if (istVermutung) {
-    angabe = z.wahl(angabenFuer(d, "jetzt", { signal: true }));
+    // Futur II als Vermutung mit „schon“ (wohl schon, sicher schon), Futur I ohne.
+    const signale = angabenFuer(d, "jetzt", { signal: true });
+    const passend = signale.filter((a) => a.text.includes("schon") === (zeitform === "futur2"));
+    angabe = z.wahl(passend.length > 0 ? passend : signale);
     // Futur I als Vermutung braucht eine Zeitangabe des Jetzt (jetzt, gerade), sonst wäre es Zukunft.
     const jetztListe = angabenFuer(d, "jetzt");
     if (zeitform === "futur1" && jetztListe.length > 0) satz = mitZeitangabe(satz, z.wahl(jetztListe));
@@ -270,13 +273,15 @@ export function generate(seed: number, d: Props): Task {
       d.modus === "platz" &&
       ((platz === "vergangen" && !vermutung) ||
         (platz === "zukunft" && zeitform === "futur1" && !vermutung && bezug !== "zukunft") ||
-        platz === "vorvergangen");
+        platz === "vorvergangen" ||
+        // Präsens ohne Zeitangabe nur, wenn weder „nach dem Jetzt“ noch „immer“ offen ist (sonst mehrdeutig).
+        (platz === "jetzt" && zeitform === "praesens" && !offen.includes("zukunft") && !offen.includes("immer")));
     if (liste.length > 0 && !(ohneGeht && z.zahl() < 0.6)) angabe = z.wahl(liste);
   }
   if (angabe) satz = mitZeitangabe(satz, angabe);
   // Gegenbeispiel zur Vermutung: Zukunft mit Zeitangabe und Signalwort („Morgen wird es sicher regnen“) bleibt Zukunft.
   if (vermutung && !istVermutung && zeitform === "futur1" && platz === "zukunft" && z.zahl() < 0.5) {
-    const signale = angabenFuer(d, "jetzt", { signal: true });
+    const signale = angabenFuer(d, "jetzt", { signal: true }).filter((a) => !a.text.includes("schon"));
     if (signale.length > 0) satz = mitZeitangabe(satz, z.wahl(signale));
   }
   // Pfeil „dann“
@@ -600,11 +605,22 @@ function generateGefuege(seed: number, d: Props): Task {
 
 /** Zwei Sätze ohne Konjunktion, vom selben Subjekt; einer im Plusquamperfekt. Gefragt: der zweite, verglichen mit dem ersten. */
 function generatePaar(seed: number, d: Props, lex: Lexikon, zweiterVorher: boolean): Task {
-  const a = satzAusPlan(seed + 7, d, lex);
-  const kern = subjektKern(a);
+  // Ein Paar vom selben Subjekt suchen; der zweite Satz ohne unbestimmten Artikel („Ein Opa …. Der Opa …“).
+  const unbestimmt = (s: Satz) => {
+    const k = s.karten.find((x) => x.rolle === "subjekt" && x.teilsatz === 0);
+    const w = s.woerter[k?.woerter[0] ?? -1];
+    return w?.wortart === "artikel" && /^ein/i.test(w.text);
+  };
+  let a = satzAusPlan(seed + 7, d, lex);
   let b = satzAusPlan(seed + 7 + 15485863, d, lex);
-  for (let k = 1; k < 200 && kern && subjektKern(b) !== kern; k++)
-    b = satzAusPlan(seed + 7 + 15485863 + k * 37, d, lex);
+  suche: for (let o = 0; o < 6; o++) {
+    a = satzAusPlan(seed + 7 + o * 7919, d, lex);
+    const kern = subjektKern(a);
+    for (let k = 0; k < 120; k++) {
+      b = satzAusPlan(seed + 7 + 15485863 + o * 104729 + k * 37, d, lex);
+      if (kern && subjektKern(b) === kern && !unbestimmt(b)) break suche;
+    }
+  }
   const sa = inZeitform(a, zweiterVorher ? "praeteritum" : "plusquamperfekt", lex);
   const sb = inZeitform(b, zweiterVorher ? "plusquamperfekt" : "praeteritum", lex);
   const va = verbVon(sa, lex);

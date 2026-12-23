@@ -36,7 +36,7 @@ blocks:
         explanation: Was nach „nachdem“ steht, war zuerst.
   - type: section
     id: regel
-    title: Vier Wörter zeigen das Zeitverhältnis
+    title: Wörter und Zeitformen zeigen das Zeitverhältnis
     blocks:
       - type: text
         text: |
@@ -46,6 +46,10 @@ blocks:
           **nachdem**: Das Geschehen im Nebensatz war **vorher**. **bevor**: Es kommt **nachher**. **während** und
           **als**: Beide Geschehen laufen **gleichzeitig**. „als“ nimmt man für ein einmaliges Geschehen in der
           Vergangenheit.
+
+          Achte auch auf die **Zeitform**: Steht nach „als“ das Plusquamperfekt, war das Geschehen schon fertig, also
+          **vorher**: „Als er gegessen hatte, ging er.“ Das Plusquamperfekt zeigt auch ohne solches Wort, was vorher
+          war: „Er ging. Er hatte gegessen.“
       - type: table
         caption: Das Zeitverhältnis des Nebensatzes zum Hauptsatz
         header: [Wort, Nebensatz, Beispiel]
@@ -54,6 +58,7 @@ blocks:
           - [bevor, nachher, "…, bevor er ging."]
           - [während, gleichzeitig, "…, während sie sang."]
           - [als, gleichzeitig, "…, als es klingelte."]
+          - [als + Plusquamperfekt, vorher, "…, als er gegessen hatte."]
       - type: definition
         term: Nebensatz
         explanation: "Ein Teilsatz, der nicht allein stehen kann. Er beginnt oft mit einem Wort wie „nachdem“ oder „während“, und das Verb mit der Personalform steht am Ende: …, nachdem er gegessen hatte."
@@ -107,9 +112,9 @@ blocks:
         explanation: "„bevor“ zeigt: Das Fliegen kam danach. Zuerst putzte die Ente ihre Federn."
       - type: ordering
         id: drei-geschehen
-        text: "„Nachdem der Igel aufgewacht war, frühstückte er. Bevor er losging, putzte er die Zähne.“ Ordne die Geschehen von früh nach spät."
+        text: "„Nachdem der Igel aufgewacht war, frühstückte er. Danach putzte er die Zähne, bevor er losging.“ Ordne die Geschehen von früh nach spät."
         items: [Der Igel wachte auf., Der Igel frühstückte., Der Igel putzte die Zähne., Der Igel ging los.]
-        explanation: "Aufwachen, dann Frühstück. „Bevor er losging“: Zähneputzen vor dem Losgehen."
+        explanation: "Aufwachen, dann Frühstück, danach Zähneputzen. „bevor er losging“: Das Losgehen kommt zuletzt."
       - type: text
         text: |
           Du kannst jetzt zwei Geschehen ordnen. Auf der nächsten Seite wählst du dazu die passenden Zeitformen.

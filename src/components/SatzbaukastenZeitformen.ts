@@ -436,8 +436,12 @@ export function mitZeitangabe(satz: Satz, angabe: Zeitangabe): Satz {
     luecke: { muss: "", darf: [] },
   };
   const fi = t.karten.findIndex((k) => k.woerter.includes(t.finit));
-  if (angabe.signal) t.karten.splice(fi + 1, 0, karte);
-  else if (fi === 1) {
+  if (angabe.signal) {
+    // Hinter dem finiten Verb, aber hinter einem Pronomen als Subjekt: „werde ich sicher“, nicht „werde sicher ich“.
+    const nach = t.karten[fi + 1];
+    const pronomen = nach?.rolle === "subjekt" && nach.woerter.length === 1 && nach.woerter[0]?.wortart === "pronomen";
+    t.karten.splice(fi + (pronomen ? 2 : 1), 0, karte);
+  } else if (fi === 1) {
     const [erstes] = t.karten.splice(0, 1);
     t.karten.unshift(karte);
     if (erstes) t.karten.splice(2, 0, erstes);

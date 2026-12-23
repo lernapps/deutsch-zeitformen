@@ -122,9 +122,10 @@ test("jeder Modus: Lösung richtig, Fehler falsch, Meldungen fertig, gleicher Se
       if (task.modus === "platz") {
         expect(props.plaetze, ort).toContain(task.platz);
         // Die Zeitform passt nach der festen Tabelle, oder es ist eine Vermutung mit Signalwort
-        if (!TABELLE[task.platz].includes(task.zeitform)) expect(["wohl", "sicher"], ort).toContain(task.angabe);
+        if (!TABELLE[task.platz].includes(task.zeitform)) expect(task.angabe, ort).toMatch(/^(wohl|sicher)( schon)?$/);
         // Präsens steht nie ohne Zeitangabe (sonst wäre jetzt und immer beides möglich)
-        if (task.zeitform === "praesens") expect(task.angabe, ort).not.toBe("");
+        if (task.zeitform === "praesens" && (props.plaetze.includes("zukunft") || props.plaetze.includes("immer")))
+          expect(task.angabe, ort).not.toBe("");
       }
       if (task.modus === "zeitform" && !props.gefuege) {
         expect(task.stuecke.filter((s) => s.luecke).length, ort).toBe(

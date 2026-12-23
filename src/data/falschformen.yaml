@@ -1,18 +1,20 @@
 # Typische falsche Formen starker Verben, für Auswahlaufgaben (Kap. 1). Nur Verben mit klasse stark aus verben.yaml,
 # ohne erschrecken (auch schwach: jemanden erschrecken) und ohne Verben mit Infinitiv gleich Partizip II.
-# praetSchwach: wie ein schwaches Verb gebildet (stehte); praetMisch: Präteritum plus -te (standte); partizipSchwach:
-# ge-…-t (gesteht). reihe: die richtigen Stammformen; reihePraet und reihePartizip: je eine Form falsch.
+# praetSchwach: wie ein schwaches Verb gebildet (stehte); praesens: er-Form im Präsens (steht); partizipSchwach:
+# ge-…-t (gesteht); partizipVokal: ge- und -en, aber mit dem Vokal des Präteritums oder des Infinitivs (gesangen,
+# gefliegen). reihe: die richtigen Stammformen; reihePraet und reiheVokal: je eine Form falsch.
 - {
     id: "waschen",
     inf: "waschen",
     praet: "wusch",
     partizip2: "gewaschen",
     praetSchwach: "waschte",
-    praetMisch: "wuschte",
+    praesens: "wäscht",
     partizipSchwach: "gewascht",
+    partizipVokal: "gewuschen",
     reihe: "waschen, wusch, gewaschen",
     reihePraet: "waschen, waschte, gewaschen",
-    reihePartizip: "waschen, wusch, gewascht",
+    reiheVokal: "waschen, wusch, gewuschen",
   }
 - {
     id: "tragen",
@@ -20,11 +22,12 @@
     praet: "trug",
     partizip2: "getragen",
     praetSchwach: "tragte",
-    praetMisch: "trugte",
+    praesens: "trägt",
     partizipSchwach: "getragt",
+    partizipVokal: "getrugen",
     reihe: "tragen, trug, getragen",
     reihePraet: "tragen, tragte, getragen",
-    reihePartizip: "tragen, trug, getragt",
+    reiheVokal: "tragen, trug, getrugen",
   }
 - {
     id: "lesen",
@@ -32,11 +35,12 @@
     praet: "las",
     partizip2: "gelesen",
     praetSchwach: "leste",
-    praetMisch: "laste",
+    praesens: "liest",
     partizipSchwach: "gelest",
+    partizipVokal: "gelasen",
     reihe: "lesen, las, gelesen",
     reihePraet: "lesen, leste, gelesen",
-    reihePartizip: "lesen, las, gelest",
+    reiheVokal: "lesen, las, gelasen",
   }
 - {
     id: "essen",
@@ -44,11 +48,12 @@
     praet: "aß",
     partizip2: "gegessen",
     praetSchwach: "esste",
-    praetMisch: "aßte",
+    praesens: "isst",
     partizipSchwach: "geesst",
+    partizipVokal: "geaßen",
     reihe: "essen, aß, gegessen",
     reihePraet: "essen, esste, gegessen",
-    reihePartizip: "essen, aß, geesst",
+    reiheVokal: "essen, aß, geaßen",
   }
 - {
     id: "finden",
@@ -56,11 +61,12 @@
     praet: "fand",
     partizip2: "gefunden",
     praetSchwach: "findete",
-    praetMisch: "fandte",
+    praesens: "findet",
     partizipSchwach: "gefindet",
+    partizipVokal: "gefanden",
     reihe: "finden, fand, gefunden",
     reihePraet: "finden, findete, gefunden",
-    reihePartizip: "finden, fand, gefindet",
+    reiheVokal: "finden, fand, gefanden",
   }
 - {
     id: "sehen",
@@ -68,11 +74,12 @@
     praet: "sah",
     partizip2: "gesehen",
     praetSchwach: "sehte",
-    praetMisch: "sahte",
+    praesens: "sieht",
     partizipSchwach: "geseht",
+    partizipVokal: "gesahen",
     reihe: "sehen, sah, gesehen",
     reihePraet: "sehen, sehte, gesehen",
-    reihePartizip: "sehen, sah, geseht",
+    reiheVokal: "sehen, sah, gesahen",
   }
 - {
     id: "fangen",
@@ -80,11 +87,12 @@
     praet: "fing",
     partizip2: "gefangen",
     praetSchwach: "fangte",
-    praetMisch: "fingte",
+    praesens: "fängt",
     partizipSchwach: "gefangt",
+    partizipVokal: "gefingen",
     reihe: "fangen, fing, gefangen",
     reihePraet: "fangen, fangte, gefangen",
-    reihePartizip: "fangen, fing, gefangt",
+    reiheVokal: "fangen, fing, gefingen",
   }
 - {
     id: "werfen",
@@ -92,11 +100,12 @@
     praet: "warf",
     partizip2: "geworfen",
     praetSchwach: "werfte",
-    praetMisch: "warfte",
+    praesens: "wirft",
     partizipSchwach: "gewerft",
+    partizipVokal: "gewarfen",
     reihe: "werfen, warf, geworfen",
     reihePraet: "werfen, werfte, geworfen",
-    reihePartizip: "werfen, warf, gewerft",
+    reiheVokal: "werfen, warf, gewarfen",
   }
 - {
     id: "giessen",
@@ -104,11 +113,12 @@
     praet: "goss",
     partizip2: "gegossen",
     praetSchwach: "gießte",
-    praetMisch: "gosste",
+    praesens: "gießt",
     partizipSchwach: "gegießt",
+    partizipVokal: "gegießen",
     reihe: "gießen, goss, gegossen",
     reihePraet: "gießen, gießte, gegossen",
-    reihePartizip: "gießen, goss, gegießt",
+    reiheVokal: "gießen, goss, gegießen",
   }
 - {
     id: "geben",
@@ -116,11 +126,12 @@
     praet: "gab",
     partizip2: "gegeben",
     praetSchwach: "gebte",
-    praetMisch: "gabte",
+    praesens: "gibt",
     partizipSchwach: "gegebt",
+    partizipVokal: "gegaben",
     reihe: "geben, gab, gegeben",
     reihePraet: "geben, gebte, gegeben",
-    reihePartizip: "geben, gab, gegebt",
+    reiheVokal: "geben, gab, gegaben",
   }
 - {
     id: "leihen",
@@ -128,11 +139,12 @@
     praet: "lieh",
     partizip2: "geliehen",
     praetSchwach: "leihte",
-    praetMisch: "liehte",
+    praesens: "leiht",
     partizipSchwach: "geleiht",
+    partizipVokal: "geleihen",
     reihe: "leihen, lieh, geliehen",
     reihePraet: "leihen, leihte, geliehen",
-    reihePartizip: "leihen, lieh, geleiht",
+    reiheVokal: "leihen, lieh, geleihen",
   }
 - {
     id: "helfen",
@@ -140,11 +152,12 @@
     praet: "half",
     partizip2: "geholfen",
     praetSchwach: "helfte",
-    praetMisch: "halfte",
+    praesens: "hilft",
     partizipSchwach: "gehelft",
+    partizipVokal: "gehalfen",
     reihe: "helfen, half, geholfen",
     reihePraet: "helfen, helfte, geholfen",
-    reihePartizip: "helfen, half, gehelft",
+    reiheVokal: "helfen, half, gehalfen",
   }
 - {
     id: "singen",
@@ -152,11 +165,12 @@
     praet: "sang",
     partizip2: "gesungen",
     praetSchwach: "singte",
-    praetMisch: "sangte",
+    praesens: "singt",
     partizipSchwach: "gesingt",
+    partizipVokal: "gesangen",
     reihe: "singen, sang, gesungen",
     reihePraet: "singen, singte, gesungen",
-    reihePartizip: "singen, sang, gesingt",
+    reiheVokal: "singen, sang, gesangen",
   }
 - {
     id: "schwimmen",
@@ -164,11 +178,12 @@
     praet: "schwamm",
     partizip2: "geschwommen",
     praetSchwach: "schwimmte",
-    praetMisch: "schwammte",
+    praesens: "schwimmt",
     partizipSchwach: "geschwimmt",
+    partizipVokal: "geschwammen",
     reihe: "schwimmen, schwamm, geschwommen",
     reihePraet: "schwimmen, schwimmte, geschwommen",
-    reihePartizip: "schwimmen, schwamm, geschwimmt",
+    reiheVokal: "schwimmen, schwamm, geschwammen",
   }
 - {
     id: "schlafen",
@@ -176,11 +191,12 @@
     praet: "schlief",
     partizip2: "geschlafen",
     praetSchwach: "schlafte",
-    praetMisch: "schliefte",
+    praesens: "schläft",
     partizipSchwach: "geschlaft",
+    partizipVokal: "geschliefen",
     reihe: "schlafen, schlief, geschlafen",
     reihePraet: "schlafen, schlafte, geschlafen",
-    reihePartizip: "schlafen, schlief, geschlaft",
+    reiheVokal: "schlafen, schlief, geschliefen",
   }
 - {
     id: "liegen",
@@ -188,11 +204,12 @@
     praet: "lag",
     partizip2: "gelegen",
     praetSchwach: "liegte",
-    praetMisch: "lagte",
+    praesens: "liegt",
     partizipSchwach: "geliegt",
+    partizipVokal: "gelagen",
     reihe: "liegen, lag, gelegen",
     reihePraet: "liegen, liegte, gelegen",
-    reihePartizip: "liegen, lag, geliegt",
+    reiheVokal: "liegen, lag, gelagen",
   }
 - {
     id: "stehen",
@@ -200,11 +217,12 @@
     praet: "stand",
     partizip2: "gestanden",
     praetSchwach: "stehte",
-    praetMisch: "standte",
+    praesens: "steht",
     partizipSchwach: "gesteht",
+    partizipVokal: "gestehen",
     reihe: "stehen, stand, gestanden",
     reihePraet: "stehen, stehte, gestanden",
-    reihePartizip: "stehen, stand, gesteht",
+    reiheVokal: "stehen, stand, gestehen",
   }
 - {
     id: "sitzen",
@@ -212,11 +230,12 @@
     praet: "saß",
     partizip2: "gesessen",
     praetSchwach: "sitzte",
-    praetMisch: "saßte",
+    praesens: "sitzt",
     partizipSchwach: "gesitzt",
+    partizipVokal: "gesaßen",
     reihe: "sitzen, saß, gesessen",
     reihePraet: "sitzen, sitzte, gesessen",
-    reihePartizip: "sitzen, saß, gesitzt",
+    reiheVokal: "sitzen, saß, gesaßen",
   }
 - {
     id: "springen",
@@ -224,11 +243,12 @@
     praet: "sprang",
     partizip2: "gesprungen",
     praetSchwach: "springte",
-    praetMisch: "sprangte",
+    praesens: "springt",
     partizipSchwach: "gespringt",
+    partizipVokal: "gesprangen",
     reihe: "springen, sprang, gesprungen",
     reihePraet: "springen, springte, gesprungen",
-    reihePartizip: "springen, sprang, gespringt",
+    reiheVokal: "springen, sprang, gesprangen",
   }
 - {
     id: "laufen",
@@ -236,11 +256,12 @@
     praet: "lief",
     partizip2: "gelaufen",
     praetSchwach: "laufte",
-    praetMisch: "liefte",
+    praesens: "läuft",
     partizipSchwach: "gelauft",
+    partizipVokal: "geliefen",
     reihe: "laufen, lief, gelaufen",
     reihePraet: "laufen, laufte, gelaufen",
-    reihePartizip: "laufen, lief, gelauft",
+    reiheVokal: "laufen, lief, geliefen",
   }
 - {
     id: "gehen",
@@ -248,11 +269,12 @@
     praet: "ging",
     partizip2: "gegangen",
     praetSchwach: "gehte",
-    praetMisch: "gingte",
+    praesens: "geht",
     partizipSchwach: "gegeht",
+    partizipVokal: "gegingen",
     reihe: "gehen, ging, gegangen",
     reihePraet: "gehen, gehte, gegangen",
-    reihePartizip: "gehen, ging, gegeht",
+    reiheVokal: "gehen, ging, gegingen",
   }
 - {
     id: "fliegen",
@@ -260,11 +282,12 @@
     praet: "flog",
     partizip2: "geflogen",
     praetSchwach: "fliegte",
-    praetMisch: "flogte",
+    praesens: "fliegt",
     partizipSchwach: "gefliegt",
+    partizipVokal: "gefliegen",
     reihe: "fliegen, flog, geflogen",
     reihePraet: "fliegen, fliegte, geflogen",
-    reihePartizip: "fliegen, flog, gefliegt",
+    reiheVokal: "fliegen, flog, gefliegen",
   }
 - {
     id: "fallen",
@@ -272,11 +295,12 @@
     praet: "fiel",
     partizip2: "gefallen",
     praetSchwach: "fallte",
-    praetMisch: "fielte",
+    praesens: "fällt",
     partizipSchwach: "gefallt",
+    partizipVokal: "gefielen",
     reihe: "fallen, fiel, gefallen",
     reihePraet: "fallen, fallte, gefallen",
-    reihePartizip: "fallen, fiel, gefallt",
+    reiheVokal: "fallen, fiel, gefielen",
   }
 - {
     id: "kommen",
@@ -284,11 +308,12 @@
     praet: "kam",
     partizip2: "gekommen",
     praetSchwach: "kommte",
-    praetMisch: "kamte",
+    praesens: "kommt",
     partizipSchwach: "gekommt",
+    partizipVokal: "gekamen",
     reihe: "kommen, kam, gekommen",
     reihePraet: "kommen, kommte, gekommen",
-    reihePartizip: "kommen, kam, gekommt",
+    reiheVokal: "kommen, kam, gekamen",
   }
 - {
     id: "fahren",
@@ -296,11 +321,12 @@
     praet: "fuhr",
     partizip2: "gefahren",
     praetSchwach: "fahrte",
-    praetMisch: "fuhrte",
+    praesens: "fährt",
     partizipSchwach: "gefahrt",
+    partizipVokal: "gefuhren",
     reihe: "fahren, fuhr, gefahren",
     reihePraet: "fahren, fahrte, gefahren",
-    reihePartizip: "fahren, fuhr, gefahrt",
+    reiheVokal: "fahren, fuhr, gefuhren",
   }
 - {
     id: "bleiben",
@@ -308,11 +334,12 @@
     praet: "blieb",
     partizip2: "geblieben",
     praetSchwach: "bleibte",
-    praetMisch: "bliebte",
+    praesens: "bleibt",
     partizipSchwach: "gebleibt",
+    partizipVokal: "gebleiben",
     reihe: "bleiben, blieb, geblieben",
     reihePraet: "bleiben, bleibte, geblieben",
-    reihePartizip: "bleiben, blieb, gebleibt",
+    reiheVokal: "bleiben, blieb, gebleiben",
   }
 - {
     id: "wachsen",
@@ -320,11 +347,12 @@
     praet: "wuchs",
     partizip2: "gewachsen",
     praetSchwach: "wachste",
-    praetMisch: "wuchste",
+    praesens: "wächst",
     partizipSchwach: "gewachst",
+    partizipVokal: "gewuchsen",
     reihe: "wachsen, wuchs, gewachsen",
     reihePraet: "wachsen, wachste, gewachsen",
-    reihePartizip: "wachsen, wuchs, gewachst",
+    reiheVokal: "wachsen, wuchs, gewuchsen",
   }
 - {
     id: "schmelzen",
@@ -332,11 +360,12 @@
     praet: "schmolz",
     partizip2: "geschmolzen",
     praetSchwach: "schmelzte",
-    praetMisch: "schmolzte",
+    praesens: "schmilzt",
     partizipSchwach: "geschmelzt",
+    partizipVokal: "geschmelzen",
     reihe: "schmelzen, schmolz, geschmolzen",
     reihePraet: "schmelzen, schmelzte, geschmolzen",
-    reihePartizip: "schmelzen, schmolz, geschmelzt",
+    reiheVokal: "schmelzen, schmolz, geschmelzen",
   }
 - {
     id: "verschwinden",
@@ -344,11 +373,12 @@
     praet: "verschwand",
     partizip2: "verschwunden",
     praetSchwach: "verschwindete",
-    praetMisch: "verschwandte",
+    praesens: "verschwindet",
     partizipSchwach: "verschwindet",
+    partizipVokal: "verschwanden",
     reihe: "verschwinden, verschwand, verschwunden",
     reihePraet: "verschwinden, verschwindete, verschwunden",
-    reihePartizip: "verschwinden, verschwand, verschwindet",
+    reiheVokal: "verschwinden, verschwand, verschwanden",
   }
 - {
     id: "trinken",
@@ -356,11 +386,12 @@
     praet: "trank",
     partizip2: "getrunken",
     praetSchwach: "trinkte",
-    praetMisch: "trankte",
+    praesens: "trinkt",
     partizipSchwach: "getrinkt",
+    partizipVokal: "getranken",
     reihe: "trinken, trank, getrunken",
     reihePraet: "trinken, trinkte, getrunken",
-    reihePartizip: "trinken, trank, getrinkt",
+    reiheVokal: "trinken, trank, getranken",
   }
 - {
     id: "schreiben",
@@ -368,11 +399,12 @@
     praet: "schrieb",
     partizip2: "geschrieben",
     praetSchwach: "schreibte",
-    praetMisch: "schriebte",
+    praesens: "schreibt",
     partizipSchwach: "geschreibt",
+    partizipVokal: "geschreiben",
     reihe: "schreiben, schrieb, geschrieben",
     reihePraet: "schreiben, schreibte, geschrieben",
-    reihePartizip: "schreiben, schrieb, geschreibt",
+    reiheVokal: "schreiben, schrieb, geschreiben",
   }
 - {
     id: "rufen",
@@ -380,11 +412,12 @@
     praet: "rief",
     partizip2: "gerufen",
     praetSchwach: "rufte",
-    praetMisch: "riefte",
+    praesens: "ruft",
     partizipSchwach: "geruft",
+    partizipVokal: "geriefen",
     reihe: "rufen, rief, gerufen",
     reihePraet: "rufen, rufte, gerufen",
-    reihePartizip: "rufen, rief, geruft",
+    reiheVokal: "rufen, rief, geriefen",
   }
 - {
     id: "zerbrechen",
@@ -392,9 +425,10 @@
     praet: "zerbrach",
     partizip2: "zerbrochen",
     praetSchwach: "zerbrechte",
-    praetMisch: "zerbrachte",
+    praesens: "zerbricht",
     partizipSchwach: "zerbrecht",
+    partizipVokal: "zerbrachen",
     reihe: "zerbrechen, zerbrach, zerbrochen",
     reihePraet: "zerbrechen, zerbrechte, zerbrochen",
-    reihePartizip: "zerbrechen, zerbrach, zerbrecht",
+    reiheVokal: "zerbrechen, zerbrach, zerbrachen",
   }

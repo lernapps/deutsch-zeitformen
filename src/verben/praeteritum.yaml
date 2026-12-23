@@ -117,13 +117,13 @@ blocks:
           k: { oneOf: [0, 1, 2] }
           v: { pick: 1, from: { data: falschformen } }
         task:
-          text: "„{{v.inf}}“ ist ein starkes Verb. Welche Form ist sein Präteritum? Denk an: Heute …, gestern …"
+          text: "Welche Form ist das Präteritum von „{{v.inf}}“? Denk an: Heute …, gestern …"
         answer:
           {
             value: "v.praet",
             compare:
               {
-                choice: "[[v.praet, v.praetSchwach, v.praetMisch], [v.praetSchwach, v.praet, v.praetMisch], [v.praetSchwach, v.praetMisch, v.praet]][k]",
+                choice: "[[v.praet, v.praetSchwach, v.praesens], [v.praetSchwach, v.praet, v.praesens], [v.praetSchwach, v.praesens, v.praet]][k]",
               },
           }
         mistakes:
@@ -131,10 +131,7 @@ blocks:
               value: "v.praetSchwach",
               message: "So bildet ein schwaches Verb das Präteritum, mit „-te“. Ein starkes Verb ändert den Vokal.",
             }
-          - {
-              value: "v.praetMisch",
-              message: "Der neue Vokal stimmt. Aber ein starkes Verb hängt im Präteritum kein „-te“ an.",
-            }
+          - { value: "v.praesens", message: "Das ist Präsens: heute er … Gesucht ist die Form nach „gestern“." }
         hint: "Sprich: Heute … er, gestern … er."
       - type: vue-component
         id: praeteritum-schreiben

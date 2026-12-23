@@ -58,7 +58,7 @@
 - { id: auftrag.reihenfolge, text: "„{neben}“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „{haupt}“?" }
 - {
     id: auftrag.reihenfolge.paar,
-    text: "Hier fehlt eine Konjunktion. Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten?",
+    text: "Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten?",
   }
 
 # Meldungen bei falscher Antwort (reason)

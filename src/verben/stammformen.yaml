@@ -98,7 +98,7 @@ blocks:
             value: "v.reihe",
             compare:
               {
-                choice: "[[v.reihe, v.reihePraet, v.reihePartizip], [v.reihePraet, v.reihe, v.reihePartizip], [v.reihePraet, v.reihePartizip, v.reihe]][k]",
+                choice: "[[v.reihe, v.reihePraet, v.reiheVokal], [v.reihePraet, v.reihe, v.reiheVokal], [v.reihePraet, v.reiheVokal, v.reihe]][k]",
               },
           }
         mistakes:
@@ -107,8 +107,8 @@ blocks:
               message: "Sieh dir die Form in der Mitte an. Sprich: Heute …, gestern … Ein starkes Verb hängt kein „-te“ an.",
             }
           - {
-              value: "v.reihePartizip",
-              message: "Sieh dir die letzte Form an. Sprich: Ich habe … oder Ich bin … Bei einem starken Verb endet sie auf „-en“.",
+              value: "v.reiheVokal",
+              message: "Sieh dir die letzte Form an. Sprich: Ich habe … oder Ich bin … Stimmt der Vokal?",
             }
         hint: "Sprich: Heute …, gestern …, ich habe … oder ich bin …"
       - type: single-choice

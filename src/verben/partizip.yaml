@@ -89,13 +89,13 @@ blocks:
           k: { oneOf: [0, 1, 2] }
           v: { pick: 1, from: { data: falschformen } }
         task:
-          text: "„{{v.inf}}“ ist ein starkes Verb. Welche Form ist sein Partizip II? Denk an: Ich habe … oder Ich bin …"
+          text: "Welche Form ist das Partizip II von „{{v.inf}}“? Denk an: Ich habe … oder Ich bin …"
         answer:
           {
             value: "v.partizip2",
             compare:
               {
-                choice: "[[v.partizip2, v.partizipSchwach, v.praet], [v.partizipSchwach, v.partizip2, v.praet], [v.partizipSchwach, v.praet, v.partizip2]][k]",
+                choice: "[[v.partizip2, v.partizipSchwach, v.partizipVokal], [v.partizipSchwach, v.partizip2, v.partizipVokal], [v.partizipSchwach, v.partizipVokal, v.partizip2]][k]",
               },
           }
         mistakes:
@@ -104,29 +104,29 @@ blocks:
               message: "So bildet ein schwaches Verb das Partizip II, mit „-t“ am Ende. Bei einem starken endet es auf „-en“.",
             }
           - {
-              value: "v.praet",
-              message: "Das ist das Präteritum: gestern er … Gesucht ist die Form nach „ich habe“ oder „ich bin“.",
+              value: "v.partizipVokal",
+              message: "Anfang und Ende passen, aber der Vokal nicht. Sprich: Ich habe … oder Ich bin … Hör auf den Vokal.",
             }
         hint: "Sprich: Ich habe … oder Ich bin …"
       - type: single-choice
-        id: aufgeraeumt
-        text: "„Ich habe mein Zimmer ___.“ (aufräumen) Was passt?"
+        id: eingekauft
+        text: "„Ich habe Brot ___.“ (einkaufen) Was passt?"
         options:
-          - text: geaufräumt
+          - text: geeinkauft
             correct: false
-            info: "„auf“ ist ein abtrennbarer Teil. Das „ge-“ steht nicht davor, sondern dazwischen."
-          - text: aufräumt
+            info: "„ein“ ist ein abtrennbarer Teil (ich kaufe ein). Das „ge-“ steht nicht davor, sondern dazwischen."
+          - text: einkauft
             correct: false
-            info: "Das ist Präsens (er räumt auf). Das Partizip II braucht ein „ge-“, hier in der Mitte."
-          - text: aufgeräumt
+            info: "Das Partizip II braucht ein „ge-“. Bei „einkaufen“ steht es in der Mitte."
+          - text: eingekauft
             correct: true
-            info: "Richtig. auf-ge-räumt: „ge-“ steht zwischen dem abtrennbaren Teil und dem Stamm."
-        explanation: "Bei Verben mit abtrennbarem Teil steht „ge-“ in der Mitte: aufgeräumt, eingeschlafen."
+            info: "Richtig. ein-ge-kauft: „ge-“ steht zwischen dem abtrennbaren Teil und dem Stamm."
+        explanation: "Bei Verben mit abtrennbarem Teil steht „ge-“ in der Mitte: eingekauft, aufgeräumt, eingeschlafen."
       - type: true-false
         id: ohne-ge
-        text: "Stimmt das? Das Partizip II von „reparieren“ heißt „gerepariert“."
+        text: "Stimmt das? Das Partizip II von „telefonieren“ heißt „getelefoniert“."
         answer: false
-        explanation: "Verben auf „-ieren“ bekommen kein „ge-“: Ich habe das Fahrrad repariert."
+        explanation: "Verben auf „-ieren“ bekommen kein „ge-“: Ich habe mit Oma telefoniert."
       - type: matching
         id: partizip-paare
         text: Welches Partizip II gehört zu welchem Verb?
