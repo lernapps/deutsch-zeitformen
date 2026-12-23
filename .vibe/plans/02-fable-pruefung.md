@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -139,13 +139,14 @@ Orchestrator.
 - [x] Slice 3 Übungen schärfen (A4, A11, A12, A15, A16): Perfekt oder Präteritum als Entscheidung, Futur-I-Auftrag, Gebrauch der Zukunft, fehlende Erklärungen. Ich selbst.
 - [x] Slice 4 Offene Aufgaben (A3): scope in app.yaml und auf jeder Seite (4a, Sub-Agent), je Kapitel 2 bis 5 am Ende eine open-task mit Punkten und Musterlösung (ich).
 <!-- tasks: slices (4 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
+- [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+      Creator: Orchestrator: Weiter mit der Fable-Prüfung, mach dort weiter, wo du warst, und melde dich am Ende wie im Auftrag beschrieben.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
@@ -156,7 +157,7 @@ Orchestrator.
 
 ### Tasks
 
-- [ ] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
+- [x] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
 - [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.

@@ -58,7 +58,7 @@ blocks:
           - [Morgen wird der Igel schlafen., morgen, nach dem Jetzt]
           - [Gerade wird der Igel wohl schlafen., "gerade, wohl", "jetzt (Vermutung)"]
           - [Morgen wird es wohl regnen., "morgen, wohl", "nach dem Jetzt (Vermutung über später)"]
-          - [Der Igel wird wohl gegessen haben., wohl, "vor dem Jetzt (Vermutung)"]
+          - [Der Igel wird wohl schon gegessen haben., "wohl schon", "vor dem Jetzt (Vermutung)"]
       - type: definition
         term: Signalwort
         explanation: "Ein Wort, das dir einen Hinweis gibt. „wohl“ und „sicher“ zeigen beim Futur oft eine Vermutung an."
