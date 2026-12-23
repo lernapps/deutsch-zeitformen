@@ -24,12 +24,12 @@ blocks:
         id: igel-schlaeft
         text: "„Der Igel wird wohl schon schlafen.“ Was meint die Tante?"
         options:
-          - text: Sie vermutet, dass der Igel jetzt schläft.
-            correct: true
-            info: "Richtig. „wohl“ zeigt: Sie weiß es nicht genau, sie vermutet es. Und zwar über jetzt."
           - text: Der Igel wird später einschlafen.
             correct: false
             info: "„schon“ und „wohl“ zeigen: Es geht um jetzt, und es ist eine Vermutung."
+          - text: Sie vermutet, dass der Igel jetzt schläft.
+            correct: true
+            info: "Richtig. „wohl“ zeigt: Sie weiß es nicht genau, sie vermutet es. Und zwar über jetzt."
           - text: Der Igel schlief gestern.
             correct: false
             info: "Im Satz steht nichts von gestern. „wird schlafen“ ist kein Präteritum."
@@ -87,9 +87,6 @@ blocks:
         id: welche-vermutung
         text: Welche Sätze drücken eine Vermutung aus?
         options:
-          - text: Die Ente wird sicher schon zu Hause sein.
-            correct: true
-            info: "„sicher“ und „schon“: eine Vermutung über jetzt."
           - text: Nächstes Jahr wird die Ente schwimmen lernen.
             correct: false
             info: "„nächstes Jahr“: Das spricht über später."
@@ -99,6 +96,9 @@ blocks:
           - text: Bis Montag wird der Opa den Kuchen gegessen haben.
             correct: false
             info: "„bis Montag“ setzt den Pfeil „dann“ in die Zukunft: Das ist echte Zukunft."
+          - text: Die Ente wird sicher schon zu Hause sein.
+            correct: true
+            info: "„sicher“ und „schon“: eine Vermutung über jetzt."
         explanation: "„wohl“ und „sicher“ zeigen oft eine Vermutung. Zeitangaben wie „nächstes Jahr“ oder „bis Montag“ zeigen echte Zukunft."
       - type: true-false
         id: futur-immer-zukunft

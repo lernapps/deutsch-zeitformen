@@ -24,12 +24,12 @@ blocks:
         id: du-sangst
         text: "„Gestern ___ du so schön.“ (singen) Was passt?"
         options:
-          - text: sangst
-            correct: true
-            info: "Richtig. Im Präteritum hängt bei „du“ „-st“ an: du sangst."
           - text: sangest
             correct: false
             info: "Ein „e“ vor „-st“ kann nur nach d oder t und nach Zischlauten wie s oder z stehen: du fandest, du lasest. Nach „ng“ nicht."
+          - text: sangst
+            correct: true
+            info: "Richtig. Im Präteritum hängt bei „du“ „-st“ an: du sangst."
           - text: singst
             correct: false
             info: "„singst“ ist Präsens. Zu „gestern“ passt das Präteritum."

@@ -23,15 +23,15 @@ blocks:
         id: frueher
         text: Was geschah zuerst?
         options:
-          - text: Der Igel aß den Kuchen.
-            correct: true
-            info: "Richtig. „hatte gegessen“ und „vorher“ zeigen: Das war vor dem Nachhausekommen der Tante."
           - text: Die Tante kam nach Hause.
             correct: false
             info: "„vorher“ sagt: Das Essen kam zuerst. „hatte gegessen“ zeigt dasselbe."
           - text: Beides geschah zur selben Zeit.
             correct: false
             info: "„vorher“ zeigt eine Reihenfolge. Das Essen war vor dem Nachhausekommen."
+          - text: Der Igel aß den Kuchen.
+            correct: true
+            info: "Richtig. „hatte gegessen“ und „vorher“ zeigen: Das war vor dem Nachhausekommen der Tante."
         explanation: Der Kuchen war schon gegessen, als die Tante kam.
   - type: section
     id: regel

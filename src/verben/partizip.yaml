@@ -25,12 +25,12 @@ blocks:
         id: lied
         text: "„Ich habe ein Lied ___.“ (singen) Was passt?"
         options:
-          - text: gesungen
-            correct: true
-            info: "Richtig. „singen“ ist stark: ge- vorn, -en hinten, und i wird zu u."
           - text: gesingt
             correct: false
             info: "So bilden schwache Verben die Form: gespielt. „singen“ ist stark."
+          - text: gesungen
+            correct: true
+            info: "Richtig. „singen“ ist stark: ge- vorn, -en hinten, und i wird zu u."
           - text: gesangen
             correct: false
             info: "Fast. Der Vokal ist hier aber nicht a wie im Präteritum, sondern u."

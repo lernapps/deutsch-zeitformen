@@ -19,7 +19,7 @@ blocks:
       - type: text
         text: |
           Du kennst jetzt drei Formen eines Verbs: den Infinitiv, das Präteritum und das Partizip II. Zusammen heißen
-          sie die **Stammformen**. Bring sie in die richtige Reihenfolge:
+          sie die **Stammformen**. Welche Reihe stimmt? Prüf jede Form, bevor du wählst:
       - type: single-choice
         id: trinken-reihe
         text: Welche Reihe zeigt die Stammformen von „trinken“ richtig?
@@ -115,15 +115,15 @@ blocks:
         id: liegen
         text: "„Gestern ___ der Hund lange vor der Tür.“ (liegen) Was passt?"
         options:
-          - text: lag
-            correct: true
-            info: "Richtig: liegen, lag, gelegen. Der Vokal wechselt von ie zu a."
           - text: liegte
             correct: false
             info: "„liegen“ ist stark und hängt kein „-te“ an. Es ändert den Vokal."
           - text: gelegen
             correct: false
             info: "Das ist das Partizip II. Es steht nach „hat“ oder „ist“: Der Hund hat gelegen."
+          - text: lag
+            correct: true
+            info: "Richtig: liegen, lag, gelegen. Der Vokal wechselt von ie zu a."
         explanation: "Das Präteritum von „liegen“ heißt „lag“."
       - type: vue-component
         id: besondere-verben

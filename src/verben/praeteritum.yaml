@@ -24,15 +24,15 @@ blocks:
         id: toaster
         text: "„Gestern ___ der Toaster durch die Suppe.“ (schwimmen) Was passt in die Lücke?"
         options:
-          - text: schwamm
-            correct: true
-            info: "Richtig. „schwimmen“ ändert im Präteritum den Vokal: i wird zu a."
           - text: schwimmte
             correct: false
             info: "So klingt es bei Verben wie „spielen, spielte“. „schwimmen“ macht es anders: Es ändert den Vokal."
           - text: schwammte
             correct: false
             info: "Hier sind beide Wege gemischt: neuer Vokal und „-te“. „schwimmen“ ändert nur den Vokal."
+          - text: schwamm
+            correct: true
+            info: "Richtig. „schwimmen“ ändert im Präteritum den Vokal: i wird zu a."
         explanation: "Das Präteritum von „schwimmen“ heißt „schwamm“. Der Satz ist verrückt, aber die Form stimmt."
   - type: section
     id: regel
@@ -94,6 +94,23 @@ blocks:
             - { answer: ["schwach"], seed: 1 }
           rejected:
             - { answer: ["stark"], seed: 1 }
+      - type: multiple-choice
+        id: welche-stark
+        text: Welche dieser Verben sind stark?
+        options:
+          - text: "fliegen, flog"
+            correct: true
+            info: "ie wird zu o, kein „-te“: stark."
+          - text: "malen, malte"
+            correct: false
+            info: "Der Vokal bleibt, „-te“ hängt an: schwach."
+          - text: "finden, fand"
+            correct: true
+            info: "i wird zu a, kein „-te“: stark."
+          - text: "kochen, kochte"
+            correct: false
+            info: "Der Vokal bleibt, „-te“ hängt an: schwach."
+        explanation: Starke Verben ändern im Präteritum den Vokal und hängen kein „-te“ an.
       - type: generated
         id: praeteritum-waehlen
         given:
@@ -135,23 +152,6 @@ blocks:
             - { answer: ["suchte"], seed: 1 }
           rejected:
             - { answer: ["such"], seed: 1 }
-      - type: multiple-choice
-        id: welche-stark
-        text: Welche dieser Verben sind stark?
-        options:
-          - text: "finden, fand"
-            correct: true
-            info: "i wird zu a, kein „-te“: stark."
-          - text: "kochen, kochte"
-            correct: false
-            info: "Der Vokal bleibt, „-te“ hängt an: schwach."
-          - text: "fliegen, flog"
-            correct: true
-            info: "ie wird zu o, kein „-te“: stark."
-          - text: "malen, malte"
-            correct: false
-            info: "Der Vokal bleibt, „-te“ hängt an: schwach."
-        explanation: Starke Verben ändern im Präteritum den Vokal und hängen kein „-te“ an.
       - type: text
         text: |
           Jetzt kennst du die zwei Wege ins Präteritum. Auf der nächsten Seite bildest du die Form nach „ich habe“:

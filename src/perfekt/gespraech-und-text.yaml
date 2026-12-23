@@ -24,12 +24,12 @@ blocks:
         id: freundin
         text: Was sagst du eher, wenn du einer Freundin von gestern erzählst?
         options:
-          - text: Ich bin ins Kino gegangen.
-            correct: true
-            info: "Richtig. Im Gespräch erzählt man meist im Perfekt."
           - text: Ich ging ins Kino.
             correct: false
             info: "Das ist nicht falsch, klingt aber wie aus einem Buch. Im Gespräch nimmt man meist das Perfekt."
+          - text: Ich bin ins Kino gegangen.
+            correct: true
+            info: "Richtig. Im Gespräch erzählt man meist im Perfekt."
         explanation: Im Gespräch erzählt man Vergangenes meist im Perfekt.
   - type: section
     id: regel
@@ -100,6 +100,9 @@ blocks:
         id: wo-perfekt
         text: Wo erzählt man Vergangenes meist im Perfekt?
         options:
+          - text: in einem Bericht für die Schülerzeitung
+            correct: false
+            info: "Ein geschriebener Bericht steht im Präteritum."
           - text: in einem Telefongespräch
             correct: true
             info: "Im Gespräch erzählt man meist im Perfekt."
@@ -109,9 +112,6 @@ blocks:
           - text: in einer Sprachnachricht an einen Freund
             correct: true
             info: "Eine Sprachnachricht ist wie ein Gespräch: meist Perfekt."
-          - text: in einem Bericht für die Schülerzeitung
-            correct: false
-            info: "Ein geschriebener Bericht steht im Präteritum."
         explanation: "Gesprochen: meist Perfekt. Geschrieben und erzählend oder berichtend: meist Präteritum."
       - type: true-false
         id: perfekt-falsch

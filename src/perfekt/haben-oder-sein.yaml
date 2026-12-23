@@ -102,9 +102,6 @@ blocks:
         id: mit-sein
         text: Welche Verben bilden das Perfekt mit „sein“?
         options:
-          - text: rennen
-            correct: true
-            info: "Bewegung von einem Ort zum anderen: ist gerannt."
           - text: wachsen
             correct: true
             info: "Der Zustand ändert sich: ist gewachsen."
@@ -117,17 +114,20 @@ blocks:
           - text: bleiben
             correct: true
             info: "„bleiben“ bildet das Perfekt immer mit „sein“: ist geblieben."
+          - text: rennen
+            correct: true
+            info: "Bewegung von einem Ort zum anderen: ist gerannt."
         explanation: "Mit „sein“: Ortswechsel (rennen), Zustandsänderung (wachsen), dazu sein, bleiben, werden."
       - type: single-choice
         id: hat-gegangen
         text: "Tim sagt: „Ich habe in die Schule gegangen.“ Was stimmt?"
         options:
-          - text: Es heißt „Ich bin in die Schule gegangen“, weil Tim den Ort wechselt.
-            correct: true
-            info: "Richtig. Gehen von einem Ort zum anderen bildet das Perfekt mit „sein“."
           - text: Es ist richtig, weil „haben“ immer passt.
             correct: false
             info: "„haben“ passt nicht immer. Bei Bewegung von Ort zu Ort nimmt man „sein“."
+          - text: Es heißt „Ich bin in die Schule gegangen“, weil Tim den Ort wechselt.
+            correct: true
+            info: "Richtig. Gehen von einem Ort zum anderen bildet das Perfekt mit „sein“."
           - text: Es heißt „Ich habe in die Schule gegeht“.
             correct: false
             info: "„gehen“ ist stark: Das Partizip II heißt „gegangen“. Und das Hilfsverb ist „sein“."

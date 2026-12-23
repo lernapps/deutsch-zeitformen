@@ -104,15 +104,15 @@ blocks:
         id: futur2-bau
         text: Welcher Satz im Futur II ist richtig gebaut?
         options:
-          - text: Bis morgen Abend wird der Opa den Kuchen gebacken haben.
-            correct: true
-            info: "Richtig. „wird“ an zweiter Stelle, am Ende Partizip II und „haben“."
           - text: Bis morgen Abend wird der Opa den Kuchen haben gebacken.
             correct: false
             info: "Am Ende steht zuerst das Partizip II, dann „haben“: gebacken haben."
           - text: Bis morgen Abend wird der Opa den Kuchen backen haben.
             correct: false
             info: "Im Futur II steht das Partizip II (gebacken), nicht der Infinitiv."
+          - text: Bis morgen Abend wird der Opa den Kuchen gebacken haben.
+            correct: true
+            info: "Richtig. „wird“ an zweiter Stelle, am Ende Partizip II und „haben“."
         explanation: "Futur II: werden an zweiter Stelle, am Ende Partizip II und haben oder sein."
       - type: matching
         id: futur-formen

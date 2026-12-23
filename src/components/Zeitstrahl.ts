@@ -342,7 +342,10 @@ export function generate(seed: number, d: Props): Task {
       richtig = erlaubt.flatMap((x) => praedikatTexte(verb, x, p, n)).map(norm);
       const falsche: { antwort: string; art: string }[] = [];
       // Formen anderer Zeitformen: die geübten, dazu Präsens und Perfekt als häufige Verwechslung
-      for (const x of new Set([...(d.zeitformen as Zeitform[]), "praesens", "perfekt"] as Zeitform[]))
+      // Beim Wählen der Form nur geübte Zeitformen als Ablenker (keine, die die Seite noch nicht erklärt hat).
+      const andereZf =
+        eingabe === "form" ? (d.zeitformen as Zeitform[]) : [...(d.zeitformen as Zeitform[]), "praesens", "perfekt"];
+      for (const x of new Set(andereZf as Zeitform[]))
         if (!erlaubt.includes(x))
           for (const f of formen(x)) if (!richtig.includes(norm(f))) falsche.push({ antwort: f, art: "zeitform" });
       // Typische Fehler der Form: falsches Hilfsverb, Partizip nach falschem Muster
@@ -416,6 +419,9 @@ export function generate(seed: number, d: Props): Task {
       if (eingabe === "form") {
         const richtigeForm = formen(erlaubt.find((x) => d.zeitformen.includes(x)) ?? erlaubt[0] ?? "praesens")[0] ?? "";
         const ablenker = fehler.slice(0, 3).map((f) => f.antwort);
+        // Zu wenig Ablenker (schwaches Verb beim Jetzt): eine Form mit falscher Personalendung dazu.
+        for (const f of personen)
+          if (ablenker.length < 2 && !ablenker.some((a) => norm(a) === f) && norm(richtigeForm) !== f) ablenker.push(f);
         optionen = mische([richtigeForm, ...ablenker], seed).map((t) => ({ id: t, text: t }));
         richtig = optionen.map((o) => o.id).filter((t) => richtig.includes(norm(t)));
       }

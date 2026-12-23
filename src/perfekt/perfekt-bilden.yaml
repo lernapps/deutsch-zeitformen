@@ -93,12 +93,12 @@ blocks:
         id: rahmen
         text: Welcher Satz im Perfekt ist richtig gebaut?
         options:
-          - text: Der Opa hat gestern eine Suppe gekocht.
-            correct: true
-            info: "Richtig. „hat“ steht an zweiter Stelle, „gekocht“ am Ende: Die Verbform rahmt den Satz ein."
           - text: Der Opa hat gekocht gestern eine Suppe.
             correct: false
             info: "Das Partizip II gehört ans Ende des Satzes, nicht direkt hinter „hat“."
+          - text: Der Opa hat gestern eine Suppe gekocht.
+            correct: true
+            info: "Richtig. „hat“ steht an zweiter Stelle, „gekocht“ am Ende: Die Verbform rahmt den Satz ein."
           - text: Der Opa gestern eine Suppe gekocht hat.
             correct: false
             info: "In einem Aussagesatz steht „hat“ an zweiter Stelle, nicht am Ende."

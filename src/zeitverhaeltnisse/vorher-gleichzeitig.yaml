@@ -24,12 +24,12 @@ blocks:
         id: kuehlschrank
         text: "„Die Tomaten applaudierten, nachdem der Kühlschrank gesungen hatte.“ Was geschah zuerst?"
         options:
-          - text: Der Kühlschrank sang.
-            correct: true
-            info: "Richtig. „nachdem“ zeigt: Das Singen war zuerst fertig. Dann kam der Applaus."
           - text: Die Tomaten applaudierten.
             correct: false
             info: "„nachdem“ heißt: erst das eine, danach das andere. Zuerst kam, was nach „nachdem“ steht."
+          - text: Der Kühlschrank sang.
+            correct: true
+            info: "Richtig. „nachdem“ zeigt: Das Singen war zuerst fertig. Dann kam der Applaus."
           - text: Beides gleichzeitig.
             correct: false
             info: "Gleichzeitig wäre „während“. „nachdem“ zeigt eine Reihenfolge."

@@ -23,12 +23,12 @@ blocks:
         id: igel-tanzt
         text: "„Der Igel wird morgen tanzen.“ Wo liegt der Satz auf dem Strahl?"
         options:
-          - text: nach dem Jetzt
-            correct: true
-            info: "Richtig. „morgen“ und „wird tanzen“ zeigen beide in die Zukunft."
           - text: jetzt
             correct: false
             info: "Das Tanzen hat noch nicht angefangen: „morgen“."
+          - text: nach dem Jetzt
+            correct: true
+            info: "Richtig. „morgen“ und „wird tanzen“ zeigen beide in die Zukunft."
           - text: vor dem Jetzt
             correct: false
             info: "Nichts davon ist vorbei. „wird tanzen“ zeigt nach vorn."
@@ -101,15 +101,15 @@ blocks:
         id: futur-falsch
         text: "Mia schreibt: „Morgen werde ich mein Zimmer aufgeräumt.“ Was stimmt nicht?"
         options:
-          - text: "Nach „werde“ gehört der Infinitiv: aufräumen."
-            correct: true
-            info: "Richtig. Futur I ist „werden“ und der Infinitiv: Ich werde mein Zimmer aufräumen."
           - text: "„werde“ müsste „wird“ heißen."
             correct: false
             info: "Zu „ich“ passt „werde“. Der Fehler steckt im zweiten Teil."
           - text: Nichts, der Satz ist richtig.
             correct: false
             info: "„aufgeräumt“ ist ein Partizip II. Ins Futur I gehört der Infinitiv."
+          - text: "Nach „werde“ gehört der Infinitiv: aufräumen."
+            correct: true
+            info: "Richtig. Futur I ist „werden“ und der Infinitiv: Ich werde mein Zimmer aufräumen."
         explanation: "Im Futur I steht nach „werden“ der Infinitiv, nicht das Partizip II."
       - type: true-false
         id: praesens-zukunft

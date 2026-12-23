@@ -24,15 +24,15 @@ blocks:
         id: morgen-ente
         text: "„Morgen fliegt die Ente nach Paris.“ Wann fliegt die Ente?"
         options:
-          - text: nach dem Jetzt
-            correct: true
-            info: "Richtig. „morgen“ zeigt nach rechts. Das Präsens kann mit einer Zeitangabe Späteres ausdrücken."
           - text: jetzt
             correct: false
             info: "Die Verbform ist Präsens, aber „morgen“ sagt: noch nicht jetzt."
           - text: vor dem Jetzt
             correct: false
             info: "„fliegt“ ist kein Präteritum, und „morgen“ liegt nicht in der Vergangenheit."
+          - text: nach dem Jetzt
+            correct: true
+            info: "Richtig. „morgen“ zeigt nach rechts. Das Präsens kann mit einer Zeitangabe Späteres ausdrücken."
         explanation: Die Zeitangabe „morgen“ legt das Präsens nach rechts, in die Zukunft.
   - type: section
     id: regel
@@ -123,6 +123,9 @@ blocks:
         id: immer-saetze
         text: Welche Sätze sagen, was immer gilt oder immer wieder passiert?
         options:
+          - text: Gerade putzt Paul sein Fahrrad.
+            correct: false
+            info: "„gerade“ meint jetzt, einmal."
           - text: Die Erde dreht sich um die Sonne.
             correct: true
             info: Das gilt zu jeder Zeit.
@@ -132,9 +135,6 @@ blocks:
           - text: Morgen putzt Paul sein Fahrrad.
             correct: false
             info: "„morgen“ meint einmal, später."
-          - text: Gerade putzt Paul sein Fahrrad.
-            correct: false
-            info: "„gerade“ meint jetzt, einmal."
         explanation: Was zu jeder Zeit gilt oder sich regelmäßig wiederholt, liegt auf dem Band „immer“.
       - type: text
         text: |

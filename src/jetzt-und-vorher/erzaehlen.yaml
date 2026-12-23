@@ -24,15 +24,15 @@ blocks:
         id: welcher-anfang
         text: Welcher Anfang klingt wie eine aufgeschriebene Geschichte?
         options:
-          - text: "„Es war einmal ein Igel. Er wohnte in einem Garten.“"
-            correct: true
-            info: "Richtig. „war“ und „wohnte“ sind Präteritum, die Zeitform für Geschichten."
           - text: "„Es ist einmal ein Igel. Er wohnt in einem Garten.“"
             correct: false
             info: "Das ist Präsens. „Es ist einmal“ sagt man nicht, wenn man von früher erzählt."
           - text: "„Es war einmal ein Igel. Er wohnt in einem Garten.“"
             correct: false
             info: "Hier springt die Geschichte vom Präteritum ins Präsens. Bleib in einer Zeitform."
+          - text: "„Es war einmal ein Igel. Er wohnte in einem Garten.“"
+            correct: true
+            info: "Richtig. „war“ und „wohnte“ sind Präteritum, die Zeitform für Geschichten."
         explanation: Geschichten schreibt man im Präteritum und bleibt dann dabei.
   - type: section
     id: regel

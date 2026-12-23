@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -39,6 +39,8 @@ Orchestrator.
 - Recherche- und Plan-Checkpoint: Der Auftrag des Orchestrators ist Recherche und Plan zugleich (Prüfer, vier Fragen,
   Funde beheben, PR, melden). Neue Inhalte kommen nicht dazu, die Inhaltsmethode der ersten Version gilt. Der einzige
   Halt ist die Meldung mit dem PR; dort wartet die Arbeit auf Freigabe. (guess)
+- `scope` ab jetzt in `app.yaml` und auf jeder Seite: nötig für die offenen Aufgaben (der Tutor beurteilt sie nach dem
+  scope).
 - Kartenänderung #1597 (`tempus-futur` baut auf `tempus-perfekt-plusquamperfekt` auf): Kapitel „Perfekt“ steht schon vor
   „Futur“, `lernapps check` besteht. Keine Änderung nötig.
 
@@ -92,21 +94,26 @@ Orchestrator.
 - [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] (skipped: Keine neue Komponente; Änderungen an bestehenden Komponenten stehen unter Content method) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] (skipped: Der Orchestrator hat Umfang und Ablauf vorgegeben; Rückfragen nicht nötig) Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator, vom Creator gewünscht: Funde der Fable-Prüfung auf work beheben; Funde an Vorlage, Werkzeug oder Karte melden; Vorschau-PR, nicht mergen.
 
 ### Content method
 
-<!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
-cannot. Something new goes into the guide in the slice that adds it. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+- Muster des Leitfadens bleiben: Zeitstrahl (platz, zeitform, reihenfolge), Verbtabelle, Fehlertext, generated mit
+  gemischter Reihenfolge, Pflichtfrage zum typischen Fehler.
+- Neu im Zeitstrahl, Modus `reihenfolge`: ein gutes Drittel der Aufgaben sind zwei Sätze ohne Konjunktion, einer im
+  Plusquamperfekt; „als“ kommt auch mit Plusquamperfekt. Das Kind muss die Zeitform lesen, nicht nur die Konjunktion.
+- Neu in der Verbtabelle: Prop `ohne` (Verben, die ohne Satz zwei Formen haben). Neue Daten `falschformen.yaml`:
+  typische falsche Formen starker Verben als Ablenker für `generated`.
+- Neu: `open-task` am Ende der Kapitel 2 bis 5 (eigener Text mit Checkliste und Musterlösung); dafür `scope` auf
+  jeder Seite und in `app.yaml`.
+- Vorwissen: unverändert wie in Plan 01.
 
 ## Code
 
@@ -119,16 +126,16 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] (skipped: Branch work laut Auftrag des Orchestrators; Plan dort committet) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] (skipped: Update kam mit dem Merge von main (tooling 0.26.7, app-templates 0.45.5); check ohne Fund) Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Slice 1 Komponenten (A1, A7, A8, A9, A10, A13, A14, A18, A20): Fehler in Zeitstrahl, Verbtabelle, Fehlertext, Satzbaukasten-Erweiterung und Daten beheben, mit Tests. Ich selbst; parallel schreibt ein Sub-Agent nur die scope-Felder (Slice 4a).
-- [ ] Slice 2 Auswahlfragen (A2, A5, A6, A17, A19, A20): Positionen der richtigen Optionen verteilen, Ablenker aus demselben Verb, Zuordnungen und Texte korrigieren. Ich selbst, nach Slice 1.
+- [x] Slice 1 Komponenten (A1, A7, A8, A9, A10, A13, A14, A18, A20): Fehler in Zeitstrahl, Verbtabelle, Fehlertext, Satzbaukasten-Erweiterung und Daten beheben, mit Tests. Ich selbst; parallel schreibt ein Sub-Agent nur die scope-Felder (Slice 4a).
+- [x] Slice 2 Auswahlfragen (A2, A5, A6, A17, A19, A20): Positionen der richtigen Optionen verteilen, Ablenker aus demselben Verb, Zuordnungen und Texte korrigieren. Ich selbst, nach Slice 1.
 - [ ] Slice 3 Übungen schärfen (A4, A11, A12, A15, A16): Perfekt oder Präteritum als Entscheidung, Futur-I-Auftrag, Gebrauch der Zukunft, fehlende Erklärungen. Ich selbst.
 - [ ] Slice 4 Offene Aufgaben (A3): scope in app.yaml und auf jeder Seite (4a, Sub-Agent), je Kapitel 2 bis 5 am Ende eine open-task mit Punkten und Musterlösung (ich).
 <!-- tasks: slices (4 added): one per competency, as written in Plan -->

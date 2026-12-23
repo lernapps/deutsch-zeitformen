@@ -108,6 +108,9 @@ blocks:
         id: geschichte-pruefen
         text: "Eine Geschichte steht im Präteritum. Welche dieser Sätze passen hinein?"
         options:
+          - text: Danach essen alle zusammen.
+            correct: false
+            info: "„essen“ ist Präsens. In der Geschichte hieße es „aßen“."
           - text: Der Opa kochte eine Suppe.
             correct: true
             info: "„kochte“ ist Präteritum."
@@ -117,9 +120,6 @@ blocks:
           - text: Vorher hatte er Tomaten gekauft.
             correct: true
             info: "Plusquamperfekt für das, was vorher war: Das passt."
-          - text: Danach essen alle zusammen.
-            correct: false
-            info: "„essen“ ist Präsens. In der Geschichte hieße es „aßen“."
         explanation: Präteritum und, für das Frühere, Plusquamperfekt passen in eine Geschichte im Präteritum.
       - type: text
         text: |
