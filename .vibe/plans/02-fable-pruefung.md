@@ -51,6 +51,9 @@ Orchestrator.
   „Hydration attribute mismatch“, Server `<übung>--0-form`, Client `aufgabe-a<n>-0-form`; der Produktions-Build
   schweigt. Fund an der Vorlage, bleibt gemeldet), Ereignis `reset` für Komponenten mit eigenem „Zurücksetzen“,
   Baustein „Annotated text“. Für diese Prüfung zählt nur der erste Punkt; ich prüfe ihn im Browser.
+- Fable-Bericht: 20 Funde an der App (A1–A20), 3 an Vorlage und Werkzeug (B1–B3); alle A behoben bis auf die im
+  Vorschau-PR #7 unter „Was offen bleibt“ genannten Teile. Danach Lernenden- und Fachprüfung der geänderten Seiten,
+  Funde behoben.
 - Keine neuen Kompetenzen. Umfang: Funde des Fable-Prüfers an den 19 Seiten, den Komponenten und den Daten.
 
 ## Explore
@@ -159,7 +162,7 @@ Orchestrator.
 
 - [x] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
 - [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
