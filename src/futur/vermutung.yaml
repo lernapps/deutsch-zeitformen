@@ -123,6 +123,31 @@ blocks:
             correct: false
             info: "Dafür bräuchte man das Futur II (wird geschlafen haben). Hier steht das Futur I."
         explanation: "Futur I mit „wohl“ und „jetzt“: eine Vermutung über das Jetzt."
+      - type: open-task
+        id: plan-und-vermutung
+        task: |
+          Schreib zwei Sätze über morgen: was du vorhast, im Futur I. Schreib dann einen Satz mit „wohl“, der etwas
+          über jetzt vermutet, zum Beispiel über ein Tier oder einen Menschen, den du gerade nicht siehst.
+        points:
+          - {
+              text: "Die Sätze über morgen haben „werden“ an zweiter Stelle und den Infinitiv am Ende.",
+              source: /futur/futur-eins/#regel,
+            }
+          - {
+              text: "Die Sätze über morgen haben eine Zeitangabe der Zukunft (morgen, bald …).",
+              source: /futur/vermutung/#regel,
+            }
+          - {
+              text: "Die Vermutung hat „wohl“ und spricht über jetzt, mit „jetzt“ oder „gerade“.",
+              source: /futur/vermutung/#regel,
+            }
+          - {
+              text: "„werden“ passt zur Person (ich werde, du wirst, er wird).",
+              source: /futur/wiederholung/#selbstcheck,
+            }
+        solution: |
+          Morgen werde ich mit meinem Bruder Fußball spielen. Danach werden wir Pizza essen. Gerade wird mein Hund
+          wohl auf dem Sofa schlafen.
       - type: text
         text: |
           Geschafft: Du kennst alle sechs Zeitformen und ihre Plätze. Im letzten Kapitel legst du zwei Geschehen auf

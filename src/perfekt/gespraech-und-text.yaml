@@ -111,6 +111,25 @@ blocks:
         text: "Stimmt das? „Ich bin gestern ins Kino gegangen“ ist in einer Geschichte ein Fehler, weil es auf einem anderen Platz liegt als „Ich ging ins Kino“."
         answer: false
         explanation: "Beide Sätze liegen am selben Platz. In einer Geschichte nimmt man meist das Präteritum, aber nicht wegen des Platzes, sondern wegen des Gebrauchs."
+      - type: open-task
+        id: zweimal-erzaehlen
+        task: |
+          Erzähl ein Erlebnis von gestern zweimal, in je zwei oder drei Sätzen. Erst als Sprachnachricht an eine
+          Freundin, dann als Bericht für die Schülerzeitung.
+        points:
+          - {
+              text: "Die Sprachnachricht steht im Perfekt (war und hatte dürfen bleiben).",
+              source: /perfekt/gespraech-und-text/#regel,
+            }
+          - { text: "Der Bericht steht ganz im Präteritum.", source: /perfekt/gespraech-und-text/#regel }
+          - {
+              text: "Im Perfekt passt das Hilfsverb: „sein“ bei Ortswechsel und Veränderung, sonst „haben“.",
+              source: /perfekt/haben-oder-sein/#regel,
+            }
+          - { text: "Das Partizip II steht am Ende des Satzes.", source: /perfekt/perfekt-bilden/#regel }
+        solution: |
+          Sprachnachricht: „Hey, ich bin gestern auf den Turm geklettert! Oben habe ich ein Eis gegessen. Es war
+          super.“ Bericht: Gestern kletterte die Klasse auf den Turm. Oben aß jedes Kind ein Eis. Alle waren froh.
       - type: text
         text: |
           Geschafft: Du kennst jetzt alle Plätze links vom Jetzt. Im nächsten Kapitel geht es nach rechts, in die

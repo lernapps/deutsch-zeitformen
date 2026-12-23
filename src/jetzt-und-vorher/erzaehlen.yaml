@@ -134,6 +134,29 @@ blocks:
             correct: true
             info: "Richtig. Die Rede in den Anführungszeichen darf im Präsens stehen, „sagte“ steht im Präteritum."
         explanation: "Der Erzähler bleibt im Präteritum. Nur was eine Figur in Anführungszeichen sagt, darf im Präsens stehen."
+      - type: open-task
+        id: eigene-geschichte
+        task: |
+          Schreib eine kleine Geschichte mit vier Sätzen. Sie darf verrückt sein, zum Beispiel über einen Toaster, der
+          schwimmen lernt. Fang so an: „Gestern …“. Prüf danach jedes Verb mit der Checkliste.
+        points:
+          - { text: "Jeder Satz hat ein Verb im Präteritum.", source: /jetzt-und-vorher/erzaehlen/#regel }
+          - {
+              text: "Starke Verben haben einen neuen Vokal (lief), schwache ein „-te“ (kochte).",
+              source: /verben/praeteritum/#regel,
+            }
+          - {
+              text: "Die Endung passt zur Person (du liefst, wir liefen).",
+              source: /jetzt-und-vorher/konjugieren/#regel,
+            }
+          - {
+              text: "Nur wörtliche Rede in Anführungszeichen steht im Präsens.",
+              source: /jetzt-und-vorher/erzaehlen/#regel,
+            }
+        solution: |
+          Gestern wachte der Toaster früh auf. Er sprang vom Küchentisch und lief zum See. Dort sah er eine Ente. Sie
+          rief: „Ich zeige dir das Schwimmen!“ Alle Verben des Erzählers stehen im Präteritum: wachte, sprang, lief,
+          sah, rief. Nur „zeige“ steht im Präsens, weil die Ente es sagt.
       - type: text
         text: |
           Geschafft: Präsens und Präteritum hast du jetzt sicher. Im nächsten Kapitel kommen zwei Zeitformen dazu, die

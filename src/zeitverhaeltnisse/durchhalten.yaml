@@ -121,6 +121,24 @@ blocks:
             correct: true
             info: "Plusquamperfekt für das, was vorher war: Das passt."
         explanation: Präteritum und, für das Frühere, Plusquamperfekt passen in eine Geschichte im Präteritum.
+      - type: open-task
+        id: geschichte-rueckblick
+        task: |
+          Schreib eine Geschichte mit drei oder vier Sätzen im Präteritum. Ein Satz soll mit „nachdem“ erzählen, was
+          vorher geschehen war.
+        points:
+          - { text: "Die Geschichte bleibt im Präteritum.", source: /zeitverhaeltnisse/durchhalten/#regel }
+          - {
+              text: "Was vorher geschehen war, steht im Plusquamperfekt (hatte oder war und Partizip II).",
+              source: /zeitverhaeltnisse/zeitformen-paare/#regel,
+            }
+          - {
+              text: "Im Nebensatz mit „nachdem“ steht die Personalform ganz am Ende: nachdem er gegessen hatte.",
+              source: /zeitverhaeltnisse/zeitformen-paare/#regel,
+            }
+        solution: |
+          Der Opa kam spät nach Hause. Nachdem er den ganzen Tag gearbeitet hatte, war er müde. Er setzte sich aufs
+          Sofa und schlief sofort ein.
       - type: text
         text: |
           Geschafft! Du kennst alle sechs Zeitformen, ihre Plätze auf dem Zeitstrahl und wie du sie zusammen benutzt.
