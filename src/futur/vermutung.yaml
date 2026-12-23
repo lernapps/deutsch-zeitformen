@@ -48,6 +48,9 @@ blocks:
 
           Die **Zeitangabe** entscheidet mit: Steht „morgen“ oder „nächste Woche“ im Satz, geht es um später, auch mit
           „wohl“: „Morgen wird es wohl regnen.“ Steht „jetzt“ oder „gerade“ im Satz, geht es um jetzt.
+
+          Oft kommt noch **schon** dazu: „wohl schon“, „sicher schon“. Es zeigt: Das ist jetzt schon so, oder es ist
+          schon geschehen.
       - type: table
         caption: Zukunft oder Vermutung?
         header: [Satz, Signal, Platz]
@@ -126,8 +129,9 @@ blocks:
       - type: open-task
         id: plan-und-vermutung
         task: |
-          Schreib zwei Sätze über morgen: was du vorhast, im Futur I. Schreib dann einen Satz mit „wohl“, der etwas
-          über jetzt vermutet, zum Beispiel über ein Tier oder einen Menschen, den du gerade nicht siehst.
+          Schreib zwei Sätze über morgen: was du vorhast, im Futur I, mit einer Zeitangabe wie „morgen“ oder „bald“.
+          Schreib dann einen Satz mit „gerade“ oder „jetzt“ und „wohl“, der etwas vermutet, zum Beispiel über ein Tier
+          oder einen Menschen, den du gerade nicht siehst.
         points:
           - {
               text: "Die Sätze über morgen haben „werden“ an zweiter Stelle und den Infinitiv am Ende.",

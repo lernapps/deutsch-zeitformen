@@ -22,7 +22,7 @@ blocks:
           Kino gegangen“? Beides liegt vor dem Jetzt. Aber es klingt verschieden.
       - type: single-choice
         id: freundin
-        text: Was sagst du eher, wenn du einer Freundin von gestern erzählst?
+        text: Welcher Satz klingt wie ein Gespräch, wenn man einer Freundin von gestern erzählt?
         options:
           - text: Ich ging ins Kino.
             correct: false

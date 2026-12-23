@@ -7,8 +7,8 @@ pages: [zeitstrahl, konjugieren, gebrauch, erzaehlen]
 selfAssessment:
   pages:
     - exercises:
+        - /jetzt-und-vorher/zeitstrahl/#strahl-einstieg
         - /jetzt-und-vorher/zeitstrahl/#strahl-form
-        - /jetzt-und-vorher/zeitstrahl/#strahl-zeitform
     - exercises:
         - /jetzt-und-vorher/konjugieren/#tabelle-praeteritum
         - /jetzt-und-vorher/konjugieren/#strahl-person

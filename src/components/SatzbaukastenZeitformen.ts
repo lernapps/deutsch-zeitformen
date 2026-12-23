@@ -437,10 +437,12 @@ export function mitZeitangabe(satz: Satz, angabe: Zeitangabe): Satz {
   };
   const fi = t.karten.findIndex((k) => k.woerter.includes(t.finit));
   if (angabe.signal) {
-    // Hinter dem finiten Verb, aber hinter einem Pronomen als Subjekt: „werde ich sicher“, nicht „werde sicher ich“.
+    // Hinter dem finiten Verb, aber hinter einem Subjekt ohne unbestimmten Artikel: „werde ich sicher“, „werden die
+    // Hunde sicher“; vor einem unbestimmten: „wird wohl ein Hund“.
     const nach = t.karten[fi + 1];
-    const pronomen = nach?.rolle === "subjekt" && nach.woerter.length === 1 && nach.woerter[0]?.wortart === "pronomen";
-    t.karten.splice(fi + (pronomen ? 2 : 1), 0, karte);
+    const erstes = nach?.woerter[0];
+    const dahinter = nach?.rolle === "subjekt" && !(erstes?.wortart === "artikel" && /^ein/i.test(erstes.text));
+    t.karten.splice(fi + (dahinter ? 2 : 1), 0, karte);
   } else if (fi === 1) {
     const [erstes] = t.karten.splice(0, 1);
     t.karten.unshift(karte);

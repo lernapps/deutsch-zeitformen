@@ -37,10 +37,7 @@
 - { id: fester.platz, text: Der Platz ist markiert }
 - { id: gewaehlt, text: gewählt }
 - { id: eingabe.form, text: Verbform }
-- {
-    id: eingabe.hinweis,
-    text: "Hat die Form zwei Teile, schreib beide in das Feld, der Reihe nach wie im Satz, mit einem Leerzeichen dazwischen.",
-  }
+- { id: eingabe.hinweis, text: "Hat die Form zwei Teile, schreib beide in das Feld, mit einem Leerzeichen dazwischen." }
 - { id: luecke, text: Lücke }
 
 # Aufträge

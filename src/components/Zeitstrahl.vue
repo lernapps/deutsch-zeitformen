@@ -291,10 +291,10 @@ const tab = (liste: string[], x: string) =>
         autocomplete="off"
         autocapitalize="off"
         spellcheck="false"
-        :aria-describedby="task.mehrteilig ? `${id}-hinweis` : undefined"
+        :aria-describedby="task.mehrteilig || task.hinweis ? `${id}-hinweis` : undefined"
         @input="melde"
       />
-      <p v-if="task.mehrteilig" :id="`${id}-hinweis`" class="zs-hinweis">{{ t("eingabe.hinweis") }}</p>
+      <p v-if="task.mehrteilig || task.hinweis" :id="`${id}-hinweis`" class="zs-hinweis">{{ t("eingabe.hinweis") }}</p>
     </div>
   </div>
 </template>

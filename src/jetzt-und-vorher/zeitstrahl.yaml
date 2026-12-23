@@ -138,29 +138,6 @@ blocks:
             correct: true
             info: "„schlief“ ist Präteritum von „schlafen“: neuer Vokal. Vor dem Jetzt."
         explanation: Schlief, kochte und fanden stehen im Präteritum. Auch ohne Zeitangabe liegen diese Sätze vor dem Jetzt.
-      - type: vue-component
-        id: strahl-zeitform
-        component: Zeitstrahl
-        props:
-          modus: zeitform
-          eingabe: tippen
-          plaetze: [vergangen, jetzt]
-          zeitformen: [praesens, praeteritum]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: "lachte", seed: 1 }
-          rejected:
-            - { answer: "lacht", seed: 1 }
       - type: single-choice
         id: fehler-finden
         text: "„Gestern singt die Ente im Garten.“ Was stimmt an dem Satz nicht?"

@@ -109,6 +109,8 @@ export interface Task {
   subjekt: string;
   /** Modus zeitform, tippen: Kann die richtige Form zwei Teile haben? */
   mehrteilig: boolean;
+  /** Den Hinweis zur Eingabe zeigen, auch wenn die Lücke einteilig ist (wechselnde Situation). */
+  hinweis?: boolean;
   /** Modus zeitform, tippen: die Formen der geübten Zeitformen, die die Lösung zeigt. */
   anzeige: string[];
   /** Modus zeitform, tippen: Formen derselben Zeitform in anderen Personen (klein). */
@@ -225,7 +227,9 @@ function plaetzeFuer(z: Zeitform, offen: Platz[], vermutung: boolean): Platz[] {
 export function generate(seed: number, d: Props): Task {
   if (d.modus === "reihenfolge") return generateReihenfolge(seed, d);
   if (d.modus === "zeitform" && d.gefuege) return generateGefuege(seed, d);
-  if (d.textsorte === "wechsel")
+  // Wechselnde Situation: eine Lücke für die ganze Form, sonst verriete die Zahl der Lücken die Zeitform.
+  const wechsel = d.textsorte === "wechsel";
+  if (wechsel)
     d = { ...d, textsorte: zufall(Math.imul(seed, 374761393) ^ 59).zahl() < 0.5 ? "geschichte" : "gespraech" };
   const z = zufall(Math.imul(seed, 2654435761) ^ 977);
   const lex = lexZeit(d);
@@ -423,7 +427,8 @@ export function generate(seed: number, d: Props): Task {
         schwach,
         bekannt: [...bekannt],
         // zwei Lücken, wenn der Satz selbst eine zweiteilige Form hat (Perfekt, Plusquamperfekt, Futur)
-        mehrteilig: zeitform !== "praesens" && zeitform !== "praeteritum",
+        mehrteilig: !wechsel && zeitform !== "praesens" && zeitform !== "praeteritum",
+        hinweis: wechsel,
         anzeige: (geuebt.length > 0 ? geuebt : erlaubt).flatMap((x) => praedikatTexte(verb, x, p, n)),
         nurPraeteritum: platz === "vergangen" && !d.zeitformen.includes("perfekt") && !d.textsorte,
         textsorte: d.textsorte ?? "",
@@ -788,6 +793,14 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   const a = norm(answer);
   if (f?.art === "praeteritum" || task.schwach.includes(a)) return text(props, "grund.praeteritum", werte);
   if (task.personen.includes(a)) return text(props, "grund.person", werte);
+  // Ein starkes Verb wie ein schwaches gebildet („fliegte“, „hat gefallt“): Meldung zur Form, nicht „anderes Verb“.
+  const stamm = task.verb.replace(/e?n$/, "");
+  if (task.schwach.length > 0 && stamm.length > 2) {
+    const woerter = a.split(" ");
+    if (woerter.some((w) => w.startsWith(`ge${stamm}`) && w.endsWith("t"))) return text(props, "grund.partizip", werte);
+    if (woerter.some((w) => w.startsWith(stamm) && /te(st|n|t)?$/.test(w)))
+      return text(props, "grund.praeteritum", werte);
+  }
   if (task.optionen.length === 0 && task.bekannt.length > 0 && !a.split(" ").some((w) => task.bekannt.includes(w)))
     return text(props, "grund.anderesverb", werte);
   if (task.gesucht) return text(props, "grund.form.gesucht", werte);
