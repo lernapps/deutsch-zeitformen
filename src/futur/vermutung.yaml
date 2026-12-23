@@ -2,6 +2,15 @@
 title: Futur für eine Vermutung
 description: "„Der Igel wird wohl schon schlafen“: Futur I und II mit „wohl“ oder „sicher“ drücken eine Vermutung aus."
 competencies: [tempus-futur]
+scope: |
+  Futur I und Futur II drücken nicht nur Zukunft aus, sondern oft eine Vermutung; dann steht meist ein Signalwort wie
+  „wohl“ oder „sicher“ dabei. Futur I mit „wohl“ ist eine Vermutung über jetzt („Der Igel wird wohl schon schlafen“,
+  „Die Ente wird sicher schon zu Hause sein“). Futur II mit „wohl“ ist eine Vermutung über etwas, das vor dem Jetzt
+  liegt („Der Opa wird wohl den Kuchen gegessen haben“). Zeitangaben wie „morgen“, „nächstes Jahr“, „bis Montag“ zeigen
+  dagegen echte Zukunft. Die Probe: Spricht der Satz über später oder vermutet er etwas über jetzt? Typischer Fehler:
+  Futur immer als Zukunft lesen. Bei der offenen Aufgabe schreibt das Kind einen Plan für morgen im Futur I und eine
+  Vermutung mit „wohl“. Gut ist: „werden“ passend zur Person, der Infinitiv am Satzende, und die Vermutung enthält
+  „wohl“ und meint jetzt oder Vergangenes, nicht später.
 blocks:
   - type: section
     id: einstieg

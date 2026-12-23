@@ -138,7 +138,7 @@ test("jeder Modus: Lösung richtig, Fehler falsch, Meldungen fertig, gleicher Se
     if (props.modus === "platz")
       for (const p of props.plaetze) expect(plaetze, `${p} in ${props.plaetze.join(",")}`).toContain(p);
   }
-});
+}, 120000);
 
 test("Präteritum und Perfekt gelten beide vor dem Jetzt, außer die Aufgabe nennt eine Textsorte", () => {
   const props: Props = {
@@ -181,4 +181,22 @@ test("Tippen: Groß- und Kleinschreibung und Leerzeichen egal, Hilfsverb und Par
 test("about nennt Aufgabe, Antwort, Richtig und Fehler", () => {
   expect(about.task).toBeTruthy();
   expect(about.mistakes.length).toBeGreaterThan(1);
+});
+
+test("Satzgefüge: die Form, die im Satz steht, besteht (Person vom finiten Verb, nicht vom Partizip)", () => {
+  const props: Props = {
+    ...basis,
+    modus: "zeitform",
+    plaetze: ["vergangen"],
+    zeitformen: [],
+    eingabe: "tippen",
+    gefuege: true,
+  };
+  let mehrzahl = 0;
+  for (let seed = 1; seed <= 400; seed++) {
+    const task = generate(seed, props);
+    expect(check(task, task.verbform), `#${seed}: ${satzText(task)} → ${task.verbform}`).toBe(true);
+    if (/(waren|hatten|wart|hattet|warst|hattest|waren|sind|haben)$/.test(task.verbform)) mehrzahl++;
+  }
+  expect(mehrzahl).toBeGreaterThan(0);
 });

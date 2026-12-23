@@ -54,9 +54,10 @@
 - { id: auftrag.form, text: "Der Platz ist markiert. Welche Form von „{verb}“ passt in die Lücke?" }
 - { id: auftrag.tippen, text: "Der Platz ist markiert. Schreib die passende Form von „{verb}“ in die Lücke." }
 - { id: auftrag.gefuege, text: "Welche Form von „{verb}“ passt in die Lücke? Schreib sie auf." }
+- { id: auftrag.reihenfolge, text: "„{neben}“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „{haupt}“?" }
 - {
-    id: auftrag.reihenfolge,
-    text: "Wann geschah „{neben}“, verglichen mit „{haupt}“: vorher, gleichzeitig oder nachher?",
+    id: auftrag.reihenfolge.paar,
+    text: "Hier fehlt eine Konjunktion. Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten?",
   }
 
 # Meldungen bei falscher Antwort (reason)
@@ -91,6 +92,10 @@
 - {
     id: grund.reihenfolge.gleichzeitig,
     text: "Lies „{konjunktion}“ genau: Zeigt es eine Reihenfolge, oder laufen beide Geschehen zur selben Zeit?",
+  }
+- {
+    id: grund.reihenfolge.zeitform,
+    text: "Schau auf die Zeitformen: „{angabe}“ ist Plusquamperfekt. Was im Plusquamperfekt steht, war schon fertig, als das andere geschah. Welches Geschehen war also zuerst?",
   }
 - {
     id: grund.reihenfolge.vorher,
@@ -180,7 +185,11 @@
 - { id: fehlertext.keine, text: "Tipp zuerst ein Wort an, das nicht passt." }
 - {
     id: fehlertext.richtig,
-    text: "Satz {satz}: „{wort}“ ist richtig so. Gesucht sind Verben, die nicht im {zeitform} stehen. Tipp „{wort}“ noch einmal an.",
+    text: "Satz {satz}: „{wort}“ passt so. Gesucht sind Verben, die nicht zur Zeitform der Geschichte ({zeitform}) passen. Tipp „{wort}“ noch einmal an.",
+  }
+- {
+    id: fehlertext.richtig.fest,
+    text: "Satz {satz} erzählt, was vorher schon geschehen war. Dort passt das Plusquamperfekt, „{wort}“ bleibt so. Tipp es noch einmal an und such weiter.",
   }
 - {
     id: fehlertext.leer,
@@ -244,7 +253,7 @@
 - { id: verbtabelle.grund.ge, text: "Das Partizip II von „{verb}“ beginnt mit „ge-“. Sprich: Ich habe …" }
 - {
     id: verbtabelle.grund.ohnege,
-    text: "Verben auf „-ieren“ und Verben, die mit be-, emp-, ent-, er-, ge-, miss-, ver- oder zer- beginnen, bekommen kein zusätzliches „ge-“.",
+    text: "Verben auf „-ieren“ und Verben mit der Vorsilbe be-, emp-, ent-, er-, ge-, miss-, ver- oder zer- bekommen kein zusätzliches „ge-“.",
   }
 - {
     id: verbtabelle.grund.stark.en,
@@ -289,7 +298,7 @@
   }
 - {
     id: verbtabelle.grund.endung.praeteritum.2.sg,
-    text: "Bei „du“ hängt im Präteritum „-st“ an: du spieltest, du sangst. Nach d und t: „-est“ (du fandest). Nach s, ß, z, x, sch meist auch: du lasest, du wuchsest.",
+    text: "Bei „du“ hängt im Präteritum „-st“ an: du spieltest, du sangst. Nach d, t, s, ß, z, x, sch darf ein „e“ davor stehen: du fandest, du lasest.",
   }
 - {
     id: verbtabelle.grund.endung.praeteritum.3.sg,

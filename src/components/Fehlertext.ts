@@ -32,6 +32,8 @@ export interface Task {
   auftrag: string;
   woerter: Wort[];
   stellen: Stelle[];
+  /** Sätze (ab 1), die mit Absicht in einer anderen Zeitform stehen (z. B. Plusquamperfekt mit „vorher“). */
+  feste?: number[];
   /** Platzhalter für die Meldungen, die für den ganzen Text gelten (z. B. {zeitform}). */
   werte: Record<string, string>;
 }
@@ -89,7 +91,8 @@ function zeitformText(seed: number, d: Props): Task {
   const fehlerZahl = umsetzen
     ? anzahl - 1 - Object.keys(fest).length
     : 1 + z.ganz(Math.max(1, Math.min(2, d.fehler ?? 2)));
-  const r = fehlertext(saetze, { richtig, falsch, anzahl: fehlerZahl, seed, fest }, lex);
+  // Beim Fehler-Suchen darf auch der erste Satz falsch sein, sonst lernt man: „der erste stimmt immer“.
+  const r = fehlertext(saetze, { richtig, falsch, anzahl: fehlerZahl, seed, fest, ersterDarf: !umsetzen }, lex);
   const woerter = ausSaetzen(r.saetze);
   // Index des ersten Wortes jedes Satzes
   const start: number[] = [];
@@ -115,6 +118,7 @@ function zeitformText(seed: number, d: Props): Task {
     }),
     woerter,
     stellen,
+    feste: Object.keys(fest).map((i) => Number(i) + 1),
     werte: { zeitform: text(d, `zeitform.${richtig}`) },
   };
 }
@@ -147,7 +151,8 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   for (const a of answer) {
     if (!task.stellen.some((s) => s.wort === a.wort)) {
       const w = task.woerter[a.wort];
-      return text(props, "fehlertext.richtig", { ...task.werte, satz: String(w?.satz ?? ""), wort: w?.text ?? "" });
+      const id = task.feste?.includes(w?.satz ?? 0) ? "fehlertext.richtig.fest" : "fehlertext.richtig";
+      return text(props, id, { ...task.werte, satz: String(w?.satz ?? ""), wort: w?.text ?? "" });
     }
   }
   for (const s of task.stellen) {

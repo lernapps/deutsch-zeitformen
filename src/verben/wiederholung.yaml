@@ -2,6 +2,13 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: Verben konjugieren, Infinitiv und Personalform."
 recap: deutsch/verb-konjugieren
+scope: |
+  Wiederholung vor dem ersten Kapitel: Verben konjugieren. Der Infinitiv ist die Grundform eines Verbs, so wie sie im
+  Wörterbuch steht (singen, spielen). Die Personalform richtet sich nach der Person; wer ein Verb in alle Personen
+  setzt, konjugiert es. Als Beispiel steht „singen“ im Präsens: ich singe, du singst, er/sie/es singt, wir singen, ihr
+  singt, sie singen. Die Probe für die Personalform: Man ändert die Person und schaut, welches Wort sich mit ändert.
+  In „Die Kinder wollen heute lange spielen“ ist „wollen“ die Personalform (mit „das Kind“ wird es zu „will“);
+  „spielen“ bleibt gleich und ist der Infinitiv, „heute“ ist kein Verb und lässt sich nicht konjugieren.
 blocks:
   - type: section
     id: selbstcheck

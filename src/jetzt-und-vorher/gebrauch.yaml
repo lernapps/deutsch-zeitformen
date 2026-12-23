@@ -2,6 +2,15 @@
 title: Wofür man das Präsens braucht
 description: "Das Präsens steht für das Jetzt, für das, was immer gilt, und mit einer Zeitangabe für Späteres."
 competencies: [tempus-praesens-praeteritum]
+scope: |
+  Das Präsens hat drei Aufgaben. Es sagt, was jetzt geschieht („Gerade schläft der Igel“, Signal „gerade“). Es sagt,
+  was immer gilt oder regelmäßig wiederkehrt („Der Mond kreist um die Erde“, „Wasser kocht bei 100 Grad“, „Jeden
+  Montag putzt Paul sein Fahrrad“); auf dem Strahl ist das ein Band „immer“ über die ganze Zeit. Und mit einer
+  Zeitangabe wie „morgen“ oder „nächste Woche“ sagt es, was später kommt; der Satz liegt dann nach dem Jetzt. Die
+  Zeitangabe entscheidet also über den Platz eines Präsenssatzes. Das Präteritum braucht man dagegen vor allem, wenn
+  man Vergangenes aufschreibt, in einer Geschichte oder einem Bericht. Typischer Fehler: zu glauben, ein Satz im
+  Präsens liege immer beim Jetzt, oder „morgen“ zu übersehen. Geübt wird, Präsenssätze auf jetzt, nach dem Jetzt oder
+  „immer“ zu legen und die Präsensform einzusetzen.
 blocks:
   - type: section
     id: einstieg

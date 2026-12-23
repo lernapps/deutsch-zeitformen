@@ -17,3 +17,27 @@ tutor:
     selbst zu finden, statt den Platz zu nennen. Fachwörter: Präsens, Präteritum, Perfekt, Plusquamperfekt, Futur I,
     Futur II, Infinitiv, Personalform, Partizip II, Hilfsverb, starkes und schwaches Verb. Sag „Zeitform“, nicht
     „Tempus“. Präteritum und Perfekt liegen auf demselben Platz; sie unterscheiden sich im Gebrauch.
+scope:
+  text: |
+    Die App lehrt die sechs Zeitformen des Deutschen: Präsens, Präteritum, Perfekt, Plusquamperfekt, Futur I und
+    Futur II. Grundlage sind die Stammformen (Infinitiv, Präteritum, Partizip II) starker, schwacher und einiger
+    gemischter Verben und das Konjugieren in allen Personen. Jede Zeitform hat einen Platz auf einem Zeitstrahl mit
+    dem Pfeil „jetzt“ und dem Pfeil „dann“: vor dem Dann in der Vergangenheit (Plusquamperfekt), vor dem Jetzt
+    (Präteritum, Perfekt), jetzt (Präsens), vor dem Dann in der Zukunft (Futur II), nach dem Jetzt (Futur I, Präsens
+    mit Zeitangabe) und das Band „immer“. Den Platz zeigen Zeitangabe und Verbform. Zum Gebrauch: Präteritum in
+    geschriebenen Geschichten und Berichten, Perfekt im Gespräch, Futur mit „wohl“ oder „sicher“ als Vermutung. Die
+    Bildung von Perfekt und Plusquamperfekt mit „haben“ oder „sein“ hat Gewicht. Zum Schluss: Zeitverhältnisse
+    (vorher, gleichzeitig, nachher) in Satzgefügen mit „nachdem“, „als“, „während“, „bevor“, die passenden
+    Zeitformen-Paare und eine Zeitform in einem ganzen Text durchhalten.
+  out:
+    - Konjunktiv I und II, auch die indirekte Rede und die Ersatzform mit „würde“
+    - Passiv (wird gebaut, ist gebaut worden)
+    - Imperativ
+    - Modalverben im Einzelnen, etwa ihr Perfekt („hat gehen müssen“)
+    - Partizip I
+    - Zeichensetzung, auch bei der wörtlichen Rede und im Satzgefüge
+    - Rechtschreibung und Grammatik jenseits der Verbformen (Groß- und Kleinschreibung, Fälle, Satzglieder)
+    - Aufbau und Stil einer Geschichte (Einleitung, Spannung, Schluss); die offenen Aufgaben prüfen nur die Zeitformen
+    - Weitere Konjunktionen für Zeitverhältnisse (seit, sobald, solange, wenn)
+    - Eine vollständige Liste aller starken und unregelmäßigen Verben
+    - Fachwörter wie „Tempus“, „Satzklammer“, „vorzeitig“ oder „Aspekt“; die App sagt „Zeitform“ und „vorher, gleichzeitig, nachher“

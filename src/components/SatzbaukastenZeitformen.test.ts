@@ -67,7 +67,7 @@ test("Präteritum nach Regel, gegen Tabellen geprüft", () => {
     putzen: ["putzte", "putztest", "putzte", "putzten", "putztet", "putzten"],
     warten: ["wartete", "wartetest", "wartete", "warteten", "wartetet", "warteten"],
     singen: ["sang", "sangst", "sang", "sangen", "sangt", "sangen"],
-    finden: ["fand", "fandest", "fand", "fanden", "fandet", "fanden"],
+    finden: ["fand", "fandest|fandst", "fand", "fanden", "fandet", "fanden"],
     lesen: ["las", "lasest|last", "las", "lasen", "last", "lasen"],
     essen: ["aß", "aßest|aßt", "aß", "aßen", "aßt", "aßen"],
     gehen: ["ging", "gingst", "ging", "gingen", "gingt", "gingen"],

@@ -2,6 +2,15 @@
 title: Die Stammformen
 description: "Infinitiv, Präteritum, Partizip II: die drei Stammformen eines Verbs, auch bei Verben mit ungewohntem Wechsel."
 competencies: [starke-und-schwache-verben]
+scope: |
+  Die drei Stammformen eines Verbs sind Infinitiv, Präteritum und Partizip II; aus ihnen bildet man die Zeitformen
+  (singen, sang, gesungen). Bei schwachen Verben ist die Reihe immer gleich gebaut (spielen, spielte, gespielt), bei
+  starken Verben muss man sie kennen, etwa trinken, trank, getrunken (i – a – u) oder liegen, lag, gelegen. Häufige
+  Verben mit ungewohntem Wechsel lernt man auswendig: gehen, ging, gegangen; sitzen, saß, gesessen; stehen, stand,
+  gestanden; „sein“ ist ganz unregelmäßig (ich bin, ich war, ich bin gewesen). Gemischte Verben ändern den Stamm und
+  hängen trotzdem „-te“ bzw. „-t“ an: bringen, brachte, gebracht; denken, dachte, gedacht; rennen, rannte, gerannt;
+  wissen, wusste, gewusst. Typische Fehler: starke Formen schwach bilden („trinkte“, „getrinkt“, „liegte“), ein
+  starkes Partizip II auf „-t“ enden lassen („getrankt“) oder das Präteritum eines anderen Verbs einsetzen.
 blocks:
   - type: section
     id: einstieg
@@ -70,6 +79,7 @@ blocks:
           spalten: [inf, praet, partizip2]
           klassen: [stark, schwach, gemischt]
           verben: { data: verben }
+          ohne: [erschrecken]
           texte: { data: meldungen }
         examples:
           accepted:
@@ -80,28 +90,27 @@ blocks:
         id: reihe-waehlen
         given:
           k: { oneOf: [0, 1, 2] }
-          v: { pick: 1, from: { data: verben } }
-          a: { pick: 1, from: { data: verben } }
-          b: { pick: 1, from: { data: verben } }
-        where: ["v.klasse == 'stark'", "v.praet != a.praet", "v.praet != b.praet", "a.praet != b.praet"]
+          v: { pick: 1, from: { data: falschformen } }
         task:
-          text: "Welche Form fehlt in der Reihe „{{v.inf}}, ___, {{v.partizip2}}“?"
+          text: "Welche Reihe der Stammformen von „{{v.inf}}“ stimmt? Prüf jede Form mit „gestern“ und „ich habe“ oder „ich bin“."
         answer:
           {
-            value: "v.praet",
+            value: "v.reihe",
             compare:
-              { choice: "[[v.praet, a.praet, b.praet], [a.praet, v.praet, b.praet], [a.praet, b.praet, v.praet]][k]" },
+              {
+                choice: "[[v.reihe, v.reihePraet, v.reihePartizip], [v.reihePraet, v.reihe, v.reihePartizip], [v.reihePraet, v.reihePartizip, v.reihe]][k]",
+              },
           }
         mistakes:
           - {
-              value: "a.praet",
-              message: "Das ist das Präteritum von „{{a.inf}}“. Sprich: Heute …, gestern … mit „{{v.inf}}“.",
+              value: "v.reihePraet",
+              message: "Sieh dir die Form in der Mitte an. Sprich: Heute …, gestern … Ein starkes Verb hängt kein „-te“ an.",
             }
           - {
-              value: "b.praet",
-              message: "Das ist das Präteritum von „{{b.inf}}“. Sprich: Heute …, gestern … mit „{{v.inf}}“.",
+              value: "v.reihePartizip",
+              message: "Sieh dir die letzte Form an. Sprich: Ich habe … oder Ich bin … Bei einem starken Verb endet sie auf „-en“.",
             }
-        hint: "Sprich: Heute …, gestern …"
+        hint: "Sprich: Heute …, gestern …, ich habe … oder ich bin …"
       - type: single-choice
         id: liegen
         text: "„Gestern ___ der Hund lange vor der Tür.“ (liegen) Was passt?"
@@ -125,6 +134,7 @@ blocks:
           luecken: [praet, partizip2]
           klassen: [gemischt, stark]
           verben: { data: verben }
+          ohne: [erschrecken]
           texte: { data: meldungen }
         examples:
           accepted:

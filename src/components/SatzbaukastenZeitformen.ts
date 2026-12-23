@@ -101,7 +101,8 @@ export function praeteritum(v: VerbEintrag, p: Person, n: Numerus): string {
   const dt = /[dt]$/.test(x);
   const zisch = /(s|ß|z|x|sch)$/.test(x);
   if (n === "pl") return p === 2 ? x + (dt ? "et" : "t") : `${x}en`;
-  if (dt) return `${x}est`;
+  // Nach d, t: „-est“, daneben auch „-st“ (du fandest|fandst, du standest|standst; Duden)
+  if (dt) return `${x}est|${x}st`;
   // Nach s, ß, z, x, sch: „-est“, daneben auch „-t“ (du lasest|last, du wuchsest|wuchst; Wiktionary, Duden)
   return zisch ? `${x}est|${x}t` : `${x}st`;
 }
@@ -500,14 +501,22 @@ export type Fehlerstelle = { satz: number; woerter: number[]; richtig: string[];
  */
 export function fehlertext(
   saetze: Satz[],
-  opt: { richtig: Zeitform; falsch: Zeitform; anzahl: number; seed: number; fest?: Record<number, Zeitform> },
+  opt: {
+    richtig: Zeitform;
+    falsch: Zeitform;
+    anzahl: number;
+    seed: number;
+    fest?: Record<number, Zeitform>;
+    /** Auch der erste Satz darf eine Fehlerstelle sein (seine Zeitangabe zeigt dann trotzdem die Zeit). */
+    ersterDarf?: boolean;
+  },
   lex: Lexikon,
 ): { saetze: Satz[]; fehler: Fehlerstelle[] } {
   const z = zufall(opt.seed * 53 + 11);
   const fest = opt.fest ?? {};
   const kandidaten = saetze
     .map((_, i) => i)
-    .slice(1)
+    .slice(opt.ersterDarf ? 0 : 1)
     .filter((i) => fest[i] === undefined);
   const wahl: number[] = [];
   while (wahl.length < Math.min(opt.anzahl, kandidaten.length)) {

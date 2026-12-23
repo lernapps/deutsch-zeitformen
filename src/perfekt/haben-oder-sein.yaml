@@ -2,6 +2,15 @@
 title: Haben oder sein?
 description: "Das Hilfsverb im Perfekt wählen: „sein“ bei Bewegung von Ort zu Ort und bei Änderung eines Zustands, sonst „haben“."
 competencies: [tempus-perfekt-plusquamperfekt]
+scope: |
+  Welches Hilfsverb nimmt das Perfekt? Die Probe sind zwei Fragen. Bewegt sich etwas von einem Ort zum anderen
+  (gehen, fliegen, klettern, fallen, rennen)? Dann „sein“: Sie ist gegangen. Ändert sich ein Zustand (wachsen,
+  verschwinden, erwachen)? Auch dann „sein“: Die Blume ist gewachsen. Dazu bilden „sein“, „bleiben“ und „werden“ das
+  Perfekt immer mit „sein“. Alle anderen Verben nehmen „haben“ (hat gelacht, hat gelesen, hat gemalt); auch tanzen
+  bewegt den Körper, aber nicht von Ort zu Ort, also „hat getanzt“. Bei liegen, sitzen und stehen sagen manche „hat“,
+  andere „ist“, je nach Region in Deutschland, Österreich oder der Schweiz; beides ist richtig, darum kommen sie in den
+  Übungen nicht vor. Typischer Fehler: „Ich habe in die Schule gegangen“ statt „Ich bin … gegangen“, dazu die falsche
+  Form „gegeht“.
 blocks:
   - type: section
     id: einstieg
@@ -58,6 +67,7 @@ blocks:
           luecken: [hilfsverb]
           klassen: [stark, schwach]
           verben: { data: verben }
+          ohne: [rollen, zerbrechen, schmelzen, erschrecken, fahren, fliegen]
           texte: { data: meldungen }
         examples:
           accepted:

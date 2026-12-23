@@ -8,7 +8,7 @@ phase: plan
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 3 }
 ---
 
 # Increment: fable-pruefung
@@ -89,7 +89,7 @@ Orchestrator.
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
 - [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
@@ -127,7 +127,11 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Slice 1 Komponenten (A1, A7, A8, A9, A10, A13, A14, A18, A20): Fehler in Zeitstrahl, Verbtabelle, Fehlertext, Satzbaukasten-Erweiterung und Daten beheben, mit Tests. Ich selbst; parallel schreibt ein Sub-Agent nur die scope-Felder (Slice 4a).
+- [ ] Slice 2 Auswahlfragen (A2, A5, A6, A17, A19, A20): Positionen der richtigen Optionen verteilen, Ablenker aus demselben Verb, Zuordnungen und Texte korrigieren. Ich selbst, nach Slice 1.
+- [ ] Slice 3 Übungen schärfen (A4, A11, A12, A15, A16): Perfekt oder Präteritum als Entscheidung, Futur-I-Auftrag, Gebrauch der Zukunft, fehlende Erklärungen. Ich selbst.
+- [ ] Slice 4 Offene Aufgaben (A3): scope in app.yaml und auf jeder Seite (4a, Sub-Agent), je Kapitel 2 bis 5 am Ende eine open-task mit Punkten und Musterlösung (ich).
+<!-- tasks: slices (4 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether

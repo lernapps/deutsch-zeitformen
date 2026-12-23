@@ -2,6 +2,15 @@
 title: Passende Zeitformen für zwei Geschehen
 description: "Was vorher geschah, steht einen Platz weiter links: Präteritum mit Plusquamperfekt, Präsens mit Perfekt."
 competencies: [zeitverhaeltnisse]
+scope: |
+  Was vorher geschah, steht auf dem Zeitstrahl einen Platz weiter links. Steht der Hauptsatz im Präteritum, steht der
+  Nebensatz mit „nachdem“ im Plusquamperfekt („Nachdem der Igel gegessen hatte, schlief er ein“). Steht der Hauptsatz
+  im Präsens, steht der Nebensatz mit „nachdem“ im Perfekt („Nachdem die Katze gefressen hat, schläft sie“). Bei
+  gleichzeitigen Geschehen (während, als) und bei „bevor“ stehen beide Teile in derselben Zeitform („Der Opa las die
+  Zeitung, während die Oma sang“). Im Nebensatz steht die Personalform ganz am Ende: „nachdem er gegessen hatte“, nicht
+  „nachdem er hatte gegessen“. Typische Fehler: nach „nachdem“ das Präteritum („Nachdem der Igel aß“) oder zum
+  Präteritum im Hauptsatz das Perfekt („gegessen hat … schlief“); bei „während“ das Plusquamperfekt oder einen Wechsel
+  ins Präsens.
 blocks:
   - type: section
     id: einstieg

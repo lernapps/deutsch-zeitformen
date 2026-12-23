@@ -2,6 +2,15 @@
 title: Das Präteritum bilden
 description: "Schwache Verben hängen „-te“ an, starke Verben wechseln den Vokal: das Präteritum bilden und sortieren."
 competencies: [starke-und-schwache-verben]
+scope: |
+  Das Präteritum (auch Vergangenheitsform) ist eine Zeitform für Vergangenes. Es gibt zwei Bildungswege. Schwache
+  Verben hängen „-te“ an den Stamm und behalten den Vokal (spielen – spielte, stricken – strickte, kochen – kochte,
+  malen – malte); endet der Stamm auf t, heißt es „-ete“ (warten – wartete). Starke Verben hängen kein „-te“ an,
+  sondern ändern den Vokal im Stamm (singen – sang, laufen – lief, schwimmen – schwamm, finden – fand, fliegen – flog).
+  Die Probe ist der Satz „Heute …, gestern …“ (heute singt sie, gestern sang sie). Typische Fehler: ein starkes Verb
+  schwach bilden („schwimmte“), beide Wege mischen („schwammte“), den Infinitiv oder das Partizip II statt des
+  Präteritums wählen. Einige Verben ändern den Stamm und hängen trotzdem „-te“ an (bringen – brachte, denken – dachte,
+  rennen – rannte); sie werden einzeln gelernt und kommen beim Sortieren in stark und schwach nicht vor.
 blocks:
   - type: section
     id: einstieg
@@ -78,6 +87,7 @@ blocks:
           modus: sortieren
           klassen: [stark, schwach]
           verben: { data: verben }
+          ohne: [erschrecken]
           texte: { data: meldungen }
         examples:
           accepted:
@@ -88,23 +98,25 @@ blocks:
         id: praeteritum-waehlen
         given:
           k: { oneOf: [0, 1, 2] }
-          v: { pick: 1, from: { data: verben } }
-        where: ["v.klasse == 'stark' or v.klasse == 'schwach'", "v.inf != v.partizip2"]
+          v: { pick: 1, from: { data: falschformen } }
         task:
-          text: "Welche Form ist das Präteritum von „{{v.inf}}“? Denk an: Heute …, gestern …"
+          text: "„{{v.inf}}“ ist ein starkes Verb. Welche Form ist sein Präteritum? Denk an: Heute …, gestern …"
         answer:
           {
             value: "v.praet",
             compare:
               {
-                choice: "[[v.praet, v.inf, v.partizip2], [v.inf, v.praet, v.partizip2], [v.inf, v.partizip2, v.praet]][k]",
+                choice: "[[v.praet, v.praetSchwach, v.praetMisch], [v.praetSchwach, v.praet, v.praetMisch], [v.praetSchwach, v.praetMisch, v.praet]][k]",
               },
           }
         mistakes:
-          - { value: "v.inf", message: "Das ist der Infinitiv, die Grundform. Sag „gestern“ davor: Wie heißt es dann?" }
           - {
-              value: "v.partizip2",
-              message: "Diese Form steht nach „ich habe“ oder „ich bin“. Gesucht ist die Form nach „gestern er“.",
+              value: "v.praetSchwach",
+              message: "So bildet ein schwaches Verb das Präteritum, mit „-te“. Ein starkes Verb ändert den Vokal.",
+            }
+          - {
+              value: "v.praetMisch",
+              message: "Der neue Vokal stimmt. Aber ein starkes Verb hängt im Präteritum kein „-te“ an.",
             }
         hint: "Sprich: Heute … er, gestern … er."
       - type: vue-component
@@ -116,6 +128,7 @@ blocks:
           luecken: [praet]
           klassen: [stark, schwach]
           verben: { data: verben }
+          ohne: [erschrecken]
           texte: { data: meldungen }
         examples:
           accepted:

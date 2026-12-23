@@ -2,6 +2,15 @@
 title: Das Futur II
 description: "Futur II: „werden“, Partizip II und „haben“ oder „sein“. Es liegt vor einem Zeitpunkt der Zukunft."
 competencies: [tempus-futur]
+scope: |
+  Der Pfeil „dann“ steht jetzt rechts vom Jetzt, bei einem Zeitpunkt in der Zukunft (etwa „bis Freitag“). Was bis
+  dahin fertig ist, liegt vor dem Dann, also zwischen jetzt und dem Dann, und steht im Futur II. Es hat drei Teile:
+  „werden“ in der Personalform, das Partizip II und „haben“ oder „sein“ im Infinitiv (Die Ente wird das Klavier
+  gegossen haben; Der Igel wird eingeschlafen sein). Haben oder sein wählt man wie beim Perfekt. Wortstellung: „werden“
+  an zweiter Stelle, am Ende erst das Partizip II, dann haben oder sein. Typische Fehler: „haben gebacken“ statt
+  „gebacken haben“, der Infinitiv statt des Partizips II („backen haben“), oder das Geschehen nach den Zeitpunkt oder
+  vor das Jetzt legen. Abgrenzung: sie wird rennen (Futur I), sie ist gerannt (Perfekt), sie wird gerannt sein
+  (Futur II).
 blocks:
   - type: section
     id: einstieg

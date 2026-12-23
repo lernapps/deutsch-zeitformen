@@ -17,6 +17,8 @@ const props = defineProps<{
   klassen?: string[];
   /** Nur diese Verben (ids). @verbatim */
   auswahl?: string[];
+  /** Diese Verben (ids) nie fragen. @verbatim */
+  ohne?: string[];
   /** Modus konjugieren: die Zeitformen als Spalten; die letzte hat die Lücken. @verbatim */
   zeitformen?: string[];
   /** Die Verben der Wortliste (src/data/verben.yaml). */
