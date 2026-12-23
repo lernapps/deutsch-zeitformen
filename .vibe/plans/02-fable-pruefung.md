@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: plan
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -27,15 +27,29 @@ correction. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners can do after this increment. -->
+Die veröffentlichte App wird ein letztes Mal geprüft: Ein Fable-Prüfer beantwortet die vier Prüffragen aus Nachtrag 4
+der Epic-Regeln (#488). Ich behebe seine Funde an der App; Funde an Vorlage, Werkzeug oder Karte melde ich dem
+Orchestrator.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Your own choice without the creator: mark "(guess)". -->
+- Branch `work` statt `increment/02-fable-pruefung`: so verlangt es der Auftrag des Orchestrators.
+- `main` (Tooling-Update 0.26.7, app-templates 0.45.5) per Merge in `work` geholt. Konflikte: Tooling-Dateien und
+  Skill-Symlinks von `main`, Plan 01 mit der Retrospektive von `work`.
+- Recherche- und Plan-Checkpoint: Der Auftrag des Orchestrators ist Recherche und Plan zugleich (Prüfer, vier Fragen,
+  Funde beheben, PR, melden). Neue Inhalte kommen nicht dazu, die Inhaltsmethode der ersten Version gilt. Der einzige
+  Halt ist die Meldung mit dem PR; dort wartet die Arbeit auf Freigabe. (guess)
+- Kartenänderung #1597 (`tempus-futur` baut auf `tempus-perfekt-plusquamperfekt` auf): Kapitel „Perfekt“ steht schon vor
+  „Futur“, `lernapps check` besteht. Keine Änderung nötig.
 
 ## Notes
 
-<!-- New competencies by chapter (ids of the strand), didactic approach, scope, sources and licences, open questions. -->
+- Neu in der Vorlage seit der ersten Version (README explainer): `useId()` je Komponente eigen (betrifft vermutlich den
+  gemeldeten Hydration-Fund auf `/einschaetzung/`; geprüft: mit 0.45.5 meldet der Dev-Server dort weiter
+  „Hydration attribute mismatch“, Server `<übung>--0-form`, Client `aufgabe-a<n>-0-form`; der Produktions-Build
+  schweigt. Fund an der Vorlage, bleibt gemeldet), Ereignis `reset` für Komponenten mit eigenem „Zurücksetzen“,
+  Baustein „Annotated text“. Für diese Prüfung zählt nur der erste Punkt; ich prüfe ihn im Browser.
+- Keine neuen Kompetenzen. Umfang: Funde des Fable-Prüfers an den 19 Seiten, den Komponenten und den Daten.
 
 ## Explore
 
@@ -46,20 +60,21 @@ correction. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Read the README of the archetype's template (its path is in skill `lernapps-app`): what the app can do now.
+- [x] Read the README of the archetype's template (its path is in skill `lernapps-app`): what the app can do now.
       Tell the creator what is new, if it matters for this increment.
-- [ ] Load the content guide `.agents/skills/app-content/SKILL.md` and read the earlier plans in `.vibe/plans/`: what
+- [x] Load the content guide `.agents/skills/app-content/SKILL.md` and read the earlier plans in `.vibe/plans/`: what
       the app teaches, how its content is made, what is open.
-- [ ] Interview, one topic per question, the creator's words under "Answers": which competencies, chapters or rounds,
+- [x] (skipped: Keine neuen Inhalte; der Auftrag des Orchestrators (vom Creator gewünscht) legt Umfang und Prüffragen fest) Interview, one topic per question, the creator's words under "Answers": which competencies, chapters or rounds,
       for which school years; hurdles and examples; the amount; any change of look and feel or of terms. No answer:
       ask once more, then write your assumption with "(guess)".
-- [ ] Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
+- [x] (skipped: Keine neuen Kompetenzen, keine Recherche nötig) Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
       the new competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
-- [ ] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
+- [x] (skipped: Didaktischer Ansatz der ersten Version gilt; Änderungen folgen aus den Funden) Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
+- [x] (skipped: Keine neue Inhaltsart) The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Orchestrator, vom Creator gewünscht: Fable-Prüfung der veröffentlichten App, Funde auf work beheben, Vorschau-PR nach main mit Funden, Korrekturen und Offenem, nicht mergen, dann melden und warten.
 
 ### Answers
 
