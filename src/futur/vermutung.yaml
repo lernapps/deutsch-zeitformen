@@ -43,14 +43,18 @@ blocks:
           Futur I und Futur II können auch eine **Vermutung** ausdrücken. Dann steht oft ein **Signalwort** dabei:
           „wohl“ oder „sicher“. Frag dich: Spricht der Satz über später, oder vermutet er etwas über jetzt?
 
-          „Der Igel wird wohl schlafen.“ ist eine Vermutung über **jetzt** (Futur I). „Der Igel wird wohl schon
+          „Gerade wird der Igel wohl schlafen.“ ist eine Vermutung über **jetzt** (Futur I). „Der Igel wird wohl schon
           gegessen haben.“ ist eine Vermutung über etwas, das **vor dem Jetzt** liegt (Futur II).
+
+          Die **Zeitangabe** entscheidet mit: Steht „morgen“ oder „nächste Woche“ im Satz, geht es um später, auch mit
+          „wohl“: „Morgen wird es wohl regnen.“ Steht „jetzt“ oder „gerade“ im Satz, geht es um jetzt.
       - type: table
         caption: Zukunft oder Vermutung?
         header: [Satz, Signal, Platz]
         rows:
           - [Morgen wird der Igel schlafen., morgen, nach dem Jetzt]
-          - [Der Igel wird wohl schlafen., wohl, "jetzt (Vermutung)"]
+          - [Gerade wird der Igel wohl schlafen., "gerade, wohl", "jetzt (Vermutung)"]
+          - [Morgen wird es wohl regnen., "morgen, wohl", "nach dem Jetzt (Vermutung über später)"]
           - [Der Igel wird wohl gegessen haben., wohl, "vor dem Jetzt (Vermutung)"]
       - type: definition
         term: Signalwort

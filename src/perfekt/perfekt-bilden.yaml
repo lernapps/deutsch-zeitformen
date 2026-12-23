@@ -55,6 +55,8 @@ blocks:
           - [du, hast gegessen, bist geklettert]
           - ["er, sie, es", hat gegessen, ist geklettert]
           - [wir, haben gegessen, sind geklettert]
+          - [ihr, habt gegessen, seid geklettert]
+          - ["sie (Plural)", haben gegessen, sind geklettert]
       - type: definition
         term: Perfekt
         explanation: "Eine Zeitform für das, was vorbei ist. Sie hat zwei Teile: „haben“ oder „sein“ im Präsens und das Partizip II (hat gegessen, ist geklettert)."
@@ -71,9 +73,9 @@ blocks:
         props:
           modus: zeitform
           eingabe: tippen
-          textsorte: gespraech
           plaetze: [vergangen]
           zeitformen: [perfekt]
+          streng: true
           plaene: [zeit-akk, zeit-ohne]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }

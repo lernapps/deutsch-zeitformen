@@ -48,54 +48,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: gespraech
-        component: Zeitstrahl
-        props:
-          modus: zeitform
-          eingabe: tippen
-          textsorte: gespraech
-          plaetze: [vergangen]
-          zeitformen: [perfekt]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: "hat gelacht", seed: 1 }
-          rejected:
-            - { answer: "lachte", seed: 1 }
-      - type: vue-component
-        id: geschichte
-        component: Zeitstrahl
-        props:
-          modus: zeitform
-          eingabe: tippen
-          textsorte: geschichte
-          plaetze: [vergangen]
-          zeitformen: [praeteritum]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: "lachte", seed: 1 }
-          rejected:
-            - { answer: "hat gelacht", seed: 1 }
       - type: multiple-choice
         id: wo-perfekt
         text: Wo erzählt man Vergangenes meist im Perfekt?
@@ -113,6 +65,47 @@ blocks:
             correct: true
             info: "Eine Sprachnachricht ist wie ein Gespräch: meist Perfekt."
         explanation: "Gesprochen: meist Perfekt. Geschrieben und erzählend oder berichtend: meist Präteritum."
+      - type: vue-component
+        id: situation
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          textsorte: wechsel
+          plaetze: [vergangen]
+          zeitformen: [praeteritum, perfekt]
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "hat gelacht", seed: 1 }
+          rejected:
+            - { answer: "lachte", seed: 1 }
+      - type: multiple-choice
+        id: war-hatte
+        text: "Am Telefon: Welche Sätze klingen in einem Gespräch natürlich?"
+        options:
+          - text: Ich ging gestern ins Kino.
+            correct: false
+            info: "Nicht falsch, aber es klingt wie aus einem Buch. Im Gespräch: Ich bin gestern ins Kino gegangen."
+          - text: Ich war gestern krank.
+            correct: true
+            info: "Richtig. Bei „sein“ nimmt man auch im Gespräch gern das Präteritum."
+          - text: Ich hatte gestern keine Zeit.
+            correct: true
+            info: "Richtig. Bei „haben“ nimmt man auch im Gespräch gern das Präteritum."
+          - text: Gestern sah ich einen Igel.
+            correct: false
+            info: "So steht es in einer Geschichte. Im Gespräch sagt man meist: Ich habe einen Igel gesehen."
+        explanation: "Im Gespräch meist Perfekt. Bei „sein“ und „haben“ auch gern das Präteritum: ich war, ich hatte."
       - type: true-false
         id: perfekt-falsch
         text: "Stimmt das? „Ich bin gestern ins Kino gegangen“ ist in einer Geschichte ein Fehler, weil es auf einem anderen Platz liegt als „Ich ging ins Kino“."

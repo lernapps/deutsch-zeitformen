@@ -108,6 +108,20 @@ blocks:
               message: "Das ist das Präteritum: gestern er … Gesucht ist die Form nach „ich habe“ oder „ich bin“.",
             }
         hint: "Sprich: Ich habe … oder Ich bin …"
+      - type: single-choice
+        id: aufgeraeumt
+        text: "„Ich habe mein Zimmer ___.“ (aufräumen) Was passt?"
+        options:
+          - text: geaufräumt
+            correct: false
+            info: "„auf“ ist ein abtrennbarer Teil. Das „ge-“ steht nicht davor, sondern dazwischen."
+          - text: aufräumt
+            correct: false
+            info: "Das ist Präsens (er räumt auf). Das Partizip II braucht ein „ge-“, hier in der Mitte."
+          - text: aufgeräumt
+            correct: true
+            info: "Richtig. auf-ge-räumt: „ge-“ steht zwischen dem abtrennbaren Teil und dem Stamm."
+        explanation: "Bei Verben mit abtrennbarem Teil steht „ge-“ in der Mitte: aufgeräumt, eingeschlafen."
       - type: true-false
         id: ohne-ge
         text: "Stimmt das? Das Partizip II von „reparieren“ heißt „gerepariert“."

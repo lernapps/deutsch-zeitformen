@@ -80,9 +80,9 @@ blocks:
         props:
           modus: zeitform
           eingabe: tippen
-          textsorte: gespraech
           plaetze: [vergangen]
           zeitformen: [perfekt]
+          streng: true
           plaene: [zeit-bewegung, zeit-zustand, zeit-akk]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }

@@ -97,13 +97,13 @@ blocks:
         answer: false
         explanation: "Das Präsens kann auch für das stehen, was immer gilt, und mit einer Zeitangabe für Späteres."
       - type: vue-component
-        id: strahl-form-zukunft
+        id: strahl-form-gebrauch
         component: Zeitstrahl
         props:
           modus: zeitform
           eingabe: tippen
-          plaetze: [jetzt, zukunft, immer]
-          zeitformen: [praesens]
+          plaetze: [vergangen, jetzt, zukunft, immer]
+          zeitformen: [praesens, praeteritum]
           plaene: [zeit-akk, zeit-ohne]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }

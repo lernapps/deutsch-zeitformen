@@ -60,7 +60,8 @@ export interface Props extends Daten {
   zeitformen: string[];
   /** Modus zeitform: zeitform (Namen wählen), form (Verbform wählen) oder tippen. */
   eingabe?: string | undefined;
-  /** Modus zeitform: geschichte (nur Präteritum) oder gespraech (nur Perfekt) für den Platz vor dem Jetzt. */
+  /** Modus zeitform: geschichte (nur Präteritum) oder gespraech (nur Perfekt) für den Platz vor dem Jetzt; wechsel: je
+   * Aufgabe eins von beiden, das Kind entscheidet nach der Situation. */
   textsorte?: string | undefined;
   /** Sätze mit „wohl“ oder „sicher“ (Vermutung) mischen sich unter die Futur-Sätze. */
   vermutung?: boolean | undefined;
@@ -120,6 +121,8 @@ export interface Task {
   stellung: string[];
   /** Modus zeitform: die Textsorte der Aufgabe (geschichte, gespraech) oder leer. */
   textsorte: string;
+  /** Mit `streng` und genau einer Zeitform: diese Zeitform ist verlangt (Auftrag und Rückmeldung nennen sie). */
+  gesucht?: string;
   /** Modus zeitform: nur das Präteritum ist für den Platz vor dem Jetzt geübt. */
   nurPraeteritum: boolean;
 }
@@ -222,6 +225,8 @@ function plaetzeFuer(z: Zeitform, offen: Platz[], vermutung: boolean): Platz[] {
 export function generate(seed: number, d: Props): Task {
   if (d.modus === "reihenfolge") return generateReihenfolge(seed, d);
   if (d.modus === "zeitform" && d.gefuege) return generateGefuege(seed, d);
+  if (d.textsorte === "wechsel")
+    d = { ...d, textsorte: zufall(Math.imul(seed, 374761393) ^ 59).zahl() < 0.5 ? "geschichte" : "gespraech" };
   const z = zufall(Math.imul(seed, 2654435761) ^ 977);
   const lex = lexZeit(d);
   const offen = d.plaetze.filter(istPlatz);
@@ -330,6 +335,8 @@ export function generate(seed: number, d: Props): Task {
     const nurGeuebt = d.streng ? tabelle.filter((x) => d.zeitformen.includes(x)) : [];
     const erlaubt = d.textsorte && platz === "vergangen" ? [zeitform] : nurGeuebt.length > 0 ? nurGeuebt : tabelle;
     const eingabe = d.eingabe ?? "zeitform";
+    // Verlangt die Übung genau eine Zeitform (streng), sagt der Auftrag welche: sonst wären andere auch richtig.
+    const gesucht = d.streng && d.zeitformen.length === 1 ? (d.zeitformen[0] ?? "") : "";
     let optionen: Option[] = [];
     let richtig: string[] = [];
     const fehler: { antwort: string; art: string }[] = [];
@@ -429,10 +436,19 @@ export function generate(seed: number, d: Props): Task {
     return {
       ...base,
       modus: "zeitform",
+      gesucht,
       auftrag:
-        text(d, eingabe === "zeitform" ? "auftrag.zeitform" : eingabe === "form" ? "auftrag.form" : "auftrag.tippen", {
-          verb: verb.inf,
-        }) + (d.textsorte ? ` ${text(d, `textsorte.${d.textsorte}`)}` : ""),
+        text(
+          d,
+          eingabe === "zeitform"
+            ? "auftrag.zeitform"
+            : eingabe === "form"
+              ? "auftrag.form"
+              : gesucht
+                ? "auftrag.tippen.zeitform"
+                : "auftrag.tippen",
+          { verb: verb.inf, zeitform: gesucht ? zeitformName(d, gesucht) : "" },
+        ) + (d.textsorte ? ` ${text(d, `textsorte.${d.textsorte}`)}` : ""),
       stuecke: stuecke(
         satz,
         angabeIdx,
@@ -758,6 +774,7 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   if (task.personen.includes(a)) return text(props, "grund.person", werte);
   if (task.optionen.length === 0 && task.bekannt.length > 0 && !a.split(" ").some((w) => task.bekannt.includes(w)))
     return text(props, "grund.anderesverb", werte);
+  if (task.gesucht) return text(props, "grund.form.gesucht", werte);
   return text(props, task.nurPraeteritum ? "grund.form.vergangen.praeteritum" : `grund.form.${task.platz}`, werte);
 }
 export function unanswered(props: Props, _lang?: string): string {

@@ -117,15 +117,23 @@ blocks:
         text: "Stimmt das? In einer Geschichte im Präteritum kann man ruhig aus Versehen zwischendurch ins Präsens wechseln."
         answer: false
         explanation: "Eine Geschichte bleibt in ihrer Zeitform. Ein Wechsel aus Versehen verwirrt: Ist das jetzt oder vorbei?"
-      - type: ordering
-        id: geschichte-ordnen
-        text: Bring die Sätze der kleinen Geschichte in eine sinnvolle Reihenfolge.
-        items:
-          - Es war einmal eine Ente.
-          - Sie wohnte an einem See.
-          - Eines Tages fand sie einen Hut.
-          - Seitdem trug sie den Hut jeden Sonntag.
-        explanation: "Die Geschichte beginnt mit „Es war einmal“ und erzählt dann der Reihe nach. Alle Verben stehen im Präteritum."
+      - type: multiple-choice
+        id: woertliche-rede
+        text: "Eine Geschichte im Präteritum: Welche Sätze dürfen so darin stehen?"
+        options:
+          - text: "Dann läuft der Igel nach Hause."
+            correct: false
+            info: "„läuft“ ist Präsens und steht nicht in wörtlicher Rede. In der Geschichte: Dann lief der Igel nach Hause."
+          - text: "Die Ente rief: „Ich komme!“"
+            correct: true
+            info: "Richtig. „rief“ ist Präteritum. „komme“ steht in der wörtlichen Rede: So spricht die Figur."
+          - text: "Die Ente ruft laut nach dem Igel."
+            correct: false
+            info: "„ruft“ ist Präsens. Der Erzähler bleibt im Präteritum: Die Ente rief laut nach dem Igel."
+          - text: "Der Igel sagte: „Ich habe Hunger.“"
+            correct: true
+            info: "Richtig. Die Rede in den Anführungszeichen darf im Präsens stehen, „sagte“ steht im Präteritum."
+        explanation: "Der Erzähler bleibt im Präteritum. Nur was eine Figur in Anführungszeichen sagt, darf im Präsens stehen."
       - type: text
         text: |
           Geschafft: Präsens und Präteritum hast du jetzt sicher. Im nächsten Kapitel kommen zwei Zeitformen dazu, die

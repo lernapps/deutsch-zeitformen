@@ -18,7 +18,7 @@ const props = defineProps<{
   zeitformen: string[];
   /** Modus zeitform: zeitform, form oder tippen. @verbatim */
   eingabe?: string;
-  /** Modus zeitform: geschichte oder gespraech. @verbatim */
+  /** Modus zeitform: geschichte, gespraech oder wechsel (je Aufgabe eins davon). @verbatim */
   textsorte?: string;
   /** Sätze mit „wohl“ oder „sicher“ mischen. */
   vermutung?: boolean;
