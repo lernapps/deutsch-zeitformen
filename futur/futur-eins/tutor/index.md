@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Zeitformen“ 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -83,8 +85,8 @@ Du kannst jetzt über die Zukunft sprechen. Auf der nächsten Seite kommt der Pf
 - Aufgabe: „Der Igel wird morgen tanzen.“ Wo liegt der Satz auf dem Strahl?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ nach dem Jetzt – Richtig. „morgen“ und „wird tanzen“ zeigen beide in die Zukunft.
   - ✗ jetzt – Das Tanzen hat noch nicht angefangen: „morgen“.
+  - ✓ nach dem Jetzt – Richtig. „morgen“ und „wird tanzen“ zeigen beide in die Zukunft.
   - ✗ vor dem Jetzt – Nichts davon ist vorbei. „wird tanzen“ zeigt nach vorn.
 - Lösung: nach dem Jetzt
 - Erklärung: „wird tanzen“ ist Futur I. Es liegt nach dem Jetzt.
@@ -180,82 +182,82 @@ Du kannst jetzt über die Zukunft sprechen. Auf der nächsten Seite kommt der Pf
   - F3: Nach „nachdem“ das Präteritum statt des Plusquamperfekts gesetzt.
 - Link zu Nummer n: `../?futur-tippen=n&via=tutor#futur-tippen`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Nächste Woche ___ die schnelle Tante ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird lachen
-  - Nr. 2: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Bald ___ der Elefant eine Schnecke ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird rufen
-  - Nr. 3: Der Platz ist markiert. Schreib die passende Form von „rennen“ in die Lücke. Nächste Woche ___ du in den Keller ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wirst rennen
-  - Nr. 4: Der Platz ist markiert. Schreib die passende Form von „erblühen“ in die Lücke. Übermorgen ___ die Bäume ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden erblühen
-  - Nr. 5: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Übermorgen ___ eine Schwester ein junges Krokodil ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird rufen
-  - Nr. 6: Der Platz ist markiert. Schreib die passende Form von „laufen“ in die Lücke. Bald ___ ihr in die Küche ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werdet laufen
-  - Nr. 7: Der Platz ist markiert. Schreib die passende Form von „fliegen“ in die Lücke. Bald ___ wir in den Keller ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden fliegen
-  - Nr. 8: Der Platz ist markiert. Schreib die passende Form von „kommen“ in die Lücke. Nächste Woche ___ ein Opa in den Garten ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird kommen
-  - Nr. 9: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Bald ___ das Baby eine Badewanne ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird bauen
-  - Nr. 10: Der Platz ist markiert. Schreib die passende Form von „holen“ in die Lücke. Übermorgen ___ ich die Tasse ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werde holen
-  - Nr. 11: Der Platz ist markiert. Schreib die passende Form von „springen“ in die Lücke. Nächste Woche ___ die Affen in den Wald ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden springen
-  - Nr. 12: Der Platz ist markiert. Schreib die passende Form von „hüpfen“ in die Lücke. Nächste Woche ___ die Lehrerin auf einen Schrank ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird hüpfen
-  - Nr. 13: Der Platz ist markiert. Schreib die passende Form von „erblühen“ in die Lücke. Bald ___ ein alter Baum ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird erblühen
-  - Nr. 14: Der Platz ist markiert. Schreib die passende Form von „kommen“ in die Lücke. Übermorgen ___ du in den Zoo ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wirst kommen
-  - Nr. 15: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Morgen ___ die Katze ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird warten
-  - Nr. 16: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Bald ___ ihr das Kissen ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werdet fangen
-  - Nr. 17: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Nächste Woche ___ die Lehrerinnen ein Pferd ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden suchen
-  - Nr. 18: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Nächste Woche ___ eine Lehrerin ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird singen
-  - Nr. 19: Der Platz ist markiert. Schreib die passende Form von „putzen“ in die Lücke. Morgen ___ eine Maus ein Bett ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird putzen
-  - Nr. 20: Der Platz ist markiert. Schreib die passende Form von „kommen“ in die Lücke. Nächste Woche ___ ihr auf das Regal ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werdet kommen
-  - Nr. 21: Der Platz ist markiert. Schreib die passende Form von „wachsen“ in die Lücke. Nächste Woche ___ der Kaktus ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird wachsen
-  - Nr. 22: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Übermorgen ___ die Schuhe die Banane ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden kaufen
-  - Nr. 23: Der Platz ist markiert. Schreib die passende Form von „wachsen“ in die Lücke. Übermorgen ___ ein Kaktus ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird wachsen
-  - Nr. 24: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Übermorgen ___ die Omas ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden schlafen
-  - Nr. 25: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Übermorgen ___ eine kurze Mütze eine Möhre ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird essen
-  - Nr. 26: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Bald ___ ein Nachbar ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird spielen
-  - Nr. 27: Der Platz ist markiert. Schreib die passende Form von „erblühen“ in die Lücke. Übermorgen ___ die Kakteen ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden erblühen
-  - Nr. 28: Der Platz ist markiert. Schreib die passende Form von „füttern“ in die Lücke. Bald ___ du eine Schnecke ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wirst füttern
-  - Nr. 29: Der Platz ist markiert. Schreib die passende Form von „verschwinden“ in die Lücke. Nächste Woche ___ die frechen Giraffen ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden verschwinden
-  - Nr. 30: Der Platz ist markiert. Schreib die passende Form von „wachsen“ in die Lücke. Nächste Woche ___ eine Blume ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird wachsen
-  - Nr. 31: Der Platz ist markiert. Schreib die passende Form von „rennen“ in die Lücke. Nächste Woche ___ die Oma auf den Stuhl ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird rennen
-  - Nr. 32: Der Platz ist markiert. Schreib die passende Form von „schmelzen“ in die Lücke. Morgen ___ die Schneemänner ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden schmelzen
-  - Nr. 33: Der Platz ist markiert. Schreib die passende Form von „gießen“ in die Lücke. Übermorgen ___ ich den Kaktus ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werde gießen
-  - Nr. 34: Der Platz ist markiert. Schreib die passende Form von „erschrecken“ in die Lücke. Morgen ___ der laute Löwe ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird erschrecken
-  - Nr. 35: Der Platz ist markiert. Schreib die passende Form von „malen“ in die Lücke. Übermorgen ___ ein Bruder den Hamster ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird malen
-  - Nr. 36: Der Platz ist markiert. Schreib die passende Form von „laufen“ in die Lücke. Morgen ___ eine Schwester auf einen Stuhl ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird laufen
-  - Nr. 37: Der Platz ist markiert. Schreib die passende Form von „sehen“ in die Lücke. Übermorgen ___ ein Löwe den Hamster ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird sehen
-  - Nr. 38: Der Platz ist markiert. Schreib die passende Form von „sehen“ in die Lücke. Nächste Woche ___ die Freundinnen den Kaktus ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden sehen
-  - Nr. 39: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Übermorgen ___ die Lehrerinnen ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden tanzen
-  - Nr. 40: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Morgen ___ der Nachbar ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird lachen
-  - Nr. 41: Der Platz ist markiert. Schreib die passende Form von „kommen“ in die Lücke. Nächste Woche ___ ihr auf die Badewanne ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werdet kommen
-  - Nr. 42: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Morgen ___ eine Nachbarin ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird tanzen
-  - Nr. 43: Der Platz ist markiert. Schreib die passende Form von „wachsen“ in die Lücke. Übermorgen ___ ein kleiner Baum ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird wachsen
-  - Nr. 44: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Bald ___ eine Tante ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird schlafen
-  - Nr. 45: Der Platz ist markiert. Schreib die passende Form von „zerbrechen“ in die Lücke. Morgen ___ der grüne Toaster ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird zerbrechen
-  - Nr. 46: Der Platz ist markiert. Schreib die passende Form von „rollen“ in die Lücke. Übermorgen ___ eine Mütze in den Park ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird rollen
-  - Nr. 47: Der Platz ist markiert. Schreib die passende Form von „gehen“ in die Lücke. Nächste Woche ___ Hamster auf den Tisch ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden gehen
-  - Nr. 48: Der Platz ist markiert. Schreib die passende Form von „erblühen“ in die Lücke. Nächste Woche ___ eine Rose ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird erblühen
-  - Nr. 49: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Bald ___ ich einen Rucksack ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werde suchen
-  - Nr. 50: Der Platz ist markiert. Schreib die passende Form von „rollen“ in die Lücke. Bald ___ das Fahrrad auf das Bett ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird rollen
-  - Nr. 51: Der Platz ist markiert. Schreib die passende Form von „erschrecken“ in die Lücke. Übermorgen ___ ein Igel ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird erschrecken
-  - Nr. 52: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Morgen ___ ein Lehrer den Kühlschrank ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird bauen
-  - Nr. 53: Der Platz ist markiert. Schreib die passende Form von „verschwinden“ in die Lücke. Übermorgen ___ der blaue Regenschirm ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird verschwinden
-  - Nr. 54: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Nächste Woche ___ du ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wirst singen
-  - Nr. 55: Der Platz ist markiert. Schreib die passende Form von „laufen“ in die Lücke. Bald ___ eine Ziege auf ein Sofa ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird laufen
-  - Nr. 56: Der Platz ist markiert. Schreib die passende Form von „rennen“ in die Lücke. Nächste Woche ___ ihr auf ein Sofa ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werdet rennen
-  - Nr. 57: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Morgen ___ Mädchen einen Rucksack ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden kaufen
-  - Nr. 58: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Übermorgen ___ freche Freunde ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden singen
-  - Nr. 59: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Morgen ___ ich ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werde lächeln
-  - Nr. 60: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Bald ___ die Oma ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird lachen
-  - Nr. 61: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Nächste Woche ___ die Nachbarin ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird singen
-  - Nr. 62: Der Platz ist markiert. Schreib die passende Form von „fliegen“ in die Lücke. Bald ___ eine Katze in den Garten ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird fliegen
-  - Nr. 63: Der Platz ist markiert. Schreib die passende Form von „kommen“ in die Lücke. Morgen ___ Fahrräder auf ein Bett ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden kommen
-  - Nr. 64: Der Platz ist markiert. Schreib die passende Form von „verschwinden“ in die Lücke. Übermorgen ___ das süße Brot ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird verschwinden
-  - Nr. 65: Der Platz ist markiert. Schreib die passende Form von „rollen“ in die Lücke. Nächste Woche ___ die Lampe in den Zoo ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird rollen
-  - Nr. 66: Der Platz ist markiert. Schreib die passende Form von „hüpfen“ in die Lücke. Übermorgen ___ Affen in einen Wald ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden hüpfen
-  - Nr. 67: Der Platz ist markiert. Schreib die passende Form von „fallen“ in die Lücke. Morgen ___ eine Banane in ein Zimmer ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird fallen
+  - Nr. 1: Der Platz ist markiert. Schreib „lachen“ im Futur I in die Lücke. Nächste Woche ___ die schnelle Tante ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird lachen
+  - Nr. 2: Der Platz ist markiert. Schreib „rufen“ im Futur I in die Lücke. Bald ___ der Elefant eine Schnecke ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird rufen
+  - Nr. 3: Der Platz ist markiert. Schreib „rennen“ im Futur I in die Lücke. Nächste Woche ___ du in den Keller ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wirst rennen
+  - Nr. 4: Der Platz ist markiert. Schreib „erblühen“ im Futur I in die Lücke. Übermorgen ___ die Bäume ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden erblühen
+  - Nr. 5: Der Platz ist markiert. Schreib „rufen“ im Futur I in die Lücke. Übermorgen ___ eine Schwester ein junges Krokodil ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird rufen
+  - Nr. 6: Der Platz ist markiert. Schreib „laufen“ im Futur I in die Lücke. Bald ___ ihr in die Küche ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werdet laufen
+  - Nr. 7: Der Platz ist markiert. Schreib „fliegen“ im Futur I in die Lücke. Bald ___ wir in den Keller ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden fliegen
+  - Nr. 8: Der Platz ist markiert. Schreib „kommen“ im Futur I in die Lücke. Nächste Woche ___ ein Opa in den Garten ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird kommen
+  - Nr. 9: Der Platz ist markiert. Schreib „bauen“ im Futur I in die Lücke. Bald ___ das Baby eine Badewanne ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird bauen
+  - Nr. 10: Der Platz ist markiert. Schreib „holen“ im Futur I in die Lücke. Übermorgen ___ ich die Tasse ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werde holen
+  - Nr. 11: Der Platz ist markiert. Schreib „springen“ im Futur I in die Lücke. Nächste Woche ___ die Affen in den Wald ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden springen
+  - Nr. 12: Der Platz ist markiert. Schreib „hüpfen“ im Futur I in die Lücke. Nächste Woche ___ die Lehrerin auf einen Schrank ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird hüpfen
+  - Nr. 13: Der Platz ist markiert. Schreib „erblühen“ im Futur I in die Lücke. Bald ___ ein alter Baum ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird erblühen
+  - Nr. 14: Der Platz ist markiert. Schreib „kommen“ im Futur I in die Lücke. Übermorgen ___ du in den Zoo ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wirst kommen
+  - Nr. 15: Der Platz ist markiert. Schreib „warten“ im Futur I in die Lücke. Morgen ___ die Katze ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird warten
+  - Nr. 16: Der Platz ist markiert. Schreib „fangen“ im Futur I in die Lücke. Bald ___ ihr das Kissen ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werdet fangen
+  - Nr. 17: Der Platz ist markiert. Schreib „suchen“ im Futur I in die Lücke. Nächste Woche ___ die Lehrerinnen ein Pferd ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden suchen
+  - Nr. 18: Der Platz ist markiert. Schreib „singen“ im Futur I in die Lücke. Nächste Woche ___ eine Lehrerin ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird singen
+  - Nr. 19: Der Platz ist markiert. Schreib „putzen“ im Futur I in die Lücke. Morgen ___ eine Maus ein Bett ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird putzen
+  - Nr. 20: Der Platz ist markiert. Schreib „kommen“ im Futur I in die Lücke. Nächste Woche ___ ihr auf das Regal ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werdet kommen
+  - Nr. 21: Der Platz ist markiert. Schreib „wachsen“ im Futur I in die Lücke. Nächste Woche ___ der Kaktus ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird wachsen
+  - Nr. 22: Der Platz ist markiert. Schreib „kaufen“ im Futur I in die Lücke. Übermorgen ___ die Schuhe die Banane ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden kaufen
+  - Nr. 23: Der Platz ist markiert. Schreib „wachsen“ im Futur I in die Lücke. Übermorgen ___ ein Kaktus ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird wachsen
+  - Nr. 24: Der Platz ist markiert. Schreib „schlafen“ im Futur I in die Lücke. Übermorgen ___ die Omas ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden schlafen
+  - Nr. 25: Der Platz ist markiert. Schreib „essen“ im Futur I in die Lücke. Übermorgen ___ eine kurze Mütze eine Möhre ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird essen
+  - Nr. 26: Der Platz ist markiert. Schreib „spielen“ im Futur I in die Lücke. Bald ___ ein Nachbar ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird spielen
+  - Nr. 27: Der Platz ist markiert. Schreib „erblühen“ im Futur I in die Lücke. Übermorgen ___ die Kakteen ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden erblühen
+  - Nr. 28: Der Platz ist markiert. Schreib „füttern“ im Futur I in die Lücke. Bald ___ du eine Schnecke ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wirst füttern
+  - Nr. 29: Der Platz ist markiert. Schreib „verschwinden“ im Futur I in die Lücke. Nächste Woche ___ die frechen Giraffen ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden verschwinden
+  - Nr. 30: Der Platz ist markiert. Schreib „wachsen“ im Futur I in die Lücke. Nächste Woche ___ eine Blume ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird wachsen
+  - Nr. 31: Der Platz ist markiert. Schreib „rennen“ im Futur I in die Lücke. Nächste Woche ___ die Oma auf den Stuhl ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird rennen
+  - Nr. 32: Der Platz ist markiert. Schreib „schmelzen“ im Futur I in die Lücke. Morgen ___ die Schneemänner ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden schmelzen
+  - Nr. 33: Der Platz ist markiert. Schreib „gießen“ im Futur I in die Lücke. Übermorgen ___ ich den Kaktus ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werde gießen
+  - Nr. 34: Der Platz ist markiert. Schreib „erschrecken“ im Futur I in die Lücke. Morgen ___ der laute Löwe ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird erschrecken
+  - Nr. 35: Der Platz ist markiert. Schreib „malen“ im Futur I in die Lücke. Übermorgen ___ ein Bruder den Hamster ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird malen
+  - Nr. 36: Der Platz ist markiert. Schreib „laufen“ im Futur I in die Lücke. Morgen ___ eine Schwester auf einen Stuhl ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird laufen
+  - Nr. 37: Der Platz ist markiert. Schreib „sehen“ im Futur I in die Lücke. Übermorgen ___ ein Löwe den Hamster ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird sehen
+  - Nr. 38: Der Platz ist markiert. Schreib „sehen“ im Futur I in die Lücke. Nächste Woche ___ die Freundinnen den Kaktus ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden sehen
+  - Nr. 39: Der Platz ist markiert. Schreib „tanzen“ im Futur I in die Lücke. Übermorgen ___ die Lehrerinnen ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden tanzen
+  - Nr. 40: Der Platz ist markiert. Schreib „lachen“ im Futur I in die Lücke. Morgen ___ der Nachbar ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird lachen
+  - Nr. 41: Der Platz ist markiert. Schreib „kommen“ im Futur I in die Lücke. Nächste Woche ___ ihr auf die Badewanne ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werdet kommen
+  - Nr. 42: Der Platz ist markiert. Schreib „tanzen“ im Futur I in die Lücke. Morgen ___ eine Nachbarin ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird tanzen
+  - Nr. 43: Der Platz ist markiert. Schreib „wachsen“ im Futur I in die Lücke. Übermorgen ___ ein kleiner Baum ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird wachsen
+  - Nr. 44: Der Platz ist markiert. Schreib „schlafen“ im Futur I in die Lücke. Bald ___ eine Tante ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird schlafen
+  - Nr. 45: Der Platz ist markiert. Schreib „zerbrechen“ im Futur I in die Lücke. Morgen ___ der grüne Toaster ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird zerbrechen
+  - Nr. 46: Der Platz ist markiert. Schreib „rollen“ im Futur I in die Lücke. Übermorgen ___ eine Mütze in den Park ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird rollen
+  - Nr. 47: Der Platz ist markiert. Schreib „gehen“ im Futur I in die Lücke. Nächste Woche ___ Hamster auf den Tisch ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden gehen
+  - Nr. 48: Der Platz ist markiert. Schreib „erblühen“ im Futur I in die Lücke. Nächste Woche ___ eine Rose ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird erblühen
+  - Nr. 49: Der Platz ist markiert. Schreib „suchen“ im Futur I in die Lücke. Bald ___ ich einen Rucksack ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werde suchen
+  - Nr. 50: Der Platz ist markiert. Schreib „rollen“ im Futur I in die Lücke. Bald ___ das Fahrrad auf das Bett ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird rollen
+  - Nr. 51: Der Platz ist markiert. Schreib „erschrecken“ im Futur I in die Lücke. Übermorgen ___ ein Igel ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird erschrecken
+  - Nr. 52: Der Platz ist markiert. Schreib „bauen“ im Futur I in die Lücke. Morgen ___ ein Lehrer den Kühlschrank ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird bauen
+  - Nr. 53: Der Platz ist markiert. Schreib „verschwinden“ im Futur I in die Lücke. Übermorgen ___ der blaue Regenschirm ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird verschwinden
+  - Nr. 54: Der Platz ist markiert. Schreib „singen“ im Futur I in die Lücke. Nächste Woche ___ du ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wirst singen
+  - Nr. 55: Der Platz ist markiert. Schreib „laufen“ im Futur I in die Lücke. Bald ___ eine Ziege auf ein Sofa ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird laufen
+  - Nr. 56: Der Platz ist markiert. Schreib „rennen“ im Futur I in die Lücke. Nächste Woche ___ ihr auf ein Sofa ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werdet rennen
+  - Nr. 57: Der Platz ist markiert. Schreib „kaufen“ im Futur I in die Lücke. Morgen ___ Mädchen einen Rucksack ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden kaufen
+  - Nr. 58: Der Platz ist markiert. Schreib „singen“ im Futur I in die Lücke. Übermorgen ___ freche Freunde ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden singen
+  - Nr. 59: Der Platz ist markiert. Schreib „lächeln“ im Futur I in die Lücke. Morgen ___ ich ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werde lächeln
+  - Nr. 60: Der Platz ist markiert. Schreib „lachen“ im Futur I in die Lücke. Bald ___ die Oma ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird lachen
+  - Nr. 61: Der Platz ist markiert. Schreib „singen“ im Futur I in die Lücke. Nächste Woche ___ die Nachbarin ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird singen
+  - Nr. 62: Der Platz ist markiert. Schreib „fliegen“ im Futur I in die Lücke. Bald ___ eine Katze in den Garten ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird fliegen
+  - Nr. 63: Der Platz ist markiert. Schreib „kommen“ im Futur I in die Lücke. Morgen ___ Fahrräder auf ein Bett ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden kommen
+  - Nr. 64: Der Platz ist markiert. Schreib „verschwinden“ im Futur I in die Lücke. Übermorgen ___ das süße Brot ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird verschwinden
+  - Nr. 65: Der Platz ist markiert. Schreib „rollen“ im Futur I in die Lücke. Nächste Woche ___ die Lampe in den Zoo ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird rollen
+  - Nr. 66: Der Platz ist markiert. Schreib „hüpfen“ im Futur I in die Lücke. Übermorgen ___ Affen in einen Wald ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden hüpfen
+  - Nr. 67: Der Platz ist markiert. Schreib „fallen“ im Futur I in die Lücke. Morgen ___ eine Banane in ein Zimmer ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird fallen
 
 ### Aufgabe futur-falsch
 
 - Aufgabe: Mia schreibt: „Morgen werde ich mein Zimmer aufgeräumt.“ Was stimmt nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nach „werde“ gehört der Infinitiv: aufräumen. – Richtig. Futur I ist „werden“ und der Infinitiv: Ich werde mein Zimmer aufräumen.
   - ✗ „werde“ müsste „wird“ heißen. – Zu „ich“ passt „werde“. Der Fehler steckt im zweiten Teil.
   - ✗ Nichts, der Satz ist richtig. – „aufgeräumt“ ist ein Partizip II. Ins Futur I gehört der Infinitiv.
+  - ✓ Nach „werde“ gehört der Infinitiv: aufräumen. – Richtig. Futur I ist „werden“ und der Infinitiv: Ich werde mein Zimmer aufräumen.
 - Lösung: Nach „werde“ gehört der Infinitiv: aufräumen.
 - Erklärung: Im Futur I steht nach „werden“ der Infinitiv, nicht das Partizip II.
 - Link: [../?via=tutor#futur-falsch](../?via=tutor#futur-falsch)

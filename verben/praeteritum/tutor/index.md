@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Zeitformen“ 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -91,11 +93,11 @@ nicht vor.
 
 - Aufgabe `sortieren` (unten)
 
+- Aufgabe `welche-stark` (unten)
+
 - Aufgabe `praeteritum-waehlen` (unten)
 
 - Aufgabe `praeteritum-schreiben` (unten)
-
-- Aufgabe `welche-stark` (unten)
 
 Jetzt kennst du die zwei Wege ins Präteritum. Auf der nächsten Seite bildest du die Form nach „ich habe“:
 das Partizip II.
@@ -105,9 +107,9 @@ das Partizip II.
 - Aufgabe: „Gestern ___ der Toaster durch die Suppe.“ (schwimmen) Was passt in die Lücke?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ schwamm – Richtig. „schwimmen“ ändert im Präteritum den Vokal: i wird zu a.
   - ✗ schwimmte – So klingt es bei Verben wie „spielen, spielte“. „schwimmen“ macht es anders: Es ändert den Vokal.
   - ✗ schwammte – Hier sind beide Wege gemischt: neuer Vokal und „-te“. „schwimmen“ ändert nur den Vokal.
+  - ✓ schwamm – Richtig. „schwimmen“ ändert im Präteritum den Vokal: i wird zu a.
 - Lösung: schwamm
 - Erklärung: Das Präteritum von „schwimmen“ heißt „schwamm“. Der Satz ist verrückt, aber die Form stimmt.
 - Link: [../?via=tutor#toaster](../?via=tutor#toaster)
@@ -124,72 +126,85 @@ das Partizip II.
 - Link zu Nummer n: `../?sortieren=n&via=tutor#sortieren`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: suchen · Präteritum (er, sie, es): suchte stark · schwach → Lösung: schwach
-  - Nr. 2: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: schenken · Präteritum (er, sie, es): schenkte stark · schwach → Lösung: schwach
-  - Nr. 3: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: gießen · Präteritum (er, sie, es): goss stark · schwach → Lösung: stark
-  - Nr. 4: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: sitzen · Präteritum (er, sie, es): saß stark · schwach → Lösung: stark
-  - Nr. 5: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: erwachen · Präteritum (er, sie, es): erwachte stark · schwach → Lösung: schwach
-  - Nr. 6: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: kommen · Präteritum (er, sie, es): kam stark · schwach → Lösung: stark
-  - Nr. 7: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: glauben · Präteritum (er, sie, es): glaubte stark · schwach → Lösung: schwach
-  - Nr. 8: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: sehen · Präteritum (er, sie, es): sah stark · schwach → Lösung: stark
-  - Nr. 9: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: gehören · Präteritum (er, sie, es): gehörte stark · schwach → Lösung: schwach
-  - Nr. 10: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: trinken · Präteritum (er, sie, es): trank stark · schwach → Lösung: stark
-  - Nr. 11: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: gehen · Präteritum (er, sie, es): ging stark · schwach → Lösung: stark
+  - Nr. 2: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: gießen · Präteritum (er, sie, es): goss stark · schwach → Lösung: stark
+  - Nr. 3: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: stehen · Präteritum (er, sie, es): stand stark · schwach → Lösung: stark
+  - Nr. 4: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: verschwinden · Präteritum (er, sie, es): verschwand stark · schwach → Lösung: stark
+  - Nr. 5: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: rollen · Präteritum (er, sie, es): rollte stark · schwach → Lösung: schwach
+  - Nr. 6: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: gehen · Präteritum (er, sie, es): ging stark · schwach → Lösung: stark
+  - Nr. 7: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: sehen · Präteritum (er, sie, es): sah stark · schwach → Lösung: stark
+  - Nr. 8: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: helfen · Präteritum (er, sie, es): half stark · schwach → Lösung: stark
+  - Nr. 9: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: platzen · Präteritum (er, sie, es): platzte stark · schwach → Lösung: schwach
+  - Nr. 10: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: schenken · Präteritum (er, sie, es): schenkte stark · schwach → Lösung: schwach
+  - Nr. 11: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: laufen · Präteritum (er, sie, es): lief stark · schwach → Lösung: stark
   - Nr. 12: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: kochen · Präteritum (er, sie, es): kochte stark · schwach → Lösung: schwach
-  - Nr. 13: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: warten · Präteritum (er, sie, es): wartete stark · schwach → Lösung: schwach
-  - Nr. 14: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: wachsen · Präteritum (er, sie, es): wuchs stark · schwach → Lösung: stark
+  - Nr. 13: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: schlafen · Präteritum (er, sie, es): schlief stark · schwach → Lösung: stark
+  - Nr. 14: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: bleiben · Präteritum (er, sie, es): blieb stark · schwach → Lösung: stark
   - Nr. 15: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: holen · Präteritum (er, sie, es): holte stark · schwach → Lösung: schwach
   - Nr. 16: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: putzen · Präteritum (er, sie, es): putzte stark · schwach → Lösung: schwach
   - Nr. 17: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: bauen · Präteritum (er, sie, es): baute stark · schwach → Lösung: schwach
-  - Nr. 18: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: schmelzen · Präteritum (er, sie, es): schmolz stark · schwach → Lösung: stark
+  - Nr. 18: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: wachsen · Präteritum (er, sie, es): wuchs stark · schwach → Lösung: stark
   - Nr. 19: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: tragen · Präteritum (er, sie, es): trug stark · schwach → Lösung: stark
-  - Nr. 20: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: sagen · Präteritum (er, sie, es): sagte stark · schwach → Lösung: schwach
-  - Nr. 21: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: verschwinden · Präteritum (er, sie, es): verschwand stark · schwach → Lösung: stark
-  - Nr. 22: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: rollen · Präteritum (er, sie, es): rollte stark · schwach → Lösung: schwach
+  - Nr. 20: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: hoffen · Präteritum (er, sie, es): hoffte stark · schwach → Lösung: schwach
+  - Nr. 21: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: schmelzen · Präteritum (er, sie, es): schmolz stark · schwach → Lösung: stark
+  - Nr. 22: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: hüpfen · Präteritum (er, sie, es): hüpfte stark · schwach → Lösung: schwach
   - Nr. 23: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: erblühen · Präteritum (er, sie, es): erblühte stark · schwach → Lösung: schwach
   - Nr. 24: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: essen · Präteritum (er, sie, es): aß stark · schwach → Lösung: stark
-  - Nr. 25: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: spielen · Präteritum (er, sie, es): spielte stark · schwach → Lösung: schwach
-  - Nr. 26: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: waschen · Präteritum (er, sie, es): wusch stark · schwach → Lösung: stark
+  - Nr. 25: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: wandern · Präteritum (er, sie, es): wanderte stark · schwach → Lösung: schwach
+  - Nr. 26: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: kaufen · Präteritum (er, sie, es): kaufte stark · schwach → Lösung: schwach
   - Nr. 27: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: streicheln · Präteritum (er, sie, es): streichelte stark · schwach → Lösung: schwach
-  - Nr. 28: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: füttern · Präteritum (er, sie, es): fütterte stark · schwach → Lösung: schwach
-  - Nr. 29: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: laufen · Präteritum (er, sie, es): lief stark · schwach → Lösung: stark
-  - Nr. 30: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: schlafen · Präteritum (er, sie, es): schlief stark · schwach → Lösung: stark
-  - Nr. 31: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: winken · Präteritum (er, sie, es): winkte stark · schwach → Lösung: schwach
-  - Nr. 32: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: klettern · Präteritum (er, sie, es): kletterte stark · schwach → Lösung: schwach
-  - Nr. 33: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: kaufen · Präteritum (er, sie, es): kaufte stark · schwach → Lösung: schwach
-  - Nr. 34: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: fangen · Präteritum (er, sie, es): fing stark · schwach → Lösung: stark
+  - Nr. 28: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: gehören · Präteritum (er, sie, es): gehörte stark · schwach → Lösung: schwach
+  - Nr. 29: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: füttern · Präteritum (er, sie, es): fütterte stark · schwach → Lösung: schwach
+  - Nr. 30: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: träumen · Präteritum (er, sie, es): träumte stark · schwach → Lösung: schwach
+  - Nr. 31: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: danken · Präteritum (er, sie, es): dankte stark · schwach → Lösung: schwach
+  - Nr. 32: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: springen · Präteritum (er, sie, es): sprang stark · schwach → Lösung: stark
+  - Nr. 33: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: fangen · Präteritum (er, sie, es): fing stark · schwach → Lösung: stark
+  - Nr. 34: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: legen · Präteritum (er, sie, es): legte stark · schwach → Lösung: schwach
   - Nr. 35: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: stellen · Präteritum (er, sie, es): stellte stark · schwach → Lösung: schwach
-  - Nr. 36: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: springen · Präteritum (er, sie, es): sprang stark · schwach → Lösung: stark
-  - Nr. 37: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: rufen · Präteritum (er, sie, es): rief stark · schwach → Lösung: stark
-  - Nr. 38: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: danken · Präteritum (er, sie, es): dankte stark · schwach → Lösung: schwach
-  - Nr. 39: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: lesen · Präteritum (er, sie, es): las stark · schwach → Lösung: stark
-  - Nr. 40: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: zeigen · Präteritum (er, sie, es): zeigte stark · schwach → Lösung: schwach
-  - Nr. 41: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: gefallen · Präteritum (er, sie, es): gefiel stark · schwach → Lösung: stark
-  - Nr. 42: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: reparieren · Präteritum (er, sie, es): reparierte stark · schwach → Lösung: schwach
-  - Nr. 43: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: schicken · Präteritum (er, sie, es): schickte stark · schwach → Lösung: schwach
-  - Nr. 44: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: stehen · Präteritum (er, sie, es): stand stark · schwach → Lösung: stark
-  - Nr. 45: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: werfen · Präteritum (er, sie, es): warf stark · schwach → Lösung: stark
-  - Nr. 46: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: wandern · Präteritum (er, sie, es): wanderte stark · schwach → Lösung: schwach
-  - Nr. 47: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: träumen · Präteritum (er, sie, es): träumte stark · schwach → Lösung: schwach
-  - Nr. 48: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: fragen · Präteritum (er, sie, es): fragte stark · schwach → Lösung: schwach
+  - Nr. 36: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: schreiben · Präteritum (er, sie, es): schrieb stark · schwach → Lösung: stark
+  - Nr. 37: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: lesen · Präteritum (er, sie, es): las stark · schwach → Lösung: stark
+  - Nr. 38: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: zeigen · Präteritum (er, sie, es): zeigte stark · schwach → Lösung: schwach
+  - Nr. 39: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: klettern · Präteritum (er, sie, es): kletterte stark · schwach → Lösung: schwach
+  - Nr. 40: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: gefallen · Präteritum (er, sie, es): gefiel stark · schwach → Lösung: stark
+  - Nr. 41: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: reparieren · Präteritum (er, sie, es): reparierte stark · schwach → Lösung: schwach
+  - Nr. 42: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: leihen · Präteritum (er, sie, es): lieh stark · schwach → Lösung: stark
+  - Nr. 43: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: waschen · Präteritum (er, sie, es): wusch stark · schwach → Lösung: stark
+  - Nr. 44: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: liegen · Präteritum (er, sie, es): lag stark · schwach → Lösung: stark
+  - Nr. 45: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: winken · Präteritum (er, sie, es): winkte stark · schwach → Lösung: schwach
+  - Nr. 46: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: werfen · Präteritum (er, sie, es): warf stark · schwach → Lösung: stark
+  - Nr. 47: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: glauben · Präteritum (er, sie, es): glaubte stark · schwach → Lösung: schwach
+  - Nr. 48: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: sagen · Präteritum (er, sie, es): sagte stark · schwach → Lösung: schwach
   - Nr. 49: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: schwimmen · Präteritum (er, sie, es): schwamm stark · schwach → Lösung: stark
-  - Nr. 50: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: leihen · Präteritum (er, sie, es): lieh stark · schwach → Lösung: stark
-  - Nr. 51: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: liegen · Präteritum (er, sie, es): lag stark · schwach → Lösung: stark
-  - Nr. 52: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: wohnen · Präteritum (er, sie, es): wohnte stark · schwach → Lösung: schwach
-  - Nr. 53: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: singen · Präteritum (er, sie, es): sang stark · schwach → Lösung: stark
-  - Nr. 54: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: legen · Präteritum (er, sie, es): legte stark · schwach → Lösung: schwach
-  - Nr. 55: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: platzen · Präteritum (er, sie, es): platzte stark · schwach → Lösung: schwach
-  - Nr. 56: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: verwelken · Präteritum (er, sie, es): verwelkte stark · schwach → Lösung: schwach
-  - Nr. 57: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: lachen · Präteritum (er, sie, es): lachte stark · schwach → Lösung: schwach
-  - Nr. 58: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: hüpfen · Präteritum (er, sie, es): hüpfte stark · schwach → Lösung: schwach
-  - Nr. 59: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: tanzen · Präteritum (er, sie, es): tanzte stark · schwach → Lösung: schwach
-  - Nr. 60: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: zerbrechen · Präteritum (er, sie, es): zerbrach stark · schwach → Lösung: stark
-  - Nr. 61: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: malen · Präteritum (er, sie, es): malte stark · schwach → Lösung: schwach
-  - Nr. 62: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: lächeln · Präteritum (er, sie, es): lächelte stark · schwach → Lösung: schwach
-  - Nr. 63: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: hoffen · Präteritum (er, sie, es): hoffte stark · schwach → Lösung: schwach
-  - Nr. 64: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: fallen · Präteritum (er, sie, es): fiel stark · schwach → Lösung: stark
-  - Nr. 65: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: geben · Präteritum (er, sie, es): gab stark · schwach → Lösung: stark
-  - Nr. 66: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: fahren · Präteritum (er, sie, es): fuhr stark · schwach → Lösung: stark
-  - Nr. 67: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: erschrecken · Präteritum (er, sie, es): erschrak stark · schwach → Lösung: stark
+  - Nr. 50: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: wohnen · Präteritum (er, sie, es): wohnte stark · schwach → Lösung: schwach
+  - Nr. 51: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: singen · Präteritum (er, sie, es): sang stark · schwach → Lösung: stark
+  - Nr. 52: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: sitzen · Präteritum (er, sie, es): saß stark · schwach → Lösung: stark
+  - Nr. 53: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: verwelken · Präteritum (er, sie, es): verwelkte stark · schwach → Lösung: schwach
+  - Nr. 54: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: erwachen · Präteritum (er, sie, es): erwachte stark · schwach → Lösung: schwach
+  - Nr. 55: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: fallen · Präteritum (er, sie, es): fiel stark · schwach → Lösung: stark
+  - Nr. 56: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: zerbrechen · Präteritum (er, sie, es): zerbrach stark · schwach → Lösung: stark
+  - Nr. 57: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: finden · Präteritum (er, sie, es): fand stark · schwach → Lösung: stark
+  - Nr. 58: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: malen · Präteritum (er, sie, es): malte stark · schwach → Lösung: schwach
+  - Nr. 59: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: warten · Präteritum (er, sie, es): wartete stark · schwach → Lösung: schwach
+  - Nr. 60: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: lächeln · Präteritum (er, sie, es): lächelte stark · schwach → Lösung: schwach
+  - Nr. 61: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: fragen · Präteritum (er, sie, es): fragte stark · schwach → Lösung: schwach
+  - Nr. 62: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: fliegen · Präteritum (er, sie, es): flog stark · schwach → Lösung: stark
+  - Nr. 63: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: spielen · Präteritum (er, sie, es): spielte stark · schwach → Lösung: schwach
+  - Nr. 64: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: geben · Präteritum (er, sie, es): gab stark · schwach → Lösung: stark
+  - Nr. 65: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: kommen · Präteritum (er, sie, es): kam stark · schwach → Lösung: stark
+  - Nr. 66: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: lachen · Präteritum (er, sie, es): lachte stark · schwach → Lösung: schwach
+  - Nr. 67: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: rufen · Präteritum (er, sie, es): rief stark · schwach → Lösung: stark
+
+### Aufgabe welche-stark
+
+- Aufgabe: Welche dieser Verben sind stark?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ fliegen, flog – ie wird zu o, kein „-te“: stark.
+  - ✗ malen, malte – Der Vokal bleibt, „-te“ hängt an: schwach.
+  - ✓ finden, fand – i wird zu a, kein „-te“: stark.
+  - ✗ kochen, kochte – Der Vokal bleibt, „-te“ hängt an: schwach.
+- Lösung: fliegen, flog; finden, fand
+- Erklärung: Starke Verben ändern im Präteritum den Vokal und hängen kein „-te“ an.
+- Link: [../?via=tutor#welche-stark](../?via=tutor#welche-stark)
 
 ### Aufgabe praeteritum-waehlen
 
@@ -197,80 +212,80 @@ das Partizip II.
 - Antwortformat: eine Antwort wählen
 - Tipp der App: „Sprich: Heute … er, gestern … er.“
 - Typische Fehler und was die App sagt:
-  - F1: „Das ist der Infinitiv, die Grundform. Sag „gestern“ davor: Wie heißt es dann?“
-  - F2: „Diese Form steht nach „ich habe“ oder „ich bin“. Gesucht ist die Form nach „gestern er“.“
+  - F1: „So bildet ein schwaches Verb das Präteritum, mit „-te“. Ein starkes Verb ändert den Vokal.“
+  - F2: „Das ist Präsens: heute er … Gesucht ist die Form nach „gestern“.“
 - Link zu Nummer n: `../?praeteritum-waehlen=n&via=tutor#praeteritum-waehlen`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
 Nr. | v.inf | Zur Wahl | Lösung | F1 | F2
-1 | wandern | wandern; gewandert; wanderte | wanderte | wandern | gewandert
-2 | füttern | füttern; gefüttert; fütterte | fütterte | füttern | gefüttert
-3 | waschen | waschen; gewaschen; wusch | wusch | waschen | gewaschen
-4 | hüpfen | hüpfte; hüpfen; gehüpft | hüpfte | hüpfen | gehüpft
-5 | gehen | gehen; gegangen; ging | ging | gehen | gegangen
-6 | fallen | fiel; fallen; gefallen | fiel | fallen | gefallen
-7 | bleiben | bleiben; geblieben; blieb | blieb | bleiben | geblieben
-8 | gießen | gießen; goss; gegossen | goss | gießen | gegossen
-9 | erblühen | erblühen; erblühte; erblüht | erblühte | erblühen | erblüht
-10 | füttern | füttern; fütterte; gefüttert | fütterte | füttern | gefüttert
-11 | leihen | leihen; geliehen; lieh | lieh | leihen | geliehen
-12 | zerbrechen | zerbrechen; zerbrach; zerbrochen | zerbrach | zerbrechen | zerbrochen
-13 | verschwinden | verschwinden; verschwunden; verschwand | verschwand | verschwinden | verschwunden
-14 | hüpfen | hüpfen; hüpfte; gehüpft | hüpfte | hüpfen | gehüpft
-15 | streicheln | streicheln; gestreichelt; streichelte | streichelte | streicheln | gestreichelt
-16 | lachen | lachen; gelacht; lachte | lachte | lachen | gelacht
-17 | fahren | fahren; fuhr; gefahren | fuhr | fahren | gefahren
-18 | rufen | rufen; gerufen; rief | rief | rufen | gerufen
-19 | kaufen | kaufen; gekauft; kaufte | kaufte | kaufen | gekauft
-20 | malen | malen; gemalt; malte | malte | malen | gemalt
-21 | suchen | suchen; gesucht; suchte | suchte | suchen | gesucht
-22 | wachsen | wuchs; wachsen; gewachsen | wuchs | wachsen | gewachsen
-23 | waschen | waschen; wusch; gewaschen | wusch | waschen | gewaschen
-24 | singen | sang; singen; gesungen | sang | singen | gesungen
-25 | winken | winkte; winken; gewinkt | winkte | winken | gewinkt
-26 | kochen | kochte; kochen; gekocht | kochte | kochen | gekocht
-27 | sagen | sagen; sagte; gesagt | sagte | sagen | gesagt
-28 | helfen | helfen; geholfen; half | half | helfen | geholfen
-29 | suchen | suchte; suchen; gesucht | suchte | suchen | gesucht
-30 | schwimmen | schwimmen; schwamm; geschwommen | schwamm | schwimmen | geschwommen
-31 | schmelzen | schmolz; schmelzen; geschmolzen | schmolz | schmelzen | geschmolzen
-32 | putzen | putzen; geputzt; putzte | putzte | putzen | geputzt
-33 | erschrecken | erschrecken; erschrocken; erschrak | erschrak | erschrecken | erschrocken
-34 | zerbrechen | zerbrach; zerbrechen; zerbrochen | zerbrach | zerbrechen | zerbrochen
-35 | reparieren | reparierte; reparieren; repariert | reparierte | reparieren | repariert
-36 | lachen | lachte; lachen; gelacht | lachte | lachen | gelacht
-37 | lächeln | lächeln; lächelte; gelächelt | lächelte | lächeln | gelächelt
-38 | gehören | gehören; gehört; gehörte | gehörte | gehören | gehört
-39 | werfen | werfen; geworfen; warf | warf | werfen | geworfen
-40 | essen | essen; gegessen; aß | aß | essen | gegessen
-41 | holen | holte; holen; geholt | holte | holen | geholt
-42 | tanzen | tanzte; tanzen; getanzt | tanzte | tanzen | getanzt
-43 | helfen | half; helfen; geholfen | half | helfen | geholfen
-44 | legen | legen; legte; gelegt | legte | legen | gelegt
-45 | fangen | fangen; fing; gefangen | fing | fangen | gefangen
-46 | klettern | klettern; kletterte; geklettert | kletterte | klettern | geklettert
-47 | reparieren | reparieren; reparierte; repariert | reparierte | reparieren | repariert
-48 | wandern | wandern; wanderte; gewandert | wanderte | wandern | gewandert
-49 | trinken | trinken; trank; getrunken | trank | trinken | getrunken
-50 | schicken | schickte; schicken; geschickt | schickte | schicken | geschickt
-51 | werfen | warf; werfen; geworfen | warf | werfen | geworfen
-52 | schenken | schenkte; schenken; geschenkt | schenkte | schenken | geschenkt
-53 | bleiben | blieb; bleiben; geblieben | blieb | bleiben | geblieben
-54 | verschwinden | verschwand; verschwinden; verschwunden | verschwand | verschwinden | verschwunden
-55 | schreiben | schreiben; schrieb; geschrieben | schrieb | schreiben | geschrieben
-56 | geben | geben; gegeben; gab | gab | geben | gegeben
-57 | zeigen | zeigte; zeigen; gezeigt | zeigte | zeigen | gezeigt
-58 | schmelzen | schmelzen; schmolz; geschmolzen | schmolz | schmelzen | geschmolzen
-59 | lesen | lesen; gelesen; las | las | lesen | gelesen
-60 | sehen | sehen; sah; gesehen | sah | sehen | gesehen
-61 | stehen | stehen; stand; gestanden | stand | stehen | gestanden
-62 | kochen | kochen; kochte; gekocht | kochte | kochen | gekocht
-63 | sagen | sagen; gesagt; sagte | sagte | sagen | gesagt
-64 | platzen | platzen; platzte; geplatzt | platzte | platzen | geplatzt
-65 | kommen | kommen; kam; gekommen | kam | kommen | gekommen
-66 | platzen | platzte; platzen; geplatzt | platzte | platzen | geplatzt
-67 | fangen | fing; fangen; gefangen | fing | fangen | gefangen
+1 | schlafen | schlafte; schläft; schlief | schlief | schlafte | schläft
+2 | essen | esste; isst; aß | aß | esste | isst
+3 | tragen | tragte; trägt; trug | trug | tragte | trägt
+4 | bleiben | blieb; bleibte; bleibt | blieb | bleibte | bleibt
+5 | fliegen | fliegte; fliegt; flog | flog | fliegte | fliegt
+6 | schmelzen | schmelzte; schmilzt; schmolz | schmolz | schmelzte | schmilzt
+7 | werfen | werfte; warf; wirft | warf | werfte | wirft
+8 | zerbrechen | zerbrechte; zerbrach; zerbricht | zerbrach | zerbrechte | zerbricht
+9 | finden | findete; fand; findet | fand | findete | findet
+10 | leihen | leihte; leiht; lieh | lieh | leihte | leiht
+11 | verschwinden | verschwindete; verschwindet; verschwand | verschwand | verschwindete | verschwindet
+12 | bleiben | bleibte; blieb; bleibt | blieb | bleibte | bleibt
+13 | fangen | fangte; fängt; fing | fing | fangte | fängt
+14 | kommen | kam; kommte; kommt | kam | kommte | kommt
+15 | wachsen | wachste; wuchs; wächst | wuchs | wachste | wächst
+16 | schreiben | schreibte; schreibt; schrieb | schrieb | schreibte | schreibt
+17 | waschen | waschte; wäscht; wusch | wusch | waschte | wäscht
+18 | schmelzen | schmolz; schmelzte; schmilzt | schmolz | schmelzte | schmilzt
+19 | tragen | tragte; trug; trägt | trug | tragte | trägt
+20 | schwimmen | schwamm; schwimmte; schwimmt | schwamm | schwimmte | schwimmt
+21 | singen | sang; singte; singt | sang | singte | singt
+22 | finden | findete; findet; fand | fand | findete | findet
+23 | essen | aß; esste; isst | aß | esste | isst
+24 | fallen | fallte; fiel; fällt | fiel | fallte | fällt
+25 | waschen | wusch; waschte; wäscht | wusch | waschte | wäscht
+26 | liegen | liegte; lag; liegt | lag | liegte | liegt
+27 | verschwinden | verschwand; verschwindete; verschwindet | verschwand | verschwindete | verschwindet
+28 | rufen | rufte; ruft; rief | rief | rufte | ruft
+29 | zerbrechen | zerbrach; zerbrechte; zerbricht | zerbrach | zerbrechte | zerbricht
+30 | fangen | fing; fangte; fängt | fing | fangte | fängt
+31 | fahren | fahrte; fuhr; fährt | fuhr | fahrte | fährt
+32 | helfen | helfte; hilft; half | half | helfte | hilft
+33 | werfen | werfte; wirft; warf | warf | werfte | wirft
+34 | sehen | sah; sehte; sieht | sah | sehte | sieht
+35 | schlafen | schlief; schlafte; schläft | schlief | schlafte | schläft
+36 | springen | springte; sprang; springt | sprang | springte | springt
+37 | fangen | fangte; fing; fängt | fing | fangte | fängt
+38 | gehen | gehte; ging; geht | ging | gehte | geht
+39 | schlafen | schlafte; schlief; schläft | schlief | schlafte | schläft
+40 | schreiben | schreibte; schrieb; schreibt | schrieb | schreibte | schreibt
+41 | leihen | lieh; leihte; leiht | lieh | leihte | leiht
+42 | werfen | warf; werfte; wirft | warf | werfte | wirft
+43 | gießen | goss; gießte; gießt | goss | gießte | gießt
+44 | gießen | gießte; gießt; goss | goss | gießte | gießt
+45 | geben | gab; gebte; gibt | gab | gebte | gibt
+46 | verschwinden | verschwindete; verschwand; verschwindet | verschwand | verschwindete | verschwindet
+47 | lesen | leste; liest; las | las | leste | liest
+48 | essen | esste; aß; isst | aß | esste | isst
+49 | fallen | fallte; fällt; fiel | fiel | fallte | fällt
+50 | trinken | trinkte; trank; trinkt | trank | trinkte | trinkt
+51 | trinken | trank; trinkte; trinkt | trank | trinkte | trinkt
+52 | stehen | stand; stehte; steht | stand | stehte | steht
+53 | helfen | helfte; half; hilft | half | helfte | hilft
+54 | stehen | stehte; stand; steht | stand | stehte | steht
+55 | laufen | laufte; lief; läuft | lief | laufte | läuft
+56 | fallen | fiel; fallte; fällt | fiel | fallte | fällt
+57 | sitzen | sitzte; sitzt; saß | saß | sitzte | sitzt
+58 | springen | springte; springt; sprang | sprang | springte | springt
+59 | singen | singte; sang; singt | sang | singte | singt
+60 | zerbrechen | zerbrechte; zerbricht; zerbrach | zerbrach | zerbrechte | zerbricht
+61 | sitzen | sitzte; saß; sitzt | saß | sitzte | sitzt
+62 | wachsen | wachste; wächst; wuchs | wuchs | wachste | wächst
+63 | sehen | sehte; sah; sieht | sah | sehte | sieht
+64 | waschen | waschte; wusch; wäscht | wusch | waschte | wäscht
+65 | wachsen | wuchs; wachste; wächst | wuchs | wachste | wächst
+66 | rufen | rief; rufte; ruft | rief | rufte | ruft
+67 | geben | gebte; gibt; gab | gab | gebte | gibt
 ```
 
 ### Aufgabe praeteritum-schreiben
@@ -285,82 +300,69 @@ Nr. | v.inf | Zur Wahl | Lösung | F1 | F2
 - Link zu Nummer n: `../?praeteritum-schreiben=n&via=tutor#praeteritum-schreiben`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Schreib das Präteritum von „suchen“ in die Lücke: gestern er, sie, es … Infinitiv: suchen · Präteritum (er, sie, es): ___ → Lösung: suchte
-  - Nr. 2: Schreib das Präteritum von „schenken“ in die Lücke: gestern er, sie, es … Infinitiv: schenken · Präteritum (er, sie, es): ___ → Lösung: schenkte
-  - Nr. 3: Schreib das Präteritum von „gießen“ in die Lücke: gestern er, sie, es … Infinitiv: gießen · Präteritum (er, sie, es): ___ → Lösung: goss
-  - Nr. 4: Schreib das Präteritum von „sitzen“ in die Lücke: gestern er, sie, es … Infinitiv: sitzen · Präteritum (er, sie, es): ___ → Lösung: saß
-  - Nr. 5: Schreib das Präteritum von „erwachen“ in die Lücke: gestern er, sie, es … Infinitiv: erwachen · Präteritum (er, sie, es): ___ → Lösung: erwachte
-  - Nr. 6: Schreib das Präteritum von „kommen“ in die Lücke: gestern er, sie, es … Infinitiv: kommen · Präteritum (er, sie, es): ___ → Lösung: kam
-  - Nr. 7: Schreib das Präteritum von „glauben“ in die Lücke: gestern er, sie, es … Infinitiv: glauben · Präteritum (er, sie, es): ___ → Lösung: glaubte
-  - Nr. 8: Schreib das Präteritum von „sehen“ in die Lücke: gestern er, sie, es … Infinitiv: sehen · Präteritum (er, sie, es): ___ → Lösung: sah
-  - Nr. 9: Schreib das Präteritum von „gehören“ in die Lücke: gestern er, sie, es … Infinitiv: gehören · Präteritum (er, sie, es): ___ → Lösung: gehörte
-  - Nr. 10: Schreib das Präteritum von „trinken“ in die Lücke: gestern er, sie, es … Infinitiv: trinken · Präteritum (er, sie, es): ___ → Lösung: trank
-  - Nr. 11: Schreib das Präteritum von „gehen“ in die Lücke: gestern er, sie, es … Infinitiv: gehen · Präteritum (er, sie, es): ___ → Lösung: ging
+  - Nr. 2: Schreib das Präteritum von „gießen“ in die Lücke: gestern er, sie, es … Infinitiv: gießen · Präteritum (er, sie, es): ___ → Lösung: goss
+  - Nr. 3: Schreib das Präteritum von „stehen“ in die Lücke: gestern er, sie, es … Infinitiv: stehen · Präteritum (er, sie, es): ___ → Lösung: stand
+  - Nr. 4: Schreib das Präteritum von „verschwinden“ in die Lücke: gestern er, sie, es … Infinitiv: verschwinden · Präteritum (er, sie, es): ___ → Lösung: verschwand
+  - Nr. 5: Schreib das Präteritum von „rollen“ in die Lücke: gestern er, sie, es … Infinitiv: rollen · Präteritum (er, sie, es): ___ → Lösung: rollte
+  - Nr. 6: Schreib das Präteritum von „gehen“ in die Lücke: gestern er, sie, es … Infinitiv: gehen · Präteritum (er, sie, es): ___ → Lösung: ging
+  - Nr. 7: Schreib das Präteritum von „sehen“ in die Lücke: gestern er, sie, es … Infinitiv: sehen · Präteritum (er, sie, es): ___ → Lösung: sah
+  - Nr. 8: Schreib das Präteritum von „helfen“ in die Lücke: gestern er, sie, es … Infinitiv: helfen · Präteritum (er, sie, es): ___ → Lösung: half
+  - Nr. 9: Schreib das Präteritum von „platzen“ in die Lücke: gestern er, sie, es … Infinitiv: platzen · Präteritum (er, sie, es): ___ → Lösung: platzte
+  - Nr. 10: Schreib das Präteritum von „schenken“ in die Lücke: gestern er, sie, es … Infinitiv: schenken · Präteritum (er, sie, es): ___ → Lösung: schenkte
+  - Nr. 11: Schreib das Präteritum von „laufen“ in die Lücke: gestern er, sie, es … Infinitiv: laufen · Präteritum (er, sie, es): ___ → Lösung: lief
   - Nr. 12: Schreib das Präteritum von „kochen“ in die Lücke: gestern er, sie, es … Infinitiv: kochen · Präteritum (er, sie, es): ___ → Lösung: kochte
-  - Nr. 13: Schreib das Präteritum von „warten“ in die Lücke: gestern er, sie, es … Infinitiv: warten · Präteritum (er, sie, es): ___ → Lösung: wartete
-  - Nr. 14: Schreib das Präteritum von „wachsen“ in die Lücke: gestern er, sie, es … Infinitiv: wachsen · Präteritum (er, sie, es): ___ → Lösung: wuchs
+  - Nr. 13: Schreib das Präteritum von „schlafen“ in die Lücke: gestern er, sie, es … Infinitiv: schlafen · Präteritum (er, sie, es): ___ → Lösung: schlief
+  - Nr. 14: Schreib das Präteritum von „bleiben“ in die Lücke: gestern er, sie, es … Infinitiv: bleiben · Präteritum (er, sie, es): ___ → Lösung: blieb
   - Nr. 15: Schreib das Präteritum von „holen“ in die Lücke: gestern er, sie, es … Infinitiv: holen · Präteritum (er, sie, es): ___ → Lösung: holte
   - Nr. 16: Schreib das Präteritum von „putzen“ in die Lücke: gestern er, sie, es … Infinitiv: putzen · Präteritum (er, sie, es): ___ → Lösung: putzte
   - Nr. 17: Schreib das Präteritum von „bauen“ in die Lücke: gestern er, sie, es … Infinitiv: bauen · Präteritum (er, sie, es): ___ → Lösung: baute
-  - Nr. 18: Schreib das Präteritum von „schmelzen“ in die Lücke: gestern er, sie, es … Infinitiv: schmelzen · Präteritum (er, sie, es): ___ → Lösung: schmolz
+  - Nr. 18: Schreib das Präteritum von „wachsen“ in die Lücke: gestern er, sie, es … Infinitiv: wachsen · Präteritum (er, sie, es): ___ → Lösung: wuchs
   - Nr. 19: Schreib das Präteritum von „tragen“ in die Lücke: gestern er, sie, es … Infinitiv: tragen · Präteritum (er, sie, es): ___ → Lösung: trug
-  - Nr. 20: Schreib das Präteritum von „sagen“ in die Lücke: gestern er, sie, es … Infinitiv: sagen · Präteritum (er, sie, es): ___ → Lösung: sagte
-  - Nr. 21: Schreib das Präteritum von „verschwinden“ in die Lücke: gestern er, sie, es … Infinitiv: verschwinden · Präteritum (er, sie, es): ___ → Lösung: verschwand
-  - Nr. 22: Schreib das Präteritum von „rollen“ in die Lücke: gestern er, sie, es … Infinitiv: rollen · Präteritum (er, sie, es): ___ → Lösung: rollte
+  - Nr. 20: Schreib das Präteritum von „hoffen“ in die Lücke: gestern er, sie, es … Infinitiv: hoffen · Präteritum (er, sie, es): ___ → Lösung: hoffte
+  - Nr. 21: Schreib das Präteritum von „schmelzen“ in die Lücke: gestern er, sie, es … Infinitiv: schmelzen · Präteritum (er, sie, es): ___ → Lösung: schmolz
+  - Nr. 22: Schreib das Präteritum von „hüpfen“ in die Lücke: gestern er, sie, es … Infinitiv: hüpfen · Präteritum (er, sie, es): ___ → Lösung: hüpfte
   - Nr. 23: Schreib das Präteritum von „erblühen“ in die Lücke: gestern er, sie, es … Infinitiv: erblühen · Präteritum (er, sie, es): ___ → Lösung: erblühte
   - Nr. 24: Schreib das Präteritum von „essen“ in die Lücke: gestern er, sie, es … Infinitiv: essen · Präteritum (er, sie, es): ___ → Lösung: aß
-  - Nr. 25: Schreib das Präteritum von „spielen“ in die Lücke: gestern er, sie, es … Infinitiv: spielen · Präteritum (er, sie, es): ___ → Lösung: spielte
-  - Nr. 26: Schreib das Präteritum von „waschen“ in die Lücke: gestern er, sie, es … Infinitiv: waschen · Präteritum (er, sie, es): ___ → Lösung: wusch
+  - Nr. 25: Schreib das Präteritum von „wandern“ in die Lücke: gestern er, sie, es … Infinitiv: wandern · Präteritum (er, sie, es): ___ → Lösung: wanderte
+  - Nr. 26: Schreib das Präteritum von „kaufen“ in die Lücke: gestern er, sie, es … Infinitiv: kaufen · Präteritum (er, sie, es): ___ → Lösung: kaufte
   - Nr. 27: Schreib das Präteritum von „streicheln“ in die Lücke: gestern er, sie, es … Infinitiv: streicheln · Präteritum (er, sie, es): ___ → Lösung: streichelte
-  - Nr. 28: Schreib das Präteritum von „füttern“ in die Lücke: gestern er, sie, es … Infinitiv: füttern · Präteritum (er, sie, es): ___ → Lösung: fütterte
-  - Nr. 29: Schreib das Präteritum von „laufen“ in die Lücke: gestern er, sie, es … Infinitiv: laufen · Präteritum (er, sie, es): ___ → Lösung: lief
-  - Nr. 30: Schreib das Präteritum von „schlafen“ in die Lücke: gestern er, sie, es … Infinitiv: schlafen · Präteritum (er, sie, es): ___ → Lösung: schlief
-  - Nr. 31: Schreib das Präteritum von „winken“ in die Lücke: gestern er, sie, es … Infinitiv: winken · Präteritum (er, sie, es): ___ → Lösung: winkte
-  - Nr. 32: Schreib das Präteritum von „klettern“ in die Lücke: gestern er, sie, es … Infinitiv: klettern · Präteritum (er, sie, es): ___ → Lösung: kletterte
-  - Nr. 33: Schreib das Präteritum von „kaufen“ in die Lücke: gestern er, sie, es … Infinitiv: kaufen · Präteritum (er, sie, es): ___ → Lösung: kaufte
-  - Nr. 34: Schreib das Präteritum von „fangen“ in die Lücke: gestern er, sie, es … Infinitiv: fangen · Präteritum (er, sie, es): ___ → Lösung: fing
+  - Nr. 28: Schreib das Präteritum von „gehören“ in die Lücke: gestern er, sie, es … Infinitiv: gehören · Präteritum (er, sie, es): ___ → Lösung: gehörte
+  - Nr. 29: Schreib das Präteritum von „füttern“ in die Lücke: gestern er, sie, es … Infinitiv: füttern · Präteritum (er, sie, es): ___ → Lösung: fütterte
+  - Nr. 30: Schreib das Präteritum von „träumen“ in die Lücke: gestern er, sie, es … Infinitiv: träumen · Präteritum (er, sie, es): ___ → Lösung: träumte
+  - Nr. 31: Schreib das Präteritum von „danken“ in die Lücke: gestern er, sie, es … Infinitiv: danken · Präteritum (er, sie, es): ___ → Lösung: dankte
+  - Nr. 32: Schreib das Präteritum von „springen“ in die Lücke: gestern er, sie, es … Infinitiv: springen · Präteritum (er, sie, es): ___ → Lösung: sprang
+  - Nr. 33: Schreib das Präteritum von „fangen“ in die Lücke: gestern er, sie, es … Infinitiv: fangen · Präteritum (er, sie, es): ___ → Lösung: fing
+  - Nr. 34: Schreib das Präteritum von „legen“ in die Lücke: gestern er, sie, es … Infinitiv: legen · Präteritum (er, sie, es): ___ → Lösung: legte
   - Nr. 35: Schreib das Präteritum von „stellen“ in die Lücke: gestern er, sie, es … Infinitiv: stellen · Präteritum (er, sie, es): ___ → Lösung: stellte
-  - Nr. 36: Schreib das Präteritum von „springen“ in die Lücke: gestern er, sie, es … Infinitiv: springen · Präteritum (er, sie, es): ___ → Lösung: sprang
-  - Nr. 37: Schreib das Präteritum von „rufen“ in die Lücke: gestern er, sie, es … Infinitiv: rufen · Präteritum (er, sie, es): ___ → Lösung: rief
-  - Nr. 38: Schreib das Präteritum von „danken“ in die Lücke: gestern er, sie, es … Infinitiv: danken · Präteritum (er, sie, es): ___ → Lösung: dankte
-  - Nr. 39: Schreib das Präteritum von „lesen“ in die Lücke: gestern er, sie, es … Infinitiv: lesen · Präteritum (er, sie, es): ___ → Lösung: las
-  - Nr. 40: Schreib das Präteritum von „zeigen“ in die Lücke: gestern er, sie, es … Infinitiv: zeigen · Präteritum (er, sie, es): ___ → Lösung: zeigte
-  - Nr. 41: Schreib das Präteritum von „gefallen“ in die Lücke: gestern er, sie, es … Infinitiv: gefallen · Präteritum (er, sie, es): ___ → Lösung: gefiel
-  - Nr. 42: Schreib das Präteritum von „reparieren“ in die Lücke: gestern er, sie, es … Infinitiv: reparieren · Präteritum (er, sie, es): ___ → Lösung: reparierte
-  - Nr. 43: Schreib das Präteritum von „schicken“ in die Lücke: gestern er, sie, es … Infinitiv: schicken · Präteritum (er, sie, es): ___ → Lösung: schickte
-  - Nr. 44: Schreib das Präteritum von „stehen“ in die Lücke: gestern er, sie, es … Infinitiv: stehen · Präteritum (er, sie, es): ___ → Lösung: stand
-  - Nr. 45: Schreib das Präteritum von „werfen“ in die Lücke: gestern er, sie, es … Infinitiv: werfen · Präteritum (er, sie, es): ___ → Lösung: warf
-  - Nr. 46: Schreib das Präteritum von „wandern“ in die Lücke: gestern er, sie, es … Infinitiv: wandern · Präteritum (er, sie, es): ___ → Lösung: wanderte
-  - Nr. 47: Schreib das Präteritum von „träumen“ in die Lücke: gestern er, sie, es … Infinitiv: träumen · Präteritum (er, sie, es): ___ → Lösung: träumte
-  - Nr. 48: Schreib das Präteritum von „fragen“ in die Lücke: gestern er, sie, es … Infinitiv: fragen · Präteritum (er, sie, es): ___ → Lösung: fragte
+  - Nr. 36: Schreib das Präteritum von „schreiben“ in die Lücke: gestern er, sie, es … Infinitiv: schreiben · Präteritum (er, sie, es): ___ → Lösung: schrieb
+  - Nr. 37: Schreib das Präteritum von „lesen“ in die Lücke: gestern er, sie, es … Infinitiv: lesen · Präteritum (er, sie, es): ___ → Lösung: las
+  - Nr. 38: Schreib das Präteritum von „zeigen“ in die Lücke: gestern er, sie, es … Infinitiv: zeigen · Präteritum (er, sie, es): ___ → Lösung: zeigte
+  - Nr. 39: Schreib das Präteritum von „klettern“ in die Lücke: gestern er, sie, es … Infinitiv: klettern · Präteritum (er, sie, es): ___ → Lösung: kletterte
+  - Nr. 40: Schreib das Präteritum von „gefallen“ in die Lücke: gestern er, sie, es … Infinitiv: gefallen · Präteritum (er, sie, es): ___ → Lösung: gefiel
+  - Nr. 41: Schreib das Präteritum von „reparieren“ in die Lücke: gestern er, sie, es … Infinitiv: reparieren · Präteritum (er, sie, es): ___ → Lösung: reparierte
+  - Nr. 42: Schreib das Präteritum von „leihen“ in die Lücke: gestern er, sie, es … Infinitiv: leihen · Präteritum (er, sie, es): ___ → Lösung: lieh
+  - Nr. 43: Schreib das Präteritum von „waschen“ in die Lücke: gestern er, sie, es … Infinitiv: waschen · Präteritum (er, sie, es): ___ → Lösung: wusch
+  - Nr. 44: Schreib das Präteritum von „liegen“ in die Lücke: gestern er, sie, es … Infinitiv: liegen · Präteritum (er, sie, es): ___ → Lösung: lag
+  - Nr. 45: Schreib das Präteritum von „winken“ in die Lücke: gestern er, sie, es … Infinitiv: winken · Präteritum (er, sie, es): ___ → Lösung: winkte
+  - Nr. 46: Schreib das Präteritum von „werfen“ in die Lücke: gestern er, sie, es … Infinitiv: werfen · Präteritum (er, sie, es): ___ → Lösung: warf
+  - Nr. 47: Schreib das Präteritum von „glauben“ in die Lücke: gestern er, sie, es … Infinitiv: glauben · Präteritum (er, sie, es): ___ → Lösung: glaubte
+  - Nr. 48: Schreib das Präteritum von „sagen“ in die Lücke: gestern er, sie, es … Infinitiv: sagen · Präteritum (er, sie, es): ___ → Lösung: sagte
   - Nr. 49: Schreib das Präteritum von „schwimmen“ in die Lücke: gestern er, sie, es … Infinitiv: schwimmen · Präteritum (er, sie, es): ___ → Lösung: schwamm
-  - Nr. 50: Schreib das Präteritum von „leihen“ in die Lücke: gestern er, sie, es … Infinitiv: leihen · Präteritum (er, sie, es): ___ → Lösung: lieh
-  - Nr. 51: Schreib das Präteritum von „liegen“ in die Lücke: gestern er, sie, es … Infinitiv: liegen · Präteritum (er, sie, es): ___ → Lösung: lag
-  - Nr. 52: Schreib das Präteritum von „wohnen“ in die Lücke: gestern er, sie, es … Infinitiv: wohnen · Präteritum (er, sie, es): ___ → Lösung: wohnte
-  - Nr. 53: Schreib das Präteritum von „singen“ in die Lücke: gestern er, sie, es … Infinitiv: singen · Präteritum (er, sie, es): ___ → Lösung: sang
-  - Nr. 54: Schreib das Präteritum von „legen“ in die Lücke: gestern er, sie, es … Infinitiv: legen · Präteritum (er, sie, es): ___ → Lösung: legte
-  - Nr. 55: Schreib das Präteritum von „platzen“ in die Lücke: gestern er, sie, es … Infinitiv: platzen · Präteritum (er, sie, es): ___ → Lösung: platzte
-  - Nr. 56: Schreib das Präteritum von „verwelken“ in die Lücke: gestern er, sie, es … Infinitiv: verwelken · Präteritum (er, sie, es): ___ → Lösung: verwelkte
-  - Nr. 57: Schreib das Präteritum von „lachen“ in die Lücke: gestern er, sie, es … Infinitiv: lachen · Präteritum (er, sie, es): ___ → Lösung: lachte
-  - Nr. 58: Schreib das Präteritum von „hüpfen“ in die Lücke: gestern er, sie, es … Infinitiv: hüpfen · Präteritum (er, sie, es): ___ → Lösung: hüpfte
-  - Nr. 59: Schreib das Präteritum von „tanzen“ in die Lücke: gestern er, sie, es … Infinitiv: tanzen · Präteritum (er, sie, es): ___ → Lösung: tanzte
-  - Nr. 60: Schreib das Präteritum von „zerbrechen“ in die Lücke: gestern er, sie, es … Infinitiv: zerbrechen · Präteritum (er, sie, es): ___ → Lösung: zerbrach
-  - Nr. 61: Schreib das Präteritum von „malen“ in die Lücke: gestern er, sie, es … Infinitiv: malen · Präteritum (er, sie, es): ___ → Lösung: malte
-  - Nr. 62: Schreib das Präteritum von „lächeln“ in die Lücke: gestern er, sie, es … Infinitiv: lächeln · Präteritum (er, sie, es): ___ → Lösung: lächelte
-  - Nr. 63: Schreib das Präteritum von „hoffen“ in die Lücke: gestern er, sie, es … Infinitiv: hoffen · Präteritum (er, sie, es): ___ → Lösung: hoffte
-  - Nr. 64: Schreib das Präteritum von „fallen“ in die Lücke: gestern er, sie, es … Infinitiv: fallen · Präteritum (er, sie, es): ___ → Lösung: fiel
-  - Nr. 65: Schreib das Präteritum von „geben“ in die Lücke: gestern er, sie, es … Infinitiv: geben · Präteritum (er, sie, es): ___ → Lösung: gab
-  - Nr. 66: Schreib das Präteritum von „fahren“ in die Lücke: gestern er, sie, es … Infinitiv: fahren · Präteritum (er, sie, es): ___ → Lösung: fuhr
-  - Nr. 67: Schreib das Präteritum von „erschrecken“ in die Lücke: gestern er, sie, es … Infinitiv: erschrecken · Präteritum (er, sie, es): ___ → Lösung: erschrak
-
-### Aufgabe welche-stark
-
-- Aufgabe: Welche dieser Verben sind stark?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ finden, fand – i wird zu a, kein „-te“: stark.
-  - ✗ kochen, kochte – Der Vokal bleibt, „-te“ hängt an: schwach.
-  - ✓ fliegen, flog – ie wird zu o, kein „-te“: stark.
-  - ✗ malen, malte – Der Vokal bleibt, „-te“ hängt an: schwach.
-- Lösung: finden, fand; fliegen, flog
-- Erklärung: Starke Verben ändern im Präteritum den Vokal und hängen kein „-te“ an.
-- Link: [../?via=tutor#welche-stark](../?via=tutor#welche-stark)
+  - Nr. 50: Schreib das Präteritum von „wohnen“ in die Lücke: gestern er, sie, es … Infinitiv: wohnen · Präteritum (er, sie, es): ___ → Lösung: wohnte
+  - Nr. 51: Schreib das Präteritum von „singen“ in die Lücke: gestern er, sie, es … Infinitiv: singen · Präteritum (er, sie, es): ___ → Lösung: sang
+  - Nr. 52: Schreib das Präteritum von „sitzen“ in die Lücke: gestern er, sie, es … Infinitiv: sitzen · Präteritum (er, sie, es): ___ → Lösung: saß
+  - Nr. 53: Schreib das Präteritum von „verwelken“ in die Lücke: gestern er, sie, es … Infinitiv: verwelken · Präteritum (er, sie, es): ___ → Lösung: verwelkte
+  - Nr. 54: Schreib das Präteritum von „erwachen“ in die Lücke: gestern er, sie, es … Infinitiv: erwachen · Präteritum (er, sie, es): ___ → Lösung: erwachte
+  - Nr. 55: Schreib das Präteritum von „fallen“ in die Lücke: gestern er, sie, es … Infinitiv: fallen · Präteritum (er, sie, es): ___ → Lösung: fiel
+  - Nr. 56: Schreib das Präteritum von „zerbrechen“ in die Lücke: gestern er, sie, es … Infinitiv: zerbrechen · Präteritum (er, sie, es): ___ → Lösung: zerbrach
+  - Nr. 57: Schreib das Präteritum von „finden“ in die Lücke: gestern er, sie, es … Infinitiv: finden · Präteritum (er, sie, es): ___ → Lösung: fand
+  - Nr. 58: Schreib das Präteritum von „malen“ in die Lücke: gestern er, sie, es … Infinitiv: malen · Präteritum (er, sie, es): ___ → Lösung: malte
+  - Nr. 59: Schreib das Präteritum von „warten“ in die Lücke: gestern er, sie, es … Infinitiv: warten · Präteritum (er, sie, es): ___ → Lösung: wartete
+  - Nr. 60: Schreib das Präteritum von „lächeln“ in die Lücke: gestern er, sie, es … Infinitiv: lächeln · Präteritum (er, sie, es): ___ → Lösung: lächelte
+  - Nr. 61: Schreib das Präteritum von „fragen“ in die Lücke: gestern er, sie, es … Infinitiv: fragen · Präteritum (er, sie, es): ___ → Lösung: fragte
+  - Nr. 62: Schreib das Präteritum von „fliegen“ in die Lücke: gestern er, sie, es … Infinitiv: fliegen · Präteritum (er, sie, es): ___ → Lösung: flog
+  - Nr. 63: Schreib das Präteritum von „spielen“ in die Lücke: gestern er, sie, es … Infinitiv: spielen · Präteritum (er, sie, es): ___ → Lösung: spielte
+  - Nr. 64: Schreib das Präteritum von „geben“ in die Lücke: gestern er, sie, es … Infinitiv: geben · Präteritum (er, sie, es): ___ → Lösung: gab
+  - Nr. 65: Schreib das Präteritum von „kommen“ in die Lücke: gestern er, sie, es … Infinitiv: kommen · Präteritum (er, sie, es): ___ → Lösung: kam
+  - Nr. 66: Schreib das Präteritum von „lachen“ in die Lücke: gestern er, sie, es … Infinitiv: lachen · Präteritum (er, sie, es): ___ → Lösung: lachte
+  - Nr. 67: Schreib das Präteritum von „rufen“ in die Lücke: gestern er, sie, es … Infinitiv: rufen · Präteritum (er, sie, es): ___ → Lösung: rief

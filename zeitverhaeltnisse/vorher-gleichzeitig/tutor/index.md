@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Zeitformen“ 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -56,7 +58,7 @@ Tomaten applaudierten, **nachdem** der Kühlschrank gesungen hatte.“ Zwei Gesc
 
 - Aufgabe `kuehlschrank` (unten)
 
-### Vier Wörter zeigen das Zeitverhältnis
+### Wörter und Zeitformen zeigen das Zeitverhältnis
 
 Ein Satz kann zwei Geschehen verbinden. Ein kleines Wort am Anfang des Nebensatzes zeigt, wie sie zeitlich
 zueinander stehen: das **Zeitverhältnis**.
@@ -65,12 +67,17 @@ zueinander stehen: das **Zeitverhältnis**.
 **als**: Beide Geschehen laufen **gleichzeitig**. „als“ nimmt man für ein einmaliges Geschehen in der
 Vergangenheit.
 
+Achte auch auf die **Zeitform**: Steht nach „als“ das Plusquamperfekt, war das Geschehen schon fertig, also
+**vorher**: „Als er gegessen hatte, ging er.“ Das Plusquamperfekt zeigt auch ohne solches Wort, was vorher
+war: „Er ging. Er hatte gegessen.“
+
 Das Zeitverhältnis des Nebensatzes zum Hauptsatz:
 - Wort | Nebensatz | Beispiel
 - nachdem | vorher | …, nachdem er gegessen hatte.
 - bevor | nachher | …, bevor er ging.
 - während | gleichzeitig | …, während sie sang.
 - als | gleichzeitig | …, als es klingelte.
+- als + Plusquamperfekt | vorher | …, als er gegessen hatte.
 
 - **Nebensatz**: Ein Teilsatz, der nicht allein stehen kann. Er beginnt oft mit einem Wort wie „nachdem“ oder „während“, und das Verb mit der Personalform steht am Ende: …, nachdem er gegessen hatte.
 
@@ -95,8 +102,8 @@ Du kannst jetzt zwei Geschehen ordnen. Auf der nächsten Seite wählst du dazu d
 - Aufgabe: „Die Tomaten applaudierten, nachdem der Kühlschrank gesungen hatte.“ Was geschah zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Kühlschrank sang. – Richtig. „nachdem“ zeigt: Das Singen war zuerst fertig. Dann kam der Applaus.
   - ✗ Die Tomaten applaudierten. – „nachdem“ heißt: erst das eine, danach das andere. Zuerst kam, was nach „nachdem“ steht.
+  - ✓ Der Kühlschrank sang. – Richtig. „nachdem“ zeigt: Das Singen war zuerst fertig. Dann kam der Applaus.
   - ✗ Beides gleichzeitig. – Gleichzeitig wäre „während“. „nachdem“ zeigt eine Reihenfolge.
 - Lösung: Der Kühlschrank sang.
 - Erklärung: Was nach „nachdem“ steht, war zuerst.
@@ -113,73 +120,73 @@ Du kannst jetzt zwei Geschehen ordnen. Auf der nächsten Seite wählst du dazu d
   - F3: Nach „nachdem“ das Präteritum statt des Plusquamperfekts gesetzt.
 - Link zu Nummer n: `../?reihenfolge=n&via=tutor#reihenfolge`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Wann geschah „ich warte“, verglichen mit „Die schnelle Tante lacht“: vorher, gleichzeitig oder nachher? Die schnelle Tante lacht, während ich warte. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 2: Wann geschah „der Onkel auf den Tisch geflogen war“, verglichen mit „Der Elefant rief eine Schnecke“: vorher, gleichzeitig oder nachher? Der Elefant rief eine Schnecke, nachdem der Onkel auf den Tisch geflogen war. vorher · gleichzeitig · nachher → Lösung: vorher
-  - Nr. 3: Wann geschah „eine Katze gespielt hatte“, verglichen mit „Du ranntest in den Keller“: vorher, gleichzeitig oder nachher? Du ranntest in den Keller, nachdem eine Katze gespielt hatte. vorher · gleichzeitig · nachher → Lösung: vorher
-  - Nr. 4: Wann geschah „die Rosen erblühten“, verglichen mit „Die Bäume erblühten“: vorher, gleichzeitig oder nachher? Die Bäume erblühten, bevor die Rosen erblühten. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 5: Wann geschah „das gelbe Fahrrad zerbrach“, verglichen mit „Eine Schwester rief ein junges Krokodil“: vorher, gleichzeitig oder nachher? Eine Schwester rief ein junges Krokodil, während das gelbe Fahrrad zerbrach. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 6: Wann geschah „die Eule auf einen Kühlschrank geflogen war“, verglichen mit „Ihr lieft in die Küche“: vorher, gleichzeitig oder nachher? Ihr lieft in die Küche, nachdem die Eule auf einen Kühlschrank geflogen war. vorher · gleichzeitig · nachher → Lösung: vorher
-  - Nr. 7: Wann geschah „ein Esel auf das Regal lief“, verglichen mit „Wir flogen in den Keller“: vorher, gleichzeitig oder nachher? Wir flogen in den Keller, als ein Esel auf das Regal lief. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 8: Wann geschah „die Hüte zerbrochen waren“, verglichen mit „Ein Opa kam in den Garten“: vorher, gleichzeitig oder nachher? Ein Opa kam in den Garten, nachdem die Hüte zerbrochen waren. vorher · gleichzeitig · nachher → Lösung: vorher
-  - Nr. 9: Wann geschah „die Oma den Apfel suchte“, verglichen mit „Das Baby baute eine Badewanne“: vorher, gleichzeitig oder nachher? Das Baby baute eine Badewanne, als die Oma den Apfel suchte. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 10: Wann geschah „ein Toaster zerbrach“, verglichen mit „Ich holte die Tasse“: vorher, gleichzeitig oder nachher? Ich holte die Tasse, als ein Toaster zerbrach. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 11: Wann geschah „ein Baby die Rose gegossen hatte“, verglichen mit „Die Affen sprangen in den Wald“: vorher, gleichzeitig oder nachher? Die Affen sprangen in den Wald, nachdem ein Baby die Rose gegossen hatte. vorher · gleichzeitig · nachher → Lösung: vorher
-  - Nr. 12: Wann geschah „der Elefant den Lehrer gesehen hat“, verglichen mit „Die Lehrerin hüpft auf einen Schrank“: vorher, gleichzeitig oder nachher? Die Lehrerin hüpft auf einen Schrank, nachdem der Elefant den Lehrer gesehen hat. vorher · gleichzeitig · nachher → Lösung: vorher
-  - Nr. 13: Wann geschah „eine Giraffe träumte“, verglichen mit „Ein alter Baum erblühte“: vorher, gleichzeitig oder nachher? Ein alter Baum erblühte, als eine Giraffe träumte. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 14: Wann geschah „ich in die Schule lief“, verglichen mit „Du kamst in den Zoo“: vorher, gleichzeitig oder nachher? Du kamst in den Zoo, als ich in die Schule lief. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 15: Wann geschah „die Mädchen erwachten“, verglichen mit „Die Katze wartete“: vorher, gleichzeitig oder nachher? Die Katze wartete, als die Mädchen erwachten. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 16: Wann geschah „ihr in einen Park flogt“, verglichen mit „Ihr fingt das Kissen“: vorher, gleichzeitig oder nachher? Ihr fingt das Kissen, bevor ihr in einen Park flogt. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 17: Wann geschah „ich spiele“, verglichen mit „Die Lehrerinnen suchen ein Pferd“: vorher, gleichzeitig oder nachher? Die Lehrerinnen suchen ein Pferd, während ich spiele. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 18: Wann geschah „die Frösche das Bild holten“, verglichen mit „Eine Lehrerin sang“: vorher, gleichzeitig oder nachher? Eine Lehrerin sang, bevor die Frösche das Bild holten. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 19: Wann geschah „ein Freund träumte“, verglichen mit „Eine Maus putzte ein Bett“: vorher, gleichzeitig oder nachher? Eine Maus putzte ein Bett, während ein Freund träumte. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 20: Wann geschah „eine Kiste platzte“, verglichen mit „Ihr kamt auf das Regal“: vorher, gleichzeitig oder nachher? Ihr kamt auf das Regal, als eine Kiste platzte. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 21: Wann geschah „ein Fahrrad platzte“, verglichen mit „Der Kaktus wuchs“: vorher, gleichzeitig oder nachher? Der Kaktus wuchs, bevor ein Fahrrad platzte. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 22: Wann geschah „ihr gelacht hattet“, verglichen mit „Die Schuhe kauften die Banane“: vorher, gleichzeitig oder nachher? Die Schuhe kauften die Banane, nachdem ihr gelacht hattet. vorher · gleichzeitig · nachher → Lösung: vorher
-  - Nr. 23: Wann geschah „ihr schlieft“, verglichen mit „Ein Kaktus wuchs“: vorher, gleichzeitig oder nachher? Ein Kaktus wuchs, während ihr schlieft. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 24: Wann geschah „wir schliefen“, verglichen mit „Die Omas schliefen“: vorher, gleichzeitig oder nachher? Die Omas schliefen, als wir schliefen. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 25: Wann geschah „du einen Igel riefst“, verglichen mit „Eine kurze Mütze aß eine Möhre“: vorher, gleichzeitig oder nachher? Eine kurze Mütze aß eine Möhre, als du einen Igel riefst. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 26: Wann geschah „die Mütze auf das Bett kletterte“, verglichen mit „Ein Nachbar spielte“: vorher, gleichzeitig oder nachher? Ein Nachbar spielte, bevor die Mütze auf das Bett kletterte. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 27: Wann geschah „der Bruder träumte“, verglichen mit „Die Kakteen erblühten“: vorher, gleichzeitig oder nachher? Die Kakteen erblühten, während der Bruder träumte. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 28: Wann geschah „ein Bruder auf ein Sofa gehüpft war“, verglichen mit „Du füttertest eine Schnecke“: vorher, gleichzeitig oder nachher? Du füttertest eine Schnecke, nachdem ein Bruder auf ein Sofa gehüpft war. vorher · gleichzeitig · nachher → Lösung: vorher
-  - Nr. 29: Wann geschah „der Opa lacht“, verglichen mit „Die frechen Giraffen verschwinden“: vorher, gleichzeitig oder nachher? Die frechen Giraffen verschwinden, bevor der Opa lacht. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 30: Wann geschah „die Freundin lachte“, verglichen mit „Eine Blume wuchs“: vorher, gleichzeitig oder nachher? Eine Blume wuchs, bevor die Freundin lachte. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 31: Wann geschah „ein Kühlschrank einen Kuchen trägt“, verglichen mit „Die Oma rennt auf den Stuhl“: vorher, gleichzeitig oder nachher? Die Oma rennt auf den Stuhl, bevor ein Kühlschrank einen Kuchen trägt. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 32: Wann geschah „Bälle in die Küche fielen“, verglichen mit „Die Schneemänner schmolzen“: vorher, gleichzeitig oder nachher? Die Schneemänner schmolzen, während Bälle in die Küche fielen. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 33: Wann geschah „die Tante lachte“, verglichen mit „Ich goss den Kaktus“: vorher, gleichzeitig oder nachher? Ich goss den Kaktus, bevor die Tante lachte. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 34: Wann geschah „Igel warteten“, verglichen mit „Der laute Löwe erschrak“: vorher, gleichzeitig oder nachher? Der laute Löwe erschrak, bevor Igel warteten. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 35: Wann geschah „die Pinguine auf den Schrank hüpften“, verglichen mit „Ein Bruder malte den Hamster“: vorher, gleichzeitig oder nachher? Ein Bruder malte den Hamster, als die Pinguine auf den Schrank hüpften. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 36: Wann geschah „wir die dunkle Tasse putzten“, verglichen mit „Eine Schwester lief auf einen Stuhl“: vorher, gleichzeitig oder nachher? Eine Schwester lief auf einen Stuhl, bevor wir die dunkle Tasse putzten. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 37: Wann geschah „der Baum wuchs“, verglichen mit „Ein Löwe sah den Hamster“: vorher, gleichzeitig oder nachher? Ein Löwe sah den Hamster, während der Baum wuchs. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 38: Wann geschah „der Freund in einen Zoo sprang“, verglichen mit „Die Freundinnen sahen den Kaktus“: vorher, gleichzeitig oder nachher? Die Freundinnen sahen den Kaktus, während der Freund in einen Zoo sprang. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 39: Wann geschah „du schliefst“, verglichen mit „Die Lehrerinnen tanzten“: vorher, gleichzeitig oder nachher? Die Lehrerinnen tanzten, als du schliefst. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 40: Wann geschah „die Eier tanzen“, verglichen mit „Der Nachbar lacht“: vorher, gleichzeitig oder nachher? Der Nachbar lacht, während die Eier tanzen. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 41: Wann geschah „Giraffen warten“, verglichen mit „Ihr kommt auf die Badewanne“: vorher, gleichzeitig oder nachher? Ihr kommt auf die Badewanne, während Giraffen warten. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 42: Wann geschah „eine Tante tanzte“, verglichen mit „Eine Nachbarin tanzte“: vorher, gleichzeitig oder nachher? Eine Nachbarin tanzte, bevor eine Tante tanzte. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 43: Wann geschah „das Kaninchen ein Ei trug“, verglichen mit „Ein kleiner Baum wuchs“: vorher, gleichzeitig oder nachher? Ein kleiner Baum wuchs, während das Kaninchen ein Ei trug. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 44: Wann geschah „Kaninchen warteten“, verglichen mit „Eine Tante schlief“: vorher, gleichzeitig oder nachher? Eine Tante schlief, als Kaninchen warteten. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 45: Wann geschah „das Baby eine Möhre aß“, verglichen mit „Der grüne Toaster zerbrach“: vorher, gleichzeitig oder nachher? Der grüne Toaster zerbrach, bevor das Baby eine Möhre aß. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 46: Wann geschah „ihr die Zeitung gelesen habt“, verglichen mit „Eine Mütze rollt in den Park“: vorher, gleichzeitig oder nachher? Eine Mütze rollt in den Park, nachdem ihr die Zeitung gelesen habt. vorher · gleichzeitig · nachher → Lösung: vorher
-  - Nr. 47: Wann geschah „du wartetest“, verglichen mit „Hamster gingen auf den Tisch“: vorher, gleichzeitig oder nachher? Hamster gingen auf den Tisch, als du wartetest. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 48: Wann geschah „eine Giraffe in ein Zimmer gegangen war“, verglichen mit „Eine Rose erblühte“: vorher, gleichzeitig oder nachher? Eine Rose erblühte, nachdem eine Giraffe in ein Zimmer gegangen war. vorher · gleichzeitig · nachher → Lösung: vorher
-  - Nr. 49: Wann geschah „ein Hund auf die Badewanne hüpfte“, verglichen mit „Ich suchte einen Rucksack“: vorher, gleichzeitig oder nachher? Ich suchte einen Rucksack, bevor ein Hund auf die Badewanne hüpfte. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 50: Wann geschah „die Hüte verschwunden waren“, verglichen mit „Das Fahrrad rollte auf das Bett“: vorher, gleichzeitig oder nachher? Das Fahrrad rollte auf das Bett, nachdem die Hüte verschwunden waren. vorher · gleichzeitig · nachher → Lösung: vorher
-  - Nr. 51: Wann geschah „der Eiswürfel schmolz“, verglichen mit „Ein Igel erschrak“: vorher, gleichzeitig oder nachher? Ein Igel erschrak, bevor der Eiswürfel schmolz. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 52: Wann geschah „ihr in den Garten flogt“, verglichen mit „Ein Lehrer baute den Kühlschrank“: vorher, gleichzeitig oder nachher? Ein Lehrer baute den Kühlschrank, als ihr in den Garten flogt. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 53: Wann geschah „die harten Regenschirme den Freund malen“, verglichen mit „Der blaue Regenschirm verschwindet“: vorher, gleichzeitig oder nachher? Der blaue Regenschirm verschwindet, bevor die harten Regenschirme den Freund malen. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 54: Wann geschah „die Tante in ein Zimmer springt“, verglichen mit „Du singst“: vorher, gleichzeitig oder nachher? Du singst, bevor die Tante in ein Zimmer springt. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 55: Wann geschah „die Freundin in ein Haus rennt“, verglichen mit „Eine Ziege läuft auf ein Sofa“: vorher, gleichzeitig oder nachher? Eine Ziege läuft auf ein Sofa, während die Freundin in ein Haus rennt. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 56: Wann geschah „eine Tomate in den Wald gefallen war“, verglichen mit „Ihr ranntet auf ein Sofa“: vorher, gleichzeitig oder nachher? Ihr ranntet auf ein Sofa, nachdem eine Tomate in den Wald gefallen war. vorher · gleichzeitig · nachher → Lösung: vorher
-  - Nr. 57: Wann geschah „du lächeltest“, verglichen mit „Mädchen kauften einen Rucksack“: vorher, gleichzeitig oder nachher? Mädchen kauften einen Rucksack, bevor du lächeltest. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 58: Wann geschah „ein Affe schläft“, verglichen mit „Freche Freunde singen“: vorher, gleichzeitig oder nachher? Freche Freunde singen, während ein Affe schläft. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 59: Wann geschah „Kakteen erblühten“, verglichen mit „Ich lächelte“: vorher, gleichzeitig oder nachher? Ich lächelte, bevor Kakteen erblühten. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 60: Wann geschah „ich einen langen Regenschirm fing“, verglichen mit „Die Oma lachte“: vorher, gleichzeitig oder nachher? Die Oma lachte, als ich einen langen Regenschirm fing. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 61: Wann geschah „der Kakao verschwunden ist“, verglichen mit „Die Nachbarin singt“: vorher, gleichzeitig oder nachher? Die Nachbarin singt, nachdem der Kakao verschwunden ist. vorher · gleichzeitig · nachher → Lösung: vorher
-  - Nr. 62: Wann geschah „große Freundinnen lächelten“, verglichen mit „Eine Katze flog in den Garten“: vorher, gleichzeitig oder nachher? Eine Katze flog in den Garten, während große Freundinnen lächelten. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 63: Wann geschah „ich auf eine Badewanne komme“, verglichen mit „Fahrräder kommen auf ein Bett“: vorher, gleichzeitig oder nachher? Fahrräder kommen auf ein Bett, während ich auf eine Badewanne komme. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 64: Wann geschah „ein Frosch auf den Stuhl kletterte“, verglichen mit „Das süße Brot verschwand“: vorher, gleichzeitig oder nachher? Das süße Brot verschwand, während ein Frosch auf den Stuhl kletterte. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 65: Wann geschah „eine Rose verwelkte“, verglichen mit „Die Lampe rollte in den Zoo“: vorher, gleichzeitig oder nachher? Die Lampe rollte in den Zoo, während eine Rose verwelkte. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
-  - Nr. 66: Wann geschah „eine Eule spielte“, verglichen mit „Affen hüpften in einen Wald“: vorher, gleichzeitig oder nachher? Affen hüpften in einen Wald, bevor eine Eule spielte. vorher · gleichzeitig · nachher → Lösung: nachher
-  - Nr. 67: Wann geschah „der Hund schlief“, verglichen mit „Eine Banane fiel in ein Zimmer“: vorher, gleichzeitig oder nachher? Eine Banane fiel in ein Zimmer, bevor der Hund schlief. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 1: „Ich warte“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Die schnelle Tante lacht“? Die schnelle Tante lacht, während ich warte. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 2: „Der Onkel war auf den Tisch geflogen“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Der Elefant rief eine Schnecke“? Der Elefant rief eine Schnecke, nachdem der Onkel auf den Tisch geflogen war. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 3: „Eine Katze hatte gespielt“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Du ranntest in den Keller“? Du ranntest in den Keller, nachdem eine Katze gespielt hatte. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 4: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Ihr repariertet einen Rucksack. Ihr wart in die Küche gesprungen. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 5: „Das gelbe Fahrrad zerbrach“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Eine Schwester rief ein junges Krokodil“? Eine Schwester rief ein junges Krokodil, während das gelbe Fahrrad zerbrach. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 6: „Die Eule war auf einen Kühlschrank geflogen“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Ihr lieft in die Küche“? Ihr lieft in die Küche, nachdem die Eule auf einen Kühlschrank geflogen war. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 7: „Ein Esel war auf das Regal gelaufen“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Wir flogen in den Keller“? Wir flogen in den Keller, als ein Esel auf das Regal gelaufen war. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 8: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Ein Nachbar hatte den Schrank gebaut. Der Nachbar kaufte einen Ball. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 9: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Ihr fingt das Kissen. Ihr hattet den Hamster gesehen. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 10: „Ein Toaster war zerbrochen“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Ich holte die Tasse“? Ich holte die Tasse, als ein Toaster zerbrochen war. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 11: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Eine Lehrerin sang. Die Lehrerin war auf ein Regal gegangen. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 12: „Der Elefant hat den Lehrer gesehen“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Die Lehrerin hüpft auf einen Schrank“? Die Lehrerin hüpft auf einen Schrank, nachdem der Elefant den Lehrer gesehen hat. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 13: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Ihr wart auf das Regal gekommen. Ihr schlieft. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 14: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Der Kaktus war gewachsen. Der Kaktus erblühte. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 15: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Ein Kind hatte eine Zeitung gelesen. Das große Kind schrieb das Buch. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 16: „Ihr flogt in einen Park“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Ihr fingt das Kissen“? Ihr fingt das Kissen, bevor ihr in einen Park flogt. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 17: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Die Omas hatten geschlafen. Die Omas sangen. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 18: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Eine kurze Mütze hatte eine Möhre gegessen. Die Mütze fiel auf einen Tisch. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 19: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Brüder gingen in einen Garten. Brüder hatten einen Stuhl repariert. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 20: „Eine Kiste platzte“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Ihr kamt auf das Regal“? Ihr kamt auf das Regal, als eine Kiste platzte. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 21: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Du hattest eine Schnecke gefüttert. Du kamst auf einen Schrank. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 22: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Die Nachbarin war in ein Haus geklettert. Die Nachbarin goss eine Rose. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 23: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Ich kletterte auf einen Kühlschrank. Ich hatte den Kühlschrank gebaut. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 24: „Wir hatten geschlafen“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Die Omas schliefen“? Die Omas schliefen, als wir geschlafen hatten. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 25: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Babys spielten. Babys hatten einen Schuh gewaschen. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 26: „Die Mütze kletterte auf das Bett“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Ein Nachbar spielte“? Ein Nachbar spielte, bevor die Mütze auf das Bett kletterte. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 27: „Der Bruder träumte“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Die Kakteen erblühten“? Die Kakteen erblühten, während der Bruder träumte. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 28: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Ein Bruder malte den Hamster. Der Bruder war erschrocken. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 29: „Der Opa lacht“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Die frechen Giraffen verschwinden“? Die frechen Giraffen verschwinden, bevor der Opa lacht. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 30: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Die alte Oma hatte die Zeitung gelesen. Die Oma ging auf den Tisch. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 31: „Ein Kühlschrank trägt einen Kuchen“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Die Oma rennt auf den Stuhl“? Die Oma rennt auf den Stuhl, bevor ein Kühlschrank einen Kuchen trägt. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 32: „Bälle fielen in die Küche“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Die Schneemänner schmolzen“? Die Schneemänner schmolzen, während Bälle in die Küche fielen. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 33: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Die Mütze war geplatzt. Die Mütze verschwand. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 34: „Igel warteten“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Der laute Löwe erschrak“? Der laute Löwe erschrak, bevor Igel warteten. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 35: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Eine Nachbarin tanzte. Die Nachbarin hatte ein Fahrrad getragen. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 36: „Wir putzten die dunkle Tasse“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Eine Schwester lief auf einen Stuhl“? Eine Schwester lief auf einen Stuhl, bevor wir die dunkle Tasse putzten. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 37: „Der Baum wuchs“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Ein Löwe sah den Hamster“? Ein Löwe sah den Hamster, während der Baum wuchs. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 38: „Der Freund sprang in einen Zoo“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Die Freundinnen sahen den Kaktus“? Die Freundinnen sahen den Kaktus, während der Freund in einen Zoo sprang. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 39: „Du schliefst“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Die Lehrerinnen tanzten“? Die Lehrerinnen tanzten, als du schliefst. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 40: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Eine langsame Nachbarin wartete. Die Nachbarin hatte geschlafen. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 41: „Giraffen warten“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Ihr kommt auf die Badewanne“? Ihr kommt auf die Badewanne, während Giraffen warten. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 42: „Eine Tante tanzte“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Eine Nachbarin tanzte“? Eine Nachbarin tanzte, bevor eine Tante tanzte. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 43: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Ein Freund hatte gelacht. Der Freund hüpfte in die Küche. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 44: „Kaninchen hatten gewartet“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Eine Tante schlief“? Eine Tante schlief, als Kaninchen gewartet hatten. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 45: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Wir hatten gesungen. Wir liefen in einen Zoo. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 46: „Ihr habt die Zeitung gelesen“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Eine Mütze rollt in den Park“? Eine Mütze rollt in den Park, nachdem ihr die Zeitung gelesen habt. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 47: „Du wartetest“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Hamster gingen auf den Tisch“? Hamster gingen auf den Tisch, als du wartetest. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 48: „Eine Giraffe war in ein Zimmer gegangen“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Eine Rose erblühte“? Eine Rose erblühte, nachdem eine Giraffe in ein Zimmer gegangen war. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 49: „Ein Hund hüpfte auf die Badewanne“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Ich suchte einen Rucksack“? Ich suchte einen Rucksack, bevor ein Hund auf die Badewanne hüpfte. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 50: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Ein leiser Bruder lächelte. Der Bruder hatte gesungen. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 51: „Der Eiswürfel schmolz“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Ein Igel erschrak“? Ein Igel erschrak, bevor der Eiswürfel schmolz. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 52: „Ihr wart in den Garten geflogen“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Ein Lehrer baute den Kühlschrank“? Ein Lehrer baute den Kühlschrank, als ihr in den Garten geflogen wart. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 53: „Die harten Regenschirme malen den Freund“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Der blaue Regenschirm verschwindet“? Der blaue Regenschirm verschwindet, bevor die harten Regenschirme den Freund malen. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 54: „Die Tante springt in ein Zimmer“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Du singst“? Du singst, bevor die Tante in ein Zimmer springt. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 55: „Die Freundin rennt in ein Haus“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Eine Ziege läuft auf ein Sofa“? Eine Ziege läuft auf ein Sofa, während die Freundin in ein Haus rennt. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 56: „Eine Tomate war in den Wald gefallen“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Ihr ranntet auf ein Sofa“? Ihr ranntet auf ein Sofa, nachdem eine Tomate in den Wald gefallen war. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 57: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Das süße Brot verschwand. Das Brot war in den Zoo gerollt. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 58: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Die Lampe rollte in den Zoo. Die bunte Lampe war geplatzt. vorher · gleichzeitig · nachher → Lösung: vorher
+  - Nr. 59: „Kakteen erblühten“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Ich lächelte“? Ich lächelte, bevor Kakteen erblühten. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 60: „Ich fing einen langen Regenschirm“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Die Oma lachte“? Die Oma lachte, als ich einen langen Regenschirm fing. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 61: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Die Babys hatten eine Rose gegossen. Babys sangen. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 62: „Große Freundinnen lächelten“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Eine Katze flog in den Garten“? Eine Katze flog in den Garten, während große Freundinnen lächelten. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 63: Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten? Wir hatten eine Möhre gegessen. Wir hüpften auf den Tisch. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 64: „Ein Frosch kletterte auf den Stuhl“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Das süße Brot verschwand“? Das süße Brot verschwand, während ein Frosch auf den Stuhl kletterte. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 65: „Eine Rose verwelkte“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Die Lampe rollte in den Zoo“? Die Lampe rollte in den Zoo, während eine Rose verwelkte. vorher · gleichzeitig · nachher → Lösung: gleichzeitig
+  - Nr. 66: „Eine Eule spielte“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Affen hüpften in einen Wald“? Affen hüpften in einen Wald, bevor eine Eule spielte. vorher · gleichzeitig · nachher → Lösung: nachher
+  - Nr. 67: „Der Hund schlief“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Eine Banane fiel in ein Zimmer“? Eine Banane fiel in ein Zimmer, bevor der Hund schlief. vorher · gleichzeitig · nachher → Lösung: nachher
 
 ### Aufgabe woerter-verhaeltnis
 
@@ -199,8 +206,8 @@ Du kannst jetzt zwei Geschehen ordnen. Auf der nächsten Seite wählst du dazu d
 
 ### Aufgabe drei-geschehen
 
-- Aufgabe: „Nachdem der Igel aufgewacht war, frühstückte er. Bevor er losging, putzte er die Zähne.“ Ordne die Geschehen von früh nach spät.
+- Aufgabe: „Nachdem der Igel aufgewacht war, frühstückte er. Danach putzte er die Zähne, bevor er losging.“ Ordne die Geschehen von früh nach spät.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Der Igel wachte auf., 2. Der Igel frühstückte., 3. Der Igel putzte die Zähne., 4. Der Igel ging los.
-- Erklärung: Aufwachen, dann Frühstück. „Bevor er losging“: Zähneputzen vor dem Losgehen.
+- Erklärung: Aufwachen, dann Frühstück, danach Zähneputzen. „bevor er losging“: Das Losgehen kommt zuletzt.
 - Link: [../?via=tutor#drei-geschehen](../?via=tutor#drei-geschehen)

@@ -87,7 +87,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe strahl-platz der Seite „Der Zeitstrahl“
-- A2: Aufgabe strahl-zeitform der Seite „Der Zeitstrahl“
+- A1: Aufgabe strahl-einstieg der Seite „Der Zeitstrahl“
+- A2: Aufgabe strahl-form der Seite „Der Zeitstrahl“
 - A3: Aufgabe tabelle-praeteritum der Seite „Präsens und Präteritum konjugieren“
 - A4: Aufgabe strahl-person der Seite „Präsens und Präteritum konjugieren“
