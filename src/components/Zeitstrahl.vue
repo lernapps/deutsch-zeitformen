@@ -18,7 +18,7 @@ const props = defineProps<{
   zeitformen: string[];
   /** Modus zeitform: zeitform, form oder tippen. @verbatim */
   eingabe?: string;
-  /** Modus zeitform: geschichte oder gespraech. @verbatim */
+  /** Modus zeitform: geschichte, gespraech oder wechsel (je Aufgabe eins davon). @verbatim */
   textsorte?: string;
   /** Sätze mit „wohl“ oder „sicher“ mischen. */
   vermutung?: boolean;
@@ -291,10 +291,10 @@ const tab = (liste: string[], x: string) =>
         autocomplete="off"
         autocapitalize="off"
         spellcheck="false"
-        :aria-describedby="task.mehrteilig ? `${id}-hinweis` : undefined"
+        :aria-describedby="task.mehrteilig || task.hinweis ? `${id}-hinweis` : undefined"
         @input="melde"
       />
-      <p v-if="task.mehrteilig" :id="`${id}-hinweis`" class="zs-hinweis">{{ t("eingabe.hinweis") }}</p>
+      <p v-if="task.mehrteilig || task.hinweis" :id="`${id}-hinweis`" class="zs-hinweis">{{ t("eingabe.hinweis") }}</p>
     </div>
   </div>
 </template>

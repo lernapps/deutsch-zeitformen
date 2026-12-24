@@ -5,10 +5,21 @@
 // Modus `platz`: ein Satz in einer Zeitform, das Kind wählt den Platz auf dem Strahl.
 // Modus `zeitform`: ein Platz ist fest, im Satz fehlt das Prädikat; das Kind wählt die Zeitform, wählt die Verbform
 // oder tippt sie. Mit `gefuege` fehlt das Prädikat im Nebensatz (nachdem, als, während, bevor).
-// Modus `reihenfolge`: ein Satzgefüge; geschah das Geschehen des Hauptsatzes vorher, gleichzeitig oder nachher?
+// Modus `reihenfolge`: ein Satzgefüge (nachdem, als, während, bevor; „als“ auch mit Plusquamperfekt) oder zwei Sätze
+// ohne Konjunktion, von denen einer im Plusquamperfekt steht: kommt das eine Geschehen vorher, gleichzeitig, nachher?
 // Die Sätze kommen aus dem Satzbaukasten (K-15) und SatzbaukastenZeitformen.ts; die Lösung steht vorher fest.
 
-import { baue, type Lexikon, type Satz, type VerbEintrag, varianten, type Zeitform, zufall } from "./Satzbaukasten.ts";
+import {
+  baue,
+  type Lexikon,
+  type Numerus,
+  type Person,
+  type Satz,
+  type VerbEintrag,
+  varianten,
+  type Zeitform,
+  zufall,
+} from "./Satzbaukasten.ts";
 import {
   gefuege,
   hilfsverbe,
@@ -49,7 +60,8 @@ export interface Props extends Daten {
   zeitformen: string[];
   /** Modus zeitform: zeitform (Namen wählen), form (Verbform wählen) oder tippen. */
   eingabe?: string | undefined;
-  /** Modus zeitform: geschichte (nur Präteritum) oder gespraech (nur Perfekt) für den Platz vor dem Jetzt. */
+  /** Modus zeitform: geschichte (nur Präteritum) oder gespraech (nur Perfekt) für den Platz vor dem Jetzt; wechsel: je
+   * Aufgabe eins von beiden, das Kind entscheidet nach der Situation. */
   textsorte?: string | undefined;
   /** Sätze mit „wohl“ oder „sicher“ (Vermutung) mischen sich unter die Futur-Sätze. */
   vermutung?: boolean | undefined;
@@ -97,6 +109,8 @@ export interface Task {
   subjekt: string;
   /** Modus zeitform, tippen: Kann die richtige Form zwei Teile haben? */
   mehrteilig: boolean;
+  /** Den Hinweis zur Eingabe zeigen, auch wenn die Lücke einteilig ist (wechselnde Situation). */
+  hinweis?: boolean;
   /** Modus zeitform, tippen: die Formen der geübten Zeitformen, die die Lösung zeigt. */
   anzeige: string[];
   /** Modus zeitform, tippen: Formen derselben Zeitform in anderen Personen (klein). */
@@ -109,6 +123,8 @@ export interface Task {
   stellung: string[];
   /** Modus zeitform: die Textsorte der Aufgabe (geschichte, gespraech) oder leer. */
   textsorte: string;
+  /** Mit `streng` und genau einer Zeitform: diese Zeitform ist verlangt (Auftrag und Rückmeldung nennen sie). */
+  gesucht?: string;
   /** Modus zeitform: nur das Präteritum ist für den Platz vor dem Jetzt geübt. */
   nurPraeteritum: boolean;
 }
@@ -145,6 +161,20 @@ const verbVon = (satz: Satz, lex: Lexikon, teil = 0): VerbEintrag | undefined =>
   const f = satz.woerter[satz.teilsaetze[teil]?.finit ?? 0];
   const id = (f?.extra?.["verb"] as string | undefined) ?? f?.lex;
   return lex.verben.find((v) => v.id === id);
+};
+/** Person und Numerus eines Teilsatzes, vom finiten Verb (im Nebensatz steht das Partizip davor). */
+const personVon = (satz: Satz, teil: number): { p: Person; n: Numerus } => {
+  const m = satz.woerter[satz.teilsaetze[teil]?.finit ?? -1]?.merkmale;
+  return { p: (m?.person as Person | undefined) ?? 3, n: (m?.numerus as Numerus | undefined) ?? "sg" };
+};
+/** Der Kern des Subjekts im Hauptsatz: das Nomen (lex) oder das Pronomen (Text), für Paare vom selben Subjekt. */
+const subjektKern = (satz: Satz): string => {
+  const k = satz.karten.find((x) => x.rolle === "subjekt" && x.teilsatz === 0);
+  const ws = (k?.woerter ?? []).map((i) => satz.woerter[i]);
+  const nomen = ws.find((w) => w?.wortart === "nomen");
+  if (nomen) return `n:${nomen.lex ?? nomen.text}:${String(nomen.merkmale.numerus ?? "")}`;
+  const pron = ws.find((w) => w?.wortart === "pronomen");
+  return pron ? `p:${pron.text.toLowerCase()}` : "";
 };
 /** Die Wörter des Prädikats eines Teilsatzes (finites Verb und Rest). */
 const praedikatWoerter = (satz: Satz, teil: number, verb: string) =>
@@ -197,6 +227,10 @@ function plaetzeFuer(z: Zeitform, offen: Platz[], vermutung: boolean): Platz[] {
 export function generate(seed: number, d: Props): Task {
   if (d.modus === "reihenfolge") return generateReihenfolge(seed, d);
   if (d.modus === "zeitform" && d.gefuege) return generateGefuege(seed, d);
+  // Wechselnde Situation: eine Lücke für die ganze Form, sonst verriete die Zahl der Lücken die Zeitform.
+  const wechsel = d.textsorte === "wechsel";
+  if (wechsel)
+    d = { ...d, textsorte: zufall(Math.imul(seed, 374761393) ^ 59).zahl() < 0.5 ? "geschichte" : "gespraech" };
   const z = zufall(Math.imul(seed, 2654435761) ^ 977);
   const lex = lexZeit(d);
   const offen = d.plaetze.filter(istPlatz);
@@ -229,41 +263,57 @@ export function generate(seed: number, d: Props): Task {
   let satz = inZeitform(basis, zeitform, lex);
   let angabe: Zeitangabe | undefined;
   if (istVermutung) {
-    angabe = z.wahl(angabenFuer(d, "jetzt", { signal: true }));
-    const jetzt = d.zeitangaben.find((a) => a.id === "jetzt");
-    if (zeitform === "futur1" && jetzt) satz = mitZeitangabe(satz, jetzt);
+    // Futur II als Vermutung mit „schon“ (wohl schon, sicher schon), Futur I ohne.
+    const signale = angabenFuer(d, "jetzt", { signal: true });
+    const passend = signale.filter((a) => a.text.includes("schon") === (zeitform === "futur2"));
+    angabe = z.wahl(passend.length > 0 ? passend : signale);
+    // Futur I als Vermutung braucht eine Zeitangabe des Jetzt (jetzt, gerade), sonst wäre es Zukunft.
+    const jetztListe = angabenFuer(d, "jetzt");
+    if (zeitform === "futur1" && jetztListe.length > 0) satz = mitZeitangabe(satz, z.wahl(jetztListe));
   } else {
     const liste = angabenFuer(d, platz);
     // Ohne Zeitangabe nur, wo die Zeitform allein den Platz zeigt (Präteritum, Perfekt, Futur I ohne Präsens).
     const ohneGeht =
       d.modus === "platz" &&
       ((platz === "vergangen" && !vermutung) ||
-        (platz === "zukunft" && zeitform === "futur1" && !vermutung) ||
-        platz === "vorvergangen");
+        (platz === "zukunft" && zeitform === "futur1" && !vermutung && bezug !== "zukunft") ||
+        platz === "vorvergangen" ||
+        // Präsens ohne Zeitangabe nur, wenn weder „nach dem Jetzt“ noch „immer“ offen ist (sonst mehrdeutig).
+        (platz === "jetzt" && zeitform === "praesens" && !offen.includes("zukunft") && !offen.includes("immer")));
     if (liste.length > 0 && !(ohneGeht && z.zahl() < 0.6)) angabe = z.wahl(liste);
   }
   if (angabe) satz = mitZeitangabe(satz, angabe);
+  // Gegenbeispiel zur Vermutung: Zukunft mit Zeitangabe und Signalwort („Morgen wird es sicher regnen“) bleibt Zukunft.
+  if (vermutung && !istVermutung && zeitform === "futur1" && platz === "zukunft" && z.zahl() < 0.5) {
+    const signale = angabenFuer(d, "jetzt", { signal: true }).filter((a) => !a.text.includes("schon"));
+    if (signale.length > 0) satz = mitZeitangabe(satz, z.wahl(signale));
+  }
   // Pfeil „dann“
   let dannSatz = "";
   let dannName = "";
   if (bezug === "vergangen") {
-    const anderer = inZeitform(satzAusPlan(seed + 7919, d, lex), "praeteritum", lex);
-    dannSatz = anderer.text;
+    // Der „dann“-Satz handelt vom selben Subjekt (gleiches Nomen oder Pronomen), damit beide Sätze eine Geschichte sind.
+    const kern = subjektKern(satz);
+    let anderer = satzAusPlan(seed + 7919, d, lex);
+    for (let k = 1; k < 200 && kern && subjektKern(anderer) !== kern; k++)
+      anderer = satzAusPlan(seed + 7919 + k * 31, d, lex);
+    dannSatz = inZeitform(anderer, "praeteritum", lex).text;
   } else if (bezug === "zukunft") {
-    // Der Pfeil „dann“ steht bei einem Zeitpunkt der Zukunft; bei einer Vermutung zeigt er auf nichts im Satz.
+    // Der Pfeil „dann“ steht immer bei einem Zeitpunkt der Zukunft. Futur II: der Zeitpunkt aus „bis …“. Zukunft mit
+    // Zeitangabe: genau diese Zeitangabe (das Geschehen ist bei „dann“). Sonst ein Zeitpunkt, der den Satz nicht betrifft.
     const namen = d.zeitangaben.filter((a) => a.platz === "vorzukunft").map((a) => a.text.replace(/^bis (zum )?/, ""));
-    dannName = istVermutung
-      ? ""
-      : angabe?.platz === "vorzukunft"
+    dannName =
+      !istVermutung && angabe?.platz === "vorzukunft"
         ? angabe.text.replace(/^bis (zum )?/, "")
-        : z.wahl(namen);
+        : !istVermutung && angabe?.platz === "zukunft"
+          ? angabe.text
+          : z.wahl(namen);
   }
   const verb = verbVon(satz, lex);
   if (!verb) throw new Error("Zeitstrahl: Verb fehlt");
   const pw = praedikatWoerter(satz, 0, verb.id);
   const angabeIdx = satz.woerter.filter((w) => w.extra?.["zeitangabe"] !== undefined).map((w) => w.i);
-  const p = pw[0]?.merkmale.person ?? 3;
-  const n = pw[0]?.merkmale.numerus ?? "sg";
+  const { p, n } = personVon(satz, 0);
   const verbform = pw.map((w) => w.text).join(" ");
   const sk = satz.karten.find((k) => k.rolle === "subjekt" && k.teilsatz === 0);
   const subjekt = sk ? sk.woerter.map((i) => satz.woerter[i]?.text ?? "").join(" ") : "";
@@ -294,6 +344,8 @@ export function generate(seed: number, d: Props): Task {
     const nurGeuebt = d.streng ? tabelle.filter((x) => d.zeitformen.includes(x)) : [];
     const erlaubt = d.textsorte && platz === "vergangen" ? [zeitform] : nurGeuebt.length > 0 ? nurGeuebt : tabelle;
     const eingabe = d.eingabe ?? "zeitform";
+    // Verlangt die Übung genau eine Zeitform (streng), sagt der Auftrag welche: sonst wären andere auch richtig.
+    const gesucht = d.streng && d.zeitformen.length === 1 ? (d.zeitformen[0] ?? "") : "";
     let optionen: Option[] = [];
     let richtig: string[] = [];
     const fehler: { antwort: string; art: string }[] = [];
@@ -306,7 +358,10 @@ export function generate(seed: number, d: Props): Task {
       richtig = erlaubt.flatMap((x) => praedikatTexte(verb, x, p, n)).map(norm);
       const falsche: { antwort: string; art: string }[] = [];
       // Formen anderer Zeitformen: die geübten, dazu Präsens und Perfekt als häufige Verwechslung
-      for (const x of new Set([...(d.zeitformen as Zeitform[]), "praesens", "perfekt"] as Zeitform[]))
+      // Beim Wählen der Form nur geübte Zeitformen als Ablenker (keine, die die Seite noch nicht erklärt hat).
+      const andereZf =
+        eingabe === "form" ? (d.zeitformen as Zeitform[]) : [...(d.zeitformen as Zeitform[]), "praesens", "perfekt"];
+      for (const x of new Set(andereZf as Zeitform[]))
         if (!erlaubt.includes(x))
           for (const f of formen(x)) if (!richtig.includes(norm(f))) falsche.push({ antwort: f, art: "zeitform" });
       // Typische Fehler der Form: falsches Hilfsverb, Partizip nach falschem Muster
@@ -372,7 +427,8 @@ export function generate(seed: number, d: Props): Task {
         schwach,
         bekannt: [...bekannt],
         // zwei Lücken, wenn der Satz selbst eine zweiteilige Form hat (Perfekt, Plusquamperfekt, Futur)
-        mehrteilig: zeitform !== "praesens" && zeitform !== "praeteritum",
+        mehrteilig: !wechsel && zeitform !== "praesens" && zeitform !== "praeteritum",
+        hinweis: wechsel,
         anzeige: (geuebt.length > 0 ? geuebt : erlaubt).flatMap((x) => praedikatTexte(verb, x, p, n)),
         nurPraeteritum: platz === "vergangen" && !d.zeitformen.includes("perfekt") && !d.textsorte,
         textsorte: d.textsorte ?? "",
@@ -380,6 +436,9 @@ export function generate(seed: number, d: Props): Task {
       if (eingabe === "form") {
         const richtigeForm = formen(erlaubt.find((x) => d.zeitformen.includes(x)) ?? erlaubt[0] ?? "praesens")[0] ?? "";
         const ablenker = fehler.slice(0, 3).map((f) => f.antwort);
+        // Zu wenig Ablenker (schwaches Verb beim Jetzt): eine Form mit falscher Personalendung dazu.
+        for (const f of personen)
+          if (ablenker.length < 2 && !ablenker.some((a) => norm(a) === f) && norm(richtigeForm) !== f) ablenker.push(f);
         optionen = mische([richtigeForm, ...ablenker], seed).map((t) => ({ id: t, text: t }));
         richtig = optionen.map((o) => o.id).filter((t) => richtig.includes(norm(t)));
       }
@@ -387,10 +446,19 @@ export function generate(seed: number, d: Props): Task {
     return {
       ...base,
       modus: "zeitform",
+      gesucht,
       auftrag:
-        text(d, eingabe === "zeitform" ? "auftrag.zeitform" : eingabe === "form" ? "auftrag.form" : "auftrag.tippen", {
-          verb: verb.inf,
-        }) + (d.textsorte ? ` ${text(d, `textsorte.${d.textsorte}`)}` : ""),
+        text(
+          d,
+          eingabe === "zeitform"
+            ? "auftrag.zeitform"
+            : eingabe === "form"
+              ? "auftrag.form"
+              : gesucht
+                ? "auftrag.tippen.zeitform"
+                : "auftrag.tippen",
+          { verb: verb.inf, zeitform: gesucht ? zeitformName(d, gesucht) : "" },
+        ) + (d.textsorte ? ` ${text(d, `textsorte.${d.textsorte}`)}` : ""),
       stuecke: stuecke(
         satz,
         angabeIdx,
@@ -454,11 +522,14 @@ function baueGefuege(seed: number, d: Props, lex: Lexikon) {
   if (!konj) throw new Error("Zeitstrahl: Konjunktion fehlt");
   const praesens = konj.id !== "als" && z.zahl() < 0.3;
   const hauptZ: Zeitform = praesens ? "praesens" : "praeteritum";
-  const nebenZ: Zeitform = konj.id === "nachdem" ? (praesens ? "perfekt" : "plusquamperfekt") : hauptZ;
+  // Beim Ordnen: „als“ auch mit Plusquamperfekt („Als er gegessen hatte, …“): dann entscheidet die Zeitform.
+  const alsVorher = d.modus === "reihenfolge" && konj.id === "als" && z.zahl() < 0.4;
+  const nebenZ: Zeitform =
+    konj.id === "nachdem" ? (praesens ? "perfekt" : "plusquamperfekt") : alsVorher ? "plusquamperfekt" : hauptZ;
   const a = satzAusPlan(seed, d, lex);
   const b = satzAusPlan(seed + 104729, d, lex);
   const satz = inZeitform(gefuege(a, b, konj), [hauptZ, nebenZ], lex);
-  return { satz, konj, hauptZ, nebenZ };
+  return { satz, konj, hauptZ, nebenZ, a, b };
 }
 
 function generateGefuege(seed: number, d: Props): Task {
@@ -467,8 +538,7 @@ function generateGefuege(seed: number, d: Props): Task {
   const verb = verbVon(satz, lex, 1);
   if (!verb) throw new Error("Zeitstrahl: Verb fehlt");
   const pw = praedikatWoerter(satz, 1, verb.id);
-  const p = pw[0]?.merkmale.person ?? 3;
-  const n = pw[0]?.merkmale.numerus ?? "sg";
+  const { p, n } = personVon(satz, 1);
   // Nach „als“ ist auch das Plusquamperfekt richtig (vorzeitig: „Als er gegessen hatte, …“).
   const auch: Zeitform[] = konj.id === "als" ? ["plusquamperfekt"] : [];
   const richtig = [nebenZ, ...auch].flatMap((x) => praedikatTexte(verb, x, p, n, true)).map(norm);
@@ -538,24 +608,104 @@ function generateGefuege(seed: number, d: Props): Task {
   };
 }
 
+/** Zwei Sätze ohne Konjunktion, vom selben Subjekt; einer im Plusquamperfekt. Gefragt: der zweite, verglichen mit dem ersten. */
+function generatePaar(seed: number, d: Props, lex: Lexikon, zweiterVorher: boolean): Task {
+  // Ein Paar vom selben Subjekt suchen; der zweite Satz ohne unbestimmten Artikel („Ein Opa …. Der Opa …“).
+  const unbestimmt = (s: Satz) => {
+    const k = s.karten.find((x) => x.rolle === "subjekt" && x.teilsatz === 0);
+    const w = s.woerter[k?.woerter[0] ?? -1];
+    return w?.wortart === "artikel" && /^ein/i.test(w.text);
+  };
+  let a = satzAusPlan(seed + 7, d, lex);
+  let b = satzAusPlan(seed + 7 + 15485863, d, lex);
+  suche: for (let o = 0; o < 6; o++) {
+    a = satzAusPlan(seed + 7 + o * 7919, d, lex);
+    const kern = subjektKern(a);
+    for (let k = 0; k < 120; k++) {
+      b = satzAusPlan(seed + 7 + 15485863 + o * 104729 + k * 37, d, lex);
+      if (kern && subjektKern(b) === kern && !unbestimmt(b)) break suche;
+    }
+  }
+  const sa = inZeitform(a, zweiterVorher ? "praeteritum" : "plusquamperfekt", lex);
+  const sb = inZeitform(b, zweiterVorher ? "plusquamperfekt" : "praeteritum", lex);
+  const va = verbVon(sa, lex);
+  const vb = verbVon(sb, lex);
+  const fa = va ? praedikatWoerter(sa, 0, va.id) : [];
+  const fb = vb ? praedikatWoerter(sb, 0, vb.id) : [];
+  const verhaeltnis = zweiterVorher ? "vorher" : "nachher";
+  const optionen = ["vorher", "gleichzeitig", "nachher"].map((id) => ({ id, text: text(d, `verhaeltnis.${id}`) }));
+  const pq = zweiterVorher ? fb : fa;
+  return {
+    ...leereReihenfolge(),
+    auftrag: text(d, "auftrag.reihenfolge.paar"),
+    stuecke: [
+      ...stuecke(
+        sa,
+        fa.map((w) => w.i),
+      ),
+      ...stuecke(
+        sb,
+        fb.map((w) => w.i),
+      ),
+    ],
+    optionen,
+    richtig: [verhaeltnis],
+    fehler: optionen.filter((o) => o.id !== verhaeltnis).map((o) => ({ antwort: o.id, art: "verhaeltnis" })),
+    angabe: pq.map((w) => w.text).join(" "),
+    verbform: (zweiterVorher ? fa : fb).map((w) => w.text).join(" "),
+    konjunktion: "",
+    absurd: sa.absurd || sb.absurd,
+    zeitform: "plusquamperfekt",
+  };
+}
+
+function leereReihenfolge(): Task {
+  return {
+    modus: "reihenfolge",
+    auftrag: "",
+    stuecke: [],
+    dannSatz: "",
+    dannName: "",
+    bezug: "",
+    plaetze: [],
+    platz: "vergangen",
+    zeitform: "praeteritum",
+    verb: "",
+    optionen: [],
+    richtig: [],
+    fehler: [],
+    angabe: "",
+    verbform: "",
+    konjunktion: "",
+    absurd: false,
+    offen: [],
+    subjekt: "",
+    mehrteilig: false,
+    anzeige: [],
+    personen: [],
+    schwach: [],
+    bekannt: [],
+    nurPraeteritum: false,
+    stellung: [] as string[],
+    textsorte: "",
+  };
+}
+
 function generateReihenfolge(seed: number, d: Props): Task {
   const lex = lexZeit(d);
-  const { satz, konj } = baueGefuege(seed, d, lex);
+  const z = zufall(Math.imul(seed, 1597334677) ^ 61);
+  // Ein gutes Drittel der Aufgaben ohne Konjunktion: dann zeigt nur die Zeitform, was vorher war.
+  if (z.zahl() < 0.35) return generatePaar(seed, d, lex, z.zahl() < 0.5);
+  const { satz, konj, nebenZ, hauptZ, a, b } = baueGefuege(seed, d, lex);
   const kw = satz.woerter.find((w) => w.wortart === "konjunktion");
-  const teilText = (t: number) =>
-    kurz(
-      satz.woerter
-        .filter((w) => satz.karten[w.karte]?.teilsatz === t && w.wortart !== "konjunktion")
-        .map((w) => w.text)
-        .join(" "),
-    );
-  const hauptText = teilText(0);
-  const nebenText = teilText(1);
+  // Im Auftrag stehen beide Teile als Hauptsätze, nicht mit dem Verb am Ende.
+  const hauptText = kurz(inZeitform(a, hauptZ, lex).text);
+  const nebenText = kurz(inZeitform(b, nebenZ, lex).text);
   const v0 = verbVon(satz, lex, 0);
   const v1 = verbVon(satz, lex, 1);
   const f0 = v0 ? praedikatWoerter(satz, 0, v0.id).map((w) => w.i) : [];
   const f1 = v1 ? praedikatWoerter(satz, 1, v1.id).map((w) => w.i) : [];
-  const verhaeltnis = VERHAELTNIS[konj.id] ?? "gleichzeitig";
+  const verhaeltnis = nebenZ === "plusquamperfekt" ? "vorher" : (VERHAELTNIS[konj.id] ?? "gleichzeitig");
   const optionen = ["vorher", "gleichzeitig", "nachher"].map((id) => ({ id, text: text(d, `verhaeltnis.${id}`) }));
   return {
     modus: "reihenfolge",
@@ -566,7 +716,8 @@ function generateReihenfolge(seed: number, d: Props): Task {
     bezug: "",
     plaetze: [],
     platz: "vergangen",
-    zeitform: "praeteritum",
+    // „als“ mit Plusquamperfekt: die Rückmeldung zeigt auf die Zeitform, nicht auf die Konjunktion.
+    zeitform: konj.id === "als" && nebenZ === "plusquamperfekt" ? "plusquamperfekt" : "praeteritum",
     verb: "",
     optionen,
     richtig: [verhaeltnis],
@@ -627,7 +778,10 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     if (task.platz === "immer") return text(props, "grund.immer", werte);
     return text(props, task.angabe ? "grund.platz" : "grund.platz.ohne", werte);
   }
-  if (task.modus === "reihenfolge") return text(props, `grund.reihenfolge.${task.richtig[0] ?? ""}`, werte);
+  if (task.modus === "reihenfolge")
+    return task.zeitform === "plusquamperfekt"
+      ? text(props, "grund.reihenfolge.zeitform", werte)
+      : text(props, `grund.reihenfolge.${task.richtig[0] ?? ""}`, werte);
   // Modus zeitform
   const f = task.fehler.find((x) => norm(x.antwort) === norm(answer));
   if (task.konjunktion && task.stellung.includes(norm(answer))) return text(props, "grund.gefuege.stellung", werte);
@@ -639,8 +793,17 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   const a = norm(answer);
   if (f?.art === "praeteritum" || task.schwach.includes(a)) return text(props, "grund.praeteritum", werte);
   if (task.personen.includes(a)) return text(props, "grund.person", werte);
+  // Ein starkes Verb wie ein schwaches gebildet („fliegte“, „hat gefallt“): Meldung zur Form, nicht „anderes Verb“.
+  const stamm = task.verb.replace(/e?n$/, "");
+  if (task.schwach.length > 0 && stamm.length > 2) {
+    const woerter = a.split(" ");
+    if (woerter.some((w) => w.startsWith(`ge${stamm}`) && w.endsWith("t"))) return text(props, "grund.partizip", werte);
+    if (woerter.some((w) => w.startsWith(stamm) && /te(st|n|t)?$/.test(w)))
+      return text(props, "grund.praeteritum", werte);
+  }
   if (task.optionen.length === 0 && task.bekannt.length > 0 && !a.split(" ").some((w) => task.bekannt.includes(w)))
     return text(props, "grund.anderesverb", werte);
+  if (task.gesucht) return text(props, "grund.form.gesucht", werte);
   return text(props, task.nurPraeteritum ? "grund.form.vergangen.praeteritum" : `grund.form.${task.platz}`, werte);
 }
 export function unanswered(props: Props, _lang?: string): string {

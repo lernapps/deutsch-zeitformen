@@ -2,6 +2,15 @@
 title: Präsens und Präteritum konjugieren
 description: "Präsens und Präteritum in allen Personen bilden: ich sang, du sangst, wir sangen."
 competencies: [tempus-praesens-praeteritum]
+scope: |
+  Präsens und Präteritum in allen Personen. Im Präsens enden die Formen auf -e, -st, -t, -en, -t, -en (ich singe … sie
+  singen). Starke Verben wechseln im Präsens bei „du“ und „er, sie, es“ oft den Vokal: e wird zu i oder ie (du gibst,
+  du siehst, er liest), a wird zu ä (du wäschst, er fährt); ich und die Pluralformen behalten den Vokal. Im Präteritum
+  haben „ich“ und „er, sie, es“ keine eigene Endung und sind gleich (ich sang, sie sang; ich spielte, sie spielte); die
+  übrigen Personen bekommen -st, -en, -t, -en (du sangst, wir sangen, ihr sangt; du spieltest, ihr spieltet). Endet
+  der Stamm auf d oder t, steht bei „ihr“ ein e davor (ihr fandet), bei „du“ geht beides (du fandest, du fandst); nach
+  s, ß, z, x, sch darf bei „du“ ein e stehen (du lasest, du last), bei „ihr“ nicht (ihr last). Typischer Fehler: „du
+  sangest“ nach ng.
 blocks:
   - type: section
     id: einstieg
@@ -15,12 +24,12 @@ blocks:
         id: du-sangst
         text: "„Gestern ___ du so schön.“ (singen) Was passt?"
         options:
+          - text: sangest
+            correct: false
+            info: "Ein „e“ vor „-st“ kann nur nach d oder t und nach Zischlauten wie s oder z stehen: du fandest, du lasest. Nach „ng“ nicht."
           - text: sangst
             correct: true
             info: "Richtig. Im Präteritum hängt bei „du“ „-st“ an: du sangst."
-          - text: sangest
-            correct: false
-            info: "Ein „e“ vor „-st“ kommt nach d oder t und nach Zischlauten wie s oder z: du fandest, du lasest. Nach „ng“ nicht."
           - text: singst
             correct: false
             info: "„singst“ ist Präsens. Zu „gestern“ passt das Präteritum."
@@ -31,11 +40,23 @@ blocks:
     blocks:
       - type: text
         text: |
+          Erst ein Blick zurück ins Präsens: Viele starke Verben ändern dort bei „du“ und „er, sie, es“ den Vokal.
+          Aus e wird i oder ie, aus a wird ä. Bei „ich“ und im Plural bleibt der Vokal.
+      - type: table
+        caption: Vokalwechsel im Präsens
+        header: [Infinitiv, ich, du, "er, sie, es", wir]
+        rows:
+          - [geben, gebe, gibst, gibt, geben]
+          - [sehen, sehe, siehst, sieht, sehen]
+          - [waschen, wasche, wäschst, wäscht, waschen]
+      - type: text
+        text: |
           Im Präteritum bekommen „ich“ und „er, sie, es“ keine eigene Endung: ich sang, sie sang; ich spielte, sie
           spielte. Die anderen Personen bekommen Endungen, fast wie im Präsens.
 
-          Steht der Stamm auf d oder t, kommt bei „du“ und „ihr“ ein „e“ dazu: du fandest, ihr fandet. Nach s, ß, z,
-          x oder sch steht bei „du“ meist auch ein „e“: du lasest, du wuchsest (auch: du last, du wuchst).
+          Steht der Stamm auf d oder t, kommt bei „ihr“ ein „e“ dazu: ihr fandet. Bei „du“ geht beides: du fandest
+          oder du fandst. Auch nach s, ß, z, x oder sch darf bei „du“ ein „e“ stehen: du lasest oder du last. Nach
+          anderen Lauten kommt kein „e“ dazu: du sangst.
       - type: table
         caption: Präsens und Präteritum von „singen“ (stark) und „spielen“ (schwach)
         header: [Person, Präsens, Präteritum]
@@ -58,6 +79,7 @@ blocks:
           zeitformen: [praesens]
           klassen: [stark, schwach]
           verben: { data: verben }
+          ohne: [erschrecken]
           texte: { data: meldungen }
         examples:
           accepted:
@@ -100,6 +122,7 @@ blocks:
           zeitformen: [praesens, praeteritum]
           klassen: [stark, schwach]
           verben: { data: verben }
+          ohne: [erschrecken]
           texte: { data: meldungen }
         examples:
           accepted:
@@ -108,16 +131,16 @@ blocks:
             - { answer: ["suchtest", "suchtene", "suchtene"], seed: 1 }
       - type: matching
         id: endungen
-        text: Welche Präteritumform von „lesen“ gehört zu welcher Person?
+        text: Welche Präteritumform von „finden“ gehört zu welcher Person?
         pairs:
           - left: du
-            right: lasest
+            right: fandest
           - left: ihr
-            right: last
+            right: fandet
           - left: wir
-            right: lasen
-        distractors: [laset]
-        explanation: "Du lasest (auch: du last), ihr last, wir lasen. Bei „ihr“ kommt nach s kein „e“ dazu."
+            right: fanden
+        distractors: [fandt]
+        explanation: "Du fandest (auch: du fandst), ihr fandet, wir fanden. Nach d kommt bei „ihr“ ein „e“ dazu."
       - type: text
         text: |
           Jetzt kannst du beide Zeitformen in allen Personen bilden. Auf der nächsten Seite siehst du, dass das

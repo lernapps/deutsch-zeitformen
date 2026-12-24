@@ -71,9 +71,17 @@ test("Stammformen und Endungen: feste Beispiele", () => {
     luecken: ["partizip2"],
   });
   expect(reason(r, ["gerepariert"], props)).toContain("kein zusätzliches „ge-“");
+  // gehen und geben: „ge“ gehört zum Stamm, die Meldung zum fehlenden ge- passt nicht
+  for (const [v, falsch] of [
+    ["geben", "gegebt"],
+    ["gehen", "gegeht"],
+  ] as const) {
+    const g = generate(1, { ...props, auswahl: [v], spalten: ["inf", "praet", "partizip2"], luecken: ["partizip2"] });
+    expect(reason(g, [falsch], props)).not.toContain("kein zusätzliches");
+  }
   const k = generate(2, { ...basis, modus: "konjugieren", zeitformen: ["praeteritum"], auswahl: ["finden"] });
   const du = k.gefragt.indexOf("praeteritum.2.sg");
-  if (du >= 0) expect(k.richtig[du]).toEqual(["fandest"]);
+  if (du >= 0) expect(k.richtig[du]).toEqual(["fandest", "fandst"]);
   const h = generate(3, {
     ...basis,
     modus: "luecke",

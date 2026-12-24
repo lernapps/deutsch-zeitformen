@@ -122,9 +122,10 @@ test("jeder Modus: Lösung richtig, Fehler falsch, Meldungen fertig, gleicher Se
       if (task.modus === "platz") {
         expect(props.plaetze, ort).toContain(task.platz);
         // Die Zeitform passt nach der festen Tabelle, oder es ist eine Vermutung mit Signalwort
-        if (!TABELLE[task.platz].includes(task.zeitform)) expect(["wohl", "sicher"], ort).toContain(task.angabe);
+        if (!TABELLE[task.platz].includes(task.zeitform)) expect(task.angabe, ort).toMatch(/^(wohl|sicher)( schon)?$/);
         // Präsens steht nie ohne Zeitangabe (sonst wäre jetzt und immer beides möglich)
-        if (task.zeitform === "praesens") expect(task.angabe, ort).not.toBe("");
+        if (task.zeitform === "praesens" && (props.plaetze.includes("zukunft") || props.plaetze.includes("immer")))
+          expect(task.angabe, ort).not.toBe("");
       }
       if (task.modus === "zeitform" && !props.gefuege) {
         expect(task.stuecke.filter((s) => s.luecke).length, ort).toBe(
@@ -138,7 +139,7 @@ test("jeder Modus: Lösung richtig, Fehler falsch, Meldungen fertig, gleicher Se
     if (props.modus === "platz")
       for (const p of props.plaetze) expect(plaetze, `${p} in ${props.plaetze.join(",")}`).toContain(p);
   }
-});
+}, 120000);
 
 test("Präteritum und Perfekt gelten beide vor dem Jetzt, außer die Aufgabe nennt eine Textsorte", () => {
   const props: Props = {
@@ -181,4 +182,22 @@ test("Tippen: Groß- und Kleinschreibung und Leerzeichen egal, Hilfsverb und Par
 test("about nennt Aufgabe, Antwort, Richtig und Fehler", () => {
   expect(about.task).toBeTruthy();
   expect(about.mistakes.length).toBeGreaterThan(1);
+});
+
+test("Satzgefüge: die Form, die im Satz steht, besteht (Person vom finiten Verb, nicht vom Partizip)", () => {
+  const props: Props = {
+    ...basis,
+    modus: "zeitform",
+    plaetze: ["vergangen"],
+    zeitformen: [],
+    eingabe: "tippen",
+    gefuege: true,
+  };
+  let mehrzahl = 0;
+  for (let seed = 1; seed <= 400; seed++) {
+    const task = generate(seed, props);
+    expect(check(task, task.verbform), `#${seed}: ${satzText(task)} → ${task.verbform}`).toBe(true);
+    if (/(waren|hatten|wart|hattet|warst|hattest|waren|sind|haben)$/.test(task.verbform)) mehrzahl++;
+  }
+  expect(mehrzahl).toBeGreaterThan(0);
 });

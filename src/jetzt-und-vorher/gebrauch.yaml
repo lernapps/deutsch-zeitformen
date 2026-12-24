@@ -2,6 +2,15 @@
 title: Wofür man das Präsens braucht
 description: "Das Präsens steht für das Jetzt, für das, was immer gilt, und mit einer Zeitangabe für Späteres."
 competencies: [tempus-praesens-praeteritum]
+scope: |
+  Das Präsens hat drei Aufgaben. Es sagt, was jetzt geschieht („Gerade schläft der Igel“, Signal „gerade“). Es sagt,
+  was immer gilt oder regelmäßig wiederkehrt („Der Mond kreist um die Erde“, „Wasser kocht bei 100 Grad“, „Jeden
+  Montag putzt Paul sein Fahrrad“); auf dem Strahl ist das ein Band „immer“ über die ganze Zeit. Und mit einer
+  Zeitangabe wie „morgen“ oder „nächste Woche“ sagt es, was später kommt; der Satz liegt dann nach dem Jetzt. Die
+  Zeitangabe entscheidet also über den Platz eines Präsenssatzes. Das Präteritum braucht man dagegen vor allem, wenn
+  man Vergangenes aufschreibt, in einer Geschichte oder einem Bericht. Typischer Fehler: zu glauben, ein Satz im
+  Präsens liege immer beim Jetzt, oder „morgen“ zu übersehen. Geübt wird, Präsenssätze auf jetzt, nach dem Jetzt oder
+  „immer“ zu legen und die Präsensform einzusetzen.
 blocks:
   - type: section
     id: einstieg
@@ -15,15 +24,15 @@ blocks:
         id: morgen-ente
         text: "„Morgen fliegt die Ente nach Paris.“ Wann fliegt die Ente?"
         options:
-          - text: nach dem Jetzt
-            correct: true
-            info: "Richtig. „morgen“ zeigt nach rechts. Das Präsens kann mit einer Zeitangabe Späteres ausdrücken."
           - text: jetzt
             correct: false
             info: "Die Verbform ist Präsens, aber „morgen“ sagt: noch nicht jetzt."
           - text: vor dem Jetzt
             correct: false
             info: "„fliegt“ ist kein Präteritum, und „morgen“ liegt nicht in der Vergangenheit."
+          - text: nach dem Jetzt
+            correct: true
+            info: "Richtig. „morgen“ zeigt nach rechts. Das Präsens kann mit einer Zeitangabe Späteres ausdrücken."
         explanation: Die Zeitangabe „morgen“ legt das Präsens nach rechts, in die Zukunft.
   - type: section
     id: regel
@@ -88,13 +97,13 @@ blocks:
         answer: false
         explanation: "Das Präsens kann auch für das stehen, was immer gilt, und mit einer Zeitangabe für Späteres."
       - type: vue-component
-        id: strahl-form-zukunft
+        id: strahl-form-gebrauch
         component: Zeitstrahl
         props:
           modus: zeitform
           eingabe: tippen
-          plaetze: [jetzt, zukunft, immer]
-          zeitformen: [praesens]
+          plaetze: [vergangen, jetzt, zukunft, immer]
+          zeitformen: [praesens, praeteritum]
           plaene: [zeit-akk, zeit-ohne]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }
@@ -114,6 +123,9 @@ blocks:
         id: immer-saetze
         text: Welche Sätze sagen, was immer gilt oder immer wieder passiert?
         options:
+          - text: Gerade putzt Paul sein Fahrrad.
+            correct: false
+            info: "„gerade“ meint jetzt, einmal."
           - text: Die Erde dreht sich um die Sonne.
             correct: true
             info: Das gilt zu jeder Zeit.
@@ -123,9 +135,6 @@ blocks:
           - text: Morgen putzt Paul sein Fahrrad.
             correct: false
             info: "„morgen“ meint einmal, später."
-          - text: Gerade putzt Paul sein Fahrrad.
-            correct: false
-            info: "„gerade“ meint jetzt, einmal."
         explanation: Was zu jeder Zeit gilt oder sich regelmäßig wiederholt, liegt auf dem Band „immer“.
       - type: text
         text: |

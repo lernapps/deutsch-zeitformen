@@ -2,6 +2,15 @@
 title: Erzählen im Gespräch und im Text
 description: "Gleicher Platz, anderer Gebrauch: Das Perfekt erzählt im Gespräch, das Präteritum im geschriebenen Text."
 competencies: [tempus-perfekt-plusquamperfekt]
+scope: |
+  Präteritum und Perfekt liegen am selben Platz, vor dem Jetzt; sie unterscheiden sich im Gebrauch, nicht im Platz.
+  Im Gespräch, am Telefon oder in einer Sprachnachricht erzählt man Vergangenes meist im Perfekt („Ich habe gestern
+  einen Igel gesehen“). In geschriebenen Texten, einer Geschichte, einem Märchen oder einem Bericht, steht meist das
+  Präteritum („Gestern sah ich einen Igel“). Bei „sein“ und „haben“ nimmt man auch im Gespräch gern das Präteritum (ich
+  war, ich hatte). Das Präteritum ist im Gespräch nicht falsch, klingt aber wie aus einem Buch. Bei der offenen
+  Aufgabe erzählt das Kind dasselbe Erlebnis zweimal. Gut ist: Die Sprachnachricht steht im Perfekt (passendes
+  Hilfsverb, Partizip II am Satzende; war und hatte sind erlaubt), der Bericht durchgehend im Präteritum, beide
+  erzählen dasselbe, die Formen passen zur Person.
 blocks:
   - type: section
     id: einstieg
@@ -13,14 +22,14 @@ blocks:
           Kino gegangen“? Beides liegt vor dem Jetzt. Aber es klingt verschieden.
       - type: single-choice
         id: freundin
-        text: Was sagst du eher, wenn du einer Freundin von gestern erzählst?
+        text: Welcher Satz klingt wie ein Gespräch, wenn man einer Freundin von gestern erzählt?
         options:
-          - text: Ich bin ins Kino gegangen.
-            correct: true
-            info: "Richtig. Im Gespräch erzählt man meist im Perfekt."
           - text: Ich ging ins Kino.
             correct: false
             info: "Das ist nicht falsch, klingt aber wie aus einem Buch. Im Gespräch nimmt man meist das Perfekt."
+          - text: Ich bin ins Kino gegangen.
+            correct: true
+            info: "Richtig. Im Gespräch erzählt man meist im Perfekt."
         explanation: Im Gespräch erzählt man Vergangenes meist im Perfekt.
   - type: section
     id: regel
@@ -39,58 +48,13 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: gespraech
-        component: Zeitstrahl
-        props:
-          modus: zeitform
-          eingabe: tippen
-          textsorte: gespraech
-          plaetze: [vergangen]
-          zeitformen: [perfekt]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: "hat gelacht", seed: 1 }
-          rejected:
-            - { answer: "lachte", seed: 1 }
-      - type: vue-component
-        id: geschichte
-        component: Zeitstrahl
-        props:
-          modus: zeitform
-          eingabe: tippen
-          textsorte: geschichte
-          plaetze: [vergangen]
-          zeitformen: [praeteritum]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: "lachte", seed: 1 }
-          rejected:
-            - { answer: "hat gelacht", seed: 1 }
       - type: multiple-choice
         id: wo-perfekt
         text: Wo erzählt man Vergangenes meist im Perfekt?
         options:
+          - text: in einem Bericht für die Schülerzeitung
+            correct: false
+            info: "Ein geschriebener Bericht steht im Präteritum."
           - text: in einem Telefongespräch
             correct: true
             info: "Im Gespräch erzählt man meist im Perfekt."
@@ -100,15 +64,72 @@ blocks:
           - text: in einer Sprachnachricht an einen Freund
             correct: true
             info: "Eine Sprachnachricht ist wie ein Gespräch: meist Perfekt."
-          - text: in einem Bericht für die Schülerzeitung
-            correct: false
-            info: "Ein geschriebener Bericht steht im Präteritum."
         explanation: "Gesprochen: meist Perfekt. Geschrieben und erzählend oder berichtend: meist Präteritum."
+      - type: vue-component
+        id: situation
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          textsorte: wechsel
+          plaetze: [vergangen]
+          zeitformen: [praeteritum, perfekt]
+          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: "hat gelacht", seed: 1 }
+          rejected:
+            - { answer: "lachte", seed: 1 }
+      - type: multiple-choice
+        id: war-hatte
+        text: "Am Telefon: Welche Sätze klingen in einem Gespräch natürlich?"
+        options:
+          - text: Ich ging gestern ins Kino.
+            correct: false
+            info: "Nicht falsch, aber es klingt wie aus einem Buch. Im Gespräch: Ich bin gestern ins Kino gegangen."
+          - text: Ich war gestern krank.
+            correct: true
+            info: "Richtig. Bei „sein“ nimmt man auch im Gespräch gern das Präteritum."
+          - text: Ich hatte gestern keine Zeit.
+            correct: true
+            info: "Richtig. Bei „haben“ nimmt man auch im Gespräch gern das Präteritum."
+          - text: Gestern sah ich einen Igel.
+            correct: false
+            info: "So steht es in einer Geschichte. Im Gespräch sagt man meist: Ich habe einen Igel gesehen."
+        explanation: "Im Gespräch meist Perfekt. Bei „sein“ und „haben“ auch gern das Präteritum: ich war, ich hatte."
       - type: true-false
         id: perfekt-falsch
         text: "Stimmt das? „Ich bin gestern ins Kino gegangen“ ist in einer Geschichte ein Fehler, weil es auf einem anderen Platz liegt als „Ich ging ins Kino“."
         answer: false
         explanation: "Beide Sätze liegen am selben Platz. In einer Geschichte nimmt man meist das Präteritum, aber nicht wegen des Platzes, sondern wegen des Gebrauchs."
+      - type: open-task
+        id: zweimal-erzaehlen
+        task: |
+          Erzähl ein Erlebnis von gestern zweimal, in je zwei oder drei Sätzen. Erst als Sprachnachricht an eine
+          Freundin, dann als Bericht für die Schülerzeitung.
+        points:
+          - {
+              text: "Die Sprachnachricht steht im Perfekt (war und hatte dürfen bleiben).",
+              source: /perfekt/gespraech-und-text/#regel,
+            }
+          - { text: "Der Bericht steht ganz im Präteritum.", source: /perfekt/gespraech-und-text/#regel }
+          - {
+              text: "Im Perfekt passt das Hilfsverb: „sein“ bei Ortswechsel und Veränderung, sonst „haben“.",
+              source: /perfekt/haben-oder-sein/#regel,
+            }
+          - { text: "Das Partizip II steht am Ende des Satzes.", source: /perfekt/perfekt-bilden/#regel }
+        solution: |
+          Sprachnachricht: „Hey, ich bin gestern auf den Turm geklettert! Oben habe ich ein Eis gegessen. Es war
+          super.“ Bericht: Gestern kletterte die Klasse auf den Turm. Oben aß jedes Kind ein Eis. Alle waren froh.
       - type: text
         text: |
           Geschafft: Du kennst jetzt alle Plätze links vom Jetzt. Im nächsten Kapitel geht es nach rechts, in die

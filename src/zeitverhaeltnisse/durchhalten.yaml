@@ -2,6 +2,15 @@
 title: Eine Zeitform durchhalten
 description: "Eine Geschichte im Präteritum rutscht ins Präsens: die Stellen finden und berichtigen."
 competencies: [zeitverhaeltnisse]
+scope: |
+  Ein Text wählt eine Zeitform und bleibt dabei: Eine Geschichte im Präteritum bleibt im Präteritum. Nur was vorher
+  war, rückt einen Platz nach links ins Plusquamperfekt („Gestern fand die Ente einen Hut. Sie hatte ihn vorher noch
+  nie gesehen.“); das ist kein Fehler. Die Probe: in jedem Satz das Verb suchen und fragen, ob es im Präteritum steht;
+  wenn nicht und es nicht vorher war, berichtigen. Typischer Fehler ist das Rutschen ins Präsens (springt statt sprang,
+  schläft statt schlief, essen statt aßen). Bei der offenen Aufgabe schreibt das Kind eine Geschichte mit einem
+  Rückblick. Gut ist: Die Geschichte steht durchgehend im Präteritum, der Rückblick auf Früheres im Plusquamperfekt,
+  und mindestens ein Satz mit „nachdem“ hat den Nebensatz im Plusquamperfekt mit der Personalform am Ende
+  („nachdem sie gegessen hatte“) und den Hauptsatz im Präteritum.
 blocks:
   - type: section
     id: einstieg
@@ -99,6 +108,9 @@ blocks:
         id: geschichte-pruefen
         text: "Eine Geschichte steht im Präteritum. Welche dieser Sätze passen hinein?"
         options:
+          - text: Danach essen alle zusammen.
+            correct: false
+            info: "„essen“ ist Präsens. In der Geschichte hieße es „aßen“."
           - text: Der Opa kochte eine Suppe.
             correct: true
             info: "„kochte“ ist Präteritum."
@@ -108,10 +120,25 @@ blocks:
           - text: Vorher hatte er Tomaten gekauft.
             correct: true
             info: "Plusquamperfekt für das, was vorher war: Das passt."
-          - text: Danach essen alle zusammen.
-            correct: false
-            info: "„essen“ ist Präsens. In der Geschichte hieße es „aßen“."
         explanation: Präteritum und, für das Frühere, Plusquamperfekt passen in eine Geschichte im Präteritum.
+      - type: open-task
+        id: geschichte-rueckblick
+        task: |
+          Schreib eine Geschichte mit drei oder vier Sätzen im Präteritum. Ein Satz soll mit „nachdem“ erzählen, was
+          vorher geschehen war.
+        points:
+          - { text: "Die Geschichte bleibt im Präteritum.", source: /zeitverhaeltnisse/durchhalten/#regel }
+          - {
+              text: "Was vorher geschehen war, steht im Plusquamperfekt (hatte oder war und Partizip II).",
+              source: /zeitverhaeltnisse/zeitformen-paare/#regel,
+            }
+          - {
+              text: "Im Nebensatz mit „nachdem“ steht die Personalform ganz am Ende: nachdem er gegessen hatte.",
+              source: /zeitverhaeltnisse/zeitformen-paare/#regel,
+            }
+        solution: |
+          Der Opa kam spät nach Hause. Nachdem er den ganzen Tag gearbeitet hatte, war er müde. Er setzte sich aufs
+          Sofa und schlief sofort ein.
       - type: text
         text: |
           Geschafft! Du kennst alle sechs Zeitformen, ihre Plätze auf dem Zeitstrahl und wie du sie zusammen benutzt.

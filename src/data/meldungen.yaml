@@ -19,8 +19,8 @@
 - { id: verhaeltnis.vorher, text: vorher }
 - { id: verhaeltnis.gleichzeitig, text: gleichzeitig }
 - { id: verhaeltnis.nachher, text: nachher }
-- { id: textsorte.geschichte, text: "Schreib es so, wie man eine Geschichte aufschreibt." }
-- { id: textsorte.gespraech, text: "Schreib es so, wie man es einer Freundin erzählt." }
+- { id: textsorte.geschichte, text: "Situation: Du schreibst eine Geschichte ins Heft." }
+- { id: textsorte.gespraech, text: "Situation: Du erzählst es einer Freundin am Telefon." }
 
 # Strahl
 - { id: strahl.name, text: Zeitstrahl }
@@ -37,10 +37,7 @@
 - { id: fester.platz, text: Der Platz ist markiert }
 - { id: gewaehlt, text: gewählt }
 - { id: eingabe.form, text: Verbform }
-- {
-    id: eingabe.hinweis,
-    text: "Hat die Form zwei Teile, schreib beide in das Feld, der Reihe nach wie im Satz, mit einem Leerzeichen dazwischen.",
-  }
+- { id: eingabe.hinweis, text: "Hat die Form zwei Teile, schreib beide in das Feld, mit einem Leerzeichen dazwischen." }
 - { id: luecke, text: Lücke }
 
 # Aufträge
@@ -53,10 +50,12 @@
 - { id: auftrag.zeitform, text: "Der Platz ist markiert. In welcher Zeitform steht „{verb}“ in der Lücke?" }
 - { id: auftrag.form, text: "Der Platz ist markiert. Welche Form von „{verb}“ passt in die Lücke?" }
 - { id: auftrag.tippen, text: "Der Platz ist markiert. Schreib die passende Form von „{verb}“ in die Lücke." }
+- { id: auftrag.tippen.zeitform, text: "Der Platz ist markiert. Schreib „{verb}“ im {zeitform} in die Lücke." }
 - { id: auftrag.gefuege, text: "Welche Form von „{verb}“ passt in die Lücke? Schreib sie auf." }
+- { id: auftrag.reihenfolge, text: "„{neben}“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „{haupt}“?" }
 - {
-    id: auftrag.reihenfolge,
-    text: "Wann geschah „{neben}“, verglichen mit „{haupt}“: vorher, gleichzeitig oder nachher?",
+    id: auftrag.reihenfolge.paar,
+    text: "Zwei Sätze ohne „nachdem“ oder „bevor“: Kommt das Geschehen im zweiten Satz vorher, gleichzeitig oder nachher, verglichen mit dem ersten?",
   }
 
 # Meldungen bei falscher Antwort (reason)
@@ -91,6 +90,10 @@
 - {
     id: grund.reihenfolge.gleichzeitig,
     text: "Lies „{konjunktion}“ genau: Zeigt es eine Reihenfolge, oder laufen beide Geschehen zur selben Zeit?",
+  }
+- {
+    id: grund.reihenfolge.zeitform,
+    text: "Schau auf die Zeitformen: „{angabe}“ ist Plusquamperfekt. Was im Plusquamperfekt steht, war schon fertig, als das andere geschah. Welches Geschehen war also zuerst?",
   }
 - {
     id: grund.reihenfolge.vorher,
@@ -180,7 +183,11 @@
 - { id: fehlertext.keine, text: "Tipp zuerst ein Wort an, das nicht passt." }
 - {
     id: fehlertext.richtig,
-    text: "Satz {satz}: „{wort}“ ist richtig so. Gesucht sind Verben, die nicht im {zeitform} stehen. Tipp „{wort}“ noch einmal an.",
+    text: "Satz {satz}: „{wort}“ passt so. Gesucht sind Verben, die nicht zur Zeitform der Geschichte ({zeitform}) passen. Tipp „{wort}“ noch einmal an.",
+  }
+- {
+    id: fehlertext.richtig.fest,
+    text: "Satz {satz} erzählt, was vorher schon geschehen war. Dort passt das Plusquamperfekt, „{wort}“ bleibt so. Tipp es noch einmal an und such weiter.",
   }
 - {
     id: fehlertext.leer,
@@ -244,7 +251,7 @@
 - { id: verbtabelle.grund.ge, text: "Das Partizip II von „{verb}“ beginnt mit „ge-“. Sprich: Ich habe …" }
 - {
     id: verbtabelle.grund.ohnege,
-    text: "Verben auf „-ieren“ und Verben, die mit be-, emp-, ent-, er-, ge-, miss-, ver- oder zer- beginnen, bekommen kein zusätzliches „ge-“.",
+    text: "Verben auf „-ieren“ und Verben mit der Vorsilbe be-, emp-, ent-, er-, ge-, miss-, ver- oder zer- bekommen kein zusätzliches „ge-“.",
   }
 - {
     id: verbtabelle.grund.stark.en,
@@ -289,7 +296,7 @@
   }
 - {
     id: verbtabelle.grund.endung.praeteritum.2.sg,
-    text: "Bei „du“ hängt im Präteritum „-st“ an: du spieltest, du sangst. Nach d und t: „-est“ (du fandest). Nach s, ß, z, x, sch meist auch: du lasest, du wuchsest.",
+    text: "Bei „du“ hängt im Präteritum „-st“ an: du spieltest, du sangst. Nach d, t, s, ß, z, x, sch darf ein „e“ davor stehen: du fandest, du lasest.",
   }
 - {
     id: verbtabelle.grund.endung.praeteritum.3.sg,
@@ -320,6 +327,10 @@
 - {
     id: grund.gefuege.stellung,
     text: "Die Zeitform stimmt. Aber im Nebensatz steht der Teil mit der Personalform ganz am Ende: „…, nachdem er gegessen hatte.“ Stell die beiden Teile um.",
+  }
+- {
+    id: grund.form.gesucht,
+    text: "Gesucht ist hier das {zeitform} von „{verb}“. Aus welchen Teilen besteht es: Welches Hilfsverb, und welche Form steht am Ende?",
   }
 - {
     id: grund.textsorte.geschichte,

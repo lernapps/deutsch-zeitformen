@@ -2,6 +2,14 @@
 title: Das Plusquamperfekt
 description: "Das Plusquamperfekt liegt vor einem Zeitpunkt in der Vergangenheit: der zweite Pfeil „dann“ auf dem Strahl."
 competencies: [tempus-perfekt-plusquamperfekt]
+scope: |
+  Der Zeitstrahl bekommt einen zweiten Pfeil, „dann“: Er zeigt auf ein Geschehen in der Vergangenheit, auf das sich
+  ein anderes bezieht. Was vor diesem Dann geschah, liegt noch weiter links („noch früher“) und steht im
+  Plusquamperfekt. Gebildet wird es wie das Perfekt, nur steht das Hilfsverb im Präteritum: „hatte“ oder „war“ und das
+  Partizip II (hatte gegessen, war geflogen); haben oder sein wählt man wie beim Perfekt. Beispiel: „Die Tante kam nach
+  Hause. Der Igel hatte vorher den Kuchen gegessen.“ Das Essen war zuerst. Unterscheiden: sie war gerannt
+  (Plusquamperfekt), sie ist gerannt (Perfekt), sie rannte (Präteritum). Typischer Fehler: das Plusquamperfekt auf
+  denselben Platz wie das Präteritum legen oder die Reihenfolge der beiden Geschehen umdrehen.
 blocks:
   - type: section
     id: einstieg
@@ -15,15 +23,15 @@ blocks:
         id: frueher
         text: Was geschah zuerst?
         options:
-          - text: Der Igel aß den Kuchen.
-            correct: true
-            info: "Richtig. „hatte gegessen“ und „vorher“ zeigen: Das war vor dem Nachhausekommen der Tante."
           - text: Die Tante kam nach Hause.
             correct: false
             info: "„vorher“ sagt: Das Essen kam zuerst. „hatte gegessen“ zeigt dasselbe."
           - text: Beides geschah zur selben Zeit.
             correct: false
             info: "„vorher“ zeigt eine Reihenfolge. Das Essen war vor dem Nachhausekommen."
+          - text: Der Igel aß den Kuchen.
+            correct: true
+            info: "Richtig. „hatte gegessen“ und „vorher“ zeigen: Das war vor dem Nachhausekommen der Tante."
         explanation: Der Kuchen war schon gegessen, als die Tante kam.
   - type: section
     id: regel

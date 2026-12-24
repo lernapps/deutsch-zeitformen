@@ -2,6 +2,15 @@
 title: Im Präteritum erzählen
 description: "Geschichten und Berichte schreibt man im Präteritum: einen kurzen Text vom Präsens ins Präteritum setzen."
 competencies: [tempus-praesens-praeteritum]
+scope: |
+  Wer Vergangenes aufschreibt, eine Geschichte oder einen Bericht, nimmt meist das Präteritum („Es war einmal …“), und
+  der ganze Text bleibt darin; ein Sprung ins Präsens verwirrt, weil unklar wird, ob etwas jetzt ist oder vorbei. Nur
+  wörtliche Rede darf im Präsens stehen, weil die Figur so spricht. Einen Text vom Präsens ins Präteritum setzen heißt:
+  in jedem Satz die Verbform suchen und das Präteritum passend zur Person bilden (wacht auf – wachte auf, sucht –
+  suchte, findet – fand). Bei der offenen Aufgabe schreibt das Kind eine kurze eigene Geschichte im Präteritum. Eine
+  gute Antwort erzählt ein vergangenes Geschehen in mehreren Sätzen, alle erzählenden Verben stehen im Präteritum, sind
+  richtig gebildet (stark oder schwach, Endung passend zur Person) und der Text rutscht nicht ins Präsens oder Perfekt.
+  Inhalt darf frei, auch verrückt sein.
 blocks:
   - type: section
     id: einstieg
@@ -15,15 +24,15 @@ blocks:
         id: welcher-anfang
         text: Welcher Anfang klingt wie eine aufgeschriebene Geschichte?
         options:
-          - text: "„Es war einmal ein Igel. Er wohnte in einem Garten.“"
-            correct: true
-            info: "Richtig. „war“ und „wohnte“ sind Präteritum, die Zeitform für Geschichten."
           - text: "„Es ist einmal ein Igel. Er wohnt in einem Garten.“"
             correct: false
             info: "Das ist Präsens. „Es ist einmal“ sagt man nicht, wenn man von früher erzählt."
           - text: "„Es war einmal ein Igel. Er wohnt in einem Garten.“"
             correct: false
             info: "Hier springt die Geschichte vom Präteritum ins Präsens. Bleib in einer Zeitform."
+          - text: "„Es war einmal ein Igel. Er wohnte in einem Garten.“"
+            correct: true
+            info: "Richtig. „war“ und „wohnte“ sind Präteritum, die Zeitform für Geschichten."
         explanation: Geschichten schreibt man im Präteritum und bleibt dann dabei.
   - type: section
     id: regel
@@ -108,15 +117,46 @@ blocks:
         text: "Stimmt das? In einer Geschichte im Präteritum kann man ruhig aus Versehen zwischendurch ins Präsens wechseln."
         answer: false
         explanation: "Eine Geschichte bleibt in ihrer Zeitform. Ein Wechsel aus Versehen verwirrt: Ist das jetzt oder vorbei?"
-      - type: ordering
-        id: geschichte-ordnen
-        text: Bring die Sätze der kleinen Geschichte in eine sinnvolle Reihenfolge.
-        items:
-          - Es war einmal eine Ente.
-          - Sie wohnte an einem See.
-          - Eines Tages fand sie einen Hut.
-          - Seitdem trug sie den Hut jeden Sonntag.
-        explanation: "Die Geschichte beginnt mit „Es war einmal“ und erzählt dann der Reihe nach. Alle Verben stehen im Präteritum."
+      - type: multiple-choice
+        id: woertliche-rede
+        text: "Eine Geschichte im Präteritum: Welche Sätze dürfen so darin stehen?"
+        options:
+          - text: "Dann läuft der Igel nach Hause."
+            correct: false
+            info: "„läuft“ ist Präsens und steht nicht in wörtlicher Rede. In der Geschichte: Dann lief der Igel nach Hause."
+          - text: "Die Ente rief: „Ich komme!“"
+            correct: true
+            info: "Richtig. „rief“ ist Präteritum. „komme“ steht in der wörtlichen Rede: So spricht die Figur."
+          - text: "Die Ente ruft laut nach dem Igel."
+            correct: false
+            info: "„ruft“ ist Präsens. Der Erzähler bleibt im Präteritum: Die Ente rief laut nach dem Igel."
+          - text: "Der Igel sagte: „Ich habe Hunger.“"
+            correct: true
+            info: "Richtig. Die Rede in den Anführungszeichen darf im Präsens stehen, „sagte“ steht im Präteritum."
+        explanation: "Der Erzähler bleibt im Präteritum. Nur was eine Figur in Anführungszeichen sagt, darf im Präsens stehen."
+      - type: open-task
+        id: eigene-geschichte
+        task: |
+          Schreib eine kleine Geschichte mit vier Sätzen. Sie darf verrückt sein, zum Beispiel über einen Toaster, der
+          schwimmen lernt. Fang so an: „Gestern …“. Prüf danach jedes Verb mit der Checkliste.
+        points:
+          - { text: "Jeder Satz hat ein Verb im Präteritum.", source: /jetzt-und-vorher/erzaehlen/#regel }
+          - {
+              text: "Starke Verben haben einen neuen Vokal (lief), schwache ein „-te“ (kochte).",
+              source: /verben/praeteritum/#regel,
+            }
+          - {
+              text: "Die Endung passt zur Person (du liefst, wir liefen).",
+              source: /jetzt-und-vorher/konjugieren/#regel,
+            }
+          - {
+              text: "Nur wörtliche Rede in Anführungszeichen steht im Präsens.",
+              source: /jetzt-und-vorher/erzaehlen/#regel,
+            }
+        solution: |
+          Gestern wachte der Toaster früh auf. Er sprang vom Küchentisch und lief zum See. Dort sah er eine Ente. Sie
+          rief: „Ich zeige dir das Schwimmen!“ Alle Verben des Erzählers stehen im Präteritum: wachte, sprang, lief,
+          sah, rief. Nur „zeige“ steht im Präsens, weil die Ente es sagt.
       - type: text
         text: |
           Geschafft: Präsens und Präteritum hast du jetzt sicher. Im nächsten Kapitel kommen zwei Zeitformen dazu, die

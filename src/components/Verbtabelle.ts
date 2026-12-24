@@ -32,6 +32,8 @@ export interface Props {
   klassen?: string[] | undefined;
   /** Nur diese Verben (ids); ohne: alle passenden. */
   auswahl?: string[] | undefined;
+  /** Diese Verben (ids) nie fragen, z. B. Verben, die ohne Satz zwei Formen haben (erschrecken: erschrak, erschreckte). */
+  ohne?: string[] | undefined;
   /** Modus konjugieren: die Zeitformen als Spalten; die letzte hat die Lücken. */
   zeitformen?: string[] | undefined;
 }
@@ -80,6 +82,7 @@ function verbenFuer(d: Props, spalten: string[]): VerbEintrag[] {
       !!v.partizip2 &&
       klassen.includes(v.klasse ?? "") &&
       (!d.auswahl || d.auswahl.includes(v.id)) &&
+      !(d.ohne ?? []).includes(v.id) &&
       !v.trennbar &&
       (!spalten.includes("hilfsverb") || hilfsverbe(v).length === 1),
   );
@@ -213,8 +216,10 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
       if (task.klasse === "gemischt") return text(props, "verbtabelle.grund.gemischt", werte);
     }
     if (g === "partizip2") {
-      // kein zusätzliches ge-: Partizip ohne ge- (repariert) oder Verb, das schon mit ge- beginnt (gehört)
-      const ohneGe = !(r[0] ?? "").startsWith("ge") || task.verb.startsWith("ge");
+      // kein zusätzliches ge-: Partizip ohne ge- (repariert) oder Verb mit der Vorsilbe ge- (gehören, gehört).
+      // gehen und geben haben keine Vorsilbe: ihr Partizip hat „ge-“ vor dem Stamm „g…“ (ge-gangen, ge-geben).
+      const p2 = r[0] ?? "";
+      const ohneGe = !p2.startsWith("ge") || (task.verb.startsWith("ge") && !p2.slice(2).startsWith("g"));
       if (!ohneGe && !a.startsWith("ge")) return text(props, "verbtabelle.grund.ge", werte);
       if (ohneGe && a.startsWith("ge")) return text(props, "verbtabelle.grund.ohnege", werte);
       if (task.klasse === "stark" && a.endsWith("t")) return text(props, "verbtabelle.grund.stark.en", werte);

@@ -2,6 +2,12 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: das Verb „werden“ in allen Personen."
 recap: deutsch/verb-konjugieren
+scope: |
+  Wiederholung vor dem Futur: das Verb „werden“ im Präsens konjugieren. Es ist unregelmäßig: ich werde, du wirst,
+  er/sie/es wird, wir werden, ihr werdet, sie werden. Bei „du“ und „er, sie, es“ wechselt der Vokal zu i, und die
+  Formen sind verkürzt (wirst, wird). Typische Fehler sind „du werdest“, eine Form, die es im Präsens nicht gibt, und
+  „du wird“, weil „wird“ zu „er, sie, es“ gehört. Beispiel aus der Übung: „Morgen wirst du zwölf.“ Mit diesen Formen
+  von „werden“ wird auf den folgenden Seiten das Futur I und das Futur II gebildet.
 blocks:
   - type: section
     id: selbstcheck
@@ -25,12 +31,12 @@ blocks:
         id: du-wirst
         text: "„Morgen ___ du zwölf.“ Welche Form von „werden“ passt?"
         options:
-          - text: wirst
-            correct: true
-            info: "Richtig: du wirst. Bei „du“ wechselt der Vokal zu i."
           - text: werdest
             correct: false
             info: "Diese Form gibt es im Präsens nicht. Bei „du“ heißt es „wirst“."
+          - text: wirst
+            correct: true
+            info: "Richtig: du wirst. Bei „du“ wechselt der Vokal zu i."
           - text: wird
             correct: false
             info: "„wird“ passt zu „er, sie, es“. Zu „du“ gehört „wirst“."

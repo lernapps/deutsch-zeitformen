@@ -2,6 +2,15 @@
 title: Haben oder sein?
 description: "Das Hilfsverb im Perfekt wählen: „sein“ bei Bewegung von Ort zu Ort und bei Änderung eines Zustands, sonst „haben“."
 competencies: [tempus-perfekt-plusquamperfekt]
+scope: |
+  Welches Hilfsverb nimmt das Perfekt? Die Probe sind zwei Fragen. Bewegt sich etwas von einem Ort zum anderen
+  (gehen, fliegen, klettern, fallen, rennen)? Dann „sein“: Sie ist gegangen. Ändert sich ein Zustand (wachsen,
+  verschwinden, erwachen)? Auch dann „sein“: Die Blume ist gewachsen. Dazu bilden „sein“, „bleiben“ und „werden“ das
+  Perfekt immer mit „sein“. Alle anderen Verben nehmen „haben“ (hat gelacht, hat gelesen, hat gemalt); auch tanzen
+  bewegt den Körper, aber nicht von Ort zu Ort, also „hat getanzt“. Bei liegen, sitzen und stehen sagen manche „hat“,
+  andere „ist“, je nach Region in Deutschland, Österreich oder der Schweiz; beides ist richtig, darum kommen sie in den
+  Übungen nicht vor. Typischer Fehler: „Ich habe in die Schule gegangen“ statt „Ich bin … gegangen“, dazu die falsche
+  Form „gegeht“.
 blocks:
   - type: section
     id: einstieg
@@ -58,6 +67,7 @@ blocks:
           luecken: [hilfsverb]
           klassen: [stark, schwach]
           verben: { data: verben }
+          ohne: [rollen, zerbrechen, schmelzen, erschrecken, fahren, fliegen]
           texte: { data: meldungen }
         examples:
           accepted:
@@ -70,9 +80,9 @@ blocks:
         props:
           modus: zeitform
           eingabe: tippen
-          textsorte: gespraech
           plaetze: [vergangen]
           zeitformen: [perfekt]
+          streng: true
           plaene: [zeit-bewegung, zeit-zustand, zeit-akk]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }
@@ -92,9 +102,6 @@ blocks:
         id: mit-sein
         text: Welche Verben bilden das Perfekt mit „sein“?
         options:
-          - text: rennen
-            correct: true
-            info: "Bewegung von einem Ort zum anderen: ist gerannt."
           - text: wachsen
             correct: true
             info: "Der Zustand ändert sich: ist gewachsen."
@@ -107,17 +114,20 @@ blocks:
           - text: bleiben
             correct: true
             info: "„bleiben“ bildet das Perfekt immer mit „sein“: ist geblieben."
+          - text: rennen
+            correct: true
+            info: "Bewegung von einem Ort zum anderen: ist gerannt."
         explanation: "Mit „sein“: Ortswechsel (rennen), Zustandsänderung (wachsen), dazu sein, bleiben, werden."
       - type: single-choice
         id: hat-gegangen
         text: "Tim sagt: „Ich habe in die Schule gegangen.“ Was stimmt?"
         options:
-          - text: Es heißt „Ich bin in die Schule gegangen“, weil Tim den Ort wechselt.
-            correct: true
-            info: "Richtig. Gehen von einem Ort zum anderen bildet das Perfekt mit „sein“."
           - text: Es ist richtig, weil „haben“ immer passt.
             correct: false
             info: "„haben“ passt nicht immer. Bei Bewegung von Ort zu Ort nimmt man „sein“."
+          - text: Es heißt „Ich bin in die Schule gegangen“, weil Tim den Ort wechselt.
+            correct: true
+            info: "Richtig. Gehen von einem Ort zum anderen bildet das Perfekt mit „sein“."
           - text: Es heißt „Ich habe in die Schule gegeht“.
             correct: false
             info: "„gehen“ ist stark: Das Partizip II heißt „gegangen“. Und das Hilfsverb ist „sein“."

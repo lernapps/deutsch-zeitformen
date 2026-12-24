@@ -2,6 +2,15 @@
 title: Das Perfekt bilden
 description: "Das Perfekt hat zwei Teile: „haben“ oder „sein“ im Präsens und das Partizip II."
 competencies: [tempus-perfekt-plusquamperfekt]
+scope: |
+  Das Perfekt ist eine Zeitform aus zwei Teilen: das Hilfsverb „haben“ oder „sein“ im Präsens, passend zur Person,
+  und das Partizip II. Im Aussagesatz steht das Hilfsverb an zweiter Stelle, das Partizip II am Ende; die Verbform
+  rahmt den Satz ein („Der Igel hat heute Morgen einen Apfel gegessen“). Alle sechs Personen: ich habe, du hast,
+  er/sie/es hat, wir haben, ihr habt, sie haben gegessen; ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie
+  sind geklettert. Hilfsverben sind haben, sein und werden. Auf dem Zeitstrahl liegt das Perfekt am selben Platz wie
+  das Präteritum, vor dem Jetzt. Typische Fehler: Nomen oder Objekt für einen Teil der Verbform halten, das Partizip II
+  direkt hinter das Hilfsverb stellen, das Hilfsverb ans Satzende setzen, oder das Perfekt weiter links als das
+  Präteritum legen.
 blocks:
   - type: section
     id: einstieg
@@ -46,6 +55,8 @@ blocks:
           - [du, hast gegessen, bist geklettert]
           - ["er, sie, es", hat gegessen, ist geklettert]
           - [wir, haben gegessen, sind geklettert]
+          - [ihr, habt gegessen, seid geklettert]
+          - ["sie (Plural)", haben gegessen, sind geklettert]
       - type: definition
         term: Perfekt
         explanation: "Eine Zeitform für das, was vorbei ist. Sie hat zwei Teile: „haben“ oder „sein“ im Präsens und das Partizip II (hat gegessen, ist geklettert)."
@@ -62,9 +73,9 @@ blocks:
         props:
           modus: zeitform
           eingabe: tippen
-          textsorte: gespraech
           plaetze: [vergangen]
           zeitformen: [perfekt]
+          streng: true
           plaene: [zeit-akk, zeit-ohne]
           zeitangaben: { data: zeitangaben }
           nomen: { data: nomen }
@@ -84,12 +95,12 @@ blocks:
         id: rahmen
         text: Welcher Satz im Perfekt ist richtig gebaut?
         options:
-          - text: Der Opa hat gestern eine Suppe gekocht.
-            correct: true
-            info: "Richtig. „hat“ steht an zweiter Stelle, „gekocht“ am Ende: Die Verbform rahmt den Satz ein."
           - text: Der Opa hat gekocht gestern eine Suppe.
             correct: false
             info: "Das Partizip II gehört ans Ende des Satzes, nicht direkt hinter „hat“."
+          - text: Der Opa hat gestern eine Suppe gekocht.
+            correct: true
+            info: "Richtig. „hat“ steht an zweiter Stelle, „gekocht“ am Ende: Die Verbform rahmt den Satz ein."
           - text: Der Opa gestern eine Suppe gekocht hat.
             correct: false
             info: "In einem Aussagesatz steht „hat“ an zweiter Stelle, nicht am Ende."

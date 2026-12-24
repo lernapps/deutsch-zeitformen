@@ -2,6 +2,15 @@
 title: Futur für eine Vermutung
 description: "„Der Igel wird wohl schon schlafen“: Futur I und II mit „wohl“ oder „sicher“ drücken eine Vermutung aus."
 competencies: [tempus-futur]
+scope: |
+  Futur I und Futur II drücken nicht nur Zukunft aus, sondern oft eine Vermutung; dann steht meist ein Signalwort wie
+  „wohl“ oder „sicher“ dabei. Futur I mit „wohl“ ist eine Vermutung über jetzt („Der Igel wird wohl schon schlafen“,
+  „Die Ente wird sicher schon zu Hause sein“). Futur II mit „wohl“ ist eine Vermutung über etwas, das vor dem Jetzt
+  liegt („Der Opa wird wohl den Kuchen gegessen haben“). Zeitangaben wie „morgen“, „nächstes Jahr“, „bis Montag“ zeigen
+  dagegen echte Zukunft. Die Probe: Spricht der Satz über später oder vermutet er etwas über jetzt? Typischer Fehler:
+  Futur immer als Zukunft lesen. Bei der offenen Aufgabe schreibt das Kind einen Plan für morgen im Futur I und eine
+  Vermutung mit „wohl“. Gut ist: „werden“ passend zur Person, der Infinitiv am Satzende, und die Vermutung enthält
+  „wohl“ und meint jetzt oder Vergangenes, nicht später.
 blocks:
   - type: section
     id: einstieg
@@ -15,12 +24,12 @@ blocks:
         id: igel-schlaeft
         text: "„Der Igel wird wohl schon schlafen.“ Was meint die Tante?"
         options:
-          - text: Sie vermutet, dass der Igel jetzt schläft.
-            correct: true
-            info: "Richtig. „wohl“ zeigt: Sie weiß es nicht genau, sie vermutet es. Und zwar über jetzt."
           - text: Der Igel wird später einschlafen.
             correct: false
             info: "„schon“ und „wohl“ zeigen: Es geht um jetzt, und es ist eine Vermutung."
+          - text: Sie vermutet, dass der Igel jetzt schläft.
+            correct: true
+            info: "Richtig. „wohl“ zeigt: Sie weiß es nicht genau, sie vermutet es. Und zwar über jetzt."
           - text: Der Igel schlief gestern.
             correct: false
             info: "Im Satz steht nichts von gestern. „wird schlafen“ ist kein Präteritum."
@@ -34,15 +43,22 @@ blocks:
           Futur I und Futur II können auch eine **Vermutung** ausdrücken. Dann steht oft ein **Signalwort** dabei:
           „wohl“ oder „sicher“. Frag dich: Spricht der Satz über später, oder vermutet er etwas über jetzt?
 
-          „Der Igel wird wohl schlafen.“ ist eine Vermutung über **jetzt** (Futur I). „Der Igel wird wohl schon
+          „Gerade wird der Igel wohl schlafen.“ ist eine Vermutung über **jetzt** (Futur I). „Der Igel wird wohl schon
           gegessen haben.“ ist eine Vermutung über etwas, das **vor dem Jetzt** liegt (Futur II).
+
+          Die **Zeitangabe** entscheidet mit: Steht „morgen“ oder „nächste Woche“ im Satz, geht es um später, auch mit
+          „wohl“: „Morgen wird es wohl regnen.“ Steht „jetzt“ oder „gerade“ im Satz, geht es um jetzt.
+
+          Oft kommt noch **schon** dazu: „wohl schon“, „sicher schon“. Es zeigt: Das ist jetzt schon so, oder es ist
+          schon geschehen.
       - type: table
         caption: Zukunft oder Vermutung?
         header: [Satz, Signal, Platz]
         rows:
           - [Morgen wird der Igel schlafen., morgen, nach dem Jetzt]
-          - [Der Igel wird wohl schlafen., wohl, "jetzt (Vermutung)"]
-          - [Der Igel wird wohl gegessen haben., wohl, "vor dem Jetzt (Vermutung)"]
+          - [Gerade wird der Igel wohl schlafen., "gerade, wohl", "jetzt (Vermutung)"]
+          - [Morgen wird es wohl regnen., "morgen, wohl", "nach dem Jetzt (Vermutung über später)"]
+          - [Der Igel wird wohl schon gegessen haben., "wohl schon", "vor dem Jetzt (Vermutung)"]
       - type: definition
         term: Signalwort
         explanation: "Ein Wort, das dir einen Hinweis gibt. „wohl“ und „sicher“ zeigen beim Futur oft eine Vermutung an."
@@ -78,9 +94,6 @@ blocks:
         id: welche-vermutung
         text: Welche Sätze drücken eine Vermutung aus?
         options:
-          - text: Die Ente wird sicher schon zu Hause sein.
-            correct: true
-            info: "„sicher“ und „schon“: eine Vermutung über jetzt."
           - text: Nächstes Jahr wird die Ente schwimmen lernen.
             correct: false
             info: "„nächstes Jahr“: Das spricht über später."
@@ -90,6 +103,9 @@ blocks:
           - text: Bis Montag wird der Opa den Kuchen gegessen haben.
             correct: false
             info: "„bis Montag“ setzt den Pfeil „dann“ in die Zukunft: Das ist echte Zukunft."
+          - text: Die Ente wird sicher schon zu Hause sein.
+            correct: true
+            info: "„sicher“ und „schon“: eine Vermutung über jetzt."
         explanation: "„wohl“ und „sicher“ zeigen oft eine Vermutung. Zeitangaben wie „nächstes Jahr“ oder „bis Montag“ zeigen echte Zukunft."
       - type: true-false
         id: futur-immer-zukunft
@@ -110,6 +126,32 @@ blocks:
             correct: false
             info: "Dafür bräuchte man das Futur II (wird geschlafen haben). Hier steht das Futur I."
         explanation: "Futur I mit „wohl“ und „jetzt“: eine Vermutung über das Jetzt."
+      - type: open-task
+        id: plan-und-vermutung
+        task: |
+          Schreib zwei Sätze über morgen: was du vorhast, im Futur I, mit einer Zeitangabe wie „morgen“ oder „bald“.
+          Schreib dann einen Satz mit „gerade“ oder „jetzt“ und „wohl“, der etwas vermutet, zum Beispiel über ein Tier
+          oder einen Menschen, den du gerade nicht siehst.
+        points:
+          - {
+              text: "Die Sätze über morgen haben „werden“ an zweiter Stelle und den Infinitiv am Ende.",
+              source: /futur/futur-eins/#regel,
+            }
+          - {
+              text: "Die Sätze über morgen haben eine Zeitangabe der Zukunft (morgen, bald …).",
+              source: /futur/vermutung/#regel,
+            }
+          - {
+              text: "Die Vermutung hat „wohl“ und spricht über jetzt, mit „jetzt“ oder „gerade“.",
+              source: /futur/vermutung/#regel,
+            }
+          - {
+              text: "„werden“ passt zur Person (ich werde, du wirst, er wird).",
+              source: /futur/wiederholung/#selbstcheck,
+            }
+        solution: |
+          Morgen werde ich mit meinem Bruder Fußball spielen. Danach werden wir Pizza essen. Gerade wird mein Hund
+          wohl auf dem Sofa schlafen.
       - type: text
         text: |
           Geschafft: Du kennst alle sechs Zeitformen und ihre Plätze. Im letzten Kapitel legst du zwei Geschehen auf
