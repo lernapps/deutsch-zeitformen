@@ -91,8 +91,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A2: Aufgabe praeteritum-schreiben der Seite „Das Präteritum bilden“
 - A3: Aufgabe partizip-waehlen der Seite „Das Partizip II bilden“
 - A4: Aufgabe partizip-schreiben der Seite „Das Partizip II bilden“
-- A5: Aufgabe strahl-platz der Seite „Der Zeitstrahl“
-- A6: Aufgabe strahl-zeitform der Seite „Der Zeitstrahl“
+- A5: Aufgabe strahl-einstieg der Seite „Der Zeitstrahl“
+- A6: Aufgabe strahl-form der Seite „Der Zeitstrahl“
 - A7: Aufgabe tabelle-praeteritum der Seite „Präsens und Präteritum konjugieren“
 - A8: Aufgabe strahl-person der Seite „Präsens und Präteritum konjugieren“
 - A9: Aufgabe perfekt-tippen der Seite „Das Perfekt bilden“

@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Zeitformen“ 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -80,7 +82,7 @@ Präsens auf drei Plätzen:
 
 - Aufgabe `praesens-nur-jetzt` (unten)
 
-- Aufgabe `strahl-form-zukunft` (unten)
+- Aufgabe `strahl-form-gebrauch` (unten)
 
 - Aufgabe `immer-saetze` (unten)
 
@@ -92,9 +94,9 @@ Präteritum.
 - Aufgabe: „Morgen fliegt die Ente nach Paris.“ Wann fliegt die Ente?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ nach dem Jetzt – Richtig. „morgen“ zeigt nach rechts. Das Präsens kann mit einer Zeitangabe Späteres ausdrücken.
   - ✗ jetzt – Die Verbform ist Präsens, aber „morgen“ sagt: noch nicht jetzt.
   - ✗ vor dem Jetzt – „fliegt“ ist kein Präteritum, und „morgen“ liegt nicht in der Vergangenheit.
+  - ✓ nach dem Jetzt – Richtig. „morgen“ zeigt nach rechts. Das Präsens kann mit einer Zeitangabe Späteres ausdrücken.
 - Lösung: nach dem Jetzt
 - Erklärung: Die Zeitangabe „morgen“ legt das Präsens nach rechts, in die Zukunft.
 - Link: [../?via=tutor#morgen-ente](../?via=tutor#morgen-ente)
@@ -194,7 +196,7 @@ Präteritum.
 - Erklärung: Das Präsens kann auch für das stehen, was immer gilt, und mit einer Zeitangabe für Späteres.
 - Link: [../?via=tutor#praesens-nur-jetzt](../?via=tutor#praesens-nur-jetzt)
 
-### Aufgabe strahl-form-zukunft
+### Aufgabe strahl-form-gebrauch
 
 - Was zu tun ist: Ein Satz aus dem Satzbaukasten und ein Zeitstrahl mit festen Plätzen (noch früher, vor dem Jetzt, jetzt, vor dem Dann in der Zukunft, nach dem Jetzt, dazu das Band „immer“). Je nach Modus legt das Kind den Satz auf einen Platz, setzt für einen festen Platz die passende Zeitform oder Verbform ein, oder sagt, ob ein Geschehen vorher, gleichzeitig oder nachher war. Danach drückt es „Prüfen“.
 - Antwortformat: Ein Platz auf dem Strahl, eine Zeitform oder Verbform (gewählt oder getippt), oder vorher, gleichzeitig, nachher.
@@ -203,72 +205,72 @@ Präteritum.
   - F1: Plusquamperfekt auf den Platz vor dem Jetzt gelegt statt vor das „dann“; Futur II nach dem Jetzt statt vor das „dann“.
   - F2: Die Form falsch gebildet: falsches Hilfsverb (hat geflogen), schwaches Muster bei einem starken Verb (schwimmte, gesingt).
   - F3: Nach „nachdem“ das Präteritum statt des Plusquamperfekts gesetzt.
-- Link zu Nummer n: `../?strahl-form-zukunft=n&via=tutor#strahl-form-zukunft`
+- Link zu Nummer n: `../?strahl-form-gebrauch=n&via=tutor#strahl-form-gebrauch`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Gerade ___ die schnelle Kuh den Regenschirm. Der Platz ist markiert: jetzt → Lösung: sucht
   - Nr. 2: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Bald ___ der Elefant eine Schnecke. Der Platz ist markiert: nach dem Jetzt → Lösung: ruft
-  - Nr. 3: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Gerade ___ du. Der Platz ist markiert: jetzt → Lösung: spielst
+  - Nr. 3: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Letzte Woche ___ du. Der Platz ist markiert: vor dem Jetzt → Lösung: spieltest
   - Nr. 4: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Übermorgen ___ ihr. Der Platz ist markiert: nach dem Jetzt → Lösung: singt
   - Nr. 5: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Übermorgen ___ eine Schwester ein junges Krokodil. Der Platz ist markiert: nach dem Jetzt → Lösung: ruft
   - Nr. 6: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Bald ___ ihr. Der Platz ist markiert: nach dem Jetzt → Lösung: tanzt
-  - Nr. 7: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Gerade ___ wir. Der Platz ist markiert: jetzt → Lösung: spielen
+  - Nr. 7: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Letzten Sommer ___ wir. Der Platz ist markiert: vor dem Jetzt → Lösung: spielten
   - Nr. 8: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Jeden Morgen ___ ein Opa. Der Platz ist markiert: immer → Lösung: wartet
-  - Nr. 9: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Bald ___ das Baby eine Badewanne. Der Platz ist markiert: nach dem Jetzt → Lösung: baut
-  - Nr. 10: Der Platz ist markiert. Schreib die passende Form von „holen“ in die Lücke. Jeden Tag ___ ich die Tasse. Der Platz ist markiert: immer → Lösung: hole
+  - Nr. 9: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Gerade ___ das Baby eine Badewanne. Der Platz ist markiert: jetzt → Lösung: baut
+  - Nr. 10: Der Platz ist markiert. Schreib die passende Form von „holen“ in die Lücke. Übermorgen ___ ich die Tasse. Der Platz ist markiert: nach dem Jetzt → Lösung: hole
   - Nr. 11: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Jeden Morgen ___ die Nachbarn. Der Platz ist markiert: immer → Lösung: lachen
   - Nr. 12: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Nächste Woche ___ die starke Lehrerin. Der Platz ist markiert: nach dem Jetzt → Lösung: träumt
-  - Nr. 13: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Gerade ___ ihr. Der Platz ist markiert: jetzt → Lösung: spielt
+  - Nr. 13: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Letzten Sommer ___ ihr. Der Platz ist markiert: vor dem Jetzt → Lösung: spieltet
   - Nr. 14: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Jeden Tag ___ du. Der Platz ist markiert: immer → Lösung: wartest
-  - Nr. 15: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Morgen ___ die Katze ein Pferd. Der Platz ist markiert: nach dem Jetzt → Lösung: ruft
-  - Nr. 16: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Gerade ___ ihr das Kissen. Der Platz ist markiert: jetzt → Lösung: fangt
+  - Nr. 15: Der Platz ist markiert. Schreib die passende Form von „rufen“ in die Lücke. Jetzt ___ die Katze ein Pferd. Der Platz ist markiert: jetzt → Lösung: ruft
+  - Nr. 16: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Letzten Sommer ___ ihr das Kissen. Der Platz ist markiert: vor dem Jetzt → Lösung: fingt
   - Nr. 17: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Nächste Woche ___ die Lehrerinnen ein Pferd. Der Platz ist markiert: nach dem Jetzt → Lösung: suchen
-  - Nr. 18: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Nächste Woche ___ eine Lehrerin eine Tasse. Der Platz ist markiert: nach dem Jetzt → Lösung: kauft
+  - Nr. 18: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Gerade ___ eine Lehrerin eine Tasse. Der Platz ist markiert: jetzt → Lösung: kauft
   - Nr. 19: Der Platz ist markiert. Schreib die passende Form von „putzen“ in die Lücke. Jetzt ___ eine Maus ein Bett. Der Platz ist markiert: jetzt → Lösung: putzt
-  - Nr. 20: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Gerade ___ ihr. Der Platz ist markiert: jetzt → Lösung: wartet
+  - Nr. 20: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Letzte Woche ___ ihr. Der Platz ist markiert: vor dem Jetzt → Lösung: wartetet
   - Nr. 21: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Jeden Morgen ___ die Oma. Der Platz ist markiert: immer → Lösung: lacht
   - Nr. 22: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Übermorgen ___ die Schuhe die Banane. Der Platz ist markiert: nach dem Jetzt → Lösung: kaufen
-  - Nr. 23: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Jetzt ___ eine Oma. Der Platz ist markiert: jetzt → Lösung: lacht
+  - Nr. 23: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Vorgestern ___ eine Oma. Der Platz ist markiert: vor dem Jetzt → Lösung: lachte
   - Nr. 24: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Jeden Tag ___ die Omas die Lampe. Der Platz ist markiert: immer → Lösung: fangen
   - Nr. 25: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Jeden Tag ___ eine kurze Mütze eine Möhre. Der Platz ist markiert: immer → Lösung: isst
   - Nr. 26: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Jeden Morgen ___ ein Mädchen einen Stuhl. Der Platz ist markiert: immer → Lösung: baut
-  - Nr. 27: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Jetzt ___ die Pinguine. Der Platz ist markiert: jetzt → Lösung: warten
-  - Nr. 28: Der Platz ist markiert. Schreib die passende Form von „füttern“ in die Lücke. Gerade ___ du eine Schnecke. Der Platz ist markiert: jetzt → Lösung: fütterst
+  - Nr. 27: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Vorgestern ___ die Pinguine. Der Platz ist markiert: vor dem Jetzt → Lösung: warteten
+  - Nr. 28: Der Platz ist markiert. Schreib die passende Form von „füttern“ in die Lücke. Letzten Sommer ___ du eine Schnecke. Der Platz ist markiert: vor dem Jetzt → Lösung: füttertest
   - Nr. 29: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Nächste Woche ___ die frechen Giraffen. Der Platz ist markiert: nach dem Jetzt → Lösung: singen
   - Nr. 30: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Nächste Woche ___ eine Nachbarin. Der Platz ist markiert: nach dem Jetzt → Lösung: lacht
   - Nr. 31: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Nächste Woche ___ die Oma. Der Platz ist markiert: nach dem Jetzt → Lösung: spielt
-  - Nr. 32: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Morgen ___ die Omas. Der Platz ist markiert: nach dem Jetzt → Lösung: lachen
-  - Nr. 33: Der Platz ist markiert. Schreib die passende Form von „gießen“ in die Lücke. Jetzt ___ ich den Kaktus. Der Platz ist markiert: jetzt → Lösung: gieße
+  - Nr. 32: Der Platz ist markiert. Schreib die passende Form von „lachen“ in die Lücke. Jetzt ___ die Omas. Der Platz ist markiert: jetzt → Lösung: lachen
+  - Nr. 33: Der Platz ist markiert. Schreib die passende Form von „gießen“ in die Lücke. Vorgestern ___ ich den Kaktus. Der Platz ist markiert: vor dem Jetzt → Lösung: goss
   - Nr. 34: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Jeden Tag ___ der Löwe. Der Platz ist markiert: immer → Lösung: schläft
-  - Nr. 35: Der Platz ist markiert. Schreib die passende Form von „malen“ in die Lücke. Übermorgen ___ ein Bruder den Hamster. Der Platz ist markiert: nach dem Jetzt → Lösung: malt
+  - Nr. 35: Der Platz ist markiert. Schreib die passende Form von „malen“ in die Lücke. Jetzt ___ ein Bruder den Hamster. Der Platz ist markiert: jetzt → Lösung: malt
   - Nr. 36: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Jetzt ___ ein Kind. Der Platz ist markiert: jetzt → Lösung: tanzt
-  - Nr. 37: Der Platz ist markiert. Schreib die passende Form von „sehen“ in die Lücke. Übermorgen ___ ein Löwe den Hamster. Der Platz ist markiert: nach dem Jetzt → Lösung: sieht
+  - Nr. 37: Der Platz ist markiert. Schreib die passende Form von „sehen“ in die Lücke. Jetzt ___ ein Löwe den Hamster. Der Platz ist markiert: jetzt → Lösung: sieht
   - Nr. 38: Der Platz ist markiert. Schreib die passende Form von „sehen“ in die Lücke. Nächste Woche ___ die Freundinnen den Kaktus. Der Platz ist markiert: nach dem Jetzt → Lösung: sehen
-  - Nr. 39: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Jetzt ___ die Tanten die Tomate. Der Platz ist markiert: jetzt → Lösung: essen
-  - Nr. 40: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Morgen ___ der Affe eine Eule. Der Platz ist markiert: nach dem Jetzt → Lösung: sucht
+  - Nr. 39: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Vorgestern ___ die Tanten die Tomate. Der Platz ist markiert: vor dem Jetzt → Lösung: aßen
+  - Nr. 40: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Jetzt ___ der Affe eine Eule. Der Platz ist markiert: jetzt → Lösung: sucht
   - Nr. 41: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Nächste Woche ___ ihr. Der Platz ist markiert: nach dem Jetzt → Lösung: wartet
   - Nr. 42: Der Platz ist markiert. Schreib die passende Form von „lesen“ in die Lücke. Jetzt ___ eine Nachbarin den Brief. Der Platz ist markiert: jetzt → Lösung: liest
   - Nr. 43: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Jeden Tag ___ ich. Der Platz ist markiert: immer → Lösung: spiele
-  - Nr. 44: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Bald ___ eine Tante eine bunte Gitarre. Der Platz ist markiert: nach dem Jetzt → Lösung: fängt
+  - Nr. 44: Der Platz ist markiert. Schreib die passende Form von „fangen“ in die Lücke. Gerade ___ eine Tante eine bunte Gitarre. Der Platz ist markiert: jetzt → Lösung: fängt
   - Nr. 45: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Jetzt ___ die grüne Mütze. Der Platz ist markiert: jetzt → Lösung: schläft
   - Nr. 46: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Übermorgen ___ eine Katze. Der Platz ist markiert: nach dem Jetzt → Lösung: wartet
   - Nr. 47: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Jeden Morgen ___ Nachbarinnen. Der Platz ist markiert: immer → Lösung: lächeln
-  - Nr. 48: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Nächste Woche ___ wir. Der Platz ist markiert: nach dem Jetzt → Lösung: spielen
+  - Nr. 48: Der Platz ist markiert. Schreib die passende Form von „spielen“ in die Lücke. Gerade ___ wir. Der Platz ist markiert: jetzt → Lösung: spielen
   - Nr. 49: Der Platz ist markiert. Schreib die passende Form von „suchen“ in die Lücke. Bald ___ ich einen Rucksack. Der Platz ist markiert: nach dem Jetzt → Lösung: suche
-  - Nr. 50: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Bald ___ der große Esel. Der Platz ist markiert: nach dem Jetzt → Lösung: schläft
+  - Nr. 50: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Gerade ___ der große Esel. Der Platz ist markiert: jetzt → Lösung: schläft
   - Nr. 51: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Jeden Tag ___ ein Igel. Der Platz ist markiert: immer → Lösung: schläft
   - Nr. 52: Der Platz ist markiert. Schreib die passende Form von „bauen“ in die Lücke. Jeden Tag ___ ein Lehrer den Kühlschrank. Der Platz ist markiert: immer → Lösung: baut
   - Nr. 53: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Übermorgen ___ du. Der Platz ist markiert: nach dem Jetzt → Lösung: lächelst
   - Nr. 54: Der Platz ist markiert. Schreib die passende Form von „tragen“ in die Lücke. Gerade ___ du das Klavier. Der Platz ist markiert: jetzt → Lösung: trägst
-  - Nr. 55: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Bald ___ ein Nachbar. Der Platz ist markiert: nach dem Jetzt → Lösung: tanzt
-  - Nr. 56: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Gerade ___ ihr. Der Platz ist markiert: jetzt → Lösung: träumt
-  - Nr. 57: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Jeden Tag ___ Mädchen einen Rucksack. Der Platz ist markiert: immer → Lösung: kaufen
+  - Nr. 55: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Gerade ___ ein Nachbar. Der Platz ist markiert: jetzt → Lösung: tanzt
+  - Nr. 56: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Letzte Woche ___ ihr. Der Platz ist markiert: vor dem Jetzt → Lösung: träumtet
+  - Nr. 57: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Morgen ___ Mädchen einen Rucksack. Der Platz ist markiert: nach dem Jetzt → Lösung: kaufen
   - Nr. 58: Der Platz ist markiert. Schreib die passende Form von „waschen“ in die Lücke. Jeden Tag ___ freche Freunde den Hamster. Der Platz ist markiert: immer → Lösung: waschen
-  - Nr. 59: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Jetzt ___ ich eine Möhre. Der Platz ist markiert: jetzt → Lösung: esse
+  - Nr. 59: Der Platz ist markiert. Schreib die passende Form von „essen“ in die Lücke. Gestern ___ ich eine Möhre. Der Platz ist markiert: vor dem Jetzt → Lösung: aß
   - Nr. 60: Der Platz ist markiert. Schreib die passende Form von „putzen“ in die Lücke. Bald ___ der Hund das alte Bild. Der Platz ist markiert: nach dem Jetzt → Lösung: putzt
-  - Nr. 61: Der Platz ist markiert. Schreib die passende Form von „waschen“ in die Lücke. Gerade ___ die Nachbarin den Hamster. Der Platz ist markiert: jetzt → Lösung: wäscht
+  - Nr. 61: Der Platz ist markiert. Schreib die passende Form von „waschen“ in die Lücke. Letzte Woche ___ die Nachbarin den Hamster. Der Platz ist markiert: vor dem Jetzt → Lösung: wusch
   - Nr. 62: Der Platz ist markiert. Schreib die passende Form von „lächeln“ in die Lücke. Jeden Morgen ___ ein Onkel. Der Platz ist markiert: immer → Lösung: lächelt
-  - Nr. 63: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Morgen ___ Fahrräder. Der Platz ist markiert: nach dem Jetzt → Lösung: warten
-  - Nr. 64: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Übermorgen ___ ich. Der Platz ist markiert: nach dem Jetzt → Lösung: singe
+  - Nr. 63: Der Platz ist markiert. Schreib die passende Form von „warten“ in die Lücke. Jetzt ___ Fahrräder. Der Platz ist markiert: jetzt → Lösung: warten
+  - Nr. 64: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Jetzt ___ ich. Der Platz ist markiert: jetzt → Lösung: singe
   - Nr. 65: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Nächste Woche ___ die Maus. Der Platz ist markiert: nach dem Jetzt → Lösung: schläft
   - Nr. 66: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Übermorgen ___ Affen. Der Platz ist markiert: nach dem Jetzt → Lösung: schlafen
   - Nr. 67: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Jetzt ___ ein Opa. Der Platz ist markiert: jetzt → Lösung: träumt
@@ -278,10 +280,10 @@ Präteritum.
 - Aufgabe: Welche Sätze sagen, was immer gilt oder immer wieder passiert?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Gerade putzt Paul sein Fahrrad. – „gerade“ meint jetzt, einmal.
   - ✓ Die Erde dreht sich um die Sonne. – Das gilt zu jeder Zeit.
   - ✓ Jeden Montag putzt Paul sein Fahrrad. – „jeden Montag“: Es passiert immer wieder.
   - ✗ Morgen putzt Paul sein Fahrrad. – „morgen“ meint einmal, später.
-  - ✗ Gerade putzt Paul sein Fahrrad. – „gerade“ meint jetzt, einmal.
 - Lösung: Die Erde dreht sich um die Sonne.; Jeden Montag putzt Paul sein Fahrrad.
 - Erklärung: Was zu jeder Zeit gilt oder sich regelmäßig wiederholt, liegt auf dem Band „immer“.
 - Link: [../?via=tutor#immer-saetze](../?via=tutor#immer-saetze)

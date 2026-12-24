@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Zeitformen“ 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -61,14 +63,21 @@ redet sie über morgen?
 Futur I und Futur II können auch eine **Vermutung** ausdrücken. Dann steht oft ein **Signalwort** dabei:
 „wohl“ oder „sicher“. Frag dich: Spricht der Satz über später, oder vermutet er etwas über jetzt?
 
-„Der Igel wird wohl schlafen.“ ist eine Vermutung über **jetzt** (Futur I). „Der Igel wird wohl schon
+„Gerade wird der Igel wohl schlafen.“ ist eine Vermutung über **jetzt** (Futur I). „Der Igel wird wohl schon
 gegessen haben.“ ist eine Vermutung über etwas, das **vor dem Jetzt** liegt (Futur II).
+
+Die **Zeitangabe** entscheidet mit: Steht „morgen“ oder „nächste Woche“ im Satz, geht es um später, auch mit
+„wohl“: „Morgen wird es wohl regnen.“ Steht „jetzt“ oder „gerade“ im Satz, geht es um jetzt.
+
+Oft kommt noch **schon** dazu: „wohl schon“, „sicher schon“. Es zeigt: Das ist jetzt schon so, oder es ist
+schon geschehen.
 
 Zukunft oder Vermutung?:
 - Satz | Signal | Platz
 - Morgen wird der Igel schlafen. | morgen | nach dem Jetzt
-- Der Igel wird wohl schlafen. | wohl | jetzt (Vermutung)
-- Der Igel wird wohl gegessen haben. | wohl | vor dem Jetzt (Vermutung)
+- Gerade wird der Igel wohl schlafen. | gerade, wohl | jetzt (Vermutung)
+- Morgen wird es wohl regnen. | morgen, wohl | nach dem Jetzt (Vermutung über später)
+- Der Igel wird wohl schon gegessen haben. | wohl schon | vor dem Jetzt (Vermutung)
 
 - **Signalwort**: Ein Wort, das dir einen Hinweis gibt. „wohl“ und „sicher“ zeigen beim Futur oft eine Vermutung an.
 
@@ -82,6 +91,8 @@ Zukunft oder Vermutung?:
 
 - Aufgabe `zukunft-oder-vermutung` (unten)
 
+- Aufgabe `plan-und-vermutung` (unten)
+
 Geschafft: Du kennst alle sechs Zeitformen und ihre Plätze. Im letzten Kapitel legst du zwei Geschehen auf
 einen Strahl.
 
@@ -90,8 +101,8 @@ einen Strahl.
 - Aufgabe: „Der Igel wird wohl schon schlafen.“ Was meint die Tante?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie vermutet, dass der Igel jetzt schläft. – Richtig. „wohl“ zeigt: Sie weiß es nicht genau, sie vermutet es. Und zwar über jetzt.
   - ✗ Der Igel wird später einschlafen. – „schon“ und „wohl“ zeigen: Es geht um jetzt, und es ist eine Vermutung.
+  - ✓ Sie vermutet, dass der Igel jetzt schläft. – Richtig. „wohl“ zeigt: Sie weiß es nicht genau, sie vermutet es. Und zwar über jetzt.
   - ✗ Der Igel schlief gestern. – Im Satz steht nichts von gestern. „wird schlafen“ ist kein Präteritum.
 - Lösung: Sie vermutet, dass der Igel jetzt schläft.
 - Erklärung: Mit „wohl“ drückt das Futur I eine Vermutung über das Jetzt aus.
@@ -108,84 +119,84 @@ einen Strahl.
   - F3: Nach „nachdem“ das Präteritum statt des Plusquamperfekts gesetzt.
 - Link zu Nummer n: `../?vermutung-platz=n&via=tutor#vermutung-platz`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Der kleine Kaktus wird sicher gewachsen sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 1: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Der kleine Kaktus wird sicher schon gewachsen sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
   - Nr. 2: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Bis zum Sommer wird der Elefant eine Schnecke gerufen haben. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
   - Nr. 3: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Bis Freitag wirst du in den Keller gerannt sein. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 4: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Bald werden die Bäume erblühen. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
-  - Nr. 5: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Bald wird eine Schwester ein junges Krokodil rufen. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
+  - Nr. 4: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: bald. Bald werden die Bäume erblühen. Der Pfeil „dann“ zeigt auf: bald Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
+  - Nr. 5: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: bald. Bald wird eine Schwester ein junges Krokodil rufen. Der Pfeil „dann“ zeigt auf: bald Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
   - Nr. 6: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Bis Freitag werdet ihr in die Küche gelaufen sein. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 7: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Schnelle Kühe werden sicher erschrocken sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 7: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Schnelle Kühe werden sicher schon erschrocken sein. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
   - Nr. 8: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Bis zum Sommer wird ein Opa in den Garten gekommen sein. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
   - Nr. 9: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Bis morgen Abend wird das Baby eine Badewanne gebaut haben. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 10: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Nächste Woche werde ich die Tasse holen. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
+  - Nr. 10: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: nächste Woche. Nächste Woche werde ich sicher die Tasse holen. Der Pfeil „dann“ zeigt auf: nächste Woche Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
   - Nr. 11: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Bis zum Sommer werden die Affen in den Wald gesprungen sein. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
   - Nr. 12: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Bis morgen Abend wird die Lehrerin auf einen Schrank gehüpft sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 13: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein alter Baum wird wohl erblüht sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 14: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Morgen wirst du in den Zoo kommen. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
-  - Nr. 15: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt wird wohl die starke Katze warten. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
+  - Nr. 13: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Ein alter Baum wird wohl schon erblüht sein. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 14: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen. Morgen wirst du in den Zoo kommen. Der Pfeil „dann“ zeigt auf: morgen Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
+  - Nr. 15: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Gerade wird die starke Katze wohl warten. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
   - Nr. 16: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Bis zum Sommer werdet ihr das Kissen gefangen haben. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
   - Nr. 17: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Bis morgen Abend werden die Lehrerinnen ein Pferd gesucht haben. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 18: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Eiswürfel wird wohl geschmolzen sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 19: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Kaktus wird sicher gewachsen sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 20: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Große Mützen werden wohl zerbrochen sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 21: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Der Kaktus wird sicher gewachsen sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 22: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt werden wohl die Tanten spielen. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
+  - Nr. 18: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Ein Eiswürfel wird wohl schon geschmolzen sein. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 19: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Ein Kaktus wird sicher schon gewachsen sein. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 20: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Große Mützen werden wohl schon zerbrochen sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 21: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Der Kaktus wird sicher schon gewachsen sein. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 22: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Jetzt werden die Tanten wohl spielen. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
   - Nr. 23: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Bis morgen Abend wird ein Kaktus gewachsen sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 24: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt werden sicher die Omas warten. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
-  - Nr. 25: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Übermorgen wird eine kurze Mütze eine Möhre essen. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
+  - Nr. 24: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Gerade werden die Omas sicher warten. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
+  - Nr. 25: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: übermorgen. Übermorgen wird eine kurze Mütze eine Möhre essen. Der Pfeil „dann“ zeigt auf: übermorgen Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
   - Nr. 26: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Bis zum Sommer wird ein Nachbar gespielt haben. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 27: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Kakteen werden wohl erblüht sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 28: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Ziege wird sicher verschwunden sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 27: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Die Kakteen werden wohl schon erblüht sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 28: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Die Ziege wird sicher schon verschwunden sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
   - Nr. 29: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Bis zum Sommer werden die frechen Giraffen verschwunden sein. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
   - Nr. 30: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Bis morgen Abend wird eine Blume gewachsen sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
   - Nr. 31: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Bis zum Sommer wird die Oma auf den Stuhl gerannt sein. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 32: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt werden sicher die Hunde spielen. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
-  - Nr. 33: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Oma wird sicher erwacht sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 34: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Nächste Woche wird der laute Löwe erschrecken. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
-  - Nr. 35: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Blume wird sicher gewachsen sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 36: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein sauberer Schuh wird sicher verschwunden sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 37: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt wird sicher ein müder Löwe schlafen. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
+  - Nr. 32: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Gerade werden die Hunde sicher spielen. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
+  - Nr. 33: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Eine Oma wird sicher schon erwacht sein. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 34: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: nächste Woche. Nächste Woche wird der laute Löwe erschrecken. Der Pfeil „dann“ zeigt auf: nächste Woche Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
+  - Nr. 35: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Eine Blume wird sicher schon gewachsen sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 36: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Ein sauberer Schuh wird sicher schon verschwunden sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 37: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Jetzt wird sicher ein müder Löwe schlafen. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
   - Nr. 38: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Bis Freitag werden die Freundinnen den Kaktus gesehen haben. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 39: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Tanten werden wohl erwacht sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 40: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Nächste Woche wird der Nachbar lachen. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
-  - Nr. 41: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Baby wird sicher erschrocken sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 42: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Regenschirm wird sicher verschwunden sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 43: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Nächste Woche wird ein kleiner Baum wachsen. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
+  - Nr. 39: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Die Tanten werden wohl schon erwacht sein. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 40: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: nächste Woche. Nächste Woche wird der Nachbar lachen. Der Pfeil „dann“ zeigt auf: nächste Woche Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
+  - Nr. 41: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Ein Baby wird sicher schon erschrocken sein. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 42: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Ein Regenschirm wird sicher schon verschwunden sein. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 43: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: nächste Woche. Nächste Woche wird wohl ein kleiner Baum wachsen. Der Pfeil „dann“ zeigt auf: nächste Woche Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
   - Nr. 44: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Bis Freitag wird eine Tante geschlafen haben. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 45: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Der grüne Toaster wird wohl zerbrochen sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 46: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt wird sicher eine alte Katze warten. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
-  - Nr. 47: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Hamster werden sicher erwacht sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 48: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Rose wird sicher erblüht sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 45: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Der grüne Toaster wird wohl schon zerbrochen sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 46: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Jetzt wird sicher eine alte Katze warten. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
+  - Nr. 47: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Hamster werden sicher schon erwacht sein. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 48: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Eine Rose wird sicher schon erblüht sein. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
   - Nr. 49: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Bis morgen Abend werde ich einen Rucksack gesucht haben. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 50: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die blaue Mütze wird sicher zerbrochen sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 51: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Übermorgen wird ein Igel erschrecken. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
-  - Nr. 52: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt wird sicher ein Opa schlafen. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
-  - Nr. 53: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Bald wird der blaue Regenschirm verschwinden. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
+  - Nr. 50: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Die blaue Mütze wird sicher schon zerbrochen sein. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 51: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: übermorgen. Übermorgen wird ein Igel erschrecken. Der Pfeil „dann“ zeigt auf: übermorgen Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
+  - Nr. 52: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Gerade wird sicher ein Opa schlafen. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
+  - Nr. 53: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: bald. Bald wird der blaue Regenschirm verschwinden. Der Pfeil „dann“ zeigt auf: bald Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
   - Nr. 54: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Bis morgen Abend wirst du gesungen haben. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 55: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Brief wird sicher verschwunden sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 55: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Ein Brief wird sicher schon verschwunden sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
   - Nr. 56: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Bis morgen Abend werdet ihr auf ein Sofa gerannt sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 57: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt werden sicher Nachbarinnen spielen. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
-  - Nr. 58: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt werden sicher freche Freundinnen spielen. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
-  - Nr. 59: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Der Eiswürfel wird wohl geschmolzen sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 60: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Der bunte Kaktus wird wohl gewachsen sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 57: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Gerade werden Nachbarinnen sicher spielen. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
+  - Nr. 58: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Gerade werden freche Freundinnen sicher spielen. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: jetzt
+  - Nr. 59: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Der Eiswürfel wird wohl schon geschmolzen sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 60: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Der bunte Kaktus wird wohl schon gewachsen sein. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
   - Nr. 61: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Bis morgen Abend wird die Nachbarin gesungen haben. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
-  - Nr. 62: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein grüner Kaktus wird wohl verwelkt sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 63: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gelbe Kakteen werden wohl erblüht sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 64: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Das süße Brot wird sicher verschwunden sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 65: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die kurze Mütze wird sicher zerbrochen sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
-  - Nr. 66: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Freitag. Übermorgen werden Affen in einen Wald hüpfen. Der Pfeil „dann“ zeigt auf: Freitag Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
-  - Nr. 67: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Gitarre wird wohl geplatzt sein. Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 62: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: Sommer. Ein grüner Kaktus wird wohl schon verwelkt sein. Der Pfeil „dann“ zeigt auf: Sommer Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 63: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Gelbe Kakteen werden wohl schon erblüht sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 64: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Das süße Brot wird sicher schon verschwunden sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 65: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Die kurze Mütze wird sicher schon zerbrochen sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
+  - Nr. 66: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: übermorgen. Übermorgen werden Affen wohl in einen Wald hüpfen. Der Pfeil „dann“ zeigt auf: übermorgen Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
+  - Nr. 67: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Eine Gitarre wird wohl schon geplatzt sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: vor dem Jetzt · jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Jetzt
 
 ### Aufgabe welche-vermutung
 
 - Aufgabe: Welche Sätze drücken eine Vermutung aus?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Ente wird sicher schon zu Hause sein. – „sicher“ und „schon“: eine Vermutung über jetzt.
   - ✗ Nächstes Jahr wird die Ente schwimmen lernen. – „nächstes Jahr“: Das spricht über später.
   - ✓ Der Opa wird wohl den Kuchen gegessen haben. – „wohl“ mit Futur II: eine Vermutung über etwas, das schon vorbei ist.
   - ✗ Bis Montag wird der Opa den Kuchen gegessen haben. – „bis Montag“ setzt den Pfeil „dann“ in die Zukunft: Das ist echte Zukunft.
-- Lösung: Die Ente wird sicher schon zu Hause sein.; Der Opa wird wohl den Kuchen gegessen haben.
+  - ✓ Die Ente wird sicher schon zu Hause sein. – „sicher“ und „schon“: eine Vermutung über jetzt.
+- Lösung: Der Opa wird wohl den Kuchen gegessen haben.; Die Ente wird sicher schon zu Hause sein.
 - Erklärung: „wohl“ und „sicher“ zeigen oft eine Vermutung. Zeitangaben wie „nächstes Jahr“ oder „bis Montag“ zeigen echte Zukunft.
 - Link: [../?via=tutor#welche-vermutung](../?via=tutor#welche-vermutung)
 
@@ -208,3 +219,16 @@ einen Strahl.
 - Lösung: eine Vermutung über jetzt
 - Erklärung: Futur I mit „wohl“ und „jetzt“: eine Vermutung über das Jetzt.
 - Link: [../?via=tutor#zukunft-oder-vermutung](../?via=tutor#zukunft-oder-vermutung)
+
+### Aufgabe plan-und-vermutung
+
+- Aufgabe: Schreib zwei Sätze über morgen: was du vorhast, im Futur I, mit einer Zeitangabe wie „morgen“ oder „bald“. Schreib dann einen Satz mit „gerade“ oder „jetzt“ und „wohl“, der etwas vermutet, zum Beispiel über ein Tier oder einen Menschen, den du gerade nicht siehst.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Sätze über morgen haben „werden“ an zweiter Stelle und den Infinitiv am Ende. Quelle: [/futur/futur-eins/#regel](../../../futur/futur-eins/#regel)
+  - P2 (Inhalt) Die Sätze über morgen haben eine Zeitangabe der Zukunft (morgen, bald …). Quelle: [/futur/vermutung/#regel](../../../futur/vermutung/#regel)
+  - P3 (Inhalt) Die Vermutung hat „wohl“ und spricht über jetzt, mit „jetzt“ oder „gerade“. Quelle: [/futur/vermutung/#regel](../../../futur/vermutung/#regel)
+  - P4 (Inhalt) „werden“ passt zur Person (ich werde, du wirst, er wird). Quelle: [/futur/wiederholung/#selbstcheck](../../../futur/wiederholung/#selbstcheck)
+- Musterantwort: Morgen werde ich mit meinem Bruder Fußball spielen. Danach werden wir Pizza essen. Gerade wird mein Hund wohl auf dem Sofa schlafen.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#plan-und-vermutung](../?via=tutor#plan-und-vermutung)

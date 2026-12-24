@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Zeitformen“ 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -55,12 +57,13 @@ Was vorher geschah, steht einen Platz weiter links: Präteritum mit Plusquamperf
 
 ### Einen Platz weiter links
 
-Was vorher geschah, steht auf dem Strahl eine **Platz weiter links**. Erzählt der Hauptsatz im
+Was vorher geschah, steht auf dem Strahl einen **Platz weiter links**. Erzählt der Hauptsatz im
 **Präteritum**, steht das Frühere im **Plusquamperfekt**. Steht der Hauptsatz im **Präsens**, steht das
 Frühere im **Perfekt**.
 
 Geschieht beides **gleichzeitig** (während, als), stehen beide Teile in **derselben** Zeitform. Das gilt
-auch bei „bevor“.
+auch bei „bevor“. Nach „als“ darf auch das Plusquamperfekt stehen, wenn das eine schon fertig war: „Als er
+gegessen hatte, schlief er ein.“
 
 Achte auf die Wortstellung: Im **Nebensatz** steht der Teil mit der Personalform ganz am Ende. Also nicht
 „nachdem er hatte gegessen“, sondern „nachdem er **gegessen hatte**“.
@@ -88,9 +91,9 @@ Geschichte durch.
 - Aufgabe: Welcher Satz ist richtig gebaut?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nachdem der Igel gegessen hatte, schlief er ein. – Richtig. Das Essen war vorher: Plusquamperfekt. Das Einschlafen: Präteritum.
   - ✗ Nachdem der Igel aß, schlief er ein. – Hier stehen beide Geschehen im Präteritum, als wären sie gleichzeitig. Nach „nachdem“ gehört das Frühere einen Platz weiter links.
   - ✗ Nachdem der Igel gegessen hat, schlief er ein. – „hat gegessen“ ist Perfekt. Zu „schlief“ (Präteritum) passt für das Frühere das Plusquamperfekt: hatte gegessen.
+  - ✓ Nachdem der Igel gegessen hatte, schlief er ein. – Richtig. Das Essen war vorher: Plusquamperfekt. Das Einschlafen: Präteritum.
 - Lösung: Nachdem der Igel gegessen hatte, schlief er ein.
 - Erklärung: Steht der Hauptsatz im Präteritum, steht das Frühere nach „nachdem“ im Plusquamperfekt.
 - Link: [../?via=tutor#nachdem-ass](../?via=tutor#nachdem-ass)
@@ -113,24 +116,24 @@ Geschichte durch.
   - Nr. 5: Welche Form von „zerbrechen“ passt in die Lücke? Schreib sie auf. Eine Schwester ruft ein junges Krokodil, während das gelbe Fahrrad ___. Der Platz ist markiert: jetzt → Lösung: zerbricht
   - Nr. 6: Welche Form von „fliegen“ passt in die Lücke? Schreib sie auf. Ihr lieft in die Küche, nachdem die Eule auf einen Kühlschrank ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: geflogen war
   - Nr. 7: Welche Form von „laufen“ passt in die Lücke? Schreib sie auf. Wir fliegen in den Keller, nachdem ein Esel auf das Regal ___. Der Platz ist markiert: vor dem Jetzt → Lösung: gelaufen ist
-  - Nr. 8: Welche Form von „zerbrechen“ passt in die Lücke? Schreib sie auf. Ein Opa kam in den Garten, nachdem die Hüte ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: zerbrochen war
+  - Nr. 8: Welche Form von „zerbrechen“ passt in die Lücke? Schreib sie auf. Ein Opa kam in den Garten, nachdem die Hüte ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: zerbrochen waren
   - Nr. 9: Welche Form von „suchen“ passt in die Lücke? Schreib sie auf. Das Baby baut eine Badewanne, nachdem die Oma den Apfel ___. Der Platz ist markiert: vor dem Jetzt → Lösung: gesucht hat
   - Nr. 10: Welche Form von „zerbrechen“ passt in die Lücke? Schreib sie auf. Ich hole die Tasse, nachdem ein Toaster ___. Der Platz ist markiert: vor dem Jetzt → Lösung: zerbrochen ist
   - Nr. 11: Welche Form von „gießen“ passt in die Lücke? Schreib sie auf. Die Affen sprangen in den Wald, nachdem ein Baby die Rose ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gegossen hatte
   - Nr. 12: Welche Form von „sehen“ passt in die Lücke? Schreib sie auf. Die Lehrerin hüpft auf einen Schrank, nachdem der Elefant den Lehrer ___. Der Platz ist markiert: vor dem Jetzt → Lösung: gesehen hat
   - Nr. 13: Welche Form von „träumen“ passt in die Lücke? Schreib sie auf. Ein alter Baum erblühte, nachdem eine Giraffe ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: geträumt hatte
   - Nr. 14: Welche Form von „laufen“ passt in die Lücke? Schreib sie auf. Du kamst in den Zoo, nachdem ich in die Schule ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gelaufen war
-  - Nr. 15: Welche Form von „erwachen“ passt in die Lücke? Schreib sie auf. Die Katze wartete, nachdem die Mädchen ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: erwacht war
+  - Nr. 15: Welche Form von „erwachen“ passt in die Lücke? Schreib sie auf. Die Katze wartete, nachdem die Mädchen ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: erwacht waren
   - Nr. 16: Welche Form von „fliegen“ passt in die Lücke? Schreib sie auf. Ihr fingt das Kissen, während ihr in einen Park ___. Der Platz ist markiert: vor dem Jetzt → Lösung: flogt
   - Nr. 17: Welche Form von „spielen“ passt in die Lücke? Schreib sie auf. Die Lehrerinnen suchten ein Pferd, nachdem ich ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gespielt hatte
   - Nr. 18: Welche Form von „holen“ passt in die Lücke? Schreib sie auf. Eine Lehrerin sang, während die Frösche das Bild ___. Der Platz ist markiert: vor dem Jetzt → Lösung: holten
   - Nr. 19: Welche Form von „träumen“ passt in die Lücke? Schreib sie auf. Eine Maus putzte ein Bett, während ein Freund ___. Der Platz ist markiert: vor dem Jetzt → Lösung: träumte
   - Nr. 20: Welche Form von „platzen“ passt in die Lücke? Schreib sie auf. Ihr kamt auf das Regal, nachdem eine Kiste ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: geplatzt war
   - Nr. 21: Welche Form von „platzen“ passt in die Lücke? Schreib sie auf. Der Kaktus wächst, während ein Fahrrad ___. Der Platz ist markiert: jetzt → Lösung: platzt
-  - Nr. 22: Welche Form von „lachen“ passt in die Lücke? Schreib sie auf. Die Schuhe kauften die Banane, nachdem ihr ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gelacht hatte
+  - Nr. 22: Welche Form von „lachen“ passt in die Lücke? Schreib sie auf. Die Schuhe kauften die Banane, nachdem ihr ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gelacht hattet
   - Nr. 23: Welche Form von „schlafen“ passt in die Lücke? Schreib sie auf. Ein Kaktus wuchs, bevor ihr ___. Der Platz ist markiert: vor dem Jetzt → Lösung: schlieft
-  - Nr. 24: Welche Form von „schlafen“ passt in die Lücke? Schreib sie auf. Die Omas schlafen, nachdem wir ___. Der Platz ist markiert: vor dem Jetzt → Lösung: geschlafen hat
-  - Nr. 25: Welche Form von „rufen“ passt in die Lücke? Schreib sie auf. Eine kurze Mütze aß eine Möhre, nachdem du einen Igel ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gerufen hatte
+  - Nr. 24: Welche Form von „schlafen“ passt in die Lücke? Schreib sie auf. Die Omas schlafen, nachdem wir ___. Der Platz ist markiert: vor dem Jetzt → Lösung: geschlafen haben
+  - Nr. 25: Welche Form von „rufen“ passt in die Lücke? Schreib sie auf. Eine kurze Mütze aß eine Möhre, nachdem du einen Igel ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gerufen hattest
   - Nr. 26: Welche Form von „klettern“ passt in die Lücke? Schreib sie auf. Ein Nachbar spielte, bevor die Mütze auf das Bett ___. Der Platz ist markiert: vor dem Jetzt → Lösung: kletterte
   - Nr. 27: Welche Form von „träumen“ passt in die Lücke? Schreib sie auf. Die Kakteen erblühten, bevor der Bruder ___. Der Platz ist markiert: vor dem Jetzt → Lösung: träumte
   - Nr. 28: Welche Form von „hüpfen“ passt in die Lücke? Schreib sie auf. Du füttertest eine Schnecke, nachdem ein Bruder auf ein Sofa ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gehüpft war
@@ -140,24 +143,24 @@ Geschichte durch.
   - Nr. 32: Welche Form von „fallen“ passt in die Lücke? Schreib sie auf. Die Schneemänner schmolzen, während Bälle in die Küche ___. Der Platz ist markiert: vor dem Jetzt → Lösung: fielen
   - Nr. 33: Welche Form von „lachen“ passt in die Lücke? Schreib sie auf. Ich goss den Kaktus, als die Tante ___. Der Platz ist markiert: vor dem Jetzt → Lösung: lachte oder gelacht hatte
   - Nr. 34: Welche Form von „warten“ passt in die Lücke? Schreib sie auf. Der laute Löwe erschrak, während Igel ___. Der Platz ist markiert: vor dem Jetzt → Lösung: warteten
-  - Nr. 35: Welche Form von „hüpfen“ passt in die Lücke? Schreib sie auf. Ein Bruder malt den Hamster, nachdem die Pinguine auf den Schrank ___. Der Platz ist markiert: vor dem Jetzt → Lösung: gehüpft ist
+  - Nr. 35: Welche Form von „hüpfen“ passt in die Lücke? Schreib sie auf. Ein Bruder malt den Hamster, nachdem die Pinguine auf den Schrank ___. Der Platz ist markiert: vor dem Jetzt → Lösung: gehüpft sind
   - Nr. 36: Welche Form von „putzen“ passt in die Lücke? Schreib sie auf. Eine Schwester lief auf einen Stuhl, als wir die dunkle Tasse ___. Der Platz ist markiert: vor dem Jetzt → Lösung: putzten oder geputzt hatten
   - Nr. 37: Welche Form von „wachsen“ passt in die Lücke? Schreib sie auf. Ein Löwe sah den Hamster, als der Baum ___. Der Platz ist markiert: vor dem Jetzt → Lösung: wuchs oder gewachsen war
   - Nr. 38: Welche Form von „springen“ passt in die Lücke? Schreib sie auf. Die Freundinnen sehen den Kaktus, während der Freund in einen Zoo ___. Der Platz ist markiert: jetzt → Lösung: springt
-  - Nr. 39: Welche Form von „schlafen“ passt in die Lücke? Schreib sie auf. Die Lehrerinnen tanzten, nachdem du ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: geschlafen hatte
-  - Nr. 40: Welche Form von „tanzen“ passt in die Lücke? Schreib sie auf. Der Nachbar lachte, nachdem die Eier ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: getanzt hatte
-  - Nr. 41: Welche Form von „warten“ passt in die Lücke? Schreib sie auf. Ihr kamt auf die Badewanne, nachdem Giraffen ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gewartet hatte
+  - Nr. 39: Welche Form von „schlafen“ passt in die Lücke? Schreib sie auf. Die Lehrerinnen tanzten, nachdem du ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: geschlafen hattest
+  - Nr. 40: Welche Form von „tanzen“ passt in die Lücke? Schreib sie auf. Der Nachbar lachte, nachdem die Eier ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: getanzt hatten
+  - Nr. 41: Welche Form von „warten“ passt in die Lücke? Schreib sie auf. Ihr kamt auf die Badewanne, nachdem Giraffen ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gewartet hatten
   - Nr. 42: Welche Form von „tanzen“ passt in die Lücke? Schreib sie auf. Eine Nachbarin tanzt, bevor eine Tante ___. Der Platz ist markiert: jetzt → Lösung: tanzt
   - Nr. 43: Welche Form von „tragen“ passt in die Lücke? Schreib sie auf. Ein kleiner Baum wächst, während das Kaninchen ein Ei ___. Der Platz ist markiert: jetzt → Lösung: trägt
-  - Nr. 44: Welche Form von „warten“ passt in die Lücke? Schreib sie auf. Eine Tante schläft, nachdem Kaninchen ___. Der Platz ist markiert: vor dem Jetzt → Lösung: gewartet hat
+  - Nr. 44: Welche Form von „warten“ passt in die Lücke? Schreib sie auf. Eine Tante schläft, nachdem Kaninchen ___. Der Platz ist markiert: vor dem Jetzt → Lösung: gewartet haben
   - Nr. 45: Welche Form von „essen“ passt in die Lücke? Schreib sie auf. Der grüne Toaster zerbricht, bevor das Baby eine Möhre ___. Der Platz ist markiert: jetzt → Lösung: isst
-  - Nr. 46: Welche Form von „lesen“ passt in die Lücke? Schreib sie auf. Eine Mütze rollt in den Park, nachdem ihr die Zeitung ___. Der Platz ist markiert: vor dem Jetzt → Lösung: gelesen hat
-  - Nr. 47: Welche Form von „warten“ passt in die Lücke? Schreib sie auf. Hamster gingen auf den Tisch, nachdem du ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gewartet hatte
+  - Nr. 46: Welche Form von „lesen“ passt in die Lücke? Schreib sie auf. Eine Mütze rollt in den Park, nachdem ihr die Zeitung ___. Der Platz ist markiert: vor dem Jetzt → Lösung: gelesen habt
+  - Nr. 47: Welche Form von „warten“ passt in die Lücke? Schreib sie auf. Hamster gingen auf den Tisch, nachdem du ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gewartet hattest
   - Nr. 48: Welche Form von „gehen“ passt in die Lücke? Schreib sie auf. Eine Rose erblühte, nachdem eine Giraffe in ein Zimmer ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gegangen war
   - Nr. 49: Welche Form von „hüpfen“ passt in die Lücke? Schreib sie auf. Ich suchte einen Rucksack, bevor ein Hund auf die Badewanne ___. Der Platz ist markiert: vor dem Jetzt → Lösung: hüpfte
-  - Nr. 50: Welche Form von „verschwinden“ passt in die Lücke? Schreib sie auf. Das Fahrrad rollte auf das Bett, nachdem die Hüte ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: verschwunden war
+  - Nr. 50: Welche Form von „verschwinden“ passt in die Lücke? Schreib sie auf. Das Fahrrad rollte auf das Bett, nachdem die Hüte ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: verschwunden waren
   - Nr. 51: Welche Form von „schmelzen“ passt in die Lücke? Schreib sie auf. Ein Igel erschrak, während der Eiswürfel ___. Der Platz ist markiert: vor dem Jetzt → Lösung: schmolz
-  - Nr. 52: Welche Form von „fliegen“ passt in die Lücke? Schreib sie auf. Ein Lehrer baut den Kühlschrank, nachdem ihr in den Garten ___. Der Platz ist markiert: vor dem Jetzt → Lösung: geflogen ist
+  - Nr. 52: Welche Form von „fliegen“ passt in die Lücke? Schreib sie auf. Ein Lehrer baut den Kühlschrank, nachdem ihr in den Garten ___. Der Platz ist markiert: vor dem Jetzt → Lösung: geflogen seid
   - Nr. 53: Welche Form von „malen“ passt in die Lücke? Schreib sie auf. Der blaue Regenschirm verschwand, als die harten Regenschirme den Freund ___. Der Platz ist markiert: vor dem Jetzt → Lösung: malten oder gemalt hatten
   - Nr. 54: Welche Form von „springen“ passt in die Lücke? Schreib sie auf. Du sangst, nachdem die Tante in ein Zimmer ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gesprungen war
   - Nr. 55: Welche Form von „rennen“ passt in die Lücke? Schreib sie auf. Eine Ziege lief auf ein Sofa, nachdem die Freundin in ein Haus ___. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: gerannt war
@@ -176,10 +179,10 @@ Geschichte durch.
 
 ### Aufgabe paare
 
-- Aufgabe: Welche Zeitform gehört nach „nachdem“, wenn der Hauptsatz so steht?
+- Aufgabe: Welche Zeitform gehört in den Nebensatz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Hauptsatz im Präteritum – Plusquamperfekt; Hauptsatz im Präsens – Perfekt
-- Erklärung: Einen Platz weiter links: vor dem Präteritum das Plusquamperfekt, vor dem Präsens das Perfekt.
+- Lösung: „nachdem“, Hauptsatz im Präteritum – Plusquamperfekt; „nachdem“, Hauptsatz im Präsens – Perfekt; „während“, Hauptsatz im Präteritum – Präteritum; „bevor“, Hauptsatz im Präsens – Präsens
+- Erklärung: Nach „nachdem“ einen Platz weiter links: vor dem Präteritum das Plusquamperfekt, vor dem Präsens das Perfekt. Bei „während“ und „bevor“ dieselbe Zeitform wie im Hauptsatz.
 - Link: [../?via=tutor#paare](../?via=tutor#paare)
 
 ### Aufgabe waehrend
@@ -187,8 +190,8 @@ Geschichte durch.
 - Aufgabe: „Der Opa las die Zeitung, während die Oma ___.“ (singen) Was passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ sang – Richtig. „während“: gleichzeitig. Beide Teile stehen im Präteritum.
   - ✗ gesungen hatte – Das Plusquamperfekt wäre vorher. „während“ zeigt: gleichzeitig.
+  - ✓ sang – Richtig. „während“: gleichzeitig. Beide Teile stehen im Präteritum.
   - ✗ singt – Der Hauptsatz steht im Präteritum („las“). Gleichzeitig heißt: dieselbe Zeitform.
 - Lösung: sang
 - Erklärung: Bei „während“ stehen beide Teile in derselben Zeitform.

@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Zeitformen“ 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -63,8 +65,12 @@ Die Form nach „ich habe“ oder „ich bin“ heißt **Partizip II**. Schwache
 und „-t“ hinten: spielen, gespielt. Starke Verben nehmen „ge-“ vorn und „-en“ hinten. Oft ändert sich
 auch der Vokal: singen, gesungen; fliegen, geflogen. Manchmal bleibt er: laufen, gelaufen.
 
-Kein zusätzliches „ge-“ bekommen Verben auf „-ieren“ (repariert) und Verben, die mit be-, emp-, ent-, er-, ge-,
-miss-, ver- oder zer- beginnen (erwacht, gehört, verschwunden).
+Kein zusätzliches „ge-“ bekommen Verben auf „-ieren“ (repariert) und Verben mit der Vorsilbe be-, emp-, ent-,
+er-, ge-, miss-, ver- oder zer- (erwacht, gehört, verschwunden). Bei „gehen“ und „geben“ ist „ge“ keine
+Vorsilbe, sondern Teil des Stamms: gegangen, gegeben.
+
+Hat ein Verb einen abtrennbaren Teil (aufräumen: ich räume auf), steht „ge-“ in der Mitte: aufgeräumt,
+eingeschlafen, angekommen.
 
 Das Partizip II schwacher und starker Verben:
 - Infinitiv | Partizip II | Weg
@@ -72,6 +78,7 @@ Das Partizip II schwacher und starker Verben:
 - singen | gesungen | ge-…-en, neuer Vokal: stark
 - laufen | gelaufen | ge-…-en, Vokal bleibt: stark
 - reparieren | repariert | ohne ge-
+- aufräumen | aufgeräumt | ge- in der Mitte: abtrennbarer Teil
 
 - **Partizip II**: Eine Form des Verbs, die nach „ich habe“ oder „ich bin“ steht: gespielt, gesungen.
 
@@ -80,6 +87,8 @@ Das Partizip II schwacher und starker Verben:
 - Aufgabe `partizip-schreiben` (unten)
 
 - Aufgabe `partizip-waehlen` (unten)
+
+- Aufgabe `eingekauft` (unten)
 
 - Aufgabe `ohne-ge` (unten)
 
@@ -93,8 +102,8 @@ eines Verbs in eine Reihe: die Stammformen.
 - Aufgabe: „Ich habe ein Lied ___.“ (singen) Was passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ gesungen – Richtig. „singen“ ist stark: ge- vorn, -en hinten, und i wird zu u.
   - ✗ gesingt – So bilden schwache Verben die Form: gespielt. „singen“ ist stark.
+  - ✓ gesungen – Richtig. „singen“ ist stark: ge- vorn, -en hinten, und i wird zu u.
   - ✗ gesangen – Fast. Der Vokal ist hier aber nicht a wie im Präteritum, sondern u.
 - Lösung: gesungen
 - Erklärung: Nach „ich habe“ steht das Partizip II: gesungen.
@@ -112,72 +121,72 @@ eines Verbs in eine Reihe: die Stammformen.
 - Link zu Nummer n: `../?partizip-schreiben=n&via=tutor#partizip-schreiben`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Schreib das Partizip II von „suchen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: suchen · Präteritum (er, sie, es): suchte · Partizip II: ___ → Lösung: gesucht
-  - Nr. 2: Schreib das Partizip II von „schenken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schenken · Präteritum (er, sie, es): schenkte · Partizip II: ___ → Lösung: geschenkt
-  - Nr. 3: Schreib das Partizip II von „gießen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gießen · Präteritum (er, sie, es): goss · Partizip II: ___ → Lösung: gegossen
-  - Nr. 4: Schreib das Partizip II von „sitzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sitzen · Präteritum (er, sie, es): saß · Partizip II: ___ → Lösung: gesessen
-  - Nr. 5: Schreib das Partizip II von „erwachen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: erwachen · Präteritum (er, sie, es): erwachte · Partizip II: ___ → Lösung: erwacht
-  - Nr. 6: Schreib das Partizip II von „kommen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: kommen · Präteritum (er, sie, es): kam · Partizip II: ___ → Lösung: gekommen
-  - Nr. 7: Schreib das Partizip II von „glauben“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: glauben · Präteritum (er, sie, es): glaubte · Partizip II: ___ → Lösung: geglaubt
-  - Nr. 8: Schreib das Partizip II von „sehen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sehen · Präteritum (er, sie, es): sah · Partizip II: ___ → Lösung: gesehen
-  - Nr. 9: Schreib das Partizip II von „gehören“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gehören · Präteritum (er, sie, es): gehörte · Partizip II: ___ → Lösung: gehört
-  - Nr. 10: Schreib das Partizip II von „trinken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: trinken · Präteritum (er, sie, es): trank · Partizip II: ___ → Lösung: getrunken
-  - Nr. 11: Schreib das Partizip II von „gehen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gehen · Präteritum (er, sie, es): ging · Partizip II: ___ → Lösung: gegangen
+  - Nr. 2: Schreib das Partizip II von „gießen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gießen · Präteritum (er, sie, es): goss · Partizip II: ___ → Lösung: gegossen
+  - Nr. 3: Schreib das Partizip II von „stehen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: stehen · Präteritum (er, sie, es): stand · Partizip II: ___ → Lösung: gestanden
+  - Nr. 4: Schreib das Partizip II von „verschwinden“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: verschwinden · Präteritum (er, sie, es): verschwand · Partizip II: ___ → Lösung: verschwunden
+  - Nr. 5: Schreib das Partizip II von „rollen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: rollen · Präteritum (er, sie, es): rollte · Partizip II: ___ → Lösung: gerollt
+  - Nr. 6: Schreib das Partizip II von „gehen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gehen · Präteritum (er, sie, es): ging · Partizip II: ___ → Lösung: gegangen
+  - Nr. 7: Schreib das Partizip II von „sehen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sehen · Präteritum (er, sie, es): sah · Partizip II: ___ → Lösung: gesehen
+  - Nr. 8: Schreib das Partizip II von „helfen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: helfen · Präteritum (er, sie, es): half · Partizip II: ___ → Lösung: geholfen
+  - Nr. 9: Schreib das Partizip II von „platzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: platzen · Präteritum (er, sie, es): platzte · Partizip II: ___ → Lösung: geplatzt
+  - Nr. 10: Schreib das Partizip II von „schenken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schenken · Präteritum (er, sie, es): schenkte · Partizip II: ___ → Lösung: geschenkt
+  - Nr. 11: Schreib das Partizip II von „laufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: laufen · Präteritum (er, sie, es): lief · Partizip II: ___ → Lösung: gelaufen
   - Nr. 12: Schreib das Partizip II von „kochen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: kochen · Präteritum (er, sie, es): kochte · Partizip II: ___ → Lösung: gekocht
-  - Nr. 13: Schreib das Partizip II von „warten“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: warten · Präteritum (er, sie, es): wartete · Partizip II: ___ → Lösung: gewartet
-  - Nr. 14: Schreib das Partizip II von „wachsen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: wachsen · Präteritum (er, sie, es): wuchs · Partizip II: ___ → Lösung: gewachsen
+  - Nr. 13: Schreib das Partizip II von „schlafen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schlafen · Präteritum (er, sie, es): schlief · Partizip II: ___ → Lösung: geschlafen
+  - Nr. 14: Schreib das Partizip II von „bleiben“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: bleiben · Präteritum (er, sie, es): blieb · Partizip II: ___ → Lösung: geblieben
   - Nr. 15: Schreib das Partizip II von „holen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: holen · Präteritum (er, sie, es): holte · Partizip II: ___ → Lösung: geholt
   - Nr. 16: Schreib das Partizip II von „putzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: putzen · Präteritum (er, sie, es): putzte · Partizip II: ___ → Lösung: geputzt
   - Nr. 17: Schreib das Partizip II von „bauen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: bauen · Präteritum (er, sie, es): baute · Partizip II: ___ → Lösung: gebaut
-  - Nr. 18: Schreib das Partizip II von „schmelzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schmelzen · Präteritum (er, sie, es): schmolz · Partizip II: ___ → Lösung: geschmolzen
+  - Nr. 18: Schreib das Partizip II von „wachsen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: wachsen · Präteritum (er, sie, es): wuchs · Partizip II: ___ → Lösung: gewachsen
   - Nr. 19: Schreib das Partizip II von „tragen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: tragen · Präteritum (er, sie, es): trug · Partizip II: ___ → Lösung: getragen
-  - Nr. 20: Schreib das Partizip II von „sagen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sagen · Präteritum (er, sie, es): sagte · Partizip II: ___ → Lösung: gesagt
-  - Nr. 21: Schreib das Partizip II von „verschwinden“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: verschwinden · Präteritum (er, sie, es): verschwand · Partizip II: ___ → Lösung: verschwunden
-  - Nr. 22: Schreib das Partizip II von „rollen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: rollen · Präteritum (er, sie, es): rollte · Partizip II: ___ → Lösung: gerollt
+  - Nr. 20: Schreib das Partizip II von „hoffen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: hoffen · Präteritum (er, sie, es): hoffte · Partizip II: ___ → Lösung: gehofft
+  - Nr. 21: Schreib das Partizip II von „schmelzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schmelzen · Präteritum (er, sie, es): schmolz · Partizip II: ___ → Lösung: geschmolzen
+  - Nr. 22: Schreib das Partizip II von „hüpfen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: hüpfen · Präteritum (er, sie, es): hüpfte · Partizip II: ___ → Lösung: gehüpft
   - Nr. 23: Schreib das Partizip II von „erblühen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: erblühen · Präteritum (er, sie, es): erblühte · Partizip II: ___ → Lösung: erblüht
   - Nr. 24: Schreib das Partizip II von „essen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: essen · Präteritum (er, sie, es): aß · Partizip II: ___ → Lösung: gegessen
-  - Nr. 25: Schreib das Partizip II von „spielen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: spielen · Präteritum (er, sie, es): spielte · Partizip II: ___ → Lösung: gespielt
-  - Nr. 26: Schreib das Partizip II von „waschen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: waschen · Präteritum (er, sie, es): wusch · Partizip II: ___ → Lösung: gewaschen
+  - Nr. 25: Schreib das Partizip II von „wandern“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: wandern · Präteritum (er, sie, es): wanderte · Partizip II: ___ → Lösung: gewandert
+  - Nr. 26: Schreib das Partizip II von „kaufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: kaufen · Präteritum (er, sie, es): kaufte · Partizip II: ___ → Lösung: gekauft
   - Nr. 27: Schreib das Partizip II von „streicheln“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: streicheln · Präteritum (er, sie, es): streichelte · Partizip II: ___ → Lösung: gestreichelt
-  - Nr. 28: Schreib das Partizip II von „füttern“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: füttern · Präteritum (er, sie, es): fütterte · Partizip II: ___ → Lösung: gefüttert
-  - Nr. 29: Schreib das Partizip II von „laufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: laufen · Präteritum (er, sie, es): lief · Partizip II: ___ → Lösung: gelaufen
-  - Nr. 30: Schreib das Partizip II von „schlafen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schlafen · Präteritum (er, sie, es): schlief · Partizip II: ___ → Lösung: geschlafen
-  - Nr. 31: Schreib das Partizip II von „winken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: winken · Präteritum (er, sie, es): winkte · Partizip II: ___ → Lösung: gewinkt
-  - Nr. 32: Schreib das Partizip II von „klettern“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: klettern · Präteritum (er, sie, es): kletterte · Partizip II: ___ → Lösung: geklettert
-  - Nr. 33: Schreib das Partizip II von „kaufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: kaufen · Präteritum (er, sie, es): kaufte · Partizip II: ___ → Lösung: gekauft
-  - Nr. 34: Schreib das Partizip II von „fangen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: fangen · Präteritum (er, sie, es): fing · Partizip II: ___ → Lösung: gefangen
+  - Nr. 28: Schreib das Partizip II von „gehören“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gehören · Präteritum (er, sie, es): gehörte · Partizip II: ___ → Lösung: gehört
+  - Nr. 29: Schreib das Partizip II von „füttern“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: füttern · Präteritum (er, sie, es): fütterte · Partizip II: ___ → Lösung: gefüttert
+  - Nr. 30: Schreib das Partizip II von „träumen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: träumen · Präteritum (er, sie, es): träumte · Partizip II: ___ → Lösung: geträumt
+  - Nr. 31: Schreib das Partizip II von „danken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: danken · Präteritum (er, sie, es): dankte · Partizip II: ___ → Lösung: gedankt
+  - Nr. 32: Schreib das Partizip II von „springen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: springen · Präteritum (er, sie, es): sprang · Partizip II: ___ → Lösung: gesprungen
+  - Nr. 33: Schreib das Partizip II von „fangen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: fangen · Präteritum (er, sie, es): fing · Partizip II: ___ → Lösung: gefangen
+  - Nr. 34: Schreib das Partizip II von „legen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: legen · Präteritum (er, sie, es): legte · Partizip II: ___ → Lösung: gelegt
   - Nr. 35: Schreib das Partizip II von „stellen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: stellen · Präteritum (er, sie, es): stellte · Partizip II: ___ → Lösung: gestellt
-  - Nr. 36: Schreib das Partizip II von „springen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: springen · Präteritum (er, sie, es): sprang · Partizip II: ___ → Lösung: gesprungen
-  - Nr. 37: Schreib das Partizip II von „rufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: rufen · Präteritum (er, sie, es): rief · Partizip II: ___ → Lösung: gerufen
-  - Nr. 38: Schreib das Partizip II von „danken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: danken · Präteritum (er, sie, es): dankte · Partizip II: ___ → Lösung: gedankt
-  - Nr. 39: Schreib das Partizip II von „lesen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: lesen · Präteritum (er, sie, es): las · Partizip II: ___ → Lösung: gelesen
-  - Nr. 40: Schreib das Partizip II von „zeigen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: zeigen · Präteritum (er, sie, es): zeigte · Partizip II: ___ → Lösung: gezeigt
-  - Nr. 41: Schreib das Partizip II von „gefallen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gefallen · Präteritum (er, sie, es): gefiel · Partizip II: ___ → Lösung: gefallen
-  - Nr. 42: Schreib das Partizip II von „reparieren“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: reparieren · Präteritum (er, sie, es): reparierte · Partizip II: ___ → Lösung: repariert
-  - Nr. 43: Schreib das Partizip II von „schicken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schicken · Präteritum (er, sie, es): schickte · Partizip II: ___ → Lösung: geschickt
-  - Nr. 44: Schreib das Partizip II von „stehen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: stehen · Präteritum (er, sie, es): stand · Partizip II: ___ → Lösung: gestanden
-  - Nr. 45: Schreib das Partizip II von „werfen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: werfen · Präteritum (er, sie, es): warf · Partizip II: ___ → Lösung: geworfen
-  - Nr. 46: Schreib das Partizip II von „wandern“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: wandern · Präteritum (er, sie, es): wanderte · Partizip II: ___ → Lösung: gewandert
-  - Nr. 47: Schreib das Partizip II von „träumen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: träumen · Präteritum (er, sie, es): träumte · Partizip II: ___ → Lösung: geträumt
-  - Nr. 48: Schreib das Partizip II von „fragen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: fragen · Präteritum (er, sie, es): fragte · Partizip II: ___ → Lösung: gefragt
+  - Nr. 36: Schreib das Partizip II von „schreiben“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schreiben · Präteritum (er, sie, es): schrieb · Partizip II: ___ → Lösung: geschrieben
+  - Nr. 37: Schreib das Partizip II von „lesen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: lesen · Präteritum (er, sie, es): las · Partizip II: ___ → Lösung: gelesen
+  - Nr. 38: Schreib das Partizip II von „zeigen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: zeigen · Präteritum (er, sie, es): zeigte · Partizip II: ___ → Lösung: gezeigt
+  - Nr. 39: Schreib das Partizip II von „klettern“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: klettern · Präteritum (er, sie, es): kletterte · Partizip II: ___ → Lösung: geklettert
+  - Nr. 40: Schreib das Partizip II von „gefallen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gefallen · Präteritum (er, sie, es): gefiel · Partizip II: ___ → Lösung: gefallen
+  - Nr. 41: Schreib das Partizip II von „reparieren“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: reparieren · Präteritum (er, sie, es): reparierte · Partizip II: ___ → Lösung: repariert
+  - Nr. 42: Schreib das Partizip II von „leihen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: leihen · Präteritum (er, sie, es): lieh · Partizip II: ___ → Lösung: geliehen
+  - Nr. 43: Schreib das Partizip II von „waschen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: waschen · Präteritum (er, sie, es): wusch · Partizip II: ___ → Lösung: gewaschen
+  - Nr. 44: Schreib das Partizip II von „liegen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: liegen · Präteritum (er, sie, es): lag · Partizip II: ___ → Lösung: gelegen
+  - Nr. 45: Schreib das Partizip II von „winken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: winken · Präteritum (er, sie, es): winkte · Partizip II: ___ → Lösung: gewinkt
+  - Nr. 46: Schreib das Partizip II von „werfen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: werfen · Präteritum (er, sie, es): warf · Partizip II: ___ → Lösung: geworfen
+  - Nr. 47: Schreib das Partizip II von „glauben“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: glauben · Präteritum (er, sie, es): glaubte · Partizip II: ___ → Lösung: geglaubt
+  - Nr. 48: Schreib das Partizip II von „sagen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sagen · Präteritum (er, sie, es): sagte · Partizip II: ___ → Lösung: gesagt
   - Nr. 49: Schreib das Partizip II von „schwimmen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schwimmen · Präteritum (er, sie, es): schwamm · Partizip II: ___ → Lösung: geschwommen
-  - Nr. 50: Schreib das Partizip II von „leihen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: leihen · Präteritum (er, sie, es): lieh · Partizip II: ___ → Lösung: geliehen
-  - Nr. 51: Schreib das Partizip II von „liegen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: liegen · Präteritum (er, sie, es): lag · Partizip II: ___ → Lösung: gelegen
-  - Nr. 52: Schreib das Partizip II von „wohnen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: wohnen · Präteritum (er, sie, es): wohnte · Partizip II: ___ → Lösung: gewohnt
-  - Nr. 53: Schreib das Partizip II von „singen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: singen · Präteritum (er, sie, es): sang · Partizip II: ___ → Lösung: gesungen
-  - Nr. 54: Schreib das Partizip II von „legen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: legen · Präteritum (er, sie, es): legte · Partizip II: ___ → Lösung: gelegt
-  - Nr. 55: Schreib das Partizip II von „platzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: platzen · Präteritum (er, sie, es): platzte · Partizip II: ___ → Lösung: geplatzt
-  - Nr. 56: Schreib das Partizip II von „verwelken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: verwelken · Präteritum (er, sie, es): verwelkte · Partizip II: ___ → Lösung: verwelkt
-  - Nr. 57: Schreib das Partizip II von „lachen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: lachen · Präteritum (er, sie, es): lachte · Partizip II: ___ → Lösung: gelacht
-  - Nr. 58: Schreib das Partizip II von „hüpfen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: hüpfen · Präteritum (er, sie, es): hüpfte · Partizip II: ___ → Lösung: gehüpft
-  - Nr. 59: Schreib das Partizip II von „tanzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: tanzen · Präteritum (er, sie, es): tanzte · Partizip II: ___ → Lösung: getanzt
-  - Nr. 60: Schreib das Partizip II von „zerbrechen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: zerbrechen · Präteritum (er, sie, es): zerbrach · Partizip II: ___ → Lösung: zerbrochen
-  - Nr. 61: Schreib das Partizip II von „malen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: malen · Präteritum (er, sie, es): malte · Partizip II: ___ → Lösung: gemalt
-  - Nr. 62: Schreib das Partizip II von „lächeln“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: lächeln · Präteritum (er, sie, es): lächelte · Partizip II: ___ → Lösung: gelächelt
-  - Nr. 63: Schreib das Partizip II von „hoffen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: hoffen · Präteritum (er, sie, es): hoffte · Partizip II: ___ → Lösung: gehofft
-  - Nr. 64: Schreib das Partizip II von „fallen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: fallen · Präteritum (er, sie, es): fiel · Partizip II: ___ → Lösung: gefallen
-  - Nr. 65: Schreib das Partizip II von „geben“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: geben · Präteritum (er, sie, es): gab · Partizip II: ___ → Lösung: gegeben
-  - Nr. 66: Schreib das Partizip II von „fahren“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: fahren · Präteritum (er, sie, es): fuhr · Partizip II: ___ → Lösung: gefahren
-  - Nr. 67: Schreib das Partizip II von „erschrecken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: erschrecken · Präteritum (er, sie, es): erschrak · Partizip II: ___ → Lösung: erschrocken
+  - Nr. 50: Schreib das Partizip II von „wohnen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: wohnen · Präteritum (er, sie, es): wohnte · Partizip II: ___ → Lösung: gewohnt
+  - Nr. 51: Schreib das Partizip II von „singen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: singen · Präteritum (er, sie, es): sang · Partizip II: ___ → Lösung: gesungen
+  - Nr. 52: Schreib das Partizip II von „sitzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sitzen · Präteritum (er, sie, es): saß · Partizip II: ___ → Lösung: gesessen
+  - Nr. 53: Schreib das Partizip II von „verwelken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: verwelken · Präteritum (er, sie, es): verwelkte · Partizip II: ___ → Lösung: verwelkt
+  - Nr. 54: Schreib das Partizip II von „erwachen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: erwachen · Präteritum (er, sie, es): erwachte · Partizip II: ___ → Lösung: erwacht
+  - Nr. 55: Schreib das Partizip II von „fallen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: fallen · Präteritum (er, sie, es): fiel · Partizip II: ___ → Lösung: gefallen
+  - Nr. 56: Schreib das Partizip II von „zerbrechen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: zerbrechen · Präteritum (er, sie, es): zerbrach · Partizip II: ___ → Lösung: zerbrochen
+  - Nr. 57: Schreib das Partizip II von „finden“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: finden · Präteritum (er, sie, es): fand · Partizip II: ___ → Lösung: gefunden
+  - Nr. 58: Schreib das Partizip II von „malen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: malen · Präteritum (er, sie, es): malte · Partizip II: ___ → Lösung: gemalt
+  - Nr. 59: Schreib das Partizip II von „warten“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: warten · Präteritum (er, sie, es): wartete · Partizip II: ___ → Lösung: gewartet
+  - Nr. 60: Schreib das Partizip II von „lächeln“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: lächeln · Präteritum (er, sie, es): lächelte · Partizip II: ___ → Lösung: gelächelt
+  - Nr. 61: Schreib das Partizip II von „fragen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: fragen · Präteritum (er, sie, es): fragte · Partizip II: ___ → Lösung: gefragt
+  - Nr. 62: Schreib das Partizip II von „fliegen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: fliegen · Präteritum (er, sie, es): flog · Partizip II: ___ → Lösung: geflogen
+  - Nr. 63: Schreib das Partizip II von „spielen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: spielen · Präteritum (er, sie, es): spielte · Partizip II: ___ → Lösung: gespielt
+  - Nr. 64: Schreib das Partizip II von „geben“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: geben · Präteritum (er, sie, es): gab · Partizip II: ___ → Lösung: gegeben
+  - Nr. 65: Schreib das Partizip II von „kommen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: kommen · Präteritum (er, sie, es): kam · Partizip II: ___ → Lösung: gekommen
+  - Nr. 66: Schreib das Partizip II von „lachen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: lachen · Präteritum (er, sie, es): lachte · Partizip II: ___ → Lösung: gelacht
+  - Nr. 67: Schreib das Partizip II von „rufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: rufen · Präteritum (er, sie, es): rief · Partizip II: ___ → Lösung: gerufen
 
 ### Aufgabe partizip-waehlen
 
@@ -185,88 +194,100 @@ eines Verbs in eine Reihe: die Stammformen.
 - Antwortformat: eine Antwort wählen
 - Tipp der App: „Sprich: Ich habe … oder Ich bin …“
 - Typische Fehler und was die App sagt:
-  - F1: „Das ist das Präteritum: gestern er … Gesucht ist die Form nach „ich habe“ oder „ich bin“.“
-  - F2: „Das ist der Infinitiv. Gesucht ist die Form nach „ich habe“ oder „ich bin“.“
+  - F1: „So bildet ein schwaches Verb das Partizip II, mit „-t“ am Ende. Bei einem starken endet es auf „-en“.“
+  - F2: „Anfang und Ende passen, aber der Vokal nicht. Sprich: Ich habe … oder Ich bin … Hör auf den Vokal.“
 - Link zu Nummer n: `../?partizip-waehlen=n&via=tutor#partizip-waehlen`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
 Nr. | v.inf | Zur Wahl | Lösung | F1 | F2
-1 | kommen | kommen; kam; gekommen | gekommen | kam | kommen
-2 | geben | geben; gab; gegeben | gegeben | gab | geben
-3 | erschrecken | erschrecken; erschrocken; erschrak | erschrocken | erschrak | erschrecken
-4 | essen | gegessen; essen; aß | gegessen | aß | essen
-5 | verschwinden | verschwunden; verschwinden; verschwand | verschwunden | verschwand | verschwinden
-6 | kochen | kochen; kochte; gekocht | gekocht | kochte | kochen
-7 | lächeln | gelächelt; lächeln; lächelte | gelächelt | lächelte | lächeln
-8 | wandern | wandern; wanderte; gewandert | gewandert | wanderte | wandern
-9 | sehen | sehen; gesehen; sah | gesehen | sah | sehen
-10 | trinken | trinken; trank; getrunken | getrunken | trank | trinken
-11 | sehen | gesehen; sehen; sah | gesehen | sah | sehen
-12 | hoffen | hoffen; gehofft; hoffte | gehofft | hoffte | hoffen
-13 | winken | winken; gewinkt; winkte | gewinkt | winkte | winken
-14 | waschen | waschen; wusch; gewaschen | gewaschen | wusch | waschen
-15 | fangen | fangen; fing; gefangen | gefangen | fing | fangen
-16 | schreiben | schreiben; schrieb; geschrieben | geschrieben | schrieb | schreiben
-17 | leihen | geliehen; leihen; lieh | geliehen | lieh | leihen
-18 | stellen | stellen; gestellt; stellte | gestellt | stellte | stellen
-19 | geben | gegeben; geben; gab | gegeben | gab | geben
-20 | erschrecken | erschrocken; erschrecken; erschrak | erschrocken | erschrak | erschrecken
-21 | schreiben | schreiben; geschrieben; schrieb | geschrieben | schrieb | schreiben
-22 | malen | gemalt; malen; malte | gemalt | malte | malen
-23 | gehen | gehen; ging; gegangen | gegangen | ging | gehen
-24 | holen | holen; geholt; holte | geholt | holte | holen
-25 | sitzen | sitzen; saß; gesessen | gesessen | saß | sitzen
-26 | fallen | fallen; gefallen; fiel | gefallen | fiel | fallen
-27 | liegen | gelegen; liegen; lag | gelegen | lag | liegen
-28 | geben | geben; gegeben; gab | gegeben | gab | geben
-29 | fahren | gefahren; fahren; fuhr | gefahren | fuhr | fahren
-30 | putzen | putzen; geputzt; putzte | geputzt | putzte | putzen
-31 | zerbrechen | zerbrechen; zerbrochen; zerbrach | zerbrochen | zerbrach | zerbrechen
-32 | sitzen | sitzen; gesessen; saß | gesessen | saß | sitzen
-33 | singen | gesungen; singen; sang | gesungen | sang | singen
-34 | gehen | gehen; gegangen; ging | gegangen | ging | gehen
-35 | erwachen | erwacht; erwachen; erwachte | erwacht | erwachte | erwachen
-36 | tragen | tragen; getragen; trug | getragen | trug | tragen
-37 | rollen | gerollt; rollen; rollte | gerollt | rollte | rollen
-38 | fragen | gefragt; fragen; fragte | gefragt | fragte | fragen
-39 | wandern | gewandert; wandern; wanderte | gewandert | wanderte | wandern
-40 | erwachen | erwachen; erwacht; erwachte | erwacht | erwachte | erwachen
-41 | gehen | gegangen; gehen; ging | gegangen | ging | gehen
-42 | lesen | lesen; las; gelesen | gelesen | las | lesen
-43 | glauben | geglaubt; glauben; glaubte | geglaubt | glaubte | glauben
-44 | werfen | geworfen; werfen; warf | geworfen | warf | werfen
-45 | streicheln | streicheln; gestreichelt; streichelte | gestreichelt | streichelte | streicheln
-46 | fahren | fahren; fuhr; gefahren | gefahren | fuhr | fahren
-47 | klettern | geklettert; klettern; kletterte | geklettert | kletterte | klettern
-48 | tanzen | tanzen; tanzte; getanzt | getanzt | tanzte | tanzen
-49 | springen | gesprungen; springen; sprang | gesprungen | sprang | springen
-50 | legen | legen; legte; gelegt | gelegt | legte | legen
-51 | malen | malen; gemalt; malte | gemalt | malte | malen
-52 | gehören | gehören; gehörte; gehört | gehört | gehörte | gehören
-53 | lesen | lesen; gelesen; las | gelesen | las | lesen
-54 | kaufen | kaufen; kaufte; gekauft | gekauft | kaufte | kaufen
-55 | lesen | gelesen; lesen; las | gelesen | las | lesen
-56 | träumen | träumen; träumte; geträumt | geträumt | träumte | träumen
-57 | laufen | laufen; gelaufen; lief | gelaufen | lief | laufen
-58 | klettern | klettern; geklettert; kletterte | geklettert | kletterte | klettern
-59 | laufen | laufen; lief; gelaufen | gelaufen | lief | laufen
-60 | fahren | fahren; gefahren; fuhr | gefahren | fuhr | fahren
-61 | bleiben | bleiben; geblieben; blieb | geblieben | blieb | bleiben
-62 | leihen | leihen; lieh; geliehen | geliehen | lieh | leihen
-63 | schmelzen | geschmolzen; schmelzen; schmolz | geschmolzen | schmolz | schmelzen
-64 | kaufen | gekauft; kaufen; kaufte | gekauft | kaufte | kaufen
-65 | rollen | rollen; gerollt; rollte | gerollt | rollte | rollen
-66 | hüpfen | gehüpft; hüpfen; hüpfte | gehüpft | hüpfte | hüpfen
-67 | erblühen | erblühen; erblühte; erblüht | erblüht | erblühte | erblühen
+1 | wachsen | gewachst; gewuchsen; gewachsen | gewachsen | gewachst | gewuchsen
+2 | fahren | gefahrt; gefahren; gefuhren | gefahren | gefahrt | gefuhren
+3 | rufen | geruft; gerufen; geriefen | gerufen | geruft | geriefen
+4 | essen | gegessen; geesst; geaßen | gegessen | geesst | geaßen
+5 | verschwinden | verschwunden; verschwindet; verschwanden | verschwunden | verschwindet | verschwanden
+6 | essen | geesst; geaßen; gegessen | gegessen | geesst | geaßen
+7 | schlafen | geschlafen; geschlaft; geschliefen | geschlafen | geschlaft | geschliefen
+8 | schlafen | geschlaft; geschliefen; geschlafen | geschlafen | geschlaft | geschliefen
+9 | sehen | geseht; gesehen; gesahen | gesehen | geseht | gesahen
+10 | schreiben | geschreibt; geschreiben; geschrieben | geschrieben | geschreibt | geschreiben
+11 | finden | gefunden; gefindet; gefanden | gefunden | gefindet | gefanden
+12 | fallen | gefallt; gefallen; gefielen | gefallen | gefallt | gefielen
+13 | singen | gesingt; gesungen; gesangen | gesungen | gesingt | gesangen
+14 | fahren | gefahren; gefahrt; gefuhren | gefahren | gefahrt | gefuhren
+15 | fangen | gefangt; gefingen; gefangen | gefangen | gefangt | gefingen
+16 | leihen | geliehen; geleiht; geleihen | geliehen | geleiht | geleihen
+17 | laufen | gelauft; gelaufen; geliefen | gelaufen | gelauft | geliefen
+18 | gießen | gegossen; gegießt; gegießen | gegossen | gegießt | gegießen
+19 | zerbrechen | zerbrochen; zerbrecht; zerbrachen | zerbrochen | zerbrecht | zerbrachen
+20 | schreiben | geschreibt; geschrieben; geschreiben | geschrieben | geschreibt | geschreiben
+21 | tragen | getragen; getragt; getrugen | getragen | getragt | getrugen
+22 | fliegen | gefliegt; gefliegen; geflogen | geflogen | gefliegt | gefliegen
+23 | springen | gespringt; gesprangen; gesprungen | gesprungen | gespringt | gesprangen
+24 | sitzen | gesessen; gesitzt; gesaßen | gesessen | gesitzt | gesaßen
+25 | gießen | gegießt; gegossen; gegießen | gegossen | gegießt | gegießen
+26 | rufen | gerufen; geruft; geriefen | gerufen | geruft | geriefen
+27 | waschen | gewascht; gewaschen; gewuschen | gewaschen | gewascht | gewuschen
+28 | zerbrechen | zerbrecht; zerbrochen; zerbrachen | zerbrochen | zerbrecht | zerbrachen
+29 | geben | gegebt; gegaben; gegeben | gegeben | gegebt | gegaben
+30 | schwimmen | geschwommen; geschwimmt; geschwammen | geschwommen | geschwimmt | geschwammen
+31 | fliegen | gefliegt; geflogen; gefliegen | geflogen | gefliegt | gefliegen
+32 | trinken | getrunken; getrinkt; getranken | getrunken | getrinkt | getranken
+33 | lesen | gelest; gelesen; gelasen | gelesen | gelest | gelasen
+34 | wachsen | gewachsen; gewachst; gewuchsen | gewachsen | gewachst | gewuchsen
+35 | kommen | gekommen; gekommt; gekamen | gekommen | gekommt | gekamen
+36 | trinken | getrinkt; getrunken; getranken | getrunken | getrinkt | getranken
+37 | fliegen | geflogen; gefliegt; gefliegen | geflogen | gefliegt | gefliegen
+38 | finden | gefindet; gefunden; gefanden | gefunden | gefindet | gefanden
+39 | lesen | gelest; gelasen; gelesen | gelesen | gelest | gelasen
+40 | werfen | geworfen; gewerft; gewarfen | geworfen | gewerft | gewarfen
+41 | fangen | gefangt; gefangen; gefingen | gefangen | gefangt | gefingen
+42 | fahren | gefahrt; gefuhren; gefahren | gefahren | gefahrt | gefuhren
+43 | gehen | gegangen; gegeht; gegingen | gegangen | gegeht | gegingen
+44 | laufen | gelaufen; gelauft; geliefen | gelaufen | gelauft | geliefen
+45 | tragen | getragt; getragen; getrugen | getragen | getragt | getrugen
+46 | helfen | gehelft; gehalfen; geholfen | geholfen | gehelft | gehalfen
+47 | tragen | getragt; getrugen; getragen | getragen | getragt | getrugen
+48 | lesen | gelesen; gelest; gelasen | gelesen | gelest | gelasen
+49 | stehen | gesteht; gestehen; gestanden | gestanden | gesteht | gestehen
+50 | gehen | gegeht; gegangen; gegingen | gegangen | gegeht | gegingen
+51 | werfen | gewerft; gewarfen; geworfen | geworfen | gewerft | gewarfen
+52 | gehen | gegeht; gegingen; gegangen | gegangen | gegeht | gegingen
+53 | wachsen | gewachst; gewachsen; gewuchsen | gewachsen | gewachst | gewuchsen
+54 | schmelzen | geschmelzt; geschmolzen; geschmelzen | geschmolzen | geschmelzt | geschmelzen
+55 | leihen | geleiht; geleihen; geliehen | geliehen | geleiht | geleihen
+56 | bleiben | geblieben; gebleibt; gebleiben | geblieben | gebleibt | gebleiben
+57 | springen | gespringt; gesprungen; gesprangen | gesprungen | gespringt | gesprangen
+58 | zerbrechen | zerbrecht; zerbrachen; zerbrochen | zerbrochen | zerbrecht | zerbrachen
+59 | kommen | gekommt; gekamen; gekommen | gekommen | gekommt | gekamen
+60 | sehen | gesehen; geseht; gesahen | gesehen | geseht | gesahen
+61 | stehen | gestanden; gesteht; gestehen | gestanden | gesteht | gestehen
+62 | fallen | gefallt; gefielen; gefallen | gefallen | gefallt | gefielen
+63 | helfen | gehelft; geholfen; gehalfen | geholfen | gehelft | gehalfen
+64 | schmelzen | geschmolzen; geschmelzt; geschmelzen | geschmolzen | geschmelzt | geschmelzen
+65 | bleiben | gebleibt; gebleiben; geblieben | geblieben | gebleibt | gebleiben
+66 | waschen | gewaschen; gewascht; gewuschen | gewaschen | gewascht | gewuschen
+67 | schreiben | geschrieben; geschreibt; geschreiben | geschrieben | geschreibt | geschreiben
 ```
+
+### Aufgabe eingekauft
+
+- Aufgabe: „Ich habe Brot ___.“ (einkaufen) Was passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ geeinkauft – „ein“ ist ein abtrennbarer Teil (ich kaufe ein). Das „ge-“ steht nicht davor, sondern dazwischen.
+  - ✗ einkauft – Das Partizip II braucht ein „ge-“. Bei „einkaufen“ steht es in der Mitte.
+  - ✓ eingekauft – Richtig. ein-ge-kauft: „ge-“ steht zwischen dem abtrennbaren Teil und dem Stamm.
+- Lösung: eingekauft
+- Erklärung: Bei Verben mit abtrennbarem Teil steht „ge-“ in der Mitte: eingekauft, aufgeräumt, eingeschlafen.
+- Link: [../?via=tutor#eingekauft](../?via=tutor#eingekauft)
 
 ### Aufgabe ohne-ge
 
-- Aufgabe: Stimmt das? Das Partizip II von „reparieren“ heißt „gerepariert“.
+- Aufgabe: Stimmt das? Das Partizip II von „telefonieren“ heißt „getelefoniert“.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Verben auf „-ieren“ bekommen kein „ge-“: Ich habe das Fahrrad repariert.
+- Erklärung: Verben auf „-ieren“ bekommen kein „ge-“: Ich habe mit Oma telefoniert.
 - Link: [../?via=tutor#ohne-ge](../?via=tutor#ohne-ge)
 
 ### Aufgabe partizip-paare
