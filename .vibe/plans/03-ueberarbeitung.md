@@ -181,4 +181,4 @@ Alle vier. Recherche und Plan bestätigt, PR #8 gemergt und veröffentlicht (Adr
 
 ### Where I had to guess
 
-Komponentenfunde zuerst nur gemeldet (Auftrag), drei davon im Folge-PR behoben (neuer Auftrag). Für lesen und wachsen war keine Duden-Seite lesbar: mit „du“ im Präteritum nie gefragt. Gelöst durch „Da …“ (vor dem Jetzt neben dem „dann“-Satz), „Gestern wird … wohl“ (Vermutung im Futur II) und den Pfeil „dann“ auf der Grenze zweier Kästen (guess). Branch `ueberarbeitung` statt `increment/…` (Auftrag). Kein Musterseiten-Zwischenstopp (Orchestrator).
+Komponentenfunde zuerst nur gemeldet (Auftrag), drei davon im Folge-PR behoben (neuer Auftrag). Formen mit „du“ an den DWDS-Konjugationstabellen geprüft (Duden-Seiten zum Teil nicht lesbar). Gelöst durch „Da …“ (vor dem Jetzt neben dem „dann“-Satz), „Gestern wird … wohl“ (Vermutung im Futur II) und den Pfeil „dann“ auf der Grenze zweier Kästen (guess). Branch `ueberarbeitung` statt `increment/…` (Auftrag). Kein Musterseiten-Zwischenstopp (Orchestrator).

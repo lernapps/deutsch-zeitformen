@@ -158,7 +158,7 @@ test("Präteritum und Perfekt gelten beide vor dem Jetzt, außer die Aufgabe nen
   expect(check(geschichte, "perfekt")).toBe(false);
 });
 
-test("„du“ im Präteritum: nie gefragt für lesen und wachsen; bei waschen gilt nur „wuschst“", () => {
+test("„du“ im Präteritum: bei waschen gilt „wuschst“, nicht „wuscht“", () => {
   const props: Props = {
     ...basis,
     modus: "zeitform",
@@ -173,7 +173,6 @@ test("„du“ im Präteritum: nie gefragt für lesen und wachsen; bei waschen g
     const task = generate(seed, props);
     const du = task.stuecke.some((s) => /^du$/i.test(s.text));
     if (!du) continue;
-    expect(["lesen", "wachsen"], `#${seed}: ${satzText(task)}`).not.toContain(task.verb);
     if (task.verb === "waschen") {
       waschen++;
       expect(check(task, "wuschst")).toBe(true);

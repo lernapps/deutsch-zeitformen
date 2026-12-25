@@ -85,18 +85,10 @@ function stammVerb(v: VerbEintrag): VerbEintrag {
   return { ...v, inf: v.inf.slice(v.trennbar.length) };
 }
 
-/** Stämme, bei denen neben „-est“ auch die Kurzform gilt (du aßt: Duden; du last, du wuchst: Wiktionary). */
-const AUCH_KURZ = ["aß", "las", "wuchs"];
-/**
- * Verben, deren Präteritum mit „du“ nie verlangt wird (lesen, wachsen): welche Form der Duden als Standard führt,
- * ist nicht geprüft.
- */
-export const duPraeteritumOffen = (v: VerbEintrag): boolean => v.praet === "las" || v.praet === "wuchs";
-
 /**
  * Präteritum einer Person, aus `praet` (1. und 3. Person Singular) nach Regel; Varianten mit |. Schwach (endet auf
  * -e): du strickte-st, wir strickte-n. Stark: du sang-st, wir sang-en; Stamm auf d, t: du fand-est, ihr fand-et;
- * Stamm auf s, ß, z, x: du goss-est; auf sch: du wusch-st. Bei trennbaren Verben ohne den trennbaren Teil.
+ * Stamm auf s, ß, z, x: du goss-est, auch du goss-t; auf sch nur du wusch-st. Bei trennbaren Verben ohne den trennbaren Teil.
  */
 export function praeteritum(v: VerbEintrag, p: Person, n: Numerus): string {
   const liste = v.extra?.["praeteritum"];
@@ -110,10 +102,9 @@ export function praeteritum(v: VerbEintrag, p: Person, n: Numerus): string {
   if (n === "pl") return p === 2 ? x + (dt ? "et" : "t") : `${x}en`;
   // Nach d, t: „-est“, daneben auch „-st“ (du fandest|fandst, du standest|standst; Duden)
   if (dt) return `${x}est|${x}st`;
-  // Nach sch nur „-st“ (du wuschst; Duden). Nach s, ß, z, x „-est“ (du gossest, du saßest, du schmolzest; Duden),
-  // die Kurzform nur, wo sie belegt ist.
-  if (!/(s|ß|z|x)$/.test(x)) return `${x}st`;
-  return AUCH_KURZ.includes(x) ? `${x}est|${x}t` : `${x}est`;
+  // Nach s, ß, z, x: „-est“, daneben auch „-t“ (du lasest|last, du gossest|gosst). Nach sch nur „-st“ (du wuschst).
+  // Geprüft an den Konjugationstabellen von DWDS (lesen, wachsen, essen, gießen, sitzen, schmelzen, waschen).
+  return /(s|ß|z|x)$/.test(x) ? `${x}est|${x}t` : `${x}st`;
 }
 
 /** Die erlaubten Hilfsverben des Perfekts (haben, sein, beide). „schwankt“: keins, der Bauplan meidet das Verb. */

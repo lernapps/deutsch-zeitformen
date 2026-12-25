@@ -23,7 +23,6 @@ import {
 import {
   gefuege,
   hilfsverbe,
-  duPraeteritumOffen,
   inZeitform,
   mitZeitangabe,
   type Platz,
@@ -179,12 +178,6 @@ const subjektKern = (satz: Satz): string => {
   const pron = ws.find((w) => w?.wortart === "pronomen");
   return pron ? `p:${pron.text.toLowerCase()}` : "";
 };
-/** Ein „du“-Satz mit einem Verb, dessen Präteritum mit „du“ nicht verlangt wird. */
-const duOffen = (satz: Satz, lex: Lexikon, teil = 0): boolean => {
-  const { p, n } = personVon(satz, teil);
-  const v = verbVon(satz, lex, teil);
-  return p === 2 && n === "sg" && !!v && duPraeteritumOffen(v);
-};
 /** Die Wörter des Prädikats eines Teilsatzes (finites Verb und Rest). */
 const praedikatWoerter = (satz: Satz, teil: number, verb: string) =>
   satz.woerter.filter(
@@ -268,13 +261,10 @@ export function generate(seed: number, d: Props): Task {
   // Vermutung: Futur I nur mit einem Verb des Zustands oder der Dauer (schlafen, warten) und „jetzt“ davor, Futur II
   // mit einem Zustandswechsel; Subjekt immer ein Nomen (keine Vermutung über „ich“).
   const vermutungsPlan = zeitform === "futur1" ? "zeit-dauer" : "zeit-zustand";
-  let basis =
+  const basis =
     istVermutung && d.bauplaene.some((p) => p.id === vermutungsPlan)
       ? satzAusPlan(seed, d, lex, [vermutungsPlan])
       : satzAusPlan(seed, d, lex);
-  // „du lasest“ oder „du last“: Wo das Präteritum gefragt sein kann, ein anderer Satz.
-  if (d.modus === "zeitform" && d.eingabe !== "zeitform" && d.zeitformen.includes("praeteritum"))
-    for (let k = 1; k < 50 && duOffen(basis, lex); k++) basis = satzAusPlan(seed + k * 6841, d, lex);
   let satz = inZeitform(basis, zeitform, lex);
   let angabe: Zeitangabe | undefined;
   if (istVermutung) {
@@ -553,10 +543,7 @@ function baueGefuege(seed: number, d: Props, lex: Lexikon) {
 
 function generateGefuege(seed: number, d: Props): Task {
   const lex = lexZeit(d);
-  let gefuegt = baueGefuege(seed, d, lex);
-  for (let k = 1; k < 50 && gefuegt.nebenZ === "praeteritum" && duOffen(gefuegt.satz, lex, 1); k++)
-    gefuegt = baueGefuege(seed + k * 6841, d, lex);
-  const { satz, konj, hauptZ, nebenZ } = gefuegt;
+  const { satz, konj, hauptZ, nebenZ } = baueGefuege(seed, d, lex);
   const verb = verbVon(satz, lex, 1);
   if (!verb) throw new Error("Zeitstrahl: Verb fehlt");
   const pw = praedikatWoerter(satz, 1, verb.id);

@@ -86,9 +86,8 @@ Komponenten in `src/components/` (Logik in `<Name>.ts`, Test in `<Name>.test.ts`
   eine vertretbare Lösung: neben einem „dann“-Satz kein Perfekt, und ein Satz „vor dem Jetzt“ beginnt mit „Da“; die
   Vermutung im Futur II steht mit einer Zeitangabe der Vergangenheit („Gestern wird er wohl …“).
   Vermutungsseiten mischen „wohl/sicher“ auch in echte Zukunftssätze; Futur I als Vermutung steht mit „jetzt/gerade“.
-- **„du“ im Präteritum**: verlangt nur, was der Duden führt (du wuschst, du aßest oder aßt, du gossest, du saßest,
-  du schmolzest). Bei lesen und wachsen ist das nicht geprüft: Sie werden mit „du“ im Präteritum nie gefragt
-  (`duPraeteritumOffen`).
+- **„du“ im Präteritum**: nach s, ß, z gelten beide Formen (du lasest oder last, du gossest oder gosst), nach sch
+  nur „-st“ (du wuschst). Neue starke Verben an den DWDS-Konjugationstabellen prüfen (dwds.de/lemma/flexion/…).
 - **Stammformen** (`Verbtabelle`): `modus: luecke` (eine Spalte aus `luecken` fehlt; `spalten`: inf, praet, partizip2,
   hilfsverb), `sortieren` (stark oder schwach; nie gemischte Verben), `konjugieren` (`zeitformen`: Spalten, die letzte
   mit drei Lücken). Props nur `verben`, `texte`. `ohne`: Verben, die nie gefragt werden: überall `[erschrecken]`
