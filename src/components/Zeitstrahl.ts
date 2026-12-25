@@ -23,6 +23,7 @@ import {
 import {
   gefuege,
   hilfsverbe,
+  duPraeteritumOffen,
   inZeitform,
   mitZeitangabe,
   type Platz,
@@ -47,6 +48,8 @@ export const TABELLE: Record<Platz, Zeitform[]> = {
 export const REIHE: Platz[] = ["vorvergangen", "vergangen", "jetzt", "vorzukunft", "zukunft"];
 /** Vermutung: Futur I mit „wohl“ liegt im Jetzt, Futur II mit „wohl“ vor dem Jetzt. */
 const VERMUTUNG: Partial<Record<Zeitform, Platz>> = { futur1: "jetzt", futur2: "vergangen" };
+/** Vor dem Jetzt neben einem „dann“-Satz: „da“ legt den Satz auf „dann“, also sicher nicht davor. */
+const DA: Zeitangabe = { id: "da", text: "da", woerter: ["adverb"], platz: "vergangen" };
 const TEXTSORTE: Record<string, Zeitform> = { geschichte: "praeteritum", gespraech: "perfekt" };
 
 export interface Props extends Daten {
@@ -176,6 +179,12 @@ const subjektKern = (satz: Satz): string => {
   const pron = ws.find((w) => w?.wortart === "pronomen");
   return pron ? `p:${pron.text.toLowerCase()}` : "";
 };
+/** Ein „du“-Satz mit einem Verb, dessen Präteritum mit „du“ nicht verlangt wird. */
+const duOffen = (satz: Satz, lex: Lexikon, teil = 0): boolean => {
+  const { p, n } = personVon(satz, teil);
+  const v = verbVon(satz, lex, teil);
+  return p === 2 && n === "sg" && !!v && duPraeteritumOffen(v);
+};
 /** Die Wörter des Prädikats eines Teilsatzes (finites Verb und Rest). */
 const praedikatWoerter = (satz: Satz, teil: number, verb: string) =>
   satz.woerter.filter(
@@ -245,7 +254,10 @@ export function generate(seed: number, d: Props): Task {
     zeitform = passend[0] ?? TABELLE[platz]?.[0] ?? "praesens";
     if (d.textsorte && platz === "vergangen") zeitform = TEXTSORTE[d.textsorte] ?? zeitform;
   } else {
-    const moeglich = (d.zeitformen as Zeitform[]).filter((x) => plaetzeFuer(x, offen, vermutung).length > 0);
+    // Neben einem „dann“-Satz im Präteritum kein Perfekt: ob das Geschehen vor „dann“ war, bliebe offen.
+    const moeglich = (d.zeitformen as Zeitform[]).filter(
+      (x) => plaetzeFuer(x, offen, vermutung).length > 0 && !(bezug === "vergangen" && x === "perfekt"),
+    );
     // Die neue Zeitform des Kapitels (Plusquamperfekt, Futur II) kommt öfter dran.
     const neu = moeglich.filter((x) => x === "plusquamperfekt" || x === "futur2");
     zeitform = neu.length > 0 && z.zahl() < 0.4 ? z.wahl(neu) : z.wahl(moeglich);
@@ -256,20 +268,23 @@ export function generate(seed: number, d: Props): Task {
   // Vermutung: Futur I nur mit einem Verb des Zustands oder der Dauer (schlafen, warten) und „jetzt“ davor, Futur II
   // mit einem Zustandswechsel; Subjekt immer ein Nomen (keine Vermutung über „ich“).
   const vermutungsPlan = zeitform === "futur1" ? "zeit-dauer" : "zeit-zustand";
-  const basis =
+  let basis =
     istVermutung && d.bauplaene.some((p) => p.id === vermutungsPlan)
       ? satzAusPlan(seed, d, lex, [vermutungsPlan])
       : satzAusPlan(seed, d, lex);
+  // „du lasest“ oder „du last“: Wo das Präteritum gefragt sein kann, ein anderer Satz.
+  if (d.modus === "zeitform" && d.eingabe !== "zeitform" && d.zeitformen.includes("praeteritum"))
+    for (let k = 1; k < 50 && duOffen(basis, lex); k++) basis = satzAusPlan(seed + k * 6841, d, lex);
   let satz = inZeitform(basis, zeitform, lex);
   let angabe: Zeitangabe | undefined;
   if (istVermutung) {
-    // Futur II als Vermutung mit „schon“ (wohl schon, sicher schon), Futur I ohne.
-    const signale = angabenFuer(d, "jetzt", { signal: true });
-    const passend = signale.filter((a) => a.text.includes("schon") === (zeitform === "futur2"));
-    angabe = z.wahl(passend.length > 0 ? passend : signale);
-    // Futur I als Vermutung braucht eine Zeitangabe des Jetzt (jetzt, gerade), sonst wäre es Zukunft.
-    const jetztListe = angabenFuer(d, "jetzt");
-    if (zeitform === "futur1" && jetztListe.length > 0) satz = mitZeitangabe(satz, z.wahl(jetztListe));
+    angabe = z.wahl(angabenFuer(d, "jetzt", { signal: true }));
+    // Die Vermutung braucht eine Zeitangabe: Futur I eine des Jetzt (sonst wäre es Zukunft), Futur II eine der
+    // Vergangenheit (sonst ließe es sich auch als „vor dem Dann (später)“ lesen).
+    const zeiten = angabenFuer(d, zeitform === "futur1" ? "jetzt" : "vergangen");
+    if (zeiten.length > 0) satz = mitZeitangabe(satz, z.wahl(zeiten));
+  } else if (d.modus === "platz" && bezug === "vergangen" && platz === "vergangen") {
+    angabe = DA;
   } else {
     const liste = angabenFuer(d, platz);
     // Ohne Zeitangabe nur, wo die Zeitform allein den Platz zeigt (Präteritum, Perfekt, Futur I ohne Präsens).
@@ -285,7 +300,7 @@ export function generate(seed: number, d: Props): Task {
   if (angabe) satz = mitZeitangabe(satz, angabe);
   // Gegenbeispiel zur Vermutung: Zukunft mit Zeitangabe und Signalwort („Morgen wird es sicher regnen“) bleibt Zukunft.
   if (vermutung && !istVermutung && zeitform === "futur1" && platz === "zukunft" && z.zahl() < 0.5) {
-    const signale = angabenFuer(d, "jetzt", { signal: true }).filter((a) => !a.text.includes("schon"));
+    const signale = angabenFuer(d, "jetzt", { signal: true });
     if (signale.length > 0) satz = mitZeitangabe(satz, z.wahl(signale));
   }
   // Pfeil „dann“
@@ -301,7 +316,11 @@ export function generate(seed: number, d: Props): Task {
   } else if (bezug === "zukunft") {
     // Der Pfeil „dann“ steht immer bei einem Zeitpunkt der Zukunft. Futur II: der Zeitpunkt aus „bis …“. Zukunft mit
     // Zeitangabe: genau diese Zeitangabe (das Geschehen ist bei „dann“). Sonst ein Zeitpunkt, der den Satz nicht betrifft.
-    const namen = d.zeitangaben.filter((a) => a.platz === "vorzukunft").map((a) => a.text.replace(/^bis (zum )?/, ""));
+    // Kein Name, der im Satz schon für eine andere Zeit steht („Letzten Sommer …“ neben „dann (Sommer)“).
+    const namen = d.zeitangaben
+      .filter((a) => a.platz === "vorzukunft")
+      .map((a) => a.text.replace(/^bis (zum )?/, ""))
+      .filter((name) => !satz.text.includes(name));
     dannName =
       !istVermutung && angabe?.platz === "vorzukunft"
         ? angabe.text.replace(/^bis (zum )?/, "")
@@ -534,7 +553,10 @@ function baueGefuege(seed: number, d: Props, lex: Lexikon) {
 
 function generateGefuege(seed: number, d: Props): Task {
   const lex = lexZeit(d);
-  const { satz, konj, hauptZ, nebenZ } = baueGefuege(seed, d, lex);
+  let gefuegt = baueGefuege(seed, d, lex);
+  for (let k = 1; k < 50 && gefuegt.nebenZ === "praeteritum" && duOffen(gefuegt.satz, lex, 1); k++)
+    gefuegt = baueGefuege(seed + k * 6841, d, lex);
+  const { satz, konj, hauptZ, nebenZ } = gefuegt;
   const verb = verbVon(satz, lex, 1);
   if (!verb) throw new Error("Zeitstrahl: Verb fehlt");
   const pw = praedikatWoerter(satz, 1, verb.id);

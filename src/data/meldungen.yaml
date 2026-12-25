@@ -32,7 +32,8 @@
 - { id: pfeil.jetzt, text: jetzt }
 - { id: pfeil.dann, text: dann }
 - { id: pfeil.hier.jetzt, text: "hier steht der Pfeil jetzt" }
-- { id: pfeil.hier.dann, text: "hier steht der Pfeil dann" }
+- { id: pfeil.vor.dann, text: "endet beim Pfeil dann" }
+- { id: pfeil.nach.dann, text: "beginnt beim Pfeil dann" }
 - { id: band.immer, text: "immer: gilt zu jeder Zeit" }
 - { id: dann.satz, text: "Der Pfeil „dann“ zeigt auf diesen Satz" }
 - { id: dann.name, text: "Der Pfeil „dann“ zeigt auf" }
@@ -296,7 +297,7 @@
   }
 - {
     id: verbtabelle.grund.endung.praeteritum.2.sg,
-    text: "Bei „du“ hängt im Präteritum „-st“ an: du spieltest, du sangst. Nach d, t, s, ß, z, x, sch darf ein „e“ davor stehen: du fandest, du lasest.",
+    text: "Bei „du“ hängt im Präteritum „-st“ an: du spieltest, du sangst. Nach d, t, s, ß, z darf ein „e“ davor stehen: du fandest, du aßest. Nach sch nicht: du wuschst.",
   }
 - {
     id: verbtabelle.grund.endung.praeteritum.3.sg,

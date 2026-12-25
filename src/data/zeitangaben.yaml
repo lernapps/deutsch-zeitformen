@@ -33,6 +33,3 @@
   }
 - { id: wohl, text: wohl, woerter: [adverb], platz: jetzt, signal: true }
 - { id: sicher, text: sicher, woerter: [adverb], platz: jetzt, signal: true }
-# Für Vermutungen im Futur II: „schon“ zeigt, dass es jetzt schon geschehen ist (nicht bis zu einem Zeitpunkt später).
-- { id: wohl-schon, text: wohl schon, woerter: [adverb, adverb], platz: jetzt, signal: true }
-- { id: sicher-schon, text: sicher schon, woerter: [adverb, adverb], platz: jetzt, signal: true }

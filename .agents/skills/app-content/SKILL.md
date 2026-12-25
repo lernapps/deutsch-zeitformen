@@ -82,7 +82,13 @@ Komponenten in `src/components/` (Logik in `<Name>.ts`, Test in `<Name>.test.ts`
   vorher, gleichzeitig, nachher. Der Auftrag zitiert beide Teile als Hauptsätze.
 - **Pfeil „dann“**: in der Vergangenheit ein Satz vom selben Subjekt; in der Zukunft immer ein Name (bei Futur II der
   Zeitpunkt aus „bis …“, bei Futur I und Präsens die Zeitangabe des Satzes selbst, sonst ein beliebiger Zeitpunkt).
+  Der Pfeil steht auf der Grenze: links davon „vor dem Dann“, rechts davon der nächste Platz. Jede Aufgabe hat genau
+  eine vertretbare Lösung: neben einem „dann“-Satz kein Perfekt, und ein Satz „vor dem Jetzt“ beginnt mit „Da“; die
+  Vermutung im Futur II steht mit einer Zeitangabe der Vergangenheit („Gestern wird er wohl …“).
   Vermutungsseiten mischen „wohl/sicher“ auch in echte Zukunftssätze; Futur I als Vermutung steht mit „jetzt/gerade“.
+- **„du“ im Präteritum**: verlangt nur, was der Duden führt (du wuschst, du aßest oder aßt, du gossest, du saßest,
+  du schmolzest). Bei lesen und wachsen ist das nicht geprüft: Sie werden mit „du“ im Präteritum nie gefragt
+  (`duPraeteritumOffen`).
 - **Stammformen** (`Verbtabelle`): `modus: luecke` (eine Spalte aus `luecken` fehlt; `spalten`: inf, praet, partizip2,
   hilfsverb), `sortieren` (stark oder schwach; nie gemischte Verben), `konjugieren` (`zeitformen`: Spalten, die letzte
   mit drei Lücken). Props nur `verben`, `texte`. `ohne`: Verben, die nie gefragt werden: überall `[erschrecken]`

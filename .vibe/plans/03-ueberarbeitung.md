@@ -151,16 +151,17 @@ page, which a link. -->
       as it says. Commit.
 - [x] (skipped: Selbsteinschätzung nutzt nur die unveränderten Komponenten-Aufgaben) Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: guck Dir die PRs an und merge, wenn es für Dich schlüssig ist
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Eintrag unverändert (Schuljahre, Zusammenfassung)) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Plan kommt mit dem Folge-PR nach main; nie selbst auf main pushen) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: entry unchanged) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
@@ -172,12 +173,12 @@ page, which a link. -->
 
 ### Phases reached
 
-Code fertig; Recherche und Plan bestätigt, PR #8 offen. Lern-, Fach- und Fable-Prüfung, danach Nachprüfung der geänderten Seiten.
+Alle vier. Recherche und Plan bestätigt, PR #8 gemergt und veröffentlicht (Adresse geprüft). Lern-, Fach- und Fable-Prüfung, danach Nachprüfung der geänderten Seiten. Folge-PR: drei Bewertungsfehler in den Komponenten behoben, mit Tests.
 
 ### Creator turns after the plan
 
-0 (Checkpoints beantwortet der Orchestrator: ein Ja, ein Hinweis zu Checkpoints).
+0 (Checkpoints beantwortet der Orchestrator: ein Ja, ein Hinweis zu Checkpoints, ein Folgeauftrag).
 
 ### Where I had to guess
 
-Komponentenfunde nur gemeldet, nicht behoben (Auftrag). Branch `ueberarbeitung` statt `increment/…` (Auftrag). Kein Musterseiten-Zwischenstopp (Orchestrator).
+Komponentenfunde zuerst nur gemeldet (Auftrag), drei davon im Folge-PR behoben (neuer Auftrag). Für lesen und wachsen war keine Duden-Seite lesbar: mit „du“ im Präteritum nie gefragt. Gelöst durch „Da …“ (vor dem Jetzt neben dem „dann“-Satz), „Gestern wird … wohl“ (Vermutung im Futur II) und den Pfeil „dann“ auf der Grenze zweier Kästen (guess). Branch `ueberarbeitung` statt `increment/…` (Auftrag). Kein Musterseiten-Zwischenstopp (Orchestrator).
