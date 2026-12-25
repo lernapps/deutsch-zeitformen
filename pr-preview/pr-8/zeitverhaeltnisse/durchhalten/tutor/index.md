@@ -49,22 +49,22 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Eine Zeitform durchhalten“
 
-Eine Geschichte im Präteritum rutscht ins Präsens: die Stellen finden und berichtigen.
+Eine Geschichte im Präteritum: Welche Verben müssen sich ändern, welche dürfen aus der Reihe tanzen?
 
 Zwei Sätze kannst du verbinden. In einem ganzen Text, etwa in der Nachricht an den Hausmeister, müssen aber
 alle Sätze zusammenpassen, sonst versteht niemand, was wann war.
 
-### Ein Satz tanzt aus der Reihe
+### Zwei Verben tanzen aus der Reihe
 
-„Gestern ging Lena zum See. Dort traf sie Jonas. Er springt ins Wasser. Lena lachte.“
+„Gestern fand Lena einen Schlüssel. Jemand verlor ihn vorher. Sie hebt ihn auf. Er liegt noch heute in ihrer Schublade.“
 
 - Aufgabe `welcher-satz` (unten)
 
 ### Bleib in der Zeitform, außer mit Grund
 
-Eine Geschichte im Präteritum bleibt im Präteritum. Dafür gibt es drei Gründe, abzuweichen. Was **vorher** war, rückt einen Platz nach links ins
+Eine Geschichte im Präteritum bleibt im Präteritum. Nur aus drei Gründen darf ein Satz abweichen. Was **vorher** war, rückt einen Platz nach links ins
 **Plusquamperfekt**: „Gestern fand Lena einen Schlüssel. Jemand hatte ihn vorher verloren.“ Was **jetzt noch gilt**,
-steht im **Präsens**: „Die Schule hat heute noch dasselbe Tor.“ Und **wörtliche Rede** bleibt, wie sie gesagt wurde:
+steht im **Präsens**: „Er liegt noch heute in ihrer Schublade.“ Und **wörtliche Rede** bleibt, wie sie gesagt wurde:
 Ali rief: „Ich sehe ihn!“ So prüfst du einen Text: Such in jedem Satz das Verb und frag, ob es Präteritum ist. Wenn nicht,
 brauchst du einen dieser Gründe.
 
@@ -88,14 +88,15 @@ Du kennst alle sechs Zeitformen, ihre Plätze und wie sie zusammenpassen. Leg de
 
 ### Aufgabe welcher-satz
 
-- Aufgabe: Lies: „Gestern fand Lena den Schlüssel. Jemand verlor ihn vorher. Er glänzt noch heute.“ Welches Verb muss sich ändern?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Welche Verben musst du ändern?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „verlor“ wird zu „hatte verloren“. – Das Verlieren war vor dem Finden: ein Platz weiter links.
-  - ✗ „glänzt“ wird zu „glänzte“. – „noch heute“ zeigt: Das gilt jetzt, also bleibt das Präsens.
-  - ✗ „fand“ wird zu „hat gefunden“. – „fand“ passt zur Geschichte im Präteritum.
-- Lösung: „verlor“ wird zu „hatte verloren“.
-- Erklärung: Nur ein Verb steht am falschen Platz.
+  - ✓ „verlor“ – Das Verlieren war vor dem Finden: hatte verloren.
+  - ✗ „fand“ – „fand“ passt zur Geschichte im Präteritum.
+  - ✓ „hebt“ – „hebt“ ist Präsens, das Aufheben ist aber vorbei: hob.
+  - ✗ „liegt“ – „noch heute“ zeigt: Das gilt jetzt, also bleibt das Präsens.
+- Lösung: „verlor“; „hebt“
+- Erklärung: Ein Verb darf aus der Reihe tanzen, wenn es dafür einen Grund gibt.
 - Link: [../?via=tutor#welcher-satz](../?via=tutor#welcher-satz)
 
 ### Aufgabe geschichte-pruefen

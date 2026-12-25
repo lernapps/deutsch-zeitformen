@@ -274,7 +274,7 @@ Du kannst jetzt erzählen. Im nächsten Kapitel kommt die Form, mit der man im G
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) „trifft“, „läuft“, „fällt“ und „steht“ werden zu „traf“, „lief“, „fiel“ und „stand“. Quelle: [/jetzt-und-vorher/erzaehlen/#regel](../../../jetzt-und-vorher/erzaehlen/#regel)
+  - P1 (Inhalt) „trifft“, „läuft“, „fällt“ und „steht“ werden zu „traf“ (oder „trafen“), „lief“, „fiel“ und „stand“. Quelle: [/jetzt-und-vorher/erzaehlen/#regel](../../../jetzt-und-vorher/erzaehlen/#regel)
   - P2 (Inhalt) „ruft“ wird zu „rief“, aber „Alles gut?“ bleibt in Anführungszeichen so. Quelle: [/jetzt-und-vorher/erzaehlen/#regel](../../../jetzt-und-vorher/erzaehlen/#regel)
   - P3 (Inhalt) „Unsere Schule macht jedes Jahr ein Sportfest.“ bleibt im Präsens, weil es immer wieder gilt. Quelle: [/jetzt-und-vorher/gebrauch/#regel](../../../jetzt-und-vorher/gebrauch/#regel)
 - Musterantwort: Um neun Uhr traf sich die Klasse am Sportplatz. Ben lief los und fiel hin. Die Trainerin rief: „Alles gut?“ Ben stand auf und lief weiter. Unsere Schule macht jedes Jahr ein Sportfest.

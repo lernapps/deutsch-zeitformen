@@ -51,8 +51,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Was vorher geschah, steht einen Platz weiter links: Präteritum mit Plusquamperfekt, Präsens mit Perfekt.
 
-Du liest die Reihenfolge am Wort ab. Erzählst du selbst, muss auch die Zeitform passen, sonst weiß dein Freund
-nicht, ob du erst geputzt oder erst gefrühstückt hast.
+Du liest die Reihenfolge am Wort ab. Erzählst du selbst, was nacheinander passiert ist, fällt eine falsche
+Zeitform sofort auf, vor allem, wenn du schreibst.
 
 ### Klingt seltsam
 
@@ -60,10 +60,10 @@ nicht, ob du erst geputzt oder erst gefrühstückt hast.
 
 ### Einen Platz weiter links
 
-Warum klingt nur „Nachdem ich gegessen hatte, …“ gut? Weil das Essen vor dem Putzen war und auf dem Strahl **einen Platz
+Richtig ist: „Nachdem ich gegessen hatte, putzte ich die Zähne.“ Warum? Weil das Essen vor dem Putzen war und auf dem Strahl **einen Platz
 weiter links** steht. Erzählt der Hauptsatz im **Präteritum**, steht das Frühere im **Plusquamperfekt**.
-Steht der Hauptsatz im **Präsens**, steht es im **Perfekt**: „Nachdem ich gegessen habe, putze ich die
-Zähne.“ Läuft beides **gleichzeitig** (während, als) oder heißt es **bevor**, stehen beide Teile in
+Ein **Perfekt** im Hauptsatz zählt wie das Präteritum: „Nachdem ich gegessen hatte, habe ich die Zähne geputzt.“ Steht der Hauptsatz im **Präsens**, steht es im **Perfekt**: „Nachdem ich gegessen habe, putze ich die
+Zähne.“ Läuft beides **gleichzeitig** (während, als) oder heißt es **bevor**, stehen beide Teile meist in
 **derselben** Zeitform. Nach „als“ darf auch das Plusquamperfekt stehen, wenn das eine schon fertig war.
 Im Nebensatz steht die Personalform ganz am Ende: „nachdem er **gegessen hatte**“.
 
@@ -83,14 +83,14 @@ Jetzt passen deine Zeitformen zueinander. Auf der letzten Seite hältst du sie i
 
 ### Aufgabe nachdem-ass
 
-- Aufgabe: Mia erzählt ihren Morgen. Welcher Satz ist richtig gebaut?
+- Aufgabe: Mia schreibt: „Nachdem ich aß, putzte ich die Zähne.“ Was stört?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Nachdem ich gegessen hatte, putzte ich die Zähne.“ – Das Essen war vorher: ein Platz weiter links.
-  - ✗ „Nachdem ich aß, putzte ich die Zähne.“ – Beides steht im Präteritum, als wäre es gleichzeitig.
-  - ✗ „Nachdem ich gegessen habe, putzte ich die Zähne.“ – „habe gegessen“ ist Perfekt, „putzte“ Präteritum. Die beiden passen nicht.
-- Lösung: „Nachdem ich gegessen hatte, putzte ich die Zähne.“
-- Erklärung: Zum Präteritum gehört für das Frühere das Plusquamperfekt.
+  - ✓ Beide Verben stehen gleich da, als liefe beides zugleich. Das Essen war aber vorher. – Für das Frühere braucht es eine Form einen Platz weiter links.
+  - ✗ „nachdem“ passt nicht zum Essen, man müsste „während“ sagen. – Erst essen, dann putzen: „nachdem“ passt.
+  - ✗ „putzte“ müsste „putze“ heißen, weil Mia von sich spricht. – „ich putzte“ ist richtig gebildet.
+- Lösung: Beide Verben stehen gleich da, als liefe beides zugleich. Das Essen war aber vorher.
+- Erklärung: Das Frühere muss man an der Zeitform erkennen.
 - Link: [../?via=tutor#nachdem-ass](../?via=tutor#nachdem-ass)
 
 ### Aufgabe paare

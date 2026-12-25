@@ -65,7 +65,7 @@ Lies laut: „**ich singe**, er **singt**.“ Und: „**ich sang**, er **sang**.
 Darum ist das Präteritum leichter als gedacht: „ich“ und „er, sie, es“ tragen keine Endung (ich sang, sie
 sang; ich spielte, sie spielte). Die anderen Personen bekommen Endungen fast wie im Präsens, die Tabelle
 zeigt sie. Endet der Stamm auf d oder t, kommt bei „ihr“ ein „e“ dazu (ihr fandet). Bei „du“ geht beides
-(du fandest, du fandst), ebenso nach s, ß, z, x oder sch (du lasest, du last). Nach anderen Lauten nicht:
+(du fandest, du fandst), ebenso nach s, ß, z oder x (du lasest, du last). Nach anderen Lauten nicht:
 du sangst. Im Präsens ändern viele starke Verben bei „du“ und „er“ den Vokal: du gibst, du siehst, er
 wäscht. Bei „ich“ und im Plural bleibt er.
 
@@ -108,10 +108,10 @@ Du kannst beide Zeitformen in allen Personen bilden. Auf der nächsten Seite kan
 
 ### Aufgabe endungen
 
-- Aufgabe: Welche Präteritumform von „finden“ gehört zu welcher Person?
+- Aufgabe: Welche Präteritumform von „spielen“ gehört zu welcher Person?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: du – fandest; ihr – fandet; wir – fanden
-- Erklärung: Du fandest (auch: du fandst), ihr fandet, wir fanden. Nach d kommt bei „ihr“ ein „e“ dazu.
+- Lösung: du – spieltest; ihr – spieltet; wir – spielten
+- Erklärung: Du spieltest, ihr spieltet, wir spielten. „spielst“ ist Präsens.
 - Link: [../?via=tutor#endungen](../?via=tutor#endungen)
 
 ### Aufgabe tabelle-praesens

@@ -56,14 +56,13 @@ einer Spielregel. Liest du die Reihenfolge falsch, rührst du die Eier ein, bevo
 
 ### Ein Zettel aus der Küche
 
-„Ich gieße die Eier in die Schüssel, **nachdem** ich das Mehl gesiebt habe.“
+„Ich gebe die Eier in die Schüssel, **nachdem** ich das Mehl gesiebt habe.“
 
 - Aufgabe `kuehlschrank` (unten)
 
 ### Wörter und Zeitformen zeigen die Reihenfolge
 
-Der Teil „nachdem ich das Mehl gesiebt habe“ kann nicht allein stehen, er ist ein **Nebensatz**. Sein erstes
-Wort zeigt das **Zeitverhältnis**, wie die beiden Geschehen zueinander stehen. Nach **nachdem** kommt, was
+Der Teil „nachdem ich das Mehl gesiebt habe“ kann nicht allein stehen, er ist ein **Nebensatz**. „Ich gebe die Eier in die Schüssel“ dagegen kann allein stehen, das ist der **Hauptsatz**. Das erste Wort des Nebensatzes zeigt das **Zeitverhältnis**, wie die beiden Geschehen zueinander stehen. Nach **nachdem** kommt, was
 **vorher** war. Nach **bevor** kommt, was **nachher** kommt. Nach **während** und **als** kommt, was
 **gleichzeitig** läuft; „als“ nimmt man für ein einmaliges Geschehen in der Vergangenheit. Eine Ausnahme: Steht nach „als“ das Plusquamperfekt, war es schon vorher fertig: „Als er gegessen hatte, ging er.“ Das Plusquamperfekt zeigt auch
 ohne solches Wort, was vorher war: „Er ging. Er hatte gegessen.“
@@ -88,7 +87,7 @@ Du kannst zwei Geschehen ordnen. Auf der nächsten Seite wählst du dafür die p
 
 ### Aufgabe kuehlschrank
 
-- Aufgabe: Das Gießen steht im Satz zuerst. Was passiert trotzdem zuerst?
+- Aufgabe: Das Eiergeben steht im Satz zuerst. Was passiert trotzdem zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Eier kommen in die Schüssel. – Die Reihenfolge im Satz ist nicht die in der Küche.
@@ -192,8 +191,8 @@ Du kannst zwei Geschehen ordnen. Auf der nächsten Seite wählst du dafür die p
 
 ### Aufgabe drei-geschehen
 
-- Aufgabe: „Nachdem der Igel aufgewacht war, frühstückte er. Danach putzte er die Zähne, bevor er losging.“ Ordne die Geschehen von früh nach spät.
+- Aufgabe: „Nachdem Ben aufgewacht war, frühstückte er. Danach putzte er die Zähne, bevor er losging.“ Ordne die Geschehen von früh nach spät.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Igel wachte auf., 2. Der Igel frühstückte., 3. Der Igel putzte die Zähne., 4. Der Igel ging los.
+- Lösung: 1. Ben wachte auf., 2. Ben frühstückte., 3. Ben putzte die Zähne., 4. Ben ging los.
 - Erklärung: Aufwachen, dann Frühstück, danach Zähneputzen. „bevor er losging“: Das Losgehen kommt zuletzt.
 - Link: [../?via=tutor#drei-geschehen](../?via=tutor#drei-geschehen)

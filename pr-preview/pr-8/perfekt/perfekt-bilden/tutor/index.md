@@ -56,13 +56,13 @@ Im letzten Kapitel stand alles, was vorbei ist, im Präteritum. Kommst du aber a
 
 ### Was hast du getan?
 
-Zwei Sätze aus einem Chat (ausgedacht):
+Aus einem Chat (ausgedacht): „Ich **habe** einen Hund.“ Und: „Ich **habe** einen Hund **gesehen**.“
 
 - Aufgabe `zwei-teile` (unten)
 
 ### Die zwei Teile des Perfekts
 
-„habe … geschossen“ ist das **Perfekt**. Der erste Teil ist ein **Hilfsverb**, „haben“ oder „sein“ im
+„habe … gesehen“ ist das **Perfekt**. Der erste Teil ist ein **Hilfsverb**, „haben“ oder „sein“ im
 Präsens, passend zur Person. Der zweite ist das **Partizip II**, das du schon kennst. Im Aussagesatz steht
 das Hilfsverb an zweiter Stelle und das Partizip II am Ende, so rahmt die Verbform den Satz ein. Auf dem
 Strahl liegt das Perfekt dort, wo auch das Präteritum liegt: vor dem Jetzt. Die Tabelle zeigt die Formen
@@ -97,7 +97,7 @@ Auf der nächsten Seite klärst du die wichtigste Frage beim Perfekt: „haben�
 
 ### Aufgabe zwei-teile
 
-- Aufgabe: „Ich habe einen Hund.“ und „Ich habe einen Hund gesehen.“ Wo ist „habe“ Teil einer Zeitform aus zwei Teilen?
+- Aufgabe: Wo ist „habe“ Teil einer Zeitform aus zwei Teilen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Im ersten Satz, denn dort steht „habe“ ganz allein. – Allein heißt „habe“: Der Hund gehört mir. Es ist Präsens.

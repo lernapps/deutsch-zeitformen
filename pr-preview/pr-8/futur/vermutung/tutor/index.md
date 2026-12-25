@@ -49,7 +49,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Futur für eine Vermutung“
 
-„Der Igel wird wohl schon schlafen“: Futur I und II mit „wohl“ oder „sicher“ drücken eine Vermutung aus.
+„Opa wird wohl schon schlafen“: Futur I und II mit „wohl“ oder „sicher“ drücken eine Vermutung aus.
 
 Bisher zeigte das Futur immer nach rechts. Schaust du aber abends auf die Uhr und sagst „Opa wird wohl schon
 schlafen“, redest du über jetzt. Wer das nicht merkt, ruft zur falschen Zeit an.
@@ -67,7 +67,9 @@ und „sicher“, oft mit „schon“. Mit Futur I vermutet man über **jetzt** 
 II über etwas, das **schon vorbei** ist: „Er wird wohl eingeschlafen sein.“ Trotzdem entscheidet auch die
 Zeitangabe: „Morgen wird es wohl regnen.“ spricht über später und ist trotzdem nur vermutet.
 
-**Merke: Frag zuerst, ob es um später geht oder ob jemand rät, was jetzt ist oder war.**
+„sicher“ kann auch eine Zusage sein: „Ich werde sicher kommen.“
+
+**Merke: Frag zweierlei: Wann ist es (jetzt, vorbei, später), und ist es geraten?**
 
 - **Signalwort**: Ein Wort, das dir einen Hinweis gibt. „wohl“ und „sicher“ zeigen beim Futur oft eine Vermutung an.
 
@@ -181,12 +183,12 @@ Du kennst alle sechs Zeitformen. Im letzten Kapitel legst du zwei Geschehen auf 
 - Aufgabe: Welche Sätze drücken eine Vermutung aus?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nächstes Jahr wird die Ente schwimmen lernen. – „nächstes Jahr“: Das spricht über später.
+  - ✗ Nächstes Jahr wird meine Schwester schwimmen lernen. – „nächstes Jahr“: Das spricht über später.
   - ✓ Der Opa wird wohl den Kuchen gegessen haben. – „wohl“ mit Futur II: eine Vermutung über etwas, das schon vorbei ist.
   - ✗ Ich verspreche dir: Bis Montag werde ich den Kuchen gebacken haben. – Ein Versprechen, kein Raten: Das ist echte Zukunft.
-  - ✓ Die Ente wird sicher schon zu Hause sein. – „sicher“ und „schon“: eine Vermutung über jetzt.
-- Lösung: Der Opa wird wohl den Kuchen gegessen haben.; Die Ente wird sicher schon zu Hause sein.
-- Erklärung: „wohl“ und „sicher“ zeigen oft eine Vermutung. Zeitangaben wie „nächstes Jahr“ oder „bis Montag“ zeigen echte Zukunft.
+  - ✓ Die Nachbarin wird sicher schon zu Hause sein. – „sicher“ und „schon“: eine Vermutung über jetzt.
+- Lösung: Der Opa wird wohl den Kuchen gegessen haben.; Die Nachbarin wird sicher schon zu Hause sein.
+- Erklärung: „wohl“ und „sicher“ zeigen oft, dass jemand rät. Ein Plan oder Versprechen ist kein Raten.
 - Link: [../?via=tutor#welche-vermutung](../?via=tutor#welche-vermutung)
 
 ### Aufgabe zukunft-oder-vermutung

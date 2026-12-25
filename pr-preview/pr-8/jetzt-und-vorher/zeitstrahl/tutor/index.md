@@ -61,8 +61,6 @@ Zwei Zettel (ausgedacht). Jonas schreibt: „Ich **füttere** den Hund.“ Mia s
 
 - Aufgabe `ohne-zeitangabe` (unten)
 
-- Aufgabe `strahl-einstieg` (unten)
-
 ### Ein Strahl für das Wann
 
 Damit du das Wann sehen kannst, hilft ein **Zeitstrahl**. Er läuft von links nach rechts, von früher nach
@@ -82,6 +80,8 @@ eine spätere Seite.
 - **Zeitangabe**: Ein Wort oder eine Wortgruppe, die sagt, wann etwas geschieht: „gestern“, „letzte Woche“.
 
 ### Übung
+
+- Aufgabe `strahl-einstieg` (unten)
 
 - Aufgabe `strahl-form` (unten)
 

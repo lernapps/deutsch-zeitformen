@@ -52,8 +52,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 Schwache Verben hängen „-te“ an, starke Verben wechseln den Vokal: das Präteritum bilden und sortieren.
 
 Du kannst ein Verb an die Person anpassen: ich spiele, du spielst. Verben passen sich auch an die Zeit an.
-Wenn jemand am Montag fragt, was du am Wochenende gemacht hast, oder wenn du es aufschreibst, brauchst du die
-Form für „vorbei“. Schau, was einem Kind dabei passiert.
+Willst du aufschreiben, was du am Wochenende gemacht hast, brauchst du die Form für „vorbei“. Schau, was einem Kind dabei passiert.
 
 ### Ein Wort klingt schief
 
@@ -64,8 +63,7 @@ Tildas kleiner Bruder erzählt (ausgedacht): „Gestern **spielte** ich im Hof, 
 ### Zwei Wege ins Präteritum
 
 Der Bruder hat eine Regel gelernt, die oft stimmt: „-te“ anhängen, und die Sache ist vorbei. So machen es
-die **schwachen Verben**, und der Vokal bleibt gleich: spielen, spielte; kochen, kochte; nach t heißt es
-„-ete“: warten, wartete. „singen“ gehört aber zu den **starken Verben**. Sie ändern den Vokal im Stamm, dem Teil ohne Endung, und
+die **schwachen Verben**, und der Vokal bleibt gleich: spielen, spielte; kochen, kochte; nach d oder t heißt es „-ete“: warten, wartete; reden, redete. „singen“ gehört aber zu den **starken Verben**. Sie ändern den Vokal im Stamm, dem Teil ohne Endung, und
 hängen kein „-te“ an: singen, sang; laufen, lief; fliegen, flog. Welches Verb welchen Weg geht, hörst du
 mit dem Satzpaar „Heute singt sie, gestern sang sie“. Ein paar Verben machen beides, man nennt sie gemischt, zum Beispiel bringen,
 brachte; denken, dachte; rennen, rannte. Die Form für „vorbei“, um die es hier geht, heißt **Präteritum**.

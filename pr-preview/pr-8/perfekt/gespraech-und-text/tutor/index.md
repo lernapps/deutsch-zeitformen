@@ -63,11 +63,11 @@ Satz A: „Ich bin gestern ins Kino gegangen!“ Satz B: „Gestern besuchte die
 ### Gleicher Platz, anderer Gebrauch
 
 Am Strahl ändert sich zwischen A und B nichts. Der Unterschied liegt darin, wo man die Form braucht. Im
-**Gespräch**, am Telefon oder in einer Sprachnachricht, erzählt man meist im **Perfekt**. In einem
+**Gespräch**, am Telefon oder in Nachrichten an Freunde, erzählt man meist im **Perfekt**. In einem
 **geschriebenen Text**, einer Geschichte oder einem Bericht, steht meist das **Präteritum**. Bei „sein“ und
 „haben“ nimmt man auch im Gespräch gern das Präteritum: „Ich war im Kino.“ „Ich hatte Glück.“
 
-**Merke: Gesprochen meist Perfekt, geschrieben meist Präteritum, „war“ und „hatte“ überall.**
+**Merke: Im Gespräch und an Freunde meist Perfekt, in Geschichten und Berichten meist Präteritum.**
 
 ### Übung
 
@@ -192,11 +192,12 @@ Du kennst jetzt alle Plätze links vom Jetzt. Im nächsten Kapitel geht es nach 
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ich ging gestern ins Kino. – Richtig gebaut, am Telefon aber seltener. Meist: Ich bin gestern ins Kino gegangen.
+  - ✓ Ich habe gestern lange geschlafen. – Im Gespräch erzählt man meist im Perfekt.
   - ✓ Ich war gestern krank. – Richtig. Bei „sein“ nimmt man auch im Gespräch gern das Präteritum.
   - ✓ Ich hatte gestern keine Zeit. – Richtig. Bei „haben“ nimmt man auch im Gespräch gern das Präteritum.
   - ✗ Gestern sah ich einen Igel. – Richtig gebaut, am Telefon aber seltener. Meist: Ich habe einen Igel gesehen.
-- Lösung: Ich war gestern krank.; Ich hatte gestern keine Zeit.
-- Erklärung: Im Gespräch meist Perfekt. Bei „sein“ und „haben“ auch gern das Präteritum: ich war, ich hatte.
+- Lösung: Ich habe gestern lange geschlafen.; Ich war gestern krank.; Ich hatte gestern keine Zeit.
+- Erklärung: Im Gespräch meist Perfekt. Bei „sein“ und „haben“ auch gern „war“ und „hatte“.
 - Link: [../?via=tutor#war-hatte](../?via=tutor#war-hatte)
 
 ### Aufgabe zweimal-erzaehlen
@@ -206,7 +207,7 @@ Du kennst jetzt alle Plätze links vom Jetzt. Im nächsten Kapitel geht es nach 
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) „bin gegangen“, „bin gesprungen“, „bin rausgekommen“ und „hat gefunden“ werden im Bericht zu „ging“, „sprang“, „kam heraus“ (oder „herausgekommen war“) und „fand“. Quelle: [/perfekt/gespraech-und-text/#regel](../../../perfekt/gespraech-und-text/#regel)
+  - P1 (Inhalt) „bin gegangen“, „bin gesprungen“, „bin rausgekommen“ und „hat gefunden“ werden im Bericht zu „ging“, „sprang“, „kam heraus“ (auch „herausgekommen war“ ist richtig, weil das vorher war) und „fand“. Quelle: [/perfekt/gespraech-und-text/#regel](../../../perfekt/gespraech-und-text/#regel)
   - P2 (Inhalt) Das Handtuch war vor dem Freibad schon gekauft: „hatte gekauft“ bleibt im Plusquamperfekt. Quelle: [/perfekt/plusquamperfekt/#regel](../../../perfekt/plusquamperfekt/#regel)
   - P3 (Inhalt) „war weg“ bleibt so: Das ist schon Präteritum. Quelle: [/perfekt/gespraech-und-text/#regel](../../../perfekt/gespraech-und-text/#regel)
   - P4 (Inhalt) Aus „ich“ wird „Noah“ oder „er“, weil du über ihn berichtest. Quelle: [/perfekt/gespraech-und-text/#regel](../../../perfekt/gespraech-und-text/#regel)
