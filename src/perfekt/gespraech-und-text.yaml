@@ -1,70 +1,72 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Erzählen im Gespräch und im Text
-description: "Gleicher Platz, anderer Gebrauch: Das Perfekt erzählt im Gespräch, das Präteritum im geschriebenen Text."
-competencies: [tempus-perfekt-plusquamperfekt]
+description: "Gleicher Platz, anderer Gebrauch: Das Perfekt erzählt im Gespräch, das Präteritum im geschriebenen
+  Text."
+competencies:
+  - tempus-perfekt-plusquamperfekt
 scope: |
-  Präteritum und Perfekt liegen am selben Platz, vor dem Jetzt; sie unterscheiden sich im Gebrauch, nicht im Platz.
-  Im Gespräch, am Telefon oder in einer Sprachnachricht erzählt man Vergangenes meist im Perfekt („Ich habe gestern
-  einen Igel gesehen“). In geschriebenen Texten, einer Geschichte, einem Märchen oder einem Bericht, steht meist das
-  Präteritum („Gestern sah ich einen Igel“). Bei „sein“ und „haben“ nimmt man auch im Gespräch gern das Präteritum (ich
-  war, ich hatte). Das Präteritum ist im Gespräch nicht falsch, klingt aber wie aus einem Buch. Bei der offenen
-  Aufgabe erzählt das Kind dasselbe Erlebnis zweimal. Gut ist: Die Sprachnachricht steht im Perfekt (passendes
-  Hilfsverb, Partizip II am Satzende; war und hatte sind erlaubt), der Bericht durchgehend im Präteritum, beide
-  erzählen dasselbe, die Formen passen zur Person.
+  Präteritum und Perfekt liegen am selben Platz; sie unterscheiden sich im Gebrauch. Im Gespräch meist Perfekt, im
+  geschriebenen Text meist Präteritum; „war“ und „hatte“ auch im Gespräch. Bei der offenen Aufgabe wird eine
+  Sprachnachricht zum Bericht. Gut ist: „bin gegangen, gesprungen, rausgekommen, hat gefunden“ werden zu „ging,
+  sprang, kam heraus, fand“; „hatte gekauft“ bleibt Plusquamperfekt, weil es vor dem Freibadbesuch war; „war weg“
+  bleibt. Die Ichform wird zu Noah (er).
 blocks:
+  - type: text
+    text: |
+      Du kennst drei Zeitformen für das, was vorbei ist. Perfekt und Präteritum liegen am selben Platz. Welche nimmst
+      du also, wenn du Oma anrufst, und welche, wenn du für die Zeitung schreibst?
   - type: section
     id: einstieg
-    title: Wie erzählst du?
+    title: Zwei Sätze über gestern
     blocks:
       - type: text
         text: |
-          Stell dir vor, du erzählst deiner Freundin von gestern. Sagst du eher „Ich ging ins Kino“ oder „Ich bin ins
-          Kino gegangen“? Beides liegt vor dem Jetzt. Aber es klingt verschieden.
+          Satz A: „Ich bin gestern ins Kino gegangen!“ Satz B: „Gestern besuchte die Klasse das Kino.“
       - type: single-choice
         id: freundin
-        text: Welcher Satz klingt wie ein Gespräch, wenn man einer Freundin von gestern erzählt?
+        text: Beide sind vorbei. Was verrät, dass A eher aus einer Sprachnachricht stammt?
         options:
-          - text: Ich ging ins Kino.
+          - text: "Der Platz: A liegt auf dem Strahl näher am Jetzt als B."
             correct: false
-            info: "Das ist nicht falsch, klingt aber wie aus einem Buch. Im Gespräch nimmt man meist das Perfekt."
-          - text: Ich bin ins Kino gegangen.
+            info: Beide Sätze liegen vor dem Jetzt, am selben Platz.
+          - text: Das Wort „gestern“, denn es steht sonst nur in Berichten.
+            correct: false
+            info: Beide Sätze haben „gestern“.
+          - text: "Die Zeitform: Im Gespräch erzählt man meist im Perfekt."
             correct: true
-            info: "Richtig. Im Gespräch erzählt man meist im Perfekt."
-        explanation: Im Gespräch erzählt man Vergangenes meist im Perfekt.
+            info: B steht im Präteritum, wie in einem geschriebenen Bericht.
+        explanation: Gleicher Platz, anderer Gebrauch.
   - type: section
     id: regel
     title: Gleicher Platz, anderer Gebrauch
     blocks:
       - type: text
         text: |
-          Präteritum und Perfekt liegen am selben Platz: vor dem Jetzt. Sie unterscheiden sich darin, wo man sie
-          braucht. Im **Gespräch** erzählt man meist im **Perfekt**: „Ich habe gestern einen Igel gesehen.“ In einem
-          **geschriebenen Text**, einer Geschichte oder einem Bericht, steht meist das **Präteritum**: „Gestern sah ich
-          einen Igel.“
+          Am Strahl ändert sich zwischen A und B nichts. Der Unterschied liegt darin, wo man die Form braucht. Im
+          **Gespräch**, am Telefon oder in Nachrichten an Freunde, erzählt man meist im **Perfekt**. In einem
+          **geschriebenen Text**, einer Geschichte oder einem Bericht, steht meist das **Präteritum**. Bei „sein“ und
+          „haben“ nimmt man auch im Gespräch gern das Präteritum: „Ich war im Kino.“ „Ich hatte Glück.“
 
-          Bei „sein“ und „haben“ nimmt man auch im Gespräch gern das Präteritum: „Ich war im Kino.“ „Ich hatte
-          Glück.“
+          **Merke: Im Gespräch und an Freunde meist Perfekt, in Geschichten und Berichten meist Präteritum.**
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: multiple-choice
+      - type: single-choice
         id: wo-perfekt
-        text: Wo erzählt man Vergangenes meist im Perfekt?
+        text: Du hast im Sportverein ein Spiel gewonnen. Welche beiden Sätze passen in die Sprachnachricht und ins
+          Vereinsheft?
         options:
-          - text: in einem Bericht für die Schülerzeitung
-            correct: false
-            info: "Ein geschriebener Bericht steht im Präteritum."
-          - text: in einem Telefongespräch
+          - text: "Nachricht: „Wir haben gewonnen!“ Heft: „Die Mannschaft gewann mit drei Toren.“"
             correct: true
-            info: "Im Gespräch erzählt man meist im Perfekt."
-          - text: in einem Märchenbuch
+            info: Gesprochen meist Perfekt, geschrieben meist Präteritum.
+          - text: "Nachricht: „Die Mannschaft gewann mit drei Toren.“ Heft: „Wir haben gewonnen!“"
             correct: false
-            info: "Märchen sind geschrieben und erzählen: Präteritum („Es war einmal“)."
-          - text: in einer Sprachnachricht an einen Freund
-            correct: true
-            info: "Eine Sprachnachricht ist wie ein Gespräch: meist Perfekt."
-        explanation: "Gesprochen: meist Perfekt. Geschrieben und erzählend oder berichtend: meist Präteritum."
+            info: "Vertauscht: So klingt die Nachricht wie ein Buch."
+          - text: "Nachricht: „Wir gewinnen gestern!“ Heft: „Die Mannschaft gewinnt.“"
+            correct: false
+            info: Das Präsens zu „gestern“ passt nicht.
+        explanation: Gleicher Platz, anderer Gebrauch.
       - type: vue-component
         id: situation
         component: Zeitstrahl
@@ -72,65 +74,89 @@ blocks:
           modus: zeitform
           eingabe: tippen
           textsorte: wechsel
-          plaetze: [vergangen]
-          zeitformen: [praeteritum, perfekt]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaetze:
+            - vergangen
+          zeitformen:
+            - praeteritum
+            - perfekt
+          plaene:
+            - zeit-akk
+            - zeit-ohne
+            - zeit-bewegung
+            - zeit-zustand
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "hat gelacht", seed: 1 }
+            - answer: hat gelacht
+              seed: 1
           rejected:
-            - { answer: "lachte", seed: 1 }
+            - answer: lachte
+              seed: 1
       - type: multiple-choice
         id: war-hatte
-        text: "Am Telefon: Welche Sätze klingen in einem Gespräch natürlich?"
+        text: "Am Telefon: Welche Sätze klingen so, wie man dabei meist erzählt?"
         options:
           - text: Ich ging gestern ins Kino.
             correct: false
-            info: "Nicht falsch, aber es klingt wie aus einem Buch. Im Gespräch: Ich bin gestern ins Kino gegangen."
+            info: "Richtig gebaut, am Telefon aber seltener. Meist: Ich bin gestern ins Kino gegangen."
+          - text: Ich habe gestern lange geschlafen.
+            correct: true
+            info: Im Gespräch erzählt man meist im Perfekt.
           - text: Ich war gestern krank.
             correct: true
-            info: "Richtig. Bei „sein“ nimmt man auch im Gespräch gern das Präteritum."
+            info: Richtig. Bei „sein“ nimmt man auch im Gespräch gern das Präteritum.
           - text: Ich hatte gestern keine Zeit.
             correct: true
-            info: "Richtig. Bei „haben“ nimmt man auch im Gespräch gern das Präteritum."
+            info: Richtig. Bei „haben“ nimmt man auch im Gespräch gern das Präteritum.
           - text: Gestern sah ich einen Igel.
             correct: false
-            info: "So steht es in einer Geschichte. Im Gespräch sagt man meist: Ich habe einen Igel gesehen."
-        explanation: "Im Gespräch meist Perfekt. Bei „sein“ und „haben“ auch gern das Präteritum: ich war, ich hatte."
-      - type: true-false
-        id: perfekt-falsch
-        text: "Stimmt das? „Ich bin gestern ins Kino gegangen“ ist in einer Geschichte ein Fehler, weil es auf einem anderen Platz liegt als „Ich ging ins Kino“."
-        answer: false
-        explanation: "Beide Sätze liegen am selben Platz. In einer Geschichte nimmt man meist das Präteritum, aber nicht wegen des Platzes, sondern wegen des Gebrauchs."
+            info: "Richtig gebaut, am Telefon aber seltener. Meist: Ich habe einen Igel gesehen."
+        explanation: Im Gespräch meist Perfekt. Bei „sein“ und „haben“ auch gern „war“ und „hatte“.
+  - type: section
+    id: selbst
+    title: Aus der Nachricht wird ein Bericht
+    blocks:
       - type: open-task
         id: zweimal-erzaehlen
         task: |
-          Erzähl ein Erlebnis von gestern zweimal, in je zwei oder drei Sätzen. Erst als Sprachnachricht an eine
-          Freundin, dann als Bericht für die Schülerzeitung.
+          Noahs Freibad-Erlebnis soll als kurzer Bericht in die Schülerzeitung. Er hat dir nur diese Sprachnachricht
+          geschickt. Schreib den Bericht über Noah. Achte darauf, welche Formen sich ändern und welche bleiben.
+        material:
+          - type: text
+            text: |
+              „Hey, ich bin gestern ins Freibad gegangen. Vorher hatte mir Mama ein neues Handtuch gekauft. Ich bin gleich
+              ins Wasser gesprungen. Als ich wieder rausgekommen bin, war das Handtuch weg! Später hat es der Bademeister
+              gefunden.“
         points:
-          - {
-              text: "Die Sprachnachricht steht im Perfekt (war und hatte dürfen bleiben).",
-              source: /perfekt/gespraech-und-text/#regel,
-            }
-          - { text: "Der Bericht steht ganz im Präteritum.", source: /perfekt/gespraech-und-text/#regel }
-          - {
-              text: "Im Perfekt passt das Hilfsverb: „sein“ bei Ortswechsel und Veränderung, sonst „haben“.",
-              source: /perfekt/haben-oder-sein/#regel,
-            }
-          - { text: "Das Partizip II steht am Ende des Satzes.", source: /perfekt/perfekt-bilden/#regel }
+          - text: „bin gegangen“, „bin gesprungen“, „bin rausgekommen“ und „hat gefunden“ werden im Bericht zu „ging“,
+              „sprang“, „kam heraus“ (auch „herausgekommen war“ ist richtig, weil das vorher war) und „fand“.
+            source: /perfekt/gespraech-und-text/#regel
+          - text: "Das Handtuch war vor dem Freibad schon gekauft: „hatte gekauft“ bleibt im Plusquamperfekt."
+            source: /perfekt/plusquamperfekt/#regel
+          - text: "„war weg“ bleibt so: Das ist schon Präteritum."
+            source: /perfekt/gespraech-und-text/#regel
+          - text: Aus „ich“ wird „Noah“ oder „er“, weil du über ihn berichtest.
+            source: /perfekt/gespraech-und-text/#regel
         solution: |
-          Sprachnachricht: „Hey, ich bin gestern auf den Turm geklettert! Oben habe ich ein Eis gegessen. Es war
-          super.“ Bericht: Gestern kletterte die Klasse auf den Turm. Oben aß jedes Kind ein Eis. Alle waren froh.
+          Gestern ging Noah ins Freibad. Vorher hatte ihm seine Mutter ein neues Handtuch gekauft. Er sprang gleich ins
+          Wasser. Als er wieder herauskam, war das Handtuch weg. Später fand es der Bademeister.
       - type: text
         text: |
-          Geschafft: Du kennst jetzt alle Plätze links vom Jetzt. Im nächsten Kapitel geht es nach rechts, in die
-          Zukunft.
+          Du kennst jetzt alle Plätze links vom Jetzt. Im nächsten Kapitel geht es nach rechts, in die Zukunft.

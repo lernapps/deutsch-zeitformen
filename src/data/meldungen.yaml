@@ -20,7 +20,10 @@
 - { id: verhaeltnis.gleichzeitig, text: gleichzeitig }
 - { id: verhaeltnis.nachher, text: nachher }
 - { id: textsorte.geschichte, text: "Situation: Du schreibst eine Geschichte ins Heft." }
-- { id: textsorte.gespraech, text: "Situation: Du erzählst es einer Freundin am Telefon." }
+- {
+    id: textsorte.gespraech,
+    text: "Situation: Du erzählst es einer Freundin am Telefon. Nimm die Zeitform, die man dabei meist nimmt.",
+  }
 
 # Strahl
 - { id: strahl.name, text: Zeitstrahl }
@@ -79,10 +82,7 @@
     id: grund.immer,
     text: "„{angabe}“ zeigt: Das passiert immer wieder, nicht nur einmal. Welcher Platz gilt für jede Zeit?",
   }
-- {
-    id: grund.vermutung,
-    text: "Achte auf „{angabe}“. Der Satz sagt nicht, was später kommt. Er vermutet etwas. Spricht der Satz über später oder über jetzt?",
-  }
+- { id: grund.vermutung, text: "Achte auf „{angabe}“. Spricht der Satz über später oder über jetzt?" }
 - {
     id: grund.reihenfolge.nachher,
     text: "Lies „{konjunktion}“ genau: Was nach „{konjunktion}“ steht, kommt erst danach.",
@@ -117,7 +117,7 @@
   }
 - {
     id: grund.hilfsverb,
-    text: "Frag nach dem Hilfsverb: Bewegt sich etwas von einem Ort zum anderen, oder ändert sich ein Zustand? Dann „sein“. Sonst „haben“.",
+    text: "Frag nach dem Hilfsverb: Kommt jemand selbst an einen anderen Ort oder ändert sich sein Zustand, und gibt es kein „wen oder was?“? Dann „sein“. Sonst meist „haben“.",
   }
 - { id: grund.partizip, text: "„{verb}“ ist ein starkes Verb. Sein Partizip II endet auf „-en“, nicht auf „-t“." }
 - {
@@ -246,7 +246,7 @@
   }
 - {
     id: verbtabelle.grund.gemischt,
-    text: "„{verb}“ ist ein besonderes Verb: Es ändert seinen Stamm und hat trotzdem „-te“ oder „-t“. Schau in den Merkkasten.",
+    text: "„{verb}“ ist ein besonderes Verb: Es ändert seinen Stamm und hat trotzdem „-te“ oder „-t“. Schau in die Erklärung bei den Stammformen.",
   }
 - { id: verbtabelle.grund.ge, text: "Das Partizip II von „{verb}“ beginnt mit „ge-“. Sprich: Ich habe …" }
 - {
@@ -263,7 +263,7 @@
   }
 - {
     id: verbtabelle.grund.hilfsverb,
-    text: "Frag nach dem Hilfsverb: Bewegt sich etwas von einem Ort zum anderen, oder ändert sich ein Zustand? Dann „ist“. Sonst „hat“.",
+    text: "Frag nach dem Hilfsverb: Kommt jemand selbst an einen anderen Ort oder ändert sich sein Zustand? Dann „ist“. Sonst meist „hat“.",
   }
 - { id: verbtabelle.grund.praet, text: "Sprich die Probe: Heute …, gestern … Wie heißt „{verb}“ mit „gestern er“?" }
 - { id: verbtabelle.grund.partizip2, text: "Sprich die Probe: Ich habe … oder Ich bin … Wie heißt „{verb}“ dort?" }

@@ -1,7 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wofür man das Präsens braucht
-description: "Das Präsens steht für das Jetzt, für das, was immer gilt, und mit einer Zeitangabe für Späteres."
-competencies: [tempus-praesens-praeteritum]
+description: Das Präsens steht für das Jetzt, für das, was immer gilt, und mit einer Zeitangabe für Späteres.
+competencies:
+  - tempus-praesens-praeteritum
 scope: |
   Das Präsens hat drei Aufgaben. Es sagt, was jetzt geschieht („Gerade schläft der Igel“, Signal „gerade“). Es sagt,
   was immer gilt oder regelmäßig wiederkehrt („Der Mond kreist um die Erde“, „Wasser kocht bei 100 Grad“, „Jeden
@@ -12,48 +13,43 @@ scope: |
   Präsens liege immer beim Jetzt, oder „morgen“ zu übersehen. Geübt wird, Präsenssätze auf jetzt, nach dem Jetzt oder
   „immer“ zu legen und die Präsensform einzusetzen.
 blocks:
+  - type: text
+    text: |
+      Bisher lag das Präsens beim Jetzt. Schreibt dir aber ein Freund „Ich komme!“, steht er vielleicht erst in zehn
+      Minuten vor der Tür. Wenn du solche Sätze richtig liest, wartest du nicht an der falschen Stelle.
   - type: section
     id: einstieg
-    title: Ist das jetzt?
+    title: Drei Sätze aus einem Chat
     blocks:
       - type: text
         text: |
-          Lies drei Sätze im Präsens: „Gerade schläft der Igel.“ – „Der Mond kreist um die Erde.“ – „Morgen fliegt
-          die Ente nach Paris.“ Alle drei Verben stehen im Präsens. Aber passiert alles gerade jetzt?
+          Sami schreibt (ausgedacht): „Ich mache **gerade** Hausaufgaben. **Morgen** fahre ich zu Opa. **Freitags** spiele ich Handball.“
       - type: single-choice
         id: morgen-ente
-        text: "„Morgen fliegt die Ente nach Paris.“ Wann fliegt die Ente?"
+        text: Alle drei Verben stehen im Präsens. Woran erkennst du, dass nur das Erste jetzt passiert?
         options:
-          - text: jetzt
-            correct: false
-            info: "Die Verbform ist Präsens, aber „morgen“ sagt: noch nicht jetzt."
-          - text: vor dem Jetzt
-            correct: false
-            info: "„fliegt“ ist kein Präteritum, und „morgen“ liegt nicht in der Vergangenheit."
-          - text: nach dem Jetzt
+          - text: An den Wörtern „gerade“, „morgen“ und „freitags“.
             correct: true
-            info: "Richtig. „morgen“ zeigt nach rechts. Das Präsens kann mit einer Zeitangabe Späteres ausdrücken."
-        explanation: Die Zeitangabe „morgen“ legt das Präsens nach rechts, in die Zukunft.
+            info: "Sie sagen, wann es passiert: jetzt, später, immer wieder."
+          - text: "An der Reihenfolge: Der erste Satz ist immer jetzt."
+            correct: false
+            info: Die Reihenfolge im Text sagt nichts über die Zeit.
+          - text: An der Verbform, sie ist in jedem Satz anders gebaut.
+            correct: false
+            info: Alle drei sind gewöhnliche Präsensformen.
+        explanation: Beim Präsens zeigt die Zeitangabe den Platz.
   - type: section
     id: regel
     title: Drei Aufgaben des Präsens
     blocks:
       - type: text
         text: |
-          Das Präsens hat drei Aufgaben. Es sagt, was **jetzt** geschieht: „Gerade schläft der Igel.“ Es sagt, was
-          **immer gilt** oder immer wieder passiert: „Der Mond kreist um die Erde.“, „Jeden Morgen frühstückt der
-          Opa.“ Auf dem Strahl ist das ein Band über die ganze Zeit. Und mit einer Zeitangabe wie „morgen“ sagt es,
-          was **später** kommt.
+          Samis Sätze zeigen: Das Präsens hat drei Aufgaben. Es sagt, was **jetzt** geschieht („gerade“). Es sagt,
+          was **später** kommt, wenn eine Zeitangabe wie „morgen“ das zeigt. Und es sagt, was **immer wieder** passiert
+          oder immer gilt: „freitags“ kommt jede Woche, und „Der Mond kreist um die Erde“ stimmt zu jeder Zeit. Auf
+          dem Strahl ist das ein Band über die ganze Zeit. In allen drei Sätzen sieht das Verb gleich aus, die Verbform allein reicht also nicht.
 
-          Das Präteritum dagegen braucht man vor allem, wenn man etwas Vergangenes aufschreibt: in einer Geschichte
-          oder in einem Bericht.
-      - type: table
-        caption: Präsens auf drei Plätzen
-        header: [Satz, Signal, Platz]
-        rows:
-          - [Gerade schläft der Igel., gerade, jetzt]
-          - [Jeden Tag gießt die Oma die Rosen., jeden Tag, immer]
-          - [Morgen fliegt die Ente., morgen, nach dem Jetzt]
+          **Merke: Frag beim Präsens: Welche Zeitangabe steht da, oder gilt der Satz immer?**
   - type: section
     id: uebung
     title: Übung
@@ -63,69 +59,64 @@ blocks:
         component: Zeitstrahl
         props:
           modus: platz
-          plaetze: [vergangen, jetzt, zukunft, immer]
-          zeitformen: [praesens]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaetze:
+            - vergangen
+            - jetzt
+            - zukunft
+            - immer
+          zeitformen:
+            - praesens
+          plaene:
+            - zeit-akk
+            - zeit-ohne
+            - zeit-bewegung
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "zukunft", seed: 1 }
+            - answer: zukunft
+              seed: 1
           rejected:
-            - { answer: "jetzt", seed: 1 }
-      - type: matching
+            - answer: jetzt
+              seed: 1
+      - type: single-choice
         id: aufgaben-praesens
-        text: Welche Aufgabe hat das Präsens in welchem Satz?
-        pairs:
-          - left: Wasser kocht bei 100 Grad.
-            right: was immer gilt
-          - left: Nächste Woche besucht mich mein Onkel.
-            right: was später kommt
-          - left: Gerade klingelt das Telefon.
-            right: was jetzt geschieht
-        explanation: "Ohne Zeitangabe und allgemein gültig: immer. Mit „nächste Woche“: später. Mit „gerade“: jetzt."
-      - type: true-false
-        id: praesens-nur-jetzt
-        text: "Stimmt das? Ein Satz im Präsens liegt immer beim Jetzt."
-        answer: false
-        explanation: "Das Präsens kann auch für das stehen, was immer gilt, und mit einer Zeitangabe für Späteres."
-      - type: vue-component
-        id: strahl-form-gebrauch
-        component: Zeitstrahl
-        props:
-          modus: zeitform
-          eingabe: tippen
-          plaetze: [vergangen, jetzt, zukunft, immer]
-          zeitformen: [praesens, praeteritum]
-          plaene: [zeit-akk, zeit-ohne]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: "sucht", seed: 1 }
-          rejected:
-            - { answer: "hat gesucht", seed: 1 }
+        text: "Im Vereinsheim hängt: „Wir trainieren montags.“ Heute ist Donnerstag. Ein Kind will gleich zur Halle.
+          Was sagst du ihm?"
+        options:
+          - text: Sie trainieren gerade, denn „trainieren“ ist Präsens.
+            correct: false
+            info: Präsens heißt nicht immer „jetzt“. Schau auf „montags“.
+          - text: „montags“ heißt jede Woche am Montag, also nicht heute.
+            correct: true
+            info: Das Präsens steht hier für etwas, das immer wieder passiert.
+          - text: Am Montag war das Training schon, denn Montag liegt zurück.
+            correct: false
+            info: „montags“ meint jeden Montag, auch den nächsten.
+        explanation: "„montags“ zeigt: immer wieder an diesem Tag."
       - type: multiple-choice
         id: immer-saetze
         text: Welche Sätze sagen, was immer gilt oder immer wieder passiert?
         options:
           - text: Gerade putzt Paul sein Fahrrad.
             correct: false
-            info: "„gerade“ meint jetzt, einmal."
+            info: „gerade“ meint jetzt, einmal.
           - text: Die Erde dreht sich um die Sonne.
             correct: true
             info: Das gilt zu jeder Zeit.
@@ -134,9 +125,50 @@ blocks:
             info: "„jeden Montag“: Es passiert immer wieder."
           - text: Morgen putzt Paul sein Fahrrad.
             correct: false
-            info: "„morgen“ meint einmal, später."
+            info: „morgen“ meint einmal, später.
         explanation: Was zu jeder Zeit gilt oder sich regelmäßig wiederholt, liegt auf dem Band „immer“.
+      - type: vue-component
+        id: strahl-form-gebrauch
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          plaetze:
+            - vergangen
+            - jetzt
+            - zukunft
+            - immer
+          zeitformen:
+            - praesens
+            - praeteritum
+          plaene:
+            - zeit-akk
+            - zeit-ohne
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: sucht
+              seed: 1
+          rejected:
+            - answer: hat gesucht
+              seed: 1
       - type: text
         text: |
-          Jetzt kennst du alle Aufgaben des Präsens. Auf der nächsten Seite schreibst du eine kleine Geschichte im
-          Präteritum.
+          Du kennst die Aufgaben des Präsens. Auf der nächsten Seite schreibst du selbst und entscheidest, was Präsens bleibt.

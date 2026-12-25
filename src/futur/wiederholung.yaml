@@ -5,7 +5,7 @@ recap: deutsch/verb-konjugieren
 scope: |
   Wiederholung vor dem Futur: das Verb „werden“ im Präsens konjugieren. Es ist unregelmäßig: ich werde, du wirst,
   er/sie/es wird, wir werden, ihr werdet, sie werden. Bei „du“ und „er, sie, es“ wechselt der Vokal zu i, und die
-  Formen sind verkürzt (wirst, wird). Typische Fehler sind „du werdest“, eine Form, die es im Präsens nicht gibt, und
+  Formen sind verkürzt (wirst, wird). Typische Fehler sind „du werdest“, eine Form, die hier nicht passt, und
   „du wird“, weil „wird“ zu „er, sie, es“ gehört. Beispiel aus der Übung: „Morgen wirst du zwölf.“ Mit diesen Formen
   von „werden“ wird auf den folgenden Seiten das Futur I und das Futur II gebildet.
 blocks:
@@ -15,31 +15,40 @@ blocks:
     blocks:
       - type: text
         text: |
-          Für das Futur brauchst du den Baustein **Verben konjugieren**, vor allem bei einem Verb: **werden**. Es ist
-          unregelmäßig. Lies die Formen laut und prüf, ob du sie sicher kannst.
+          Bisher ging es um das, was vorbei ist. Jetzt planst du das Wochenende oder versprichst etwas, und dafür brauchst du
+          ein Verb, das du sicher konjugieren musst: **werden**. Das gehört zum Baustein **Verben konjugieren**. „werden“ ist
+          unregelmäßig. Lies die Formen laut und prüf, ob du sie kannst.
       - type: table
         caption: Das Verb „werden“ im Präsens
-        header: [Person, Form]
+        header:
+          - Person
+          - Form
         rows:
-          - [ich, werde]
-          - [du, wirst]
-          - ["er, sie, es", wird]
-          - [wir, werden]
-          - [ihr, werdet]
-          - ["sie (Plural)", werden]
+          - - ich
+            - werde
+          - - du
+            - wirst
+          - - er, sie, es
+            - wird
+          - - wir
+            - werden
+          - - ihr
+            - werdet
+          - - sie (Plural)
+            - werden
       - type: single-choice
         id: du-wirst
-        text: "„Morgen ___ du zwölf.“ Welche Form von „werden“ passt?"
+        text: „Morgen ___ du zwölf.“ Welche Form von „werden“ passt?
         options:
           - text: werdest
             correct: false
-            info: "Diese Form gibt es im Präsens nicht. Bei „du“ heißt es „wirst“."
+            info: Diese Form passt hier nicht. Bei „du“ heißt es „wirst“.
           - text: wirst
             correct: true
             info: "Richtig: du wirst. Bei „du“ wechselt der Vokal zu i."
           - text: wird
             correct: false
-            info: "„wird“ passt zu „er, sie, es“. Zu „du“ gehört „wirst“."
+            info: „wird“ passt zu „er, sie, es“. Zu „du“ gehört „wirst“.
         explanation: "„werden“ mit „du“: du wirst."
       - type: text
         text: Mit „werden“ bildest du auf der nächsten Seite das Futur I.
