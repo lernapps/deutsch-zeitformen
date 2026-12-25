@@ -26,18 +26,19 @@ blocks:
           Nuri spricht Oma eine Nachricht auf (ausgedacht): „Ich habe Fußball **gespielt**, ein Lied **gesungen** und mit Papa **telefoniert**.“
       - type: single-choice
         id: lied
-        text: Alle drei Formen stehen nach „habe“. Was ist bei „telefoniert“ anders als bei den beiden anderen?
+        text: „gespielt“ und „gesungen“ beginnen beide mit „ge-“. Was ist verschieden?
         options:
-          - text: Es endet nicht auf „-t“ wie „gespielt“.
+          - text: Nur „gespielt“ steht nach „habe“, „gesungen“ nicht.
             correct: false
-            info: „telefoniert“ endet sehr wohl auf „-t“. Schau an den Anfang.
-          - text: Es hat kein „ge-“ vorne.
+            info: Beide stehen nach „habe“.
+          - text: „gesungen“ endet auf „-en“ und hat einen neuen Vokal, „gespielt“ endet auf „-t“.
             correct: true
-            info: „gespielt“ und „gesungen“ beginnen mit „ge-“, „telefoniert“ nicht.
-          - text: Es steht nach „ich habe“, die anderen nicht.
+            info: „singen“ ist stark, „spielen“ ist schwach.
+          - text: „gesungen“ ist nur länger, weil das Lied lang war.
             correct: false
-            info: Alle drei stehen nach „habe“.
-        explanation: Verben auf „-ieren“ bilden die Form ohne „ge-“.
+            info: Die Form hängt nicht davon ab, wovon man spricht.
+        explanation: Schwache und starke Verben bauen die Form verschieden. „telefoniert“ kommt sogar ohne „ge-“
+          aus.
   - type: section
     id: regel
     title: ge-…-t oder ge-…-en
@@ -48,8 +49,7 @@ blocks:
           hier wieder. Schwache Verben bauen „ge-“ vorn und „-t“ hinten an: spielen, gespielt. Starke Verben nehmen
           „ge-“ und „-en“, oft mit neuem Vokal: singen, gesungen; fliegen, geflogen. Manchmal bleibt der Vokal:
           laufen, gelaufen. Ein paar Verben brauchen kein zusätzliches „ge-“: die auf „-ieren“ wie „telefoniert“
-          und zum Beispiel die mit den Vorsilben be-, emp-, ent-, er-, ge-, miss-, ver- und zer- (erwacht, gehört,
-          verschwunden). Bei „gehen“ und „geben“ gehört „ge“ zum Stamm: gegangen, gegeben. Lässt sich ein Teil
+          und zum Beispiel die mit Vorsilben wie be-, er-, ver- oder zer- (besucht, erwacht, verschwunden). Bei „gehen“ und „geben“ gehört „ge“ zum Stamm: gegangen, gegeben. Lässt sich ein Teil
           abtrennen (ich räume auf), steht „ge-“ in der Mitte: aufgeräumt.
 
           **Merke: Sprich „ich habe …“ oder „ich bin …“, dann hörst du, ob die Form stimmt.**
@@ -149,6 +149,7 @@ blocks:
             data: verben
           ohne:
             - erschrecken
+            - winken
           texte:
             data: meldungen
         examples:

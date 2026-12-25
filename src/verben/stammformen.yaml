@@ -133,6 +133,7 @@ blocks:
             data: verben
           ohne:
             - erschrecken
+            - winken
           texte:
             data: meldungen
         examples:
@@ -163,6 +164,7 @@ blocks:
             data: verben
           ohne:
             - erschrecken
+            - winken
           texte:
             data: meldungen
         examples:
@@ -187,8 +189,8 @@ blocks:
         material:
           - type: text
             text: |
-              „Liebe Oma, gestern **gehte** ich mit Papa in den Zoo. Ein Affe **werfte** eine Banane. Ein Pfau **rannte**
-              weg. Am Kiosk habe ich ein Eis **geesst**.“
+              „Liebe Oma, gestern gehte ich mit Papa in den Zoo. Ein Affe werfte eine Banane. Ein Pfau rannte
+              weg. Am Kiosk habe ich ein Eis geesst.“
         points:
           - text: "„gehte“ heißt „ging“: „gehen“ ändert im Präteritum den Stamm und bekommt kein „-te“."
             source: /verben/stammformen/#regel

@@ -82,10 +82,7 @@
     id: grund.immer,
     text: "„{angabe}“ zeigt: Das passiert immer wieder, nicht nur einmal. Welcher Platz gilt für jede Zeit?",
   }
-- {
-    id: grund.vermutung,
-    text: "Achte auf „{angabe}“. Der Satz sagt nicht, was später kommt. Er vermutet etwas. Spricht der Satz über später oder über jetzt?",
-  }
+- { id: grund.vermutung, text: "Achte auf „{angabe}“. Spricht der Satz über später oder über jetzt?" }
 - {
     id: grund.reihenfolge.nachher,
     text: "Lies „{konjunktion}“ genau: Was nach „{konjunktion}“ steht, kommt erst danach.",

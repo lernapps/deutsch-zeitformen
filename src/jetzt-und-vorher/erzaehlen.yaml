@@ -172,10 +172,10 @@ blocks:
         material:
           - type: text
             text: |
-              „9 Uhr: Die Klasse trifft sich am Sportplatz. Ben läuft los und fällt hin. Die Trainerin ruft: „Alles gut?“
+              „9 Uhr: Die Klasse trifft sich am Sportplatz. Ben läuft los und fällt hin. Die Trainerin ruft: ‚Alles gut?‘
               Ben steht auf und läuft weiter. Unsere Schule macht jedes Jahr ein Sportfest.“
         points:
-          - text: „trifft“, „läuft“, „fällt“ und „steht“ werden zu „traf“, „lief“, „fiel“ und „stand“.
+          - text: „trifft“, „läuft“, „fällt“ und „steht“ werden zu „traf“ (oder „trafen“), „lief“, „fiel“ und „stand“.
             source: /jetzt-und-vorher/erzaehlen/#regel
           - text: „ruft“ wird zu „rief“, aber „Alles gut?“ bleibt in Anführungszeichen so.
             source: /jetzt-und-vorher/erzaehlen/#regel

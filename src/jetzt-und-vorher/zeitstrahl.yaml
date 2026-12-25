@@ -40,6 +40,35 @@ blocks:
             correct: false
             info: Dasselbe Verb, aber zwei verschiedene Formen mit zwei Bedeutungen.
         explanation: Die Form „fütterte“ zeigt auch ohne Zeitangabe, dass etwas vorbei ist.
+  - type: section
+    id: regel
+    title: Ein Strahl für das Wann
+    blocks:
+      - type: text
+        text: |
+          Damit du das Wann sehen kannst, hilft ein **Zeitstrahl**. Er läuft von links nach rechts, von früher nach
+          später. Ein Pfeil zeigt das **Jetzt**: den Moment, in dem jemand spricht. Mias Füttern liegt links davon,
+          **vor dem Jetzt**, Jonas' Füttern beim Pfeil. Zwei Dinge im Satz zeigen den Platz. Die **Verbform**: Im
+          **Präsens** (füttere) liegt ein Satz meist beim Jetzt, im Präteritum (fütterte) davor. Und die
+          **Zeitangabe**, ein Wort wie „gestern“, „jetzt“ oder „gerade“. Fehlt sie, reicht beim Präteritum die Form.
+          Beim Präsens ist das anders: Mit einer Zeitangabe wie „morgen“ kann es auch Späteres meinen, dazu kommt
+          eine spätere Seite.
+
+          **Merke: Zeitangabe und Verbform müssen auf denselben Platz zeigen.**
+      - type: definition
+        term: Präsens
+        explanation: "Eine Zeitform, mit der man vor allem sagt, was jetzt geschieht: „sie singt“. Ein anderer Name
+          ist Gegenwartsform."
+      - type: definition
+        term: Zeitstrahl
+        explanation: Eine Linie von früher nach später. Der Pfeil „jetzt“ zeigt, wann jemand spricht.
+      - type: definition
+        term: Zeitangabe
+        explanation: "Ein Wort oder eine Wortgruppe, die sagt, wann etwas geschieht: „gestern“, „letzte Woche“."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: strahl-einstieg
         component: Zeitstrahl
@@ -79,35 +108,6 @@ blocks:
           rejected:
             - answer: vergangen
               seed: 1
-  - type: section
-    id: regel
-    title: Ein Strahl für das Wann
-    blocks:
-      - type: text
-        text: |
-          Damit du das Wann sehen kannst, hilft ein **Zeitstrahl**. Er läuft von links nach rechts, von früher nach
-          später. Ein Pfeil zeigt das **Jetzt**: den Moment, in dem jemand spricht. Mias Füttern liegt links davon,
-          **vor dem Jetzt**, Jonas' Füttern beim Pfeil. Zwei Dinge im Satz zeigen den Platz. Die **Verbform**: Im
-          **Präsens** (füttere) liegt ein Satz meist beim Jetzt, im Präteritum (fütterte) davor. Und die
-          **Zeitangabe**, ein Wort wie „gestern“, „jetzt“ oder „gerade“. Fehlt sie, reicht beim Präteritum die Form.
-          Beim Präsens ist das anders: Mit einer Zeitangabe wie „morgen“ kann es auch Späteres meinen, dazu kommt
-          eine spätere Seite.
-
-          **Merke: Zeitangabe und Verbform müssen auf denselben Platz zeigen.**
-      - type: definition
-        term: Präsens
-        explanation: "Eine Zeitform, mit der man vor allem sagt, was jetzt geschieht: „sie singt“. Ein anderer Name
-          ist Gegenwartsform."
-      - type: definition
-        term: Zeitstrahl
-        explanation: Eine Linie von früher nach später. Der Pfeil „jetzt“ zeigt, wann jemand spricht.
-      - type: definition
-        term: Zeitangabe
-        explanation: "Ein Wort oder eine Wortgruppe, die sagt, wann etwas geschieht: „gestern“, „letzte Woche“."
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
       - type: vue-component
         id: strahl-form
         component: Zeitstrahl

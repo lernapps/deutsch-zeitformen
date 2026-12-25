@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Eine Zeitform durchhalten
-description: "Eine Geschichte im Präteritum rutscht ins Präsens: die Stellen finden und berichtigen."
+description: "Eine Geschichte im Präteritum: Welche Verben müssen sich ändern, welche dürfen aus der Reihe tanzen?"
 competencies:
   - zeitverhaeltnisse
 scope: |
@@ -15,35 +15,37 @@ blocks:
       alle Sätze zusammenpassen, sonst versteht niemand, was wann war.
   - type: section
     id: einstieg
-    title: Ein Satz tanzt aus der Reihe
+    title: Zwei Verben tanzen aus der Reihe
     blocks:
       - type: text
         text: |
-          „Gestern ging Lena zum See. Dort traf sie Jonas. Er springt ins Wasser. Lena lachte.“
-      - type: single-choice
+          „Gestern fand Lena einen Schlüssel. Jemand verlor ihn vorher. Sie hebt ihn auf. Er liegt noch heute in ihrer Schublade.“
+      - type: multiple-choice
         id: welcher-satz
-        text: "Lies: „Gestern fand Lena den Schlüssel. Jemand verlor ihn vorher. Er glänzt noch heute.“ Welches
-          Verb muss sich ändern?"
+        text: Welche Verben musst du ändern?
         options:
-          - text: „verlor“ wird zu „hatte verloren“.
+          - text: „verlor“
             correct: true
-            info: "Das Verlieren war vor dem Finden: ein Platz weiter links."
-          - text: „glänzt“ wird zu „glänzte“.
-            correct: false
-            info: "„noch heute“ zeigt: Das gilt jetzt, also bleibt das Präsens."
-          - text: „fand“ wird zu „hat gefunden“.
+            info: "Das Verlieren war vor dem Finden: hatte verloren."
+          - text: „fand“
             correct: false
             info: „fand“ passt zur Geschichte im Präteritum.
-        explanation: Nur ein Verb steht am falschen Platz.
+          - text: „hebt“
+            correct: true
+            info: "„hebt“ ist Präsens, das Aufheben ist aber vorbei: hob."
+          - text: „liegt“
+            correct: false
+            info: "„noch heute“ zeigt: Das gilt jetzt, also bleibt das Präsens."
+        explanation: Ein Verb darf aus der Reihe tanzen, wenn es dafür einen Grund gibt.
   - type: section
     id: regel
     title: Bleib in der Zeitform, außer mit Grund
     blocks:
       - type: text
         text: |
-          Eine Geschichte im Präteritum bleibt im Präteritum. Dafür gibt es drei Gründe, abzuweichen. Was **vorher** war, rückt einen Platz nach links ins
+          Eine Geschichte im Präteritum bleibt im Präteritum. Nur aus drei Gründen darf ein Satz abweichen. Was **vorher** war, rückt einen Platz nach links ins
           **Plusquamperfekt**: „Gestern fand Lena einen Schlüssel. Jemand hatte ihn vorher verloren.“ Was **jetzt noch gilt**,
-          steht im **Präsens**: „Die Schule hat heute noch dasselbe Tor.“ Und **wörtliche Rede** bleibt, wie sie gesagt wurde:
+          steht im **Präsens**: „Er liegt noch heute in ihrer Schublade.“ Und **wörtliche Rede** bleibt, wie sie gesagt wurde:
           Ali rief: „Ich sehe ihn!“ So prüfst du einen Text: Such in jedem Satz das Verb und frag, ob es Präteritum ist. Wenn nicht,
           brauchst du einen dieser Gründe.
 

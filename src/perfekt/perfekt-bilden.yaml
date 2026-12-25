@@ -23,11 +23,10 @@ blocks:
     blocks:
       - type: text
         text: |
-          Zwei Sätze aus einem Chat (ausgedacht):
+          Aus einem Chat (ausgedacht): „Ich **habe** einen Hund.“ Und: „Ich **habe** einen Hund **gesehen**.“
       - type: single-choice
         id: zwei-teile
-        text: „Ich habe einen Hund.“ und „Ich habe einen Hund gesehen.“ Wo ist „habe“ Teil einer Zeitform aus zwei
-          Teilen?
+        text: Wo ist „habe“ Teil einer Zeitform aus zwei Teilen?
         options:
           - text: Im ersten Satz, denn dort steht „habe“ ganz allein.
             correct: false
@@ -45,7 +44,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          „habe … geschossen“ ist das **Perfekt**. Der erste Teil ist ein **Hilfsverb**, „haben“ oder „sein“ im
+          „habe … gesehen“ ist das **Perfekt**. Der erste Teil ist ein **Hilfsverb**, „haben“ oder „sein“ im
           Präsens, passend zur Person. Der zweite ist das **Partizip II**, das du schon kennst. Im Aussagesatz steht
           das Hilfsverb an zweiter Stelle und das Partizip II am Ende, so rahmt die Verbform den Satz ein. Auf dem
           Strahl liegt das Perfekt dort, wo auch das Präteritum liegt: vor dem Jetzt. Die Tabelle zeigt die Formen

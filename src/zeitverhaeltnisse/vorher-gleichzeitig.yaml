@@ -23,10 +23,10 @@ blocks:
     blocks:
       - type: text
         text: |
-          „Ich gieße die Eier in die Schüssel, **nachdem** ich das Mehl gesiebt habe.“
+          „Ich gebe die Eier in die Schüssel, **nachdem** ich das Mehl gesiebt habe.“
       - type: single-choice
         id: kuehlschrank
-        text: Das Gießen steht im Satz zuerst. Was passiert trotzdem zuerst?
+        text: Das Eiergeben steht im Satz zuerst. Was passiert trotzdem zuerst?
         options:
           - text: Die Eier kommen in die Schüssel.
             correct: false
@@ -44,8 +44,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Der Teil „nachdem ich das Mehl gesiebt habe“ kann nicht allein stehen, er ist ein **Nebensatz**. Sein erstes
-          Wort zeigt das **Zeitverhältnis**, wie die beiden Geschehen zueinander stehen. Nach **nachdem** kommt, was
+          Der Teil „nachdem ich das Mehl gesiebt habe“ kann nicht allein stehen, er ist ein **Nebensatz**. „Ich gebe die Eier in die Schüssel“ dagegen kann allein stehen, das ist der **Hauptsatz**. Das erste Wort des Nebensatzes zeigt das **Zeitverhältnis**, wie die beiden Geschehen zueinander stehen. Nach **nachdem** kommt, was
           **vorher** war. Nach **bevor** kommt, was **nachher** kommt. Nach **während** und **als** kommt, was
           **gleichzeitig** läuft; „als“ nimmt man für ein einmaliges Geschehen in der Vergangenheit. Eine Ausnahme: Steht nach „als“ das Plusquamperfekt, war es schon vorher fertig: „Als er gegessen hatte, ging er.“ Das Plusquamperfekt zeigt auch
           ohne solches Wort, was vorher war: „Er ging. Er hatte gegessen.“
@@ -121,13 +120,13 @@ blocks:
               seed: 1
       - type: ordering
         id: drei-geschehen
-        text: „Nachdem der Igel aufgewacht war, frühstückte er. Danach putzte er die Zähne, bevor er losging.“ Ordne
+        text: „Nachdem Ben aufgewacht war, frühstückte er. Danach putzte er die Zähne, bevor er losging.“ Ordne
           die Geschehen von früh nach spät.
         items:
-          - Der Igel wachte auf.
-          - Der Igel frühstückte.
-          - Der Igel putzte die Zähne.
-          - Der Igel ging los.
+          - Ben wachte auf.
+          - Ben frühstückte.
+          - Ben putzte die Zähne.
+          - Ben ging los.
         explanation: "Aufwachen, dann Frühstück, danach Zähneputzen. „bevor er losging“: Das Losgehen kommt zuletzt."
       - type: text
         text: |

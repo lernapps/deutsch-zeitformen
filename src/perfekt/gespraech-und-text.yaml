@@ -43,11 +43,11 @@ blocks:
       - type: text
         text: |
           Am Strahl ändert sich zwischen A und B nichts. Der Unterschied liegt darin, wo man die Form braucht. Im
-          **Gespräch**, am Telefon oder in einer Sprachnachricht, erzählt man meist im **Perfekt**. In einem
+          **Gespräch**, am Telefon oder in Nachrichten an Freunde, erzählt man meist im **Perfekt**. In einem
           **geschriebenen Text**, einer Geschichte oder einem Bericht, steht meist das **Präteritum**. Bei „sein“ und
           „haben“ nimmt man auch im Gespräch gern das Präteritum: „Ich war im Kino.“ „Ich hatte Glück.“
 
-          **Merke: Gesprochen meist Perfekt, geschrieben meist Präteritum, „war“ und „hatte“ überall.**
+          **Merke: Im Gespräch und an Freunde meist Perfekt, in Geschichten und Berichten meist Präteritum.**
   - type: section
     id: uebung
     title: Übung
@@ -116,6 +116,9 @@ blocks:
           - text: Ich ging gestern ins Kino.
             correct: false
             info: "Richtig gebaut, am Telefon aber seltener. Meist: Ich bin gestern ins Kino gegangen."
+          - text: Ich habe gestern lange geschlafen.
+            correct: true
+            info: Im Gespräch erzählt man meist im Perfekt.
           - text: Ich war gestern krank.
             correct: true
             info: Richtig. Bei „sein“ nimmt man auch im Gespräch gern das Präteritum.
@@ -125,7 +128,7 @@ blocks:
           - text: Gestern sah ich einen Igel.
             correct: false
             info: "Richtig gebaut, am Telefon aber seltener. Meist: Ich habe einen Igel gesehen."
-        explanation: "Im Gespräch meist Perfekt. Bei „sein“ und „haben“ auch gern das Präteritum: ich war, ich hatte."
+        explanation: Im Gespräch meist Perfekt. Bei „sein“ und „haben“ auch gern „war“ und „hatte“.
   - type: section
     id: selbst
     title: Aus der Nachricht wird ein Bericht
@@ -143,7 +146,7 @@ blocks:
               gefunden.“
         points:
           - text: „bin gegangen“, „bin gesprungen“, „bin rausgekommen“ und „hat gefunden“ werden im Bericht zu „ging“,
-              „sprang“, „kam heraus“ (oder „herausgekommen war“) und „fand“.
+              „sprang“, „kam heraus“ (auch „herausgekommen war“ ist richtig, weil das vorher war) und „fand“.
             source: /perfekt/gespraech-und-text/#regel
           - text: "Das Handtuch war vor dem Freibad schon gekauft: „hatte gekauft“ bleibt im Plusquamperfekt."
             source: /perfekt/plusquamperfekt/#regel

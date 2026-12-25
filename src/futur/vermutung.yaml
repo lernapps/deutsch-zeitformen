@@ -1,7 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Futur für eine Vermutung
-description: "„Der Igel wird wohl schon schlafen“: Futur I und II mit „wohl“ oder „sicher“ drücken eine Vermutung
-  aus."
+description: "„Opa wird wohl schon schlafen“: Futur I und II mit „wohl“ oder „sicher“ drücken eine Vermutung aus."
 competencies:
   - tempus-futur
 scope: |
@@ -48,7 +47,9 @@ blocks:
           II über etwas, das **schon vorbei** ist: „Er wird wohl eingeschlafen sein.“ Trotzdem entscheidet auch die
           Zeitangabe: „Morgen wird es wohl regnen.“ spricht über später und ist trotzdem nur vermutet.
 
-          **Merke: Frag zuerst, ob es um später geht oder ob jemand rät, was jetzt ist oder war.**
+          „sicher“ kann auch eine Zusage sein: „Ich werde sicher kommen.“
+
+          **Merke: Frag zweierlei: Wann ist es (jetzt, vorbei, später), und ist es geraten?**
       - type: definition
         term: Signalwort
         explanation: Ein Wort, das dir einen Hinweis gibt. „wohl“ und „sicher“ zeigen beim Futur oft eine Vermutung
@@ -106,7 +107,7 @@ blocks:
         id: welche-vermutung
         text: Welche Sätze drücken eine Vermutung aus?
         options:
-          - text: Nächstes Jahr wird die Ente schwimmen lernen.
+          - text: Nächstes Jahr wird meine Schwester schwimmen lernen.
             correct: false
             info: "„nächstes Jahr“: Das spricht über später."
           - text: Der Opa wird wohl den Kuchen gegessen haben.
@@ -115,11 +116,10 @@ blocks:
           - text: "Ich verspreche dir: Bis Montag werde ich den Kuchen gebacken haben."
             correct: false
             info: "Ein Versprechen, kein Raten: Das ist echte Zukunft."
-          - text: Die Ente wird sicher schon zu Hause sein.
+          - text: Die Nachbarin wird sicher schon zu Hause sein.
             correct: true
             info: "„sicher“ und „schon“: eine Vermutung über jetzt."
-        explanation: „wohl“ und „sicher“ zeigen oft eine Vermutung. Zeitangaben wie „nächstes Jahr“ oder „bis Montag“
-          zeigen echte Zukunft.
+        explanation: „wohl“ und „sicher“ zeigen oft, dass jemand rät. Ein Plan oder Versprechen ist kein Raten.
       - type: single-choice
         id: zukunft-oder-vermutung
         text: "„Morgen wird es wohl regnen.“ Tim sagt: „Da steht „wohl“, also geht es um jetzt.“ Hat er recht?"
