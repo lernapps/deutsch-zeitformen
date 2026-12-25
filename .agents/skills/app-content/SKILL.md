@@ -28,8 +28,7 @@ So bilde ich die Formen und wähle die passende.
 | 5 `zeitverhaeltnisse` Zeitverhältnisse | `vorher-gleichzeitig`, `zeitformen-paare`, `durchhalten` | `zeitverhaeltnisse` |
 
 Die „Ich kann“-Sätze stehen wörtlich in der Karte; nie umformulieren. Recap-Seiten nur für `verb-konjugieren` (E01).
-Am Anfang von Kapitel 2, 3 und 5 steht ein Absatz „Erinnerung“ an das Kapitel davor (keine Recap-Seite, weil die App
-den Baustein selbst übt).
+Der erste Absatz jeder Seite knüpft an die vorige an; das ersetzt Recap-Seiten für Bausteine, die die App selbst übt.
 
 ## Content structure
 
@@ -37,10 +36,17 @@ den Baustein selbst übt).
   `vorvergangen` („vor dem Dann“ in der Vergangenheit, Name „noch früher“), `vergangen` („vor dem Jetzt“), `jetzt`,
   `vorzukunft` („vor dem Dann“ in der Zukunft), `zukunft` („nach dem Jetzt“), dazu das Band `immer`. Der Strahl wächst:
   Kap. 2 vergangen/jetzt/zukunft/immer, Kap. 3 + vorvergangen, Kap. 4 + vorzukunft, Kap. 5 zwei Geschehen.
-- Sektionen je Seite (ids gleich, Titel passend zur Seite): `einstieg` (erste Aufgabe vor der Erklärung), `regel`
-  (die Regel, mit Beispiel), `merke` (wo nötig: typischer Fehler), `uebung` (Komponenten und feste Frage).
-- Höchstens 350 Wörter Text je Seite, mindestens vier Übungen, nicht alle von einer Art. Innerhalb der Seite von
-  Erkennen über Wählen zum Bilden; die letzte Seite der Kapitel 2 bis 5 endet mit einer offenen Aufgabe.
+- Aufbau je Seite (Nachtrag 7 zu #488): (1) `text`: Anschluss an die vorige Seite und wozu, an einer Lage aus dem
+  Leben des Kindes, nie „Hier lernst du …“; (2) `einstieg`: ein Fund an ausgedachtem Zettel oder Nachricht und eine
+  Frage, an der das Kind selbst etwas bemerkt; (3) `regel`: eine Erklärung im Fließtext, die genau diesen Fund
+  erklärt, mit einem **Merke**-Satz im Text; (4) `uebung`. Kein Merke-Kasten, keine Tabelle oder Liste mit demselben
+  Inhalt wie der Text; eine Tabelle nur für Formen, die der Text nicht aufzählt; `definition` nur für neue Fachwörter.
+- Üben heißt begründen und anwenden: keine reinen Etiketten („Welche Zeitform?“) und keine Wahr-falsch-Ratefragen.
+  Fragen mit Begründung haben drei Angebote aus demselben Satz; Anwendung als `multiple-choice` oder `ordering`.
+- Beispiele in Erklärungen und Fragen sind alltäglich; absurde Sätze nur in den generierten Übungen.
+- Höchstens 350 Wörter Text je Seite (offene Aufgabe nicht mitgezählt), mindestens vier Übungen, nicht alle von einer
+  Art (Komponenten zählen für die Regel `explainer-interaction` nicht). Innerhalb der Seite von
+  Erkennen über Wählen zum Bilden; die letzte Seite jedes Kapitels endet mit einer offenen Aufgabe.
 - `scope` steht in `src/app.yaml` (text, out) und auf jeder Seite (Fließtext für den Tutor: was die Seite lehrt; auf
   Seiten mit offener Aufgabe auch, woran eine gute Antwort zu erkennen ist). Pflicht, weil die App `open-task` hat.
 - Anker: keiner. Die Sprache ist der Gegenstand. Keine Figuren, keine Geschichte. Ab und zu ein absurder Satz
@@ -92,8 +98,12 @@ Komponenten in `src/components/` (Logik in `<Name>.ts`, Test in `<Name>.test.ts`
 - **Stammform wählen** (`generated` über `{ data: falschformen }`, Kap. 1): nur starke Verben; Ablenker aus demselben
   Verb (stehte, standte, gesteht; Reihen mit je einer falschen Form). `compare: { choice: … }`; die Reihenfolge der
   Optionen wird über `k: { oneOf: [0, 1, 2] }` gemischt (die Runtime mischt Auswahl-Optionen nicht).
-- **Offene Aufgabe** (`open-task`, letzte Seite der Kapitel 2 bis 5): ein eigener kurzer Text, 3 bis 4 Punkte, jeder
-  mit `source` auf den Abschnitt, der ihn lehrt, und eine Musterlösung in der Sprache der Kinder.
+- **Offene Aufgabe** (`open-task`, Sektion `selbst` auf der letzten Seite jedes Kapitels, 1 bis 5): eine Lage mit
+  Adressat und abgedrucktem Material (`material`), die mehr verlangt als die Aufgaben davor (unterscheiden,
+  entscheiden, was bleibt). 3 bis 4 Punkte, die den Inhalt an diesem Material nennen („‚gehte‘ heißt ‚ging‘, weil
+  …“), nicht die Form; jeder mit `source`; eine Musterlösung, die genau diese Punkte erfüllt. Vorhanden:
+  `stammformen` (Nachricht mit Verbfehlern), `erzaehlen` (Sportfest-Notizen zum Bericht), `gespraech-und-text`
+  (Sprachnachricht zum Bericht), `vermutung` (Katze der Nachbarin), `durchhalten` (Ball auf dem Dach).
 - **Pflichtfrage** je Seite: feste Frage zum typischen Fehler, jede Option mit `info`; die Art wechselt. Die richtige
   Option steht nicht immer an derselben Stelle (die Runtime mischt nicht): Stellen über die Seiten verteilen.
 - Rückmeldung (`reason`) nennt, worauf das Kind achten soll (Zeitangabe, Verbform, Signalwort, Frage nach dem
@@ -148,3 +158,5 @@ Komponenten in `src/components/` (Logik in `<Name>.ts`, Test in `<Name>.test.ts`
 - Erst das Modell, dann die Karten: Im Zeitstrahl steht der Strahl unter dem Auftrag, darunter der „dann“-Satz, der
   Satz und die Eingabe (Rückmeldung des Menschen, Regel im README der Konzepte). Beschriftungen über dem Strahl dürfen
   bei 360 px nicht über den Rand ragen.
+- Nachtrag 7 (Überarbeitung 2026-12-25): Text, Tabelle, Kasten und Karte mit demselben Inhalt waren der
+  Hauptmangel; eine offene Aufgabe ohne Material prüft nichts, was die Checkliste prüfen könnte.

@@ -1,57 +1,54 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Im Präteritum erzählen
-description: "Geschichten und Berichte schreibt man im Präteritum: einen kurzen Text vom Präsens ins Präteritum setzen."
-competencies: [tempus-praesens-praeteritum]
+description: "Geschichten und Berichte schreibt man im Präteritum: einen kurzen Text vom Präsens ins Präteritum
+  setzen."
+competencies:
+  - tempus-praesens-praeteritum
 scope: |
-  Wer Vergangenes aufschreibt, eine Geschichte oder einen Bericht, nimmt meist das Präteritum („Es war einmal …“), und
-  der ganze Text bleibt darin; ein Sprung ins Präsens verwirrt, weil unklar wird, ob etwas jetzt ist oder vorbei. Nur
-  wörtliche Rede darf im Präsens stehen, weil die Figur so spricht. Einen Text vom Präsens ins Präteritum setzen heißt:
-  in jedem Satz die Verbform suchen und das Präteritum passend zur Person bilden (wacht auf – wachte auf, sucht –
-  suchte, findet – fand). Bei der offenen Aufgabe schreibt das Kind eine kurze eigene Geschichte im Präteritum. Eine
-  gute Antwort erzählt ein vergangenes Geschehen in mehreren Sätzen, alle erzählenden Verben stehen im Präteritum, sind
-  richtig gebildet (stark oder schwach, Endung passend zur Person) und der Text rutscht nicht ins Präsens oder Perfekt.
-  Inhalt darf frei, auch verrückt sein.
+  Wer Vergangenes aufschreibt, eine Geschichte oder einen Bericht, nimmt meist das Präteritum und bleibt dabei; ein
+  Sprung ins Präsens verwirrt. Im Präsens dürfen stehen: die wörtliche Rede und das, was auch heute noch gilt oder
+  immer wieder passiert. Bei der offenen Aufgabe macht das Kind aus Notizen im Präsens einen Bericht. Gut ist:
+  „trifft, läuft, fällt, steht“ werden zu „traf, lief, fiel, stand“, „ruft“ wird zu „rief“, die Rede „Alles gut?“
+  bleibt, und „Unsere Schule macht jedes Jahr ein Sportfest“ bleibt im Präsens.
 blocks:
+  - type: text
+    text: |
+      Du kannst Präsens und Präteritum bilden und auf den Strahl legen. Jetzt brauchst du beides, wenn du etwas
+      aufschreibst, zum Beispiel für die Klassenzeitung. Wer es liest, soll sofort merken: Das ist vorbei.
   - type: section
     id: einstieg
-    title: Wie klingt eine Geschichte?
+    title: Beim Vorlesen stocken
     blocks:
       - type: text
         text: |
-          Märchen beginnen oft so: „Es war einmal …“. Das „war“ ist Präteritum. Wer etwas Vergangenes aufschreibt,
-          eine Geschichte oder einen Bericht, nimmt meist das Präteritum.
+          Ein Text (ausgedacht): „Gestern suchte Ali seinen Schlüssel. Er schaut unter das Bett. Dort fand er ihn.“
       - type: single-choice
         id: welcher-anfang
-        text: Welcher Anfang klingt wie eine aufgeschriebene Geschichte?
+        text: Lies ihn vor. Warum stolpert man?
         options:
-          - text: "„Es ist einmal ein Igel. Er wohnt in einem Garten.“"
-            correct: false
-            info: "Das ist Präsens. „Es ist einmal“ sagt man nicht, wenn man von früher erzählt."
-          - text: "„Es war einmal ein Igel. Er wohnt in einem Garten.“"
-            correct: false
-            info: "Hier springt die Geschichte vom Präteritum ins Präsens. Bleib in einer Zeitform."
-          - text: "„Es war einmal ein Igel. Er wohnte in einem Garten.“"
+          - text: Der zweite Satz springt ins Präsens, als schaute Ali jetzt.
             correct: true
-            info: "Richtig. „war“ und „wohnte“ sind Präteritum, die Zeitform für Geschichten."
-        explanation: Geschichten schreibt man im Präteritum und bleibt dann dabei.
+            info: „schaut“ passt nicht zu „suchte“ und „fand“.
+          - text: Der erste Satz dürfte kein „gestern“ haben.
+            correct: false
+            info: „gestern“ passt gut zu „suchte“.
+          - text: Der dritte Satz ist im Präsens, als wäre es noch nicht vorbei.
+            correct: false
+            info: „fand“ ist Präteritum.
+        explanation: Ein Text bleibt in seiner Zeitform, sonst weiß man nicht, wann es war.
   - type: section
     id: regel
     title: Eine Zeitform für den ganzen Text
     blocks:
       - type: text
         text: |
-          Eine Geschichte im Präteritum bleibt im Präteritum, von Satz zu Satz. So weiß der Leser: Das alles ist
-          vorbei. Willst du einen Text aus dem Präsens ins Präteritum setzen, suchst du in jedem Satz die Verbform und
-          bildest das Präteritum dazu, passend zur Person.
+          „schaut“ reißt die Leserin aus der Geschichte. Deshalb schreibt man Geschichten und Berichte meist im
+          **Präteritum** und bleibt dabei. Prüf dazu in jedem Satz das Verb. Zwei Dinge dürfen anders sein.
+          Die **wörtliche Rede** steht so da, wie die Person spricht, oft im Präsens: Ali rief: „Ich sehe ihn!“ Und was
+          auch heute noch gilt oder immer wieder passiert, bleibt im Präsens, wie auf der Seite davor: „Unsere Schule
+          macht jedes Jahr ein Sportfest.“
 
-          Nur die **wörtliche Rede** darf im Präsens stehen, denn so spricht die Figur: Die Ente rief: „Ich komme!“
-      - type: table
-        caption: Ein Text im Präsens und im Präteritum
-        header: [Präsens, Präteritum]
-        rows:
-          - [Der Igel wacht auf., Der Igel wachte auf.]
-          - [Er sucht sein Frühstück., Er suchte sein Frühstück.]
-          - [Dann findet er einen Apfel., Dann fand er einen Apfel.]
+          **Merke: Der Erzähler bleibt im Präteritum, außer bei wörtlicher Rede und bei dem, was immer gilt.**
   - type: section
     id: uebung
     title: Übung
@@ -63,23 +60,40 @@ blocks:
           modus: zeitform
           eingabe: tippen
           textsorte: geschichte
-          plaetze: [vergangen]
-          zeitformen: [praeteritum]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaetze:
+            - vergangen
+          zeitformen:
+            - praeteritum
+          plaene:
+            - zeit-akk
+            - zeit-ohne
+            - zeit-bewegung
+            - zeit-zustand
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "lachte", seed: 1 }
+            - answer: lachte
+              seed: 1
           rejected:
-            - { answer: "hat gelacht", seed: 1 }
+            - answer: hat gelacht
+              seed: 1
       - type: vue-component
         id: text-umsetzen
         component: Fehlertext
@@ -89,75 +103,87 @@ blocks:
           falsch: praesens
           saetze: 4
           fehler: 4
-          plaene: [zeit-erzaehlen]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - zeit-erzaehlen
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - {
-                answer:
-                  [{ "wort": 7, "text": "wusch" }, { "wort": 11, "text": "rannte" }, { "wort": 16, "text": "suchte" }],
-                seed: 1,
-              }
+            - answer:
+                - wort: 7
+                  text: wusch
+                - wort: 11
+                  text: rannte
+                - wort: 16
+                  text: suchte
+              seed: 1
           rejected:
-            - {
-                answer:
-                  [{ "wort": 7, "text": "wäscht" }, { "wort": 11, "text": "rennt" }, { "wort": 16, "text": "sucht" }],
-                seed: 1,
-              }
-      - type: true-false
-        id: springen
-        text: "Stimmt das? In einer Geschichte im Präteritum kann man ruhig aus Versehen zwischendurch ins Präsens wechseln."
-        answer: false
-        explanation: "Eine Geschichte bleibt in ihrer Zeitform. Ein Wechsel aus Versehen verwirrt: Ist das jetzt oder vorbei?"
+            - answer:
+                - wort: 7
+                  text: wäscht
+                - wort: 11
+                  text: rennt
+                - wort: 16
+                  text: sucht
+              seed: 1
       - type: multiple-choice
         id: woertliche-rede
-        text: "Eine Geschichte im Präteritum: Welche Sätze dürfen so darin stehen?"
+        text: "In einem Bericht über den Wandertag im Präteritum: Welche Sätze dürfen so stehen?"
         options:
-          - text: "Dann läuft der Igel nach Hause."
+          - text: Dann läuft die Klasse zum See.
             correct: false
-            info: "„läuft“ ist Präsens und steht nicht in wörtlicher Rede. In der Geschichte: Dann lief der Igel nach Hause."
-          - text: "Die Ente rief: „Ich komme!“"
+            info: "Der Erzähler springt ins Präsens: liefen oder lief."
+          - text: "Frau Weber rief: „Bleibt zusammen!“"
             correct: true
-            info: "Richtig. „rief“ ist Präteritum. „komme“ steht in der wörtlichen Rede: So spricht die Figur."
-          - text: "Die Ente ruft laut nach dem Igel."
+            info: „rief“ ist Präteritum, die Rede steht so, wie sie gesagt wurde.
+          - text: Der See liegt südlich von unserer Stadt.
+            correct: true
+            info: Das gilt auch heute noch, deshalb bleibt „liegt“.
+          - text: Mia findet eine Feder.
             correct: false
-            info: "„ruft“ ist Präsens. Der Erzähler bleibt im Präteritum: Die Ente rief laut nach dem Igel."
-          - text: "Der Igel sagte: „Ich habe Hunger.“"
-            correct: true
-            info: "Richtig. Die Rede in den Anführungszeichen darf im Präsens stehen, „sagte“ steht im Präteritum."
-        explanation: "Der Erzähler bleibt im Präteritum. Nur was eine Figur in Anführungszeichen sagt, darf im Präsens stehen."
+            info: "Das ist am Wandertag einmal passiert: fand."
+        explanation: Im Präsens darf stehen, was jemand sagt und was weiterhin gilt.
+  - type: section
+    id: selbst
+    title: Ein Bericht vom Sportfest
+    blocks:
       - type: open-task
         id: eigene-geschichte
         task: |
-          Schreib eine kleine Geschichte mit vier Sätzen. Sie darf verrückt sein, zum Beispiel über einen Toaster, der
-          schwimmen lernt. Fang so an: „Gestern …“. Prüf danach jedes Verb mit der Checkliste.
+          Du schreibst für die Eltern einen Bericht über das Sportfest, eine Woche danach. Du hast nur diese Notizen,
+          die während des Festes im Präsens aufgeschrieben wurden. Mach daraus den Bericht. Entscheide bei jedem Satz,
+          ob er ins Präteritum muss.
+        material:
+          - type: text
+            text: |
+              „9 Uhr: Die Klasse trifft sich am Sportplatz. Ben läuft los und fällt hin. Die Trainerin ruft: „Alles gut?“
+              Ben steht auf und läuft weiter. Unsere Schule macht jedes Jahr ein Sportfest.“
         points:
-          - { text: "Jeder Satz hat ein Verb im Präteritum.", source: /jetzt-und-vorher/erzaehlen/#regel }
-          - {
-              text: "Starke Verben haben einen neuen Vokal (lief), schwache ein „-te“ (kochte).",
-              source: /verben/praeteritum/#regel,
-            }
-          - {
-              text: "Die Endung passt zur Person (du liefst, wir liefen).",
-              source: /jetzt-und-vorher/konjugieren/#regel,
-            }
-          - {
-              text: "Nur wörtliche Rede in Anführungszeichen steht im Präsens.",
-              source: /jetzt-und-vorher/erzaehlen/#regel,
-            }
+          - text: „trifft“, „läuft“, „fällt“ und „steht“ werden zu „traf“, „lief“, „fiel“ und „stand“.
+            source: /jetzt-und-vorher/erzaehlen/#regel
+          - text: „ruft“ wird zu „rief“, aber „Alles gut?“ bleibt in Anführungszeichen so.
+            source: /jetzt-und-vorher/erzaehlen/#regel
+          - text: „Unsere Schule macht jedes Jahr ein Sportfest.“ bleibt im Präsens, weil es immer wieder gilt.
+            source: /jetzt-und-vorher/gebrauch/#regel
         solution: |
-          Gestern wachte der Toaster früh auf. Er sprang vom Küchentisch und lief zum See. Dort sah er eine Ente. Sie
-          rief: „Ich zeige dir das Schwimmen!“ Alle Verben des Erzählers stehen im Präteritum: wachte, sprang, lief,
-          sah, rief. Nur „zeige“ steht im Präsens, weil die Ente es sagt.
+          Um neun Uhr traf sich die Klasse am Sportplatz. Ben lief los und fiel hin. Die Trainerin rief: „Alles gut?“
+          Ben stand auf und lief weiter. Unsere Schule macht jedes Jahr ein Sportfest.
       - type: text
         text: |
-          Geschafft: Präsens und Präteritum hast du jetzt sicher. Im nächsten Kapitel kommen zwei Zeitformen dazu, die
-          auch vorbei sind: Perfekt und Plusquamperfekt.
+          Du kannst jetzt erzählen. Im nächsten Kapitel kommt die Form, mit der man im Gespräch erzählt.

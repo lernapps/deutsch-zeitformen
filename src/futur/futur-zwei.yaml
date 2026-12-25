@@ -1,7 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das Futur II
 description: "Futur II: „werden“, Partizip II und „haben“ oder „sein“. Es liegt vor einem Zeitpunkt der Zukunft."
-competencies: [tempus-futur]
+competencies:
+  - tempus-futur
 scope: |
   Der Pfeil „dann“ steht jetzt rechts vom Jetzt, bei einem Zeitpunkt in der Zukunft (etwa „bis Freitag“). Was bis
   dahin fertig ist, liegt vor dem Dann, also zwischen jetzt und dem Dann, und steht im Futur II. Es hat drei Teile:
@@ -12,94 +13,106 @@ scope: |
   vor das Jetzt legen. Abgrenzung: sie wird rennen (Futur I), sie ist gerannt (Perfekt), sie wird gerannt sein
   (Futur II).
 blocks:
+  - type: text
+    text: |
+      Mit Futur I sagst du, was kommt. Versprichst du aber, bis zu einem Zeitpunkt fertig zu sein, brauchst du eine
+      Form, die vor diesem Zeitpunkt liegt, so wie das Plusquamperfekt vor dem Dann lag.
   - type: section
     id: einstieg
-    title: Bis Freitag ist es geschafft
+    title: Bis du kommst
     blocks:
       - type: text
         text: |
-          Lies: „Bis Freitag **wird** die Ente das Klavier **gegossen haben**.“ Am Freitag ist das Gießen schon vorbei.
-          Aber Freitag liegt noch in der Zukunft. Wo liegt das Gießen?
+          Es ist drei Uhr, das Zimmer ist ein Chaos. Auf dem Zettel für Mama steht: „Bis du um sechs kommst, **werde**
+          ich mein Zimmer **aufgeräumt haben**.“
       - type: single-choice
         id: freitag
-        text: "„Bis Freitag wird die Ente das Klavier gegossen haben.“ Wann gießt die Ente?"
+        text: Wann wird aufgeräumt?
         options:
-          - text: zwischen jetzt und Freitag
+          - text: irgendwann nach sechs, wenn Mama schon da ist
+            correct: false
+            info: "„Bis du kommst“ heißt: Dann ist es fertig."
+          - text: irgendwann zwischen drei und sechs
             correct: true
-            info: "Richtig. Am Freitag ist es schon geschehen. Also liegt das Gießen vor Freitag, aber nach dem Jetzt."
-          - text: nach Freitag
+            info: Um sechs ist es fertig, jetzt noch nicht.
+          - text: vor drei Uhr, weil der Satz „aufgeräumt“ sagt
             correct: false
-            info: "„bis Freitag“ heißt: spätestens am Freitag fertig."
-          - text: vor dem Jetzt
-            correct: false
-            info: "Noch ist nichts gegossen. Das Geschehen liegt in der Zukunft, vor Freitag."
-        explanation: Das Futur II liegt vor einem Zeitpunkt der Zukunft.
+            info: Um drei ist das Zimmer noch ein Chaos.
+        explanation: "Vor einem Zeitpunkt der Zukunft fertig: Futur II."
   - type: section
     id: regel
     title: Der Pfeil „dann“ in der Zukunft
     blocks:
       - type: text
         text: |
-          Wieder hilft der Pfeil **dann**. Diesmal steht er rechts vom Jetzt, bei Freitag. Was bis dahin fertig ist,
-          liegt **vor dem Dann**. Dafür gibt es das **Futur II**: **werden**, das **Partizip II** und **haben** oder
-          **sein** im Infinitiv. Die Ente wird gegossen haben. Der Igel wird eingeschlafen sein.
+          Wieder hilft der Pfeil **dann**, diesmal rechts vom Jetzt, bei „sechs Uhr“. Was bis dahin fertig ist, liegt
+          **vor dem Dann** und steht im **Futur II**: **werden**, das **Partizip II** und **haben** oder **sein** im
+          Infinitiv, zum Beispiel „ich werde aufgeräumt haben“ oder „er wird angekommen sein“. Ob „haben“ oder „sein“,
+          entscheidest du wie beim Perfekt.
 
-          Ob „haben“ oder „sein“, entscheidest du wie beim Perfekt.
+          **Merke: Futur II ist „werden“, Partizip II und „haben“ oder „sein“.**
       - type: definition
         term: Futur II
-        explanation: "Eine Zeitform für das, was vor einem Zeitpunkt der Zukunft geschehen sein wird: werden, Partizip II und haben oder sein (wird gegossen haben)."
+        explanation: "Eine Zeitform für das, was vor einem Zeitpunkt der Zukunft fertig sein wird: „wird gegossen
+          haben“."
   - type: section
     id: uebung
     title: Übung
     blocks:
+      - type: ordering
+        id: futur-formen
+        text: "Zettel an Mama, geschrieben um drei Uhr: „Bis du um sechs kommst, werde ich aufgeräumt haben. Nach
+          dem Essen werde ich Mathe üben.“ Ordne von früh nach spät."
+        items:
+          - Der Zettel wird geschrieben.
+          - Das Zimmer ist fertig aufgeräumt.
+          - Mama kommt nach Hause.
+          - Mathe wird geübt.
+        explanation: Das Aufräumen liegt vor dem Dann (sechs Uhr), das Üben erst nach Mamas Ankunft und dem Essen.
       - type: vue-component
         id: futur2-platz
         component: Zeitstrahl
         props:
           modus: platz
           bezug: zukunft
-          plaetze: [jetzt, vorzukunft, zukunft]
-          zeitformen: [praesens, futur1, futur2]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaetze:
+            - jetzt
+            - vorzukunft
+            - zukunft
+          zeitformen:
+            - praesens
+            - futur1
+            - futur2
+          plaene:
+            - zeit-akk
+            - zeit-ohne
+            - zeit-bewegung
+            - zeit-zustand
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "vorzukunft", seed: 1 }
+            - answer: vorzukunft
+              seed: 1
           rejected:
-            - { answer: "zukunft", seed: 1 }
-      - type: vue-component
-        id: futur2-tippen
-        component: Zeitstrahl
-        props:
-          modus: zeitform
-          eingabe: tippen
-          bezug: zukunft
-          plaetze: [vorzukunft]
-          zeitformen: [futur2]
-          streng: true
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: "wird gelacht haben", seed: 1 }
-          rejected:
-            - { answer: "wird gelacht sein", seed: 1 }
+            - answer: zukunft
+              seed: 1
       - type: single-choice
         id: futur2-bau
         text: Welcher Satz im Futur II ist richtig gebaut?
@@ -109,23 +122,53 @@ blocks:
             info: "Am Ende steht zuerst das Partizip II, dann „haben“: gebacken haben."
           - text: Bis morgen Abend wird der Opa den Kuchen backen haben.
             correct: false
-            info: "Im Futur II steht das Partizip II (gebacken), nicht der Infinitiv."
+            info: Im Futur II steht das Partizip II (gebacken), nicht der Infinitiv.
           - text: Bis morgen Abend wird der Opa den Kuchen gebacken haben.
             correct: true
-            info: "Richtig. „wird“ an zweiter Stelle, am Ende Partizip II und „haben“."
+            info: Richtig. „wird“ an zweiter Stelle, am Ende Partizip II und „haben“.
         explanation: "Futur II: werden an zweiter Stelle, am Ende Partizip II und haben oder sein."
-      - type: matching
-        id: futur-formen
-        text: Welche Zeitform ist das?
-        pairs:
-          - left: sie wird gerannt sein
-            right: Futur II
-          - left: sie wird rennen
-            right: Futur I
-          - left: sie ist gerannt
-            right: Perfekt
-        explanation: "Futur II: werden, Partizip II, sein. Futur I: werden und Infinitiv. Perfekt: ist und Partizip II."
+      - type: vue-component
+        id: futur2-tippen
+        component: Zeitstrahl
+        props:
+          modus: zeitform
+          eingabe: tippen
+          bezug: zukunft
+          plaetze:
+            - vorzukunft
+          zeitformen:
+            - futur2
+          streng: true
+          plaene:
+            - zeit-akk
+            - zeit-ohne
+            - zeit-bewegung
+            - zeit-zustand
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer: wird gelacht haben
+              seed: 1
+          rejected:
+            - answer: wird gelacht sein
+              seed: 1
       - type: text
         text: |
-          Jetzt kennst du alle Plätze auf dem Strahl. Auf der nächsten Seite lernst du, dass das Futur manchmal gar
-          nicht über die Zukunft spricht.
+          Jetzt kennst du alle Plätze auf dem Strahl. Auf der nächsten Seite spricht das Futur manchmal gar nicht über später.

@@ -1,54 +1,87 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Eine Zeitform durchhalten
 description: "Eine Geschichte im Präteritum rutscht ins Präsens: die Stellen finden und berichtigen."
-competencies: [zeitverhaeltnisse]
+competencies:
+  - zeitverhaeltnisse
 scope: |
-  Ein Text wählt eine Zeitform und bleibt dabei: Eine Geschichte im Präteritum bleibt im Präteritum. Nur was vorher
-  war, rückt einen Platz nach links ins Plusquamperfekt („Gestern fand die Ente einen Hut. Sie hatte ihn vorher noch
-  nie gesehen.“); das ist kein Fehler. Die Probe: in jedem Satz das Verb suchen und fragen, ob es im Präteritum steht;
-  wenn nicht und es nicht vorher war, berichtigen. Typischer Fehler ist das Rutschen ins Präsens (springt statt sprang,
-  schläft statt schlief, essen statt aßen). Bei der offenen Aufgabe schreibt das Kind eine Geschichte mit einem
-  Rückblick. Gut ist: Die Geschichte steht durchgehend im Präteritum, der Rückblick auf Früheres im Plusquamperfekt,
-  und mindestens ein Satz mit „nachdem“ hat den Nebensatz im Plusquamperfekt mit der Personalform am Ende
-  („nachdem sie gegessen hatte“) und den Hauptsatz im Präteritum.
+  Ein Text bleibt in einer Zeitform; Ausnahmen haben einen Grund: was vorher war, im Plusquamperfekt, was jetzt noch
+  gilt, im Präsens. Bei der offenen Aufgabe schreibt das Kind dem Hausmeister, wie ein Ball aufs Dach kam. Gut ist:
+  Aufpumpen vor dem Spiel („nachdem wir den Ball aufgepumpt hatten“), Spielen und Frau Bergs Sitzen gleichzeitig im
+  Präteritum, Timos Schuss im Präteritum, und „Der Ball liegt noch auf dem Dach“ im Präsens.
 blocks:
+  - type: text
+    text: |
+      Zwei Sätze kannst du verbinden. In einem ganzen Text, etwa in der Nachricht an den Hausmeister, müssen aber
+      alle Sätze zusammenpassen, sonst versteht niemand, was wann war.
   - type: section
     id: einstieg
-    title: Hier stimmt etwas nicht
+    title: Ein Satz tanzt aus der Reihe
     blocks:
       - type: text
         text: |
-          Lies diese kleine Geschichte: „Gestern ging die Ente zum See. Dort traf sie einen Frosch. Er springt ins
-          Wasser. Die Ente lachte.“ Ein Satz passt nicht zu den anderen.
+          „Gestern ging Lena zum See. Dort traf sie Jonas. Er springt ins Wasser. Lena lachte.“
       - type: single-choice
         id: welcher-satz
-        text: Welcher Satz passt nicht in die Geschichte?
+        text: Welchen Satz würdest du ändern?
         options:
           - text: Er springt ins Wasser.
             correct: true
-            info: "Richtig. „springt“ ist Präsens. Die Geschichte steht im Präteritum: Er sprang ins Wasser."
-          - text: Dort traf sie einen Frosch.
+            info: "„springt“ ist Präsens, die Geschichte steht im Präteritum: sprang."
+          - text: Dort traf sie Jonas.
             correct: false
-            info: "„traf“ ist Präteritum, wie die Geschichte."
-          - text: Die Ente lachte.
+            info: "„traf“ passt zu den anderen: Präteritum."
+          - text: Lena lachte.
             correct: false
-            info: "„lachte“ ist Präteritum, wie die Geschichte."
-        explanation: Die Geschichte steht im Präteritum. „springt“ rutscht ins Präsens.
+            info: „lachte“ ist Präteritum wie der Rest.
+        explanation: Alle Sätze müssen dieselbe Zeitform zeigen, außer es gibt einen Grund.
   - type: section
     id: regel
-    title: Bleib in der Zeitform
+    title: Bleib in der Zeitform, außer mit Grund
     blocks:
       - type: text
         text: |
-          Ein Text wählt eine Zeitform und bleibt dabei. Eine Geschichte im Präteritum bleibt im Präteritum. Nur was
-          vorher war, rückt einen Platz nach links, ins Plusquamperfekt.
+          Eine Geschichte im Präteritum bleibt im Präteritum. Dafür gibt es zwei Gründe, abzuweichen. Was **vorher**
+          war, rückt einen Platz nach links ins **Plusquamperfekt**: „Gestern fand Lena einen Schlüssel. Jemand hatte ihn
+          vorher verloren.“ Was **jetzt noch gilt**, steht im **Präsens**: „Die Schule hat heute noch dasselbe Tor.“ So prüfst du einen Text: Such in jedem Satz das Verb und frag, ob es Präteritum ist. Wenn nicht,
+          brauchst du einen dieser Gründe.
 
-          So prüfst du einen Text: Such in jedem Satz das Verb. Frag: Steht es im Präteritum? Wenn nicht, und es war
-          nicht vorher, berichtige es.
+          **Merke: Ein Wechsel der Zeitform braucht einen Grund.**
   - type: section
     id: uebung
     title: Übung
     blocks:
+      - type: multiple-choice
+        id: geschichte-pruefen
+        text: Eine Geschichte steht im Präteritum. Welche dieser Sätze passen hinein?
+        options:
+          - text: Danach essen alle zusammen.
+            correct: false
+            info: „essen“ ist Präsens. In der Geschichte hieße es „aßen“.
+          - text: Der Opa kochte eine Suppe.
+            correct: true
+            info: „kochte“ ist Präteritum.
+          - text: Die Katze schläft auf dem Sofa.
+            correct: false
+            info: „schläft“ ist Präsens. In der Geschichte hieße es „schlief“.
+          - text: Vorher hatte er Tomaten gekauft.
+            correct: true
+            info: "Plusquamperfekt für das, was vorher war: Das passt."
+        explanation: Präteritum und, für das Frühere, Plusquamperfekt passen in eine Geschichte im Präteritum.
+      - type: single-choice
+        id: plusquam-erlaubt
+        text: "„Gestern fand Lena einen Schlüssel. Sie hatte ihn vorher noch nie gesehen.“ Jonas sagt: „Der zweite
+          Satz rutscht aus der Zeitform.“ Stimmt das?"
+        options:
+          - text: Nein, „hatte gesehen“ erzählt, was vorher war.
+            correct: true
+            info: "Vorher heißt: ein Platz weiter links, das ist erlaubt."
+          - text: Ja, ein Text darf nur eine einzige Zeitform haben.
+            correct: false
+            info: Für das Frühere gibt es das Plusquamperfekt.
+          - text: Ja, er müsste im Präsens stehen.
+            correct: false
+            info: Im Präsens steht nur, was jetzt noch gilt.
+        explanation: Ein Wechsel mit Grund ist kein Fehler.
       - type: vue-component
         id: fehlertext
         component: Fehlertext
@@ -59,21 +92,37 @@ blocks:
           saetze: 4
           fehler: 2
           plusquam: true
-          plaene: [zeit-erzaehlen]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - zeit-erzaehlen
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [{ "wort": 17, "text": "suchte" }], seed: 1 }
+            - answer:
+                - wort: 17
+                  text: suchte
+              seed: 1
           rejected:
-            - { answer: [{ "wort": 17, "text": "sucht" }], seed: 1 }
+            - answer:
+                - wort: 17
+                  text: sucht
+              seed: 1
       - type: vue-component
         id: fehlertext-lang
         component: Fehlertext
@@ -84,62 +133,67 @@ blocks:
           saetze: 5
           fehler: 2
           plusquam: true
-          plaene: [zeit-erzaehlen]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - zeit-erzaehlen
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: [{ "wort": 21, "text": "goss" }], seed: 1 }
+            - answer:
+                - wort: 21
+                  text: goss
+              seed: 1
           rejected:
-            - { answer: [{ "wort": 21, "text": "gießt" }], seed: 1 }
-      - type: true-false
-        id: plusquam-erlaubt
-        text: "„Gestern fand die Ente einen Hut. Sie hatte ihn vorher noch nie gesehen.“ Stimmt das: Der zweite Satz rutscht aus der Zeitform?"
-        answer: false
-        explanation: "„hatte gesehen“ ist Plusquamperfekt: Es war vorher. Das passt in eine Geschichte im Präteritum."
-      - type: multiple-choice
-        id: geschichte-pruefen
-        text: "Eine Geschichte steht im Präteritum. Welche dieser Sätze passen hinein?"
-        options:
-          - text: Danach essen alle zusammen.
-            correct: false
-            info: "„essen“ ist Präsens. In der Geschichte hieße es „aßen“."
-          - text: Der Opa kochte eine Suppe.
-            correct: true
-            info: "„kochte“ ist Präteritum."
-          - text: Die Katze schläft auf dem Sofa.
-            correct: false
-            info: "„schläft“ ist Präsens. In der Geschichte hieße es „schlief“."
-          - text: Vorher hatte er Tomaten gekauft.
-            correct: true
-            info: "Plusquamperfekt für das, was vorher war: Das passt."
-        explanation: Präteritum und, für das Frühere, Plusquamperfekt passen in eine Geschichte im Präteritum.
+            - answer:
+                - wort: 21
+                  text: gießt
+              seed: 1
+  - type: section
+    id: selbst
+    title: Der Ball auf dem Dach
+    blocks:
       - type: open-task
         id: geschichte-rueckblick
         task: |
-          Schreib eine Geschichte mit drei oder vier Sätzen im Präteritum. Ein Satz soll mit „nachdem“ erzählen, was
-          vorher geschehen war.
+          Herr Öz, der Hausmeister, fragt schriftlich, wie euer Ball aufs Dach kam. Du hast nur diese Notizen, sie sind
+          durcheinander und im Präsens. Schreib ihm den Bericht in vier bis fünf Sätzen. Bring das Geschehen in die
+          richtige Reihenfolge und entscheide bei jedem Satz, welche Zeitform passt.
+        material:
+          - type: text
+            text: |
+              - Der Ball liegt noch auf dem Dach.
+              - Timo schießt den Ball zu hoch.
+              - Wir pumpen den Ball auf (ganz am Anfang).
+              - Während wir spielen, sitzt Frau Berg auf der Bank.
         points:
-          - { text: "Die Geschichte bleibt im Präteritum.", source: /zeitverhaeltnisse/durchhalten/#regel }
-          - {
-              text: "Was vorher geschehen war, steht im Plusquamperfekt (hatte oder war und Partizip II).",
-              source: /zeitverhaeltnisse/zeitformen-paare/#regel,
-            }
-          - {
-              text: "Im Nebensatz mit „nachdem“ steht die Personalform ganz am Ende: nachdem er gegessen hatte.",
-              source: /zeitverhaeltnisse/zeitformen-paare/#regel,
-            }
+          - text: "Das Aufpumpen war vor dem Spiel: „Nachdem wir den Ball aufgepumpt hatten, spielten wir.“"
+            source: /zeitverhaeltnisse/zeitformen-paare/#regel
+          - text: "Spielen und Frau Bergs Sitzen geschehen gleichzeitig: beide im Präteritum, etwa mit „während“."
+            source: /zeitverhaeltnisse/vorher-gleichzeitig/#regel
+          - text: "Timos Schuss passt ins Präteritum: „Timo schoss den Ball zu hoch.“"
+            source: /zeitverhaeltnisse/durchhalten/#regel
+          - text: „Der Ball liegt noch auf dem Dach.“ bleibt im Präsens, weil er jetzt noch dort liegt.
+            source: /zeitverhaeltnisse/durchhalten/#regel
         solution: |
-          Der Opa kam spät nach Hause. Nachdem er den ganzen Tag gearbeitet hatte, war er müde. Er setzte sich aufs
-          Sofa und schlief sofort ein.
+          Lieber Herr Öz, nachdem wir den Ball aufgepumpt hatten, spielten wir auf dem Hof. Während wir spielten, saß
+          Frau Berg auf der Bank. Dann schoss Timo den Ball zu hoch. Der Ball liegt noch auf dem Dach. Können Sie uns
+          helfen?
       - type: text
         text: |
-          Geschafft! Du kennst alle sechs Zeitformen, ihre Plätze auf dem Zeitstrahl und wie du sie zusammen benutzt.
-          Leg den nächsten Satz, den du liest, einmal im Kopf auf den Strahl.
+          Du kennst alle sechs Zeitformen, ihre Plätze und wie sie zusammenpassen. Leg den nächsten Satz, den du liest, im Kopf auf den Strahl.

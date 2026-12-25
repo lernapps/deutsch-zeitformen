@@ -1,7 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Vorher, gleichzeitig, nachher
 description: "Zwei Geschehen in einem Satz ordnen: „nachdem“, „als“, „während“ und „bevor“ zeigen, was zuerst war."
-competencies: [zeitverhaeltnisse]
+competencies:
+  - zeitverhaeltnisse
 scope: |
   Ein Satzgefüge verbindet zwei Geschehen: einen Hauptsatz, der allein stehen kann (Personalform an zweiter Stelle),
   und einen Nebensatz, der nicht allein stehen kann (Personalform am Ende). Das Wort am Anfang des Nebensatzes zeigt
@@ -12,59 +13,52 @@ scope: |
   „nachdem“ den Hauptsatz für das Frühere halten, „bevor“ und „nachdem“ verwechseln. Geübt wird, Geschehen als vorher,
   gleichzeitig oder nachher einzuordnen und in eine Reihenfolge zu bringen.
 blocks:
+  - type: text
+    text: |
+      Du kennst alle sechs Zeitformen. Jetzt stehen zwei Dinge in einem Satz, zum Beispiel in einem Rezept oder in
+      einer Spielregel. Liest du die Reihenfolge falsch, rührst du die Eier ein, bevor das Mehl gesiebt ist.
   - type: section
     id: einstieg
-    title: Was war zuerst?
+    title: Ein Zettel aus der Küche
     blocks:
       - type: text
         text: |
-          **Erinnerung:** Das Plusquamperfekt liegt vor einem anderen Geschehen in der Vergangenheit. Lies: „Die
-          Tomaten applaudierten, **nachdem** der Kühlschrank gesungen hatte.“ Zwei Geschehen stehen in einem Satz.
+          „Ich gieße die Eier in die Schüssel, **nachdem** ich das Mehl gesiebt habe.“
       - type: single-choice
         id: kuehlschrank
-        text: "„Die Tomaten applaudierten, nachdem der Kühlschrank gesungen hatte.“ Was geschah zuerst?"
+        text: Das Gießen steht im Satz zuerst. Was passiert trotzdem zuerst?
         options:
-          - text: Die Tomaten applaudierten.
+          - text: Die Eier kommen in die Schüssel.
             correct: false
-            info: "„nachdem“ heißt: erst das eine, danach das andere. Zuerst kam, was nach „nachdem“ steht."
-          - text: Der Kühlschrank sang.
+            info: Die Reihenfolge im Satz ist nicht die in der Küche.
+          - text: Beides geschieht zur selben Zeit.
+            correct: false
+            info: „nachdem“ zeigt, dass eins nach dem anderen kommt.
+          - text: Das Mehl wird gesiebt.
             correct: true
-            info: "Richtig. „nachdem“ zeigt: Das Singen war zuerst fertig. Dann kam der Applaus."
-          - text: Beides gleichzeitig.
-            correct: false
-            info: "Gleichzeitig wäre „während“. „nachdem“ zeigt eine Reihenfolge."
-        explanation: Was nach „nachdem“ steht, war zuerst.
+            info: Nach „nachdem“ steht, was vorher war.
+        explanation: Entscheidend ist das Wort am Anfang des Nebensatzes.
   - type: section
     id: regel
-    title: Wörter und Zeitformen zeigen das Zeitverhältnis
+    title: Wörter und Zeitformen zeigen die Reihenfolge
     blocks:
       - type: text
         text: |
-          Ein Satz kann zwei Geschehen verbinden. Ein kleines Wort am Anfang des Nebensatzes zeigt, wie sie zeitlich
-          zueinander stehen: das **Zeitverhältnis**.
+          Der Teil „nachdem ich das Mehl gesiebt habe“ kann nicht allein stehen, er ist ein **Nebensatz**. Sein erstes
+          Wort zeigt das **Zeitverhältnis**, wie die beiden Geschehen zueinander stehen. Nach **nachdem** kommt, was
+          **vorher** war. Nach **bevor** kommt, was **nachher** kommt. Nach **während** und **als** kommt, was
+          **gleichzeitig** läuft; „als“ nimmt man für ein einmaliges Geschehen in der Vergangenheit. Steht nach „als“
+          das Plusquamperfekt, war es schon fertig: „Als er gegessen hatte, ging er.“ Das Plusquamperfekt zeigt auch
+          ohne solches Wort, was vorher war: „Er ging. Er hatte gegessen.“
 
-          **nachdem**: Das Geschehen im Nebensatz war **vorher**. **bevor**: Es kommt **nachher**. **während** und
-          **als**: Beide Geschehen laufen **gleichzeitig**. „als“ nimmt man für ein einmaliges Geschehen in der
-          Vergangenheit.
-
-          Achte auch auf die **Zeitform**: Steht nach „als“ das Plusquamperfekt, war das Geschehen schon fertig, also
-          **vorher**: „Als er gegessen hatte, ging er.“ Das Plusquamperfekt zeigt auch ohne solches Wort, was vorher
-          war: „Er ging. Er hatte gegessen.“
-      - type: table
-        caption: Das Zeitverhältnis des Nebensatzes zum Hauptsatz
-        header: [Wort, Nebensatz, Beispiel]
-        rows:
-          - [nachdem, vorher, "…, nachdem er gegessen hatte."]
-          - [bevor, nachher, "…, bevor er ging."]
-          - [während, gleichzeitig, "…, während sie sang."]
-          - [als, gleichzeitig, "…, als es klingelte."]
-          - [als + Plusquamperfekt, vorher, "…, als er gegessen hatte."]
+          **Merke: Nicht die Reihenfolge im Satz zählt, sondern Wort und Zeitform.**
       - type: definition
         term: Nebensatz
-        explanation: "Ein Teilsatz, der nicht allein stehen kann. Er beginnt oft mit einem Wort wie „nachdem“ oder „während“, und das Verb mit der Personalform steht am Ende: …, nachdem er gegessen hatte."
+        explanation: "Ein Teilsatz, der nicht allein stehen kann; die Personalform steht am Ende: „…, nachdem er
+          gegessen hatte“."
       - type: definition
         term: Hauptsatz
-        explanation: "Ein Satz, der allein stehen kann. Das Verb mit der Personalform steht an zweiter Stelle: Die Tomaten applaudierten."
+        explanation: "Ein Satz, der allein stehen kann; die Personalform steht an zweiter Stelle: „Er ging.“"
       - type: definition
         term: Zeitverhältnis
         explanation: "Wie zwei Geschehen zeitlich zueinander stehen: vorher, gleichzeitig oder nachher."
@@ -72,6 +66,23 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: multiple-choice
+        id: woerter-verhaeltnis
+        text: In welchen Sätzen wird zuerst gegessen und danach gespielt?
+        options:
+          - text: Wir spielten, nachdem wir gegessen hatten.
+            correct: true
+            info: "Nach „nachdem“ steht das Frühere: das Essen."
+          - text: Wir aßen, nachdem wir gespielt hatten.
+            correct: false
+            info: Hier war das Spielen vorher.
+          - text: Bevor wir spielten, aßen wir.
+            correct: true
+            info: "„bevor wir spielten“: Das Spielen kommt danach."
+          - text: Während wir aßen, spielten wir.
+            correct: false
+            info: "„während“: beides zur selben Zeit."
+        explanation: Entscheidend ist, welches Geschehen das Wort am Anfang nach vorn oder hinten rückt.
       - type: vue-component
         id: reihenfolge
         component: Zeitstrahl
@@ -79,42 +90,46 @@ blocks:
           modus: reihenfolge
           plaetze: []
           zeitformen: []
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaene:
+            - zeit-akk
+            - zeit-ohne
+            - zeit-bewegung
+            - zeit-zustand
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "gleichzeitig", seed: 1 }
+            - answer: gleichzeitig
+              seed: 1
           rejected:
-            - { answer: "vorher", seed: 1 }
-      - type: matching
-        id: woerter-verhaeltnis
-        text: "Was zeigt das Wort über das Geschehen im Nebensatz?"
-        pairs:
-          - left: nachdem
-            right: vorher
-          - left: bevor
-            right: nachher
-          - left: während
-            right: gleichzeitig
-        explanation: "nachdem: vorher. bevor: nachher. während und als: gleichzeitig."
-      - type: true-false
-        id: bevor-zuerst
-        text: "„Die Ente putzte ihre Federn, bevor sie zum See flog.“ Stimmt das: Die Ente flog zuerst zum See?"
-        answer: false
-        explanation: "„bevor“ zeigt: Das Fliegen kam danach. Zuerst putzte die Ente ihre Federn."
+            - answer: vorher
+              seed: 1
       - type: ordering
         id: drei-geschehen
-        text: "„Nachdem der Igel aufgewacht war, frühstückte er. Danach putzte er die Zähne, bevor er losging.“ Ordne die Geschehen von früh nach spät."
-        items: [Der Igel wachte auf., Der Igel frühstückte., Der Igel putzte die Zähne., Der Igel ging los.]
+        text: „Nachdem der Igel aufgewacht war, frühstückte er. Danach putzte er die Zähne, bevor er losging.“ Ordne
+          die Geschehen von früh nach spät.
+        items:
+          - Der Igel wachte auf.
+          - Der Igel frühstückte.
+          - Der Igel putzte die Zähne.
+          - Der Igel ging los.
         explanation: "Aufwachen, dann Frühstück, danach Zähneputzen. „bevor er losging“: Das Losgehen kommt zuletzt."
       - type: text
         text: |
-          Du kannst jetzt zwei Geschehen ordnen. Auf der nächsten Seite wählst du dazu die passenden Zeitformen.
+          Du kannst zwei Geschehen ordnen. Auf der nächsten Seite wählst du dafür die passenden Zeitformen.

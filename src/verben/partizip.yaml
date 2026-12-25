@@ -1,7 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das Partizip II bilden
-description: "Schwache Verben bilden das Partizip II mit „ge-…-t“, starke mit „ge-…-en“ und oft einem neuen Vokal."
-competencies: [starke-und-schwache-verben]
+description: Schwache Verben bilden das Partizip II mit „ge-…-t“, starke mit „ge-…-en“ und oft einem neuen Vokal.
+competencies:
+  - starke-und-schwache-verben
 scope: |
   Das Partizip II ist die Verbform nach „ich habe“ oder „ich bin“. Schwache Verben bilden es mit „ge-“ vorn und „-t“
   hinten (spielen – gespielt, kaufen – gekauft). Starke Verben nehmen „ge-“ und „-en“, oft mit neuem Vokal (singen –
@@ -12,121 +13,53 @@ scope: |
   („gesingt“), den Vokal des Präteritums nehmen („gesangen“), die Endungen mischen („gekaufen“), „gerepariert“, oder
   das Präteritum statt des Partizips II wählen.
 blocks:
+  - type: text
+    text: |
+      Du weißt, wie man schreibt: „ich spielte“. Am Telefon sagst du aber meist „ich habe gespielt“. Damit deine
+      Sprachnachricht nicht mit „ich habe gesingt“ endet, brauchst du eine weitere Form des Verbs.
   - type: section
     id: einstieg
-    title: Ich habe …
+    title: Eine Sprachnachricht
     blocks:
       - type: text
         text: |
-          **Erinnerung:** Schwache Verben hängen im Präteritum „-te“ an, starke ändern den Vokal.
-
-          Verben haben noch eine Form für das, was vorbei ist. Sie steht nach „ich habe“ oder „ich bin“. Probier es:
+          Nuri spricht Oma eine Nachricht auf (ausgedacht): „Ich habe Fußball **gespielt**, ein Lied **gesungen** und mit Papa **telefoniert**.“
       - type: single-choice
         id: lied
-        text: "„Ich habe ein Lied ___.“ (singen) Was passt?"
+        text: Alle drei Formen stehen nach „habe“. Was ist bei „telefoniert“ anders als bei den beiden anderen?
         options:
-          - text: gesingt
+          - text: Es endet nicht auf „-t“ wie „gespielt“.
             correct: false
-            info: "So bilden schwache Verben die Form: gespielt. „singen“ ist stark."
-          - text: gesungen
+            info: „telefoniert“ endet sehr wohl auf „-t“. Schau an den Anfang.
+          - text: Es hat kein „ge-“ vorne.
             correct: true
-            info: "Richtig. „singen“ ist stark: ge- vorn, -en hinten, und i wird zu u."
-          - text: gesangen
+            info: „gespielt“ und „gesungen“ beginnen mit „ge-“, „telefoniert“ nicht.
+          - text: Es steht nach „ich habe“, die anderen nicht.
             correct: false
-            info: "Fast. Der Vokal ist hier aber nicht a wie im Präteritum, sondern u."
-        explanation: "Nach „ich habe“ steht das Partizip II: gesungen."
+            info: Alle drei stehen nach „habe“.
+        explanation: Verben auf „-ieren“ bilden die Form ohne „ge-“.
   - type: section
     id: regel
     title: ge-…-t oder ge-…-en
     blocks:
       - type: text
         text: |
-          Die Form nach „ich habe“ oder „ich bin“ heißt **Partizip II**. Schwache Verben bilden sie mit „ge-“ vorn
-          und „-t“ hinten: spielen, gespielt. Starke Verben nehmen „ge-“ vorn und „-en“ hinten. Oft ändert sich
-          auch der Vokal: singen, gesungen; fliegen, geflogen. Manchmal bleibt er: laufen, gelaufen.
+          Die Form nach „ich habe“ oder „ich bin“ heißt **Partizip II**. Die beiden Wege vom Präteritum findest du
+          hier wieder. Schwache Verben bauen „ge-“ vorn und „-t“ hinten an: spielen, gespielt. Starke Verben nehmen
+          „ge-“ und „-en“, oft mit neuem Vokal: singen, gesungen; fliegen, geflogen. Manchmal bleibt der Vokal:
+          laufen, gelaufen. Ein paar Verben brauchen kein zusätzliches „ge-“: die auf „-ieren“ wie „telefoniert“
+          und die mit den Vorsilben be-, emp-, ent-, er-, ge-, miss-, ver- und zer- (erwacht, gehört,
+          verschwunden). Bei „gehen“ und „geben“ gehört „ge“ zum Stamm: gegangen, gegeben. Lässt sich ein Teil
+          abtrennen (ich räume auf), steht „ge-“ in der Mitte: aufgeräumt.
 
-          Kein zusätzliches „ge-“ bekommen Verben auf „-ieren“ (repariert) und Verben mit der Vorsilbe be-, emp-, ent-,
-          er-, ge-, miss-, ver- oder zer- (erwacht, gehört, verschwunden). Bei „gehen“ und „geben“ ist „ge“ keine
-          Vorsilbe, sondern Teil des Stamms: gegangen, gegeben.
-
-          Hat ein Verb einen abtrennbaren Teil (aufräumen: ich räume auf), steht „ge-“ in der Mitte: aufgeräumt,
-          eingeschlafen, angekommen.
-      - type: table
-        caption: Das Partizip II schwacher und starker Verben
-        header: [Infinitiv, Partizip II, Weg]
-        rows:
-          - [spielen, gespielt, "ge-…-t: schwach"]
-          - [singen, gesungen, "ge-…-en, neuer Vokal: stark"]
-          - [laufen, gelaufen, "ge-…-en, Vokal bleibt: stark"]
-          - [reparieren, repariert, "ohne ge-"]
-          - [aufräumen, aufgeräumt, "ge- in der Mitte: abtrennbarer Teil"]
+          **Merke: Sprich „ich habe …“ oder „ich bin …“, dann hörst du, ob die Form stimmt.**
       - type: definition
         term: Partizip II
-        explanation: "Eine Form des Verbs, die nach „ich habe“ oder „ich bin“ steht: gespielt, gesungen."
+        explanation: "Die Form des Verbs, die nach „ich habe“ oder „ich bin“ steht: gespielt, gesungen."
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: partizip-schreiben
-        component: Verbtabelle
-        props:
-          modus: luecke
-          spalten: [inf, praet, partizip2]
-          luecken: [partizip2]
-          klassen: [stark, schwach]
-          verben: { data: verben }
-          ohne: [erschrecken]
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: ["gesucht"], seed: 1 }
-          rejected:
-            - { answer: ["gesuchen"], seed: 1 }
-      - type: generated
-        id: partizip-waehlen
-        given:
-          k: { oneOf: [0, 1, 2] }
-          v: { pick: 1, from: { data: falschformen } }
-        task:
-          text: "Welche Form ist das Partizip II von „{{v.inf}}“? Denk an: Ich habe … oder Ich bin …"
-        answer:
-          {
-            value: "v.partizip2",
-            compare:
-              {
-                choice: "[[v.partizip2, v.partizipSchwach, v.partizipVokal], [v.partizipSchwach, v.partizip2, v.partizipVokal], [v.partizipSchwach, v.partizipVokal, v.partizip2]][k]",
-              },
-          }
-        mistakes:
-          - {
-              value: "v.partizipSchwach",
-              message: "So bildet ein schwaches Verb das Partizip II, mit „-t“ am Ende. Bei einem starken endet es auf „-en“.",
-            }
-          - {
-              value: "v.partizipVokal",
-              message: "Anfang und Ende passen, aber der Vokal nicht. Sprich: Ich habe … oder Ich bin … Hör auf den Vokal.",
-            }
-        hint: "Sprich: Ich habe … oder Ich bin …"
-      - type: single-choice
-        id: eingekauft
-        text: "„Ich habe Brot ___.“ (einkaufen) Was passt?"
-        options:
-          - text: geeinkauft
-            correct: false
-            info: "„ein“ ist ein abtrennbarer Teil (ich kaufe ein). Das „ge-“ steht nicht davor, sondern dazwischen."
-          - text: einkauft
-            correct: false
-            info: "Das Partizip II braucht ein „ge-“. Bei „einkaufen“ steht es in der Mitte."
-          - text: eingekauft
-            correct: true
-            info: "Richtig. ein-ge-kauft: „ge-“ steht zwischen dem abtrennbaren Teil und dem Stamm."
-        explanation: "Bei Verben mit abtrennbarem Teil steht „ge-“ in der Mitte: eingekauft, aufgeräumt, eingeschlafen."
-      - type: true-false
-        id: ohne-ge
-        text: "Stimmt das? Das Partizip II von „telefonieren“ heißt „getelefoniert“."
-        answer: false
-        explanation: "Verben auf „-ieren“ bekommen kein „ge-“: Ich habe mit Oma telefoniert."
       - type: matching
         id: partizip-paare
         text: Welches Partizip II gehört zu welchem Verb?
@@ -139,9 +72,94 @@ blocks:
             right: geworfen
           - left: verschwinden
             right: verschwunden
-        distractors: [gekaufen]
+        distractors:
+          - gekaufen
         explanation: "Starke Verben: getrunken, geworfen, verschwunden (ohne ge-). Schwach: gekauft."
+      - type: generated
+        id: partizip-waehlen
+        given:
+          k:
+            oneOf:
+              - 0
+              - 1
+              - 2
+          v:
+            pick: 1
+            from:
+              data: falschformen
+        task:
+          text: "Welche Form ist das Partizip II von „{{v.inf}}“? Denk an: Ich habe … oder Ich bin …"
+        answer:
+          value: v.partizip2
+          compare:
+            choice:
+              "[[v.partizip2, v.partizipSchwach, v.partizipVokal], [v.partizipSchwach, v.partizip2, v.partizipVokal],
+              [v.partizipSchwach, v.partizipVokal, v.partizip2]][k]"
+        mistakes:
+          - value: v.partizipSchwach
+            message: So bildet ein schwaches Verb das Partizip II, mit „-t“ am Ende. Bei einem starken endet es
+              auf „-en“.
+          - value: v.partizipVokal
+            message: "Anfang und Ende passen, aber der Vokal nicht. Sprich: Ich habe … oder Ich bin … Hör auf den
+              Vokal."
+        hint: "Sprich: Ich habe … oder Ich bin …"
+      - type: single-choice
+        id: eingekauft
+        text: „Ich habe Brot ___.“ (einkaufen) Was passt?
+        options:
+          - text: eingekauft
+            correct: true
+            info: "Richtig. ein-ge-kauft: „ge-“ steht zwischen dem abtrennbaren Teil und dem Stamm."
+          - text: geeinkauft
+            correct: false
+            info: „ein“ ist ein abtrennbarer Teil (ich kaufe ein). Das „ge-“ steht nicht davor, sondern dazwischen.
+          - text: einkauft
+            correct: false
+            info: Das Partizip II braucht ein „ge-“. Bei „einkaufen“ steht es in der Mitte.
+        explanation: "Bei Verben mit abtrennbarem Teil steht „ge-“ in der Mitte: eingekauft, aufgeräumt, eingeschlafen."
+      - type: single-choice
+        id: ohne-ge
+        text: "Ben schreibt: „Ich habe mein Rad gerepariert.“ Wie erklärst du ihm den Fehler?"
+        options:
+          - text: "Verben auf „-ieren“ bekommen kein „ge-“: Es heißt „repariert“."
+            correct: true
+            info: Wie telefonieren, telefoniert.
+          - text: Bei „reparieren“ gehört „ge“ in die Mitte, wie bei „aufgeräumt“.
+            correct: false
+            info: "„re-“ lässt sich nicht abtrennen: Man sagt nicht „ich pariere re“."
+          - text: „reparieren“ ist stark und braucht ein „-en“ am Ende.
+            correct: false
+            info: Verben auf „-ieren“ enden im Partizip II auf „-t“.
+        explanation: „repariert“, ohne „ge-“.
+      - type: vue-component
+        id: partizip-schreiben
+        component: Verbtabelle
+        props:
+          modus: luecke
+          spalten:
+            - inf
+            - praet
+            - partizip2
+          luecken:
+            - partizip2
+          klassen:
+            - stark
+            - schwach
+          verben:
+            data: verben
+          ohne:
+            - erschrecken
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - gesucht
+              seed: 1
+          rejected:
+            - answer:
+                - gesuchen
+              seed: 1
       - type: text
         text: |
-          Jetzt kennst du zwei Formen für das, was vorbei ist. Auf der nächsten Seite stellst du alle drei Formen
-          eines Verbs in eine Reihe: die Stammformen.
+          Du kennst jetzt zwei Formen für das, was vorbei ist. Auf der nächsten Seite stellst du sie in eine Reihe.

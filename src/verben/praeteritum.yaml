@@ -1,7 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das Präteritum bilden
 description: "Schwache Verben hängen „-te“ an, starke Verben wechseln den Vokal: das Präteritum bilden und sortieren."
-competencies: [starke-und-schwache-verben]
+competencies:
+  - starke-und-schwache-verben
 scope: |
   Das Präteritum (auch Vergangenheitsform) ist eine Zeitform für Vergangenes. Es gibt zwei Bildungswege. Schwache
   Verben hängen „-te“ an den Stamm und behalten den Vokal (spielen – spielte, stricken – strickte, kochen – kochte,
@@ -12,70 +13,55 @@ scope: |
   Präteritums wählen. Einige Verben ändern den Stamm und hängen trotzdem „-te“ an (bringen – brachte, denken – dachte,
   rennen – rannte); sie werden einzeln gelernt und kommen beim Sortieren in stark und schwach nicht vor.
 blocks:
+  - type: text
+    text: |
+      Du kannst ein Verb an die Person anpassen: ich spiele, du spielst. Verben passen sich auch an die Zeit an.
+      Wenn jemand am Montag fragt, was du am Wochenende gemacht hast, oder wenn du es aufschreibst, brauchst du die
+      Form für „vorbei“. Schau, was einem Kind dabei passiert.
   - type: section
     id: einstieg
-    title: Was passt in die Lücke?
+    title: Ein Wort klingt schief
     blocks:
       - type: text
         text: |
-          Wenn etwas vorbei ist, ändert das Verb seine Form. Probier es aus, ganz ohne Regel. Auf dieser Seite lernst
-          du danach, wie Verben das machen.
+          Tildas kleiner Bruder erzählt (ausgedacht): „Gestern **spielte** ich im Hof, und dann **singte** ich ein Lied.“
       - type: single-choice
         id: toaster
-        text: "„Gestern ___ der Toaster durch die Suppe.“ (schwimmen) Was passt in die Lücke?"
+        text: „spielte“ klingt richtig, „singte“ nicht. Woran liegt das?
         options:
-          - text: schwimmte
+          - text: „-te“ passt nur zu Verben, bei denen man sich bewegt.
             correct: false
-            info: "So klingt es bei Verben wie „spielen, spielte“. „schwimmen“ macht es anders: Es ändert den Vokal."
-          - text: schwammte
+            info: Auch „lachte“ und „kochte“ haben „-te“. Mit Bewegung hat die Endung nichts zu tun.
+          - text: „singen“ hat gar keine Form für „gestern“.
             correct: false
-            info: "Hier sind beide Wege gemischt: neuer Vokal und „-te“. „schwimmen“ ändert nur den Vokal."
-          - text: schwamm
+            info: Jedes Verb kann sagen, dass etwas vorbei ist. Nur der Weg ist verschieden.
+          - text: "„singen“ zeigt „vorbei“ anders: Der Vokal ändert sich."
             correct: true
-            info: "Richtig. „schwimmen“ ändert im Präteritum den Vokal: i wird zu a."
-        explanation: "Das Präteritum von „schwimmen“ heißt „schwamm“. Der Satz ist verrückt, aber die Form stimmt."
+            info: Heute singt er, gestern sang er. Der Vokal wechselt von i zu a, ein „-te“ braucht es nicht.
+        explanation: „spielen“ hängt „-te“ an, „singen“ ändert den Vokal.
   - type: section
     id: regel
     title: Zwei Wege ins Präteritum
     blocks:
       - type: text
         text: |
-          Das **Präteritum** ist eine Zeitform für das, was vorbei ist. Verben bilden es auf zwei Wegen.
+          Der Bruder hat eine Regel gelernt, die oft stimmt: „-te“ anhängen, und die Sache ist vorbei. So machen es
+          die **schwachen Verben**, und der Vokal bleibt gleich: spielen, spielte; kochen, kochte; nach t heißt es
+          „-ete“: warten, wartete. „singen“ gehört aber zu den **starken Verben**. Sie ändern den Vokal im Stamm und
+          hängen kein „-te“ an: singen, sang; laufen, lief; fliegen, flog. Welches Verb welchen Weg geht, hörst du
+          mit dem Satzpaar „Heute singt sie, gestern sang sie“. Ein paar Verben machen beides, zum Beispiel bringen,
+          brachte; denken, dachte; rennen, rannte. Die Form für „vorbei“, um die es hier geht, heißt **Präteritum**.
 
-          **Schwache Verben** hängen „-te“ an den Stamm. Der Vokal bleibt gleich: spielen, spielte; stricken,
-          strickte. **Starke Verben** hängen kein „-te“ an. Sie ändern den Vokal im Stamm: singen, sang; laufen,
-          lief.
-
-          So findest du es heraus: Sag „Heute …, gestern …“. Heute singt sie, gestern sang sie.
-      - type: table
-        caption: Schwach oder stark? Vergleiche Infinitiv und Präteritum.
-        header: [Infinitiv, Präteritum, Weg]
-        rows:
-          - [spielen, spielte, "„-te“, Vokal bleibt: schwach"]
-          - [warten, wartete, "„-ete“ nach t: schwach"]
-          - [singen, sang, "neuer Vokal: stark"]
-          - [laufen, lief, "neuer Vokal: stark"]
+          **Merke: Probier „heute …, gestern …“ aus, bevor du „-te“ anhängst.**
       - type: definition
         term: Präteritum
-        explanation: Eine Zeitform für das, was vorbei ist, zum Beispiel „sie sang“, „er spielte“. Ein anderer Name ist Vergangenheitsform.
+        explanation: "Eine Zeitform für das, was vorbei ist: „sie sang“, „er spielte“. Ein anderer Name ist Vergangenheitsform."
       - type: definition
         term: schwaches Verb
         explanation: "Ein Verb, das im Präteritum „-te“ anhängt und seinen Vokal behält: spielen, spielte."
       - type: definition
         term: starkes Verb
         explanation: "Ein Verb, das im Präteritum seinen Vokal ändert und kein „-te“ anhängt: singen, sang."
-  - type: section
-    id: merke
-    title: Ein paar Verben sind besonders
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Wenige Verben machen beides: Sie ändern den Stamm und hängen trotzdem „-te“ an. Zum Beispiel bringen,
-              brachte; denken, dachte; rennen, rannte. Diese Verben lernst du einzeln. Beim Sortieren kommen sie
-              nicht vor.
   - type: section
     id: uebung
     title: Übung
@@ -85,71 +71,95 @@ blocks:
         component: Verbtabelle
         props:
           modus: sortieren
-          klassen: [stark, schwach]
-          verben: { data: verben }
-          ohne: [erschrecken]
-          texte: { data: meldungen }
+          klassen:
+            - stark
+            - schwach
+          verben:
+            data: verben
+          ohne:
+            - erschrecken
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: ["schwach"], seed: 1 }
+            - answer:
+                - schwach
+              seed: 1
           rejected:
-            - { answer: ["stark"], seed: 1 }
-      - type: multiple-choice
-        id: welche-stark
-        text: Welche dieser Verben sind stark?
-        options:
-          - text: "fliegen, flog"
-            correct: true
-            info: "ie wird zu o, kein „-te“: stark."
-          - text: "malen, malte"
-            correct: false
-            info: "Der Vokal bleibt, „-te“ hängt an: schwach."
-          - text: "finden, fand"
-            correct: true
-            info: "i wird zu a, kein „-te“: stark."
-          - text: "kochen, kochte"
-            correct: false
-            info: "Der Vokal bleibt, „-te“ hängt an: schwach."
-        explanation: Starke Verben ändern im Präteritum den Vokal und hängen kein „-te“ an.
+            - answer:
+                - stark
+              seed: 1
       - type: generated
         id: praeteritum-waehlen
         given:
-          k: { oneOf: [0, 1, 2] }
-          v: { pick: 1, from: { data: falschformen } }
+          k:
+            oneOf:
+              - 0
+              - 1
+              - 2
+          v:
+            pick: 1
+            from:
+              data: falschformen
         task:
           text: "Welche Form ist das Präteritum von „{{v.inf}}“? Denk an: Heute …, gestern …"
         answer:
-          {
-            value: "v.praet",
-            compare:
-              {
-                choice: "[[v.praet, v.praetSchwach, v.praesens], [v.praetSchwach, v.praet, v.praesens], [v.praetSchwach, v.praesens, v.praet]][k]",
-              },
-          }
+          value: v.praet
+          compare:
+            choice: "[[v.praet, v.praetSchwach, v.praesens], [v.praetSchwach, v.praet, v.praesens], [v.praetSchwach,
+              v.praesens, v.praet]][k]"
         mistakes:
-          - {
-              value: "v.praetSchwach",
-              message: "So bildet ein schwaches Verb das Präteritum, mit „-te“. Ein starkes Verb ändert den Vokal.",
-            }
-          - { value: "v.praesens", message: "Das ist Präsens: heute er … Gesucht ist die Form nach „gestern“." }
+          - value: v.praetSchwach
+            message: So bildet ein schwaches Verb das Präteritum, mit „-te“. Ein starkes Verb ändert den Vokal.
+          - value: v.praesens
+            message: "Das ist Präsens: heute er … Gesucht ist die Form nach „gestern“."
         hint: "Sprich: Heute … er, gestern … er."
+      - type: multiple-choice
+        id: welche-stark
+        text: In einem Ferientagebuch (ausgedacht) stehen diese Sätze. Welche muss man ändern?
+        options:
+          - text: Wir flogte nach Rom.
+            correct: true
+            info: "„fliegen“ ist stark: flog. Außerdem heißt es bei „wir“: wir flogen."
+          - text: Oma kochte eine Suppe.
+            correct: false
+            info: "„kochen“ ist schwach: Vokal bleibt, „-te“ kommt dazu."
+          - text: Ich schwimmte im See.
+            correct: true
+            info: "„schwimmen“ ist stark: Der Vokal ändert sich, ohne „-te“. Heute schwimme ich, gestern schwamm
+              ich."
+          - text: Am Abend lachten alle.
+            correct: false
+            info: "„lachen“ ist schwach: lachte, lachten."
+        explanation: Ändern musst du die Formen, in denen ein starkes Verb wie ein schwaches behandelt wurde.
       - type: vue-component
         id: praeteritum-schreiben
         component: Verbtabelle
         props:
           modus: luecke
-          spalten: [inf, praet]
-          luecken: [praet]
-          klassen: [stark, schwach]
-          verben: { data: verben }
-          ohne: [erschrecken]
-          texte: { data: meldungen }
+          spalten:
+            - inf
+            - praet
+          luecken:
+            - praet
+          klassen:
+            - stark
+            - schwach
+          verben:
+            data: verben
+          ohne:
+            - erschrecken
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: ["suchte"], seed: 1 }
+            - answer:
+                - suchte
+              seed: 1
           rejected:
-            - { answer: ["such"], seed: 1 }
+            - answer:
+                - such
+              seed: 1
       - type: text
         text: |
-          Jetzt kennst du die zwei Wege ins Präteritum. Auf der nächsten Seite bildest du die Form nach „ich habe“:
-          das Partizip II.
+          Jetzt kannst du sagen, was du getan hast. Auf der nächsten Seite kommt die Form, die nach „ich habe“ steht.

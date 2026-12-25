@@ -1,147 +1,207 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Die Stammformen
-description: "Infinitiv, Präteritum, Partizip II: die drei Stammformen eines Verbs, auch bei Verben mit ungewohntem Wechsel."
-competencies: [starke-und-schwache-verben]
+description: "Infinitiv, Präteritum, Partizip II: die drei Stammformen eines Verbs, auch bei Verben mit ungewohntem
+  Wechsel."
+competencies:
+  - starke-und-schwache-verben
 scope: |
   Die drei Stammformen eines Verbs sind Infinitiv, Präteritum und Partizip II; aus ihnen bildet man die Zeitformen
   (singen, sang, gesungen). Bei schwachen Verben ist die Reihe immer gleich gebaut (spielen, spielte, gespielt), bei
-  starken Verben muss man sie kennen, etwa trinken, trank, getrunken (i – a – u) oder liegen, lag, gelegen. Häufige
-  Verben mit ungewohntem Wechsel lernt man auswendig: gehen, ging, gegangen; sitzen, saß, gesessen; stehen, stand,
-  gestanden; „sein“ ist ganz unregelmäßig (ich bin, ich war, ich bin gewesen). Gemischte Verben ändern den Stamm und
-  hängen trotzdem „-te“ bzw. „-t“ an: bringen, brachte, gebracht; denken, dachte, gedacht; rennen, rannte, gerannt;
-  wissen, wusste, gewusst. Typische Fehler: starke Formen schwach bilden („trinkte“, „getrinkt“, „liegte“), ein
-  starkes Partizip II auf „-t“ enden lassen („getrankt“) oder das Präteritum eines anderen Verbs einsetzen.
+  starken Verben muss man sie kennen, etwa trinken, trank, getrunken. Häufige Verben mit ungewohntem Wechsel: gehen,
+  ging, gegangen; sitzen, saß, gesessen; stehen, stand, gestanden; sein, war, gewesen. Gemischte Verben ändern den
+  Stamm und hängen trotzdem „-te“ bzw. „-t“ an: bringen, denken, rennen, wissen. Bei der offenen Aufgabe prüft das
+  Kind eine Nachricht. Gut ist: „gehte“ zu „ging“, „werfte“ zu „warf“, „geesst“ zu „gegessen“, jeweils mit Grund
+  (starkes Verb, kein „-te“, Partizip II auf „-en“), und „rannte“ bleibt, weil „rennen“ ein gemischtes Verb ist.
 blocks:
+  - type: text
+    text: |
+      Präteritum und Partizip II hast du einzeln gebildet. Schreibst du eine Geschichte oder korrigierst du eine
+      Nachricht, musst du bei manchen Verben beide Formen sicher wissen. Dafür lernt man sie als Reihe.
   - type: section
     id: einstieg
-    title: Drei Formen in einer Reihe
+    title: Das Muster stimmt nicht
     blocks:
-      - type: text
-        text: |
-          Du kennst jetzt drei Formen eines Verbs: den Infinitiv, das Präteritum und das Partizip II. Zusammen heißen
-          sie die **Stammformen**. Welche Reihe stimmt? Prüf jede Form, bevor du wählst:
       - type: single-choice
         id: trinken-reihe
-        text: Welche Reihe zeigt die Stammformen von „trinken“ richtig?
+        text: "Mira kennt „spielen, spielte, gespielt“ und sagt: „Dann heißt es auch trinken, trinkte, getrinkt.“
+          Warum klappt das nicht?"
         options:
-          - text: "trinken, trank, getrunken"
+          - text: "„trinken“ ist stark: Der Vokal wechselt, und das Partizip II endet auf „-en“."
             correct: true
-            info: "Richtig. „trinken“ ist stark: i, a, u."
-          - text: "trinken, trinkte, getrinkt"
+            info: trinken, trank, getrunken.
+          - text: Nach „tr“ darf nie ein „-te“ stehen.
             correct: false
-            info: "So bilden schwache Verben ihre Formen. „trinken“ ändert den Vokal."
-          - text: "trinken, trank, getrankt"
+            info: Auch „trennen“ beginnt mit „tr“ und heißt „trennte“.
+          - text: „trinken“ gehört zu den gemischten Verben und endet deshalb auf „-te“.
             correct: false
-            info: "Das Präteritum stimmt. Das Partizip II eines starken Verbs endet aber auf „-en“, mit u: getrunken."
-        explanation: "Die Stammformen von „trinken“: trinken, trank, getrunken."
+            info: "Gemischte Verben hängen zwar „-te“ an, „trinken“ aber nicht: Es heißt „trank“."
+        explanation: Bei starken Verben gilt das Muster der schwachen nicht.
   - type: section
     id: regel
-    title: Verben mit ungewohntem Wechsel
+    title: Die drei Stammformen
     blocks:
       - type: text
         text: |
-          Bei schwachen Verben ist die Reihe immer gleich gebaut: spielen, spielte, gespielt. Bei starken Verben
-          musst du die Reihe kennen. Manche häufigen Verben wechseln mehr als einen Vokal. Diese Reihen lernst du am
-          besten auswendig.
+          Infinitiv, Präteritum und Partizip II zusammen heißen **Stammformen**, weil man aus ihnen die Zeitformen
+          bildet. Bei schwachen Verben ist die Reihe immer gleich gebaut: spielen, spielte, gespielt. Bei starken
+          Verben wie „trinken“ musst du sie kennen. Gemischte Verben ändern den Stamm und hängen trotzdem „-te“ oder
+          „-t“ an: bringen, brachte, gebracht; denken, dachte, gedacht; rennen, rannte, gerannt; wissen, wusste,
+          gewusst. Die Tabelle zeigt häufige Verben, die sich stärker ändern.
+
+          **Merke: Starke und gemischte Verben lernst du als Reihe.**
       - type: table
         caption: Häufige Verben mit ungewohntem Wechsel
-        header: [Infinitiv, Präteritum, Partizip II]
+        header:
+          - Infinitiv
+          - Präteritum
+          - Partizip II
         rows:
-          - [gehen, ging, gegangen]
-          - [sitzen, saß, gesessen]
-          - [stehen, stand, gestanden]
-          - [sein, war, gewesen]
-      - type: text
-        text: "„sein“ ist ein ganz unregelmäßiges Verb: ich bin, ich war, ich bin gewesen."
+          - - gehen
+            - ging
+            - gegangen
+          - - sitzen
+            - saß
+            - gesessen
+          - - stehen
+            - stand
+            - gestanden
+          - - sein
+            - war
+            - gewesen
       - type: definition
         term: Stammformen
-        explanation: "Die drei wichtigsten Formen eines Verbs, aus denen man die Zeitformen bildet: Infinitiv, Präteritum, Partizip II (singen, sang, gesungen)."
-  - type: section
-    id: merke
-    title: Besondere Verben
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Einige Verben mischen beide Wege. Sie ändern den Stamm, hängen aber „-te“ oder „-t“ an:
-              bringen, brachte, gebracht; denken, dachte, gedacht; rennen, rannte, gerannt; wissen, wusste, gewusst.
+        explanation: "Infinitiv, Präteritum und Partizip II eines Verbs: singen, sang, gesungen."
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: reihe-ergaenzen
-        component: Verbtabelle
-        props:
-          modus: luecke
-          spalten: [inf, praet, partizip2]
-          klassen: [stark, schwach, gemischt]
-          verben: { data: verben }
-          ohne: [erschrecken]
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: ["gesucht"], seed: 1 }
-          rejected:
-            - { answer: ["gesuchen"], seed: 1 }
-      - type: generated
-        id: reihe-waehlen
-        given:
-          k: { oneOf: [0, 1, 2] }
-          v: { pick: 1, from: { data: falschformen } }
-        task:
-          text: "Welche Reihe der Stammformen von „{{v.inf}}“ stimmt? Prüf jede Form mit „gestern“ und „ich habe“ oder „ich bin“."
-        answer:
-          {
-            value: "v.reihe",
-            compare:
-              {
-                choice: "[[v.reihe, v.reihePraet, v.reiheVokal], [v.reihePraet, v.reihe, v.reiheVokal], [v.reihePraet, v.reiheVokal, v.reihe]][k]",
-              },
-          }
-        mistakes:
-          - {
-              value: "v.reihePraet",
-              message: "Sieh dir die Form in der Mitte an. Sprich: Heute …, gestern … Ein starkes Verb hängt kein „-te“ an.",
-            }
-          - {
-              value: "v.reiheVokal",
-              message: "Sieh dir die letzte Form an. Sprich: Ich habe … oder Ich bin … Stimmt der Vokal?",
-            }
-        hint: "Sprich: Heute …, gestern …, ich habe … oder ich bin …"
       - type: single-choice
         id: liegen
-        text: "„Gestern ___ der Hund lange vor der Tür.“ (liegen) Was passt?"
+        text: „Gestern ___ der Hund lange vor der Tür.“ (liegen) Was passt?
         options:
           - text: liegte
             correct: false
-            info: "„liegen“ ist stark und hängt kein „-te“ an. Es ändert den Vokal."
+            info: „liegen“ ist stark und hängt kein „-te“ an. Es ändert den Vokal.
           - text: gelegen
             correct: false
             info: "Das ist das Partizip II. Es steht nach „hat“ oder „ist“: Der Hund hat gelegen."
           - text: lag
             correct: true
             info: "Richtig: liegen, lag, gelegen. Der Vokal wechselt von ie zu a."
-        explanation: "Das Präteritum von „liegen“ heißt „lag“."
+        explanation: Das Präteritum von „liegen“ heißt „lag“.
+      - type: generated
+        id: reihe-waehlen
+        given:
+          k:
+            oneOf:
+              - 0
+              - 1
+              - 2
+          v:
+            pick: 1
+            from:
+              data: falschformen
+        task:
+          text: Welche Reihe der Stammformen von „{{v.inf}}“ stimmt? Prüf jede Form mit „gestern“ und „ich habe“
+            oder „ich bin“.
+        answer:
+          value: v.reihe
+          compare:
+            choice: "[[v.reihe, v.reihePraet, v.reiheVokal], [v.reihePraet, v.reihe, v.reiheVokal], [v.reihePraet,
+              v.reiheVokal, v.reihe]][k]"
+        mistakes:
+          - value: v.reihePraet
+            message: "Sieh dir die Form in der Mitte an. Sprich: Heute …, gestern … Ein starkes Verb hängt kein
+              „-te“ an."
+          - value: v.reiheVokal
+            message: "Sieh dir die letzte Form an. Sprich: Ich habe … oder Ich bin … Stimmt der Vokal?"
+        hint: "Sprich: Heute …, gestern …, ich habe … oder ich bin …"
+      - type: vue-component
+        id: reihe-ergaenzen
+        component: Verbtabelle
+        props:
+          modus: luecke
+          spalten:
+            - inf
+            - praet
+            - partizip2
+          klassen:
+            - stark
+            - schwach
+            - gemischt
+          verben:
+            data: verben
+          ohne:
+            - erschrecken
+          texte:
+            data: meldungen
+        examples:
+          accepted:
+            - answer:
+                - gesucht
+              seed: 1
+          rejected:
+            - answer:
+                - gesuchen
+              seed: 1
       - type: vue-component
         id: besondere-verben
         component: Verbtabelle
         props:
           modus: luecke
-          spalten: [inf, praet, partizip2]
-          luecken: [praet, partizip2]
-          klassen: [gemischt, stark]
-          verben: { data: verben }
-          ohne: [erschrecken]
-          texte: { data: meldungen }
+          spalten:
+            - inf
+            - praet
+            - partizip2
+          luecken:
+            - praet
+            - partizip2
+          klassen:
+            - gemischt
+            - stark
+          verben:
+            data: verben
+          ohne:
+            - erschrecken
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: ["gewaschen"], seed: 1 }
+            - answer:
+                - gewaschen
+              seed: 1
           rejected:
-            - { answer: ["gewascht"], seed: 1 }
+            - answer:
+                - gewascht
+              seed: 1
+  - type: section
+    id: selbst
+    title: Eine Nachricht prüfen
+    blocks:
+      - type: open-task
+        id: nachricht-pruefen
+        task: |
+          Dein Cousin Mats (ausgedacht) will Oma diese Nachricht schicken und bittet dich, sie vorher zu prüfen.
+          Schreib ihm, welche Verbformen nicht stimmen, wie sie richtig heißen und warum. Er glaubt auch, „rannte“
+          sei falsch, weil es auf „-te“ endet und trotzdem den Vokal ändert. Sag ihm, ob das stimmt.
+        material:
+          - type: text
+            text: |
+              „Liebe Oma, gestern **gehte** ich mit Papa in den Zoo. Ein Affe **werfte** eine Banane. Ein Pfau **rannte**
+              weg. Am Kiosk habe ich ein Eis **geesst**.“
+        points:
+          - text: "„gehte“ heißt „ging“: „gehen“ ändert im Präteritum den Stamm und bekommt kein „-te“."
+            source: /verben/stammformen/#regel
+          - text: "„werfte“ heißt „warf“: „werfen“ ist stark, aus e wird a, ohne „-te“."
+            source: /verben/praeteritum/#regel
+          - text: "„geesst“ heißt „gegessen“: Das Partizip II eines starken Verbs endet auf „-en“, nicht auf „-t“."
+            source: /verben/partizip/#regel
+          - text: "„rannte“ ist richtig: „rennen“ ist ein gemischtes Verb, neuer Vokal und trotzdem „-te“."
+            source: /verben/stammformen/#regel
+        solution: |
+          Hallo Mats, drei Formen muss man ändern. Statt „gehte“ heißt es „ging“, denn „gehen“ ändert den Stamm.
+          Statt „werfte“ heißt es „warf“, weil „werfen“ stark ist. Und nach „habe“ steht „gegessen“: Starke Verben
+          enden dort auf „-en“. „rannte“ lässt du so. „rennen“ ist ein gemischtes Verb, das beides macht.
       - type: text
         text: |
-          Geschafft: Du kannst die Stammformen bilden. Im nächsten Kapitel bekommen sie einen Platz auf dem
-          Zeitstrahl.
+          Du kannst die Formen bilden. Im nächsten Kapitel bekommen sie einen Platz auf dem Zeitstrahl.

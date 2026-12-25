@@ -16,22 +16,30 @@ blocks:
     blocks:
       - type: text
         text: |
-          Dieses Kapitel braucht den Baustein **Verben konjugieren**: „Ich kann Verben konjugieren und Grundform
-          (Infinitiv) und Personalform unterscheiden.“ Prüf kurz, ob du das noch kannst.
+          Gleich geht es darum, von gestern zu erzählen. Dafür ändern Verben ihre Form, und zuerst muss die Form zur Person
+          passen: „ich spiele“, aber „du spielst“. Das ist der Baustein **Verben konjugieren**: „Ich kann Verben konjugieren
+          und Grundform (Infinitiv) und Personalform unterscheiden.“ Prüf kurz, ob du das noch kannst.
 
-          Der **Infinitiv** ist die Grundform eines Verbs, so wie im Wörterbuch: singen, spielen. Die **Personalform**
-          passt zur Person: ich singe, du singst, sie singt. Wenn du ein Verb in alle Personen setzt, **konjugierst**
-          du es.
+          Der **Infinitiv** ist die Grundform eines Verbs, so wie im Wörterbuch: singen, spielen. Die **Personalform** passt
+          zur Person. Wenn du ein Verb in alle Personen setzt, **konjugierst** du es.
       - type: table
         caption: Das Verb „singen“ im Präsens konjugiert
-        header: [Person, Personalform]
+        header:
+          - Person
+          - Personalform
         rows:
-          - [ich, singe]
-          - [du, singst]
-          - ["er, sie, es", singt]
-          - [wir, singen]
-          - [ihr, singt]
-          - ["sie (Plural)", singen]
+          - - ich
+            - singe
+          - - du
+            - singst
+          - - er, sie, es
+            - singt
+          - - wir
+            - singen
+          - - ihr
+            - singt
+          - - sie (Plural)
+            - singen
       - type: definition
         term: Infinitiv
         explanation: Die Grundform eines Verbs, wie sie im Wörterbuch steht, zum Beispiel „singen“.
@@ -40,15 +48,16 @@ blocks:
         explanation: Die Form des Verbs, die zur Person passt, zum Beispiel „du singst“.
       - type: single-choice
         id: personalform-finden
-        text: "„Die Kinder wollen heute lange spielen.“ Welches Wort ist die Personalform?"
+        text: „Die Kinder wollen heute lange spielen.“ Welches Wort ist die Personalform?
         options:
           - text: spielen
             correct: false
-            info: "„spielen“ ändert sich nicht, wenn du die Person änderst: „Das Kind will spielen.“ Es ist der Infinitiv."
+            info: "„spielen“ ändert sich nicht, wenn du die Person änderst: „Das Kind will spielen.“ Es ist der
+              Infinitiv."
           - text: wollen
             correct: true
-            info: "Richtig. „wollen“ passt zu „die Kinder“ (sie, Plural). Mit „das Kind“ hieße es „will“."
+            info: Richtig. „wollen“ passt zu „die Kinder“ (sie, Plural). Mit „das Kind“ hieße es „will“.
           - text: heute
             correct: false
-            info: "„heute“ ist kein Verb. Es lässt sich nicht konjugieren."
+            info: „heute“ ist kein Verb. Es lässt sich nicht konjugieren.
         explanation: Die Personalform ändert sich mit der Person. „wollen“ wird zu „will“, wenn nur ein Kind spielt.

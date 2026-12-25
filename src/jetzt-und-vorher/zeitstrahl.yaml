@@ -1,7 +1,9 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Der Zeitstrahl
-description: "Präsens und Präteritum auf dem Zeitstrahl: Zeitangabe und Verbform zeigen, ob etwas jetzt ist oder vorbei."
-competencies: [tempus-praesens-praeteritum]
+description: "Präsens und Präteritum auf dem Zeitstrahl: Zeitangabe und Verbform zeigen, ob etwas jetzt ist oder
+  vorbei."
+competencies:
+  - tempus-praesens-praeteritum
 scope: |
   Einführung des Zeitstrahls: Er läuft von links (früher) nach rechts (später). Der Pfeil „jetzt“ markiert den Moment,
   in dem jemand den Satz sagt. Was gerade geschieht, liegt beim Jetzt; was vorbei ist, links davon, „vor dem Jetzt“.
@@ -12,147 +14,172 @@ scope: |
   widersprechen sich („Gestern singt die Ente“ statt „Gestern sang die Ente“). Geübt wird, Sätze auf die Plätze
   „jetzt“ und „vor dem Jetzt“ zu legen und die passende Form einzusetzen.
 blocks:
+  - type: text
+    text: |
+      Im Kapitel davor hast du das Präteritum gebildet: fütterte, ging. Wozu? Stell dir vor, du kommst heim und auf
+      einem Zettel steht etwas über den Hund. Dann musst du wissen: Hat er sein Futter schon, oder nicht? Das verrät
+      oft die Verbform.
   - type: section
     id: einstieg
-    title: Jetzt oder vorbei?
+    title: Zwei Zettel am Kühlschrank
     blocks:
       - type: text
         text: |
-          **Erinnerung:** Im Kapitel davor hast du das Präteritum gebildet: sang, strickte, ging.
-
-          Lies zwei Sätze: „Jetzt **singt** der Toaster.“ und „Gestern **sang** der Toaster.“ Der Toaster ist gleich.
-          Was ist anders? Das **Wann**. Auf dieser Seite lernst du, das Wann auf einem **Zeitstrahl** zu zeigen.
-          Probier es gleich aus: Wo liegt der Satz?
+          Zwei Zettel (ausgedacht). Jonas schreibt: „Ich **füttere** den Hund.“ Mia schreibt: „Ich **fütterte** den Hund.“
+      - type: single-choice
+        id: ohne-zeitangabe
+        text: "Du kommst heim. Bei welchem Zettel weißt du: Das Füttern ist schon vorbei?"
+        options:
+          - text: Bei Jonas, weil „füttere“ kürzer ist.
+            correct: false
+            info: Die Länge sagt nichts über die Zeit. „füttere“ kann gerade jetzt passieren.
+          - text: Bei Mia, weil „fütterte“ das Präteritum ist.
+            correct: true
+            info: "Mit „-te“ sagt Mia: Es ist vorbei, auch ohne „gestern“."
+          - text: Bei beiden, denn es ist dasselbe Verb.
+            correct: false
+            info: Dasselbe Verb, aber zwei verschiedene Formen mit zwei Bedeutungen.
+        explanation: Die Form „fütterte“ zeigt auch ohne Zeitangabe, dass etwas vorbei ist.
       - type: vue-component
         id: strahl-einstieg
         component: Zeitstrahl
         props:
           modus: platz
-          plaetze: [vergangen, jetzt]
-          zeitformen: [praesens, praeteritum]
-          plaene: [zeit-ohne, zeit-bewegung]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaetze:
+            - vergangen
+            - jetzt
+          zeitformen:
+            - praesens
+            - praeteritum
+          plaene:
+            - zeit-ohne
+            - zeit-bewegung
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "jetzt", seed: 1 }
+            - answer: jetzt
+              seed: 1
           rejected:
-            - { answer: "vergangen", seed: 1 }
+            - answer: vergangen
+              seed: 1
   - type: section
     id: regel
-    title: So liest du den Strahl
+    title: Ein Strahl für das Wann
     blocks:
       - type: text
         text: |
-          Der Strahl läuft von links nach rechts, von früher nach später. Über ihm steht ein Dreieck mit dem Wort
-          **jetzt**. Das ist der Pfeil „jetzt“: der Moment, in dem jemand den Satz sagt. Was gerade passiert, liegt beim
-          Pfeil. Was schon vorbei ist, liegt links davon: **vor dem Jetzt**.
+          Damit du das Wann sehen kannst, hilft ein **Zeitstrahl**. Er läuft von links nach rechts, von früher nach
+          später. Ein Pfeil zeigt das **Jetzt**: den Moment, in dem jemand spricht. Mias Füttern liegt links davon,
+          **vor dem Jetzt**, Jonas' Füttern beim Pfeil. Zwei Dinge im Satz zeigen den Platz. Die **Verbform**: Im
+          **Präsens** (füttere) liegt ein Satz meist beim Jetzt, im Präteritum (fütterte) davor. Und die
+          **Zeitangabe**, ein Wort wie „gestern“, „jetzt“ oder „gerade“. Fehlt sie, reicht beim Präteritum die Form.
+          Beim Präsens ist das anders: Mit einer Zeitangabe wie „morgen“ kann es auch Späteres meinen, dazu kommt
+          eine spätere Seite.
 
-          Zwei Dinge im Satz zeigen dir den Platz. Das eine ist die **Zeitangabe**: ein Wort wie „gestern“ oder
-          „jetzt“, das sagt, wann etwas passiert. Das andere ist die **Verbform**: sang oder singt. Steht das Verb im
-          **Präsens**, liegt der Satz meist beim Jetzt. Steht es im **Präteritum**, liegt er vor dem Jetzt.
-      - type: table
-        caption: Sätze und ihre Plätze
-        header: [Satz, Zeitangabe und Verbform, Platz]
-        rows:
-          - [Gerade singt die Ente., "gerade, singt (Präsens)", jetzt]
-          - [Gestern sang die Ente., "gestern, sang (Präteritum)", vor dem Jetzt]
-          - [Die Ente lief weg., "keine Zeitangabe, lief (Präteritum)", vor dem Jetzt]
+          **Merke: Zeitangabe und Verbform müssen auf denselben Platz zeigen.**
       - type: definition
         term: Präsens
-        explanation: Eine Zeitform. Mit ihr sagt man vor allem, was jetzt geschieht, zum Beispiel „sie singt“. Ein anderer Name ist Gegenwartsform.
+        explanation: "Eine Zeitform, mit der man vor allem sagt, was jetzt geschieht: „sie singt“. Ein anderer Name
+          ist Gegenwartsform."
       - type: definition
         term: Zeitstrahl
-        explanation: Eine Linie von früher nach später. Der Pfeil „jetzt“ zeigt, wann jemand spricht. Jede Zeitform hat einen Platz darauf.
+        explanation: Eine Linie von früher nach später. Der Pfeil „jetzt“ zeigt, wann jemand spricht.
       - type: definition
         term: Zeitangabe
-        explanation: Ein Wort oder eine Wortgruppe, die sagt, wann etwas geschieht, zum Beispiel „gestern“, „jetzt“ oder „letzte Woche“.
-  - type: section
-    id: merke
-    title: Wenn die Zeitangabe fehlt
-    blocks:
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Das Präteritum zeigt auch allein: vorbei. Achte auf die Form: „-te“ bei schwachen Verben (kochte), ein
-              neuer Vokal bei starken Verben (lief, sang). Beim Präsens ist das anders: Mit einer Zeitangabe kann es
-              auch Späteres meinen. Das kommt auf einer späteren Seite dieses Kapitels.
+        explanation: "Ein Wort oder eine Wortgruppe, die sagt, wann etwas geschieht: „gestern“, „letzte Woche“."
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: true-false
-        id: ohne-zeitangabe
-        text: "„Die Katze lief über den Tisch.“ Der Satz hat keine Zeitangabe. Stimmt das: Trotzdem kannst du sagen, wo er auf dem Strahl liegt?"
-        answer: true
-        explanation: "„lief“ ist das Präteritum von „laufen“: Der Vokal hat sich geändert. Also liegt der Satz vor dem Jetzt."
       - type: vue-component
         id: strahl-form
         component: Zeitstrahl
         props:
           modus: zeitform
           eingabe: form
-          plaetze: [vergangen, jetzt]
-          zeitformen: [praesens, praeteritum]
-          plaene: [zeit-akk, zeit-zustand, zeit-bewegung]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaetze:
+            - vergangen
+            - jetzt
+          zeitformen:
+            - praesens
+            - praeteritum
+          plaene:
+            - zeit-akk
+            - zeit-zustand
+            - zeit-bewegung
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "wuchs", seed: 1 }
+            - answer: wuchs
+              seed: 1
           rejected:
-            - { answer: "wachste", seed: 1 }
+            - answer: wachste
+              seed: 1
       - type: multiple-choice
         id: ohne-angabe-vorbei
-        text: Keiner dieser Sätze hat eine Zeitangabe. Welche Sätze liegen vor dem Jetzt?
+        text: Auf Zetteln ohne Zeitangabe stehen Aufgaben. Welche sind schon erledigt?
         options:
-          - text: Die Ente singt.
+          - text: „Ich goss die Blumen.“
+            correct: true
+            info: "„goss“ ist Präteritum von „gießen“: schon geschehen."
+          - text: „Papa holt das Paket.“
             correct: false
-            info: "„singt“ ist Präsens. Der Satz liegt beim Jetzt."
-          - text: Der Opa kochte.
+            info: "„holt“ ist Präsens: Das ist noch nicht als erledigt erzählt."
+          - text: „Mia kaufte Brot.“
             correct: true
-            info: "„kochte“ hat „-te“: Präteritum eines schwachen Verbs. Vor dem Jetzt."
-          - text: Ihr gebt mir ein Buch.
+            info: "„kaufte“ ist Präteritum: schon geschehen."
+          - text: „Wir füttern die Fische.“
             correct: false
-            info: "„gebt“ ist Präsens. Im Präteritum hieße es „ihr gabt“."
-          - text: Wir fanden einen Schuh.
-            correct: true
-            info: "„fanden“ ist Präteritum von „finden“: neuer Vokal. Vor dem Jetzt."
-          - text: Der Igel schlief.
-            correct: true
-            info: "„schlief“ ist Präteritum von „schlafen“: neuer Vokal. Vor dem Jetzt."
-        explanation: Schlief, kochte und fanden stehen im Präteritum. Auch ohne Zeitangabe liegen diese Sätze vor dem Jetzt.
+            info: „füttern“ ist Präsens.
+        explanation: "Erledigt ist, was im Präteritum steht: goss, kaufte."
       - type: single-choice
         id: fehler-finden
-        text: "„Gestern singt die Ente im Garten.“ Was stimmt an dem Satz nicht?"
+        text: „Gestern gießt Oma die Blumen.“ Wie verbesserst du den Satz, ohne „gestern“ zu streichen?
         options:
-          - text: Nichts, der Satz ist richtig.
-            correct: false
-            info: "Vergleich Zeitangabe und Verbform: „gestern“ heißt vorbei, „singt“ ist Präsens. Sie passen nicht zusammen."
-          - text: „singt“ ist Präteritum, es müsste Präsens sein.
-            correct: false
-            info: "„singt“ ist Präsens. Das Präteritum von „singen“ heißt „sang“. Und genau das passt zu „gestern“."
-          - text: Zeitangabe und Verbform zeigen auf verschiedene Plätze.
+          - text: „gießt“ wird zu „goss“, denn „gestern“ liegt vor dem Jetzt.
             correct: true
-            info: "Richtig. „gestern“ zeigt vor das Jetzt, „singt“ (Präsens) zeigt auf das Jetzt. Richtig wäre: „Gestern sang die Ente.“"
-        explanation: Zeitangabe und Verbform müssen auf denselben Platz zeigen. Zu „gestern“ passt das Präteritum „sang“.
+            info: Jetzt zeigen Zeitangabe und Verbform auf denselben Platz.
+          - text: „gießt“ wird zu „gießen“, denn die Grundform passt zu jeder Zeit.
+            correct: false
+            info: Die Grundform passt nicht zu „Oma“ und sagt nichts über die Zeit.
+          - text: Gar nicht, „gießt“ ist schon die Form für gestern.
+            correct: false
+            info: „gießt“ ist Präsens. Vergleich „Heute gießt sie“.
+        explanation: Zu „gestern“ passt das Präteritum „goss“.
       - type: text
         text: |
-          Jetzt kennst du zwei Plätze auf dem Strahl. Auf der nächsten Seite bildest du Präsens und Präteritum in
-          allen Personen: ich sang, du sangst, wir sangen.
+          Du kennst zwei Plätze auf dem Strahl. Auf der nächsten Seite bildest du die Formen für alle Personen.

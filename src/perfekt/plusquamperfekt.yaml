@@ -1,7 +1,9 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das Plusquamperfekt
-description: "Das Plusquamperfekt liegt vor einem Zeitpunkt in der Vergangenheit: der zweite Pfeil „dann“ auf dem Strahl."
-competencies: [tempus-perfekt-plusquamperfekt]
+description: "Das Plusquamperfekt liegt vor einem Zeitpunkt in der Vergangenheit: der zweite Pfeil „dann“ auf dem
+  Strahl."
+competencies:
+  - tempus-perfekt-plusquamperfekt
 scope: |
   Der Zeitstrahl bekommt einen zweiten Pfeil, „dann“: Er zeigt auf ein Geschehen in der Vergangenheit, auf das sich
   ein anderes bezieht. Was vor diesem Dann geschah, liegt noch weiter links („noch früher“) und steht im
@@ -11,79 +13,119 @@ scope: |
   (Plusquamperfekt), sie ist gerannt (Perfekt), sie rannte (Präteritum). Typischer Fehler: das Plusquamperfekt auf
   denselben Platz wie das Präteritum legen oder die Reihenfolge der beiden Geschehen umdrehen.
 blocks:
+  - type: text
+    text: |
+      Bisher lag alles, was vorbei ist, an einem Platz. Wenn du erklärst, warum du zu spät warst, gibt es aber zwei
+      Dinge in der Vergangenheit, und eines war zuerst. Wer das vertauscht, bekommt schnell die falsche Schuld.
   - type: section
     id: einstieg
-    title: Was war noch früher?
+    title: Zwei Entschuldigungen
     blocks:
       - type: text
         text: |
-          Lies zwei Sätze: „Die Tante kam nach Hause. Der Igel **hatte** vorher den Kuchen **gegessen**.“ Beide
-          Geschehen sind vorbei. Aber eines war noch früher als das andere. Welches?
+          Zwei Kinder erzählen (ausgedacht). Ali: „Als ich zur Haltestelle kam, **fuhr** der Bus ab.“ Jule: „Als ich
+          zur Haltestelle kam, **war** der Bus **abgefahren**.“
       - type: single-choice
         id: frueher
-        text: Was geschah zuerst?
+        text: Welches Kind hat den Bus noch gesehen?
         options:
-          - text: Die Tante kam nach Hause.
-            correct: false
-            info: "„vorher“ sagt: Das Essen kam zuerst. „hatte gegessen“ zeigt dasselbe."
-          - text: Beides geschah zur selben Zeit.
-            correct: false
-            info: "„vorher“ zeigt eine Reihenfolge. Das Essen war vor dem Nachhausekommen."
-          - text: Der Igel aß den Kuchen.
+          - text: "Ali: Er kommt an, während der Bus gerade abfährt."
             correct: true
-            info: "Richtig. „hatte gegessen“ und „vorher“ zeigen: Das war vor dem Nachhausekommen der Tante."
-        explanation: Der Kuchen war schon gegessen, als die Tante kam.
+            info: „fuhr ab“ geschieht zur selben Zeit wie „kam“.
+          - text: Beide gleich, denn beide Sätze sind vorbei.
+            correct: false
+            info: Vorbei sind beide, aber die Reihenfolge ist verschieden.
+          - text: "Jule: Bei ihr fährt der Bus erst nach ihrer Ankunft."
+            correct: false
+            info: "„war abgefahren“ heißt: Als sie kam, war er schon weg."
+        explanation: Jule erzählt etwas, das vor ihrer Ankunft schon fertig war.
   - type: section
     id: regel
     title: Der Pfeil „dann“
     blocks:
       - type: text
         text: |
-          Der Zeitstrahl bekommt einen zweiten Pfeil: **dann**. Er zeigt auf ein Geschehen in der Vergangenheit, hier
-          „Die Tante kam nach Hause“. Was **vor diesem Dann** geschah, liegt noch weiter links. Dafür gibt es das
-          **Plusquamperfekt**.
+          Um Jules Satz zu zeigen, braucht der Strahl einen zweiten Pfeil, **dann**. Er zeigt auf ein Geschehen in der
+          Vergangenheit, hier auf „ich kam“. Was **vor diesem Dann** schon fertig war, liegt noch weiter links und
+          steht im **Plusquamperfekt**. Du bildest es wie das Perfekt, nur steht das Hilfsverb im Präteritum: „hatte“
+          oder „war“ und das Partizip II, also „ich hatte gegessen“, „der Bus war abgefahren“. Ob „haben“ oder
+          „sein“, entscheidest du wie beim Perfekt.
 
-          Du bildest es wie das Perfekt, nur steht das Hilfsverb im Präteritum: „hatte“ oder „war“ und das Partizip II.
-          Der Igel hatte gegessen. Die Ente war geflogen.
-      - type: table
-        caption: Perfekt und Plusquamperfekt
-        header: [Zeitform, Hilfsverb, Beispiel]
-        rows:
-          - [Perfekt, "haben oder sein im Präsens", "hat gegessen, ist geflogen"]
-          - [Plusquamperfekt, "haben oder sein im Präteritum", "hatte gegessen, war geflogen"]
+          **Merke: Was vor dem „dann“ schon fertig war, steht im Plusquamperfekt.**
       - type: definition
         term: Plusquamperfekt
-        explanation: "Eine Zeitform für das, was vor einem anderen Geschehen in der Vergangenheit war: hatte gegessen, war geflogen."
+        explanation: "Eine Zeitform für das, was vor einem anderen Geschehen in der Vergangenheit war: „hatte gegessen“,
+          „war geflogen“."
       - type: definition
         term: Pfeil „dann“
-        explanation: Der zweite Pfeil auf dem Zeitstrahl. Er zeigt auf einen Zeitpunkt in der Vergangenheit oder Zukunft, auf den sich ein anderes Geschehen bezieht.
+        explanation: Der zweite Pfeil auf dem Zeitstrahl. Er zeigt auf einen Zeitpunkt, auf den sich ein anderes
+          Geschehen bezieht.
   - type: section
     id: uebung
     title: Übung
     blocks:
+      - type: multiple-choice
+        id: formen-zuordnen
+        text: Um sechs klingelte es. Welche Sätze erzählen, was beim Klingeln schon fertig war?
+        options:
+          - text: Ich hatte den Tisch gedeckt.
+            correct: true
+            info: "„hatte gedeckt“: Vor dem Klingeln war der Tisch fertig."
+          - text: Ich deckte gerade den Tisch.
+            correct: false
+            info: Das Präteritum mit „gerade“ läuft zur selben Zeit wie das Klingeln.
+          - text: Papa war schon gegangen.
+            correct: true
+            info: "„war gegangen“: Er war vor dem Klingeln weg."
+          - text: Mia ging in diesem Moment.
+            correct: false
+            info: "„in diesem Moment“: zur selben Zeit, nicht vorher."
+        explanation: Was beim Klingeln schon fertig war, steht im Plusquamperfekt.
       - type: vue-component
         id: strahl-dann
         component: Zeitstrahl
         props:
           modus: platz
           bezug: vergangen
-          plaetze: [vorvergangen, vergangen, jetzt]
-          zeitformen: [praesens, praeteritum, perfekt, plusquamperfekt]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaetze:
+            - vorvergangen
+            - vergangen
+            - jetzt
+          zeitformen:
+            - praesens
+            - praeteritum
+            - perfekt
+            - plusquamperfekt
+          plaene:
+            - zeit-akk
+            - zeit-ohne
+            - zeit-bewegung
+            - zeit-zustand
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "vorvergangen", seed: 1 }
+            - answer: vorvergangen
+              seed: 1
           rejected:
-            - { answer: "vergangen", seed: 1 }
+            - answer: vergangen
+              seed: 1
       - type: vue-component
         id: plusquam-tippen
         component: Zeitstrahl
@@ -91,41 +133,40 @@ blocks:
           modus: zeitform
           eingabe: tippen
           bezug: vergangen
-          plaetze: [vorvergangen]
-          zeitformen: [plusquamperfekt]
-          plaene: [zeit-akk, zeit-ohne, zeit-bewegung, zeit-zustand]
-          zeitangaben: { data: zeitangaben }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          texte: { data: meldungen }
+          plaetze:
+            - vorvergangen
+          zeitformen:
+            - plusquamperfekt
+          plaene:
+            - zeit-akk
+            - zeit-ohne
+            - zeit-bewegung
+            - zeit-zustand
+          zeitangaben:
+            data: zeitangaben
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          bauplaene:
+            data: bauplaene
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { answer: "hatte gelacht", seed: 1 }
+            - answer: hatte gelacht
+              seed: 1
           rejected:
-            - { answer: "war gelacht", seed: 1 }
-      - type: matching
-        id: formen-zuordnen
-        text: Welche Zeitform ist das?
-        pairs:
-          - left: sie war gerannt
-            right: Plusquamperfekt
-          - left: sie ist gerannt
-            right: Perfekt
-          - left: sie rannte
-            right: Präteritum
-        explanation: "„war“ (Präteritum von sein) und Partizip II: Plusquamperfekt. „ist“ und Partizip II: Perfekt."
-      - type: true-false
-        id: plusquam-platz
-        text: "Stimmt das? Ein Satz im Plusquamperfekt liegt auf dem Strahl am selben Platz wie ein Satz im Präteritum."
-        answer: false
-        explanation: "Das Plusquamperfekt liegt vor dem Pfeil „dann“, also noch weiter links als das Präteritum."
+            - answer: war gelacht
+              seed: 1
       - type: text
         text: |
-          Jetzt kennst du die Plätze links vom Jetzt: vor dem Jetzt (Präteritum und Perfekt) und noch weiter links,
-          vor dem Dann (Plusquamperfekt). Auf der nächsten Seite klärst du, wann man das Perfekt und wann das
-          Präteritum nimmt.
+          Du kennst alle Plätze links vom Jetzt. Auf der nächsten Seite klärst du, wann du Perfekt und wann Präteritum nimmst.
