@@ -62,7 +62,7 @@ Zeitform sofort auf, vor allem, wenn du schreibst.
 
 Richtig ist: „Nachdem ich gegessen hatte, putzte ich die Zähne.“ Warum? Weil das Essen vor dem Putzen war und auf dem Strahl **einen Platz
 weiter links** steht. Erzählt der Hauptsatz im **Präteritum**, steht das Frühere im **Plusquamperfekt**.
-Ein **Perfekt** im Hauptsatz zählt wie das Präteritum: „Nachdem ich gegessen hatte, habe ich die Zähne geputzt.“ Steht der Hauptsatz im **Präsens**, steht es im **Perfekt**: „Nachdem ich gegessen habe, putze ich die
+Ein **Perfekt** im Hauptsatz zählt wie das Präteritum: „Nachdem ich gegessen hatte, habe ich die Zähne geputzt.“ Steht der Hauptsatz im **Präsens**, steht das Frühere im **Perfekt**: „Nachdem ich gegessen habe, putze ich die
 Zähne.“ Läuft beides **gleichzeitig** (während, als) oder heißt es **bevor**, stehen beide Teile meist in
 **derselben** Zeitform. Nach „als“ darf auch das Plusquamperfekt stehen, wenn das eine schon fertig war.
 Im Nebensatz steht die Personalform ganz am Ende: „nachdem er **gegessen hatte**“.
