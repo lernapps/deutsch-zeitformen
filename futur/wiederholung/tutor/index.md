@@ -55,8 +55,9 @@ Kurz wiederholt: das Verb „werden“ in allen Personen.
 
 ### Kannst du „werden“ konjugieren?
 
-Für das Futur brauchst du den Baustein **Verben konjugieren**, vor allem bei einem Verb: **werden**. Es ist
-unregelmäßig. Lies die Formen laut und prüf, ob du sie sicher kannst.
+Bisher ging es um das, was vorbei ist. Jetzt planst du das Wochenende oder versprichst etwas, und dafür brauchst du
+ein Verb, das du sicher konjugieren musst: **werden**. Das gehört zum Baustein **Verben konjugieren**. „werden“ ist
+unregelmäßig. Lies die Formen laut und prüf, ob du sie kannst.
 
 Das Verb „werden“ im Präsens:
 - Person | Form
@@ -76,7 +77,7 @@ Mit „werden“ bildest du auf der nächsten Seite das Futur I.
 - Aufgabe: „Morgen ___ du zwölf.“ Welche Form von „werden“ passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ werdest – Diese Form gibt es im Präsens nicht. Bei „du“ heißt es „wirst“.
+  - ✗ werdest – Diese Form passt hier nicht. Bei „du“ heißt es „wirst“.
   - ✓ wirst – Richtig: du wirst. Bei „du“ wechselt der Vokal zu i.
   - ✗ wird – „wird“ passt zu „er, sie, es“. Zu „du“ gehört „wirst“.
 - Lösung: wirst

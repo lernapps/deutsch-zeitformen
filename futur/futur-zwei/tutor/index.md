@@ -51,47 +51,58 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Futur II: „werden“, Partizip II und „haben“ oder „sein“. Es liegt vor einem Zeitpunkt der Zukunft.
 
-### Bis Freitag ist es geschafft
+Mit Futur I sagst du, was kommt. Versprichst du aber, bis zu einem Zeitpunkt fertig zu sein, brauchst du eine
+Form, die vor diesem Zeitpunkt liegt, so wie das Plusquamperfekt vor dem Dann lag.
 
-Lies: „Bis Freitag **wird** die Ente das Klavier **gegossen haben**.“ Am Freitag ist das Gießen schon vorbei.
-Aber Freitag liegt noch in der Zukunft. Wo liegt das Gießen?
+### Bis du kommst
+
+Es ist drei Uhr, das Zimmer ist ein Chaos. Auf dem Zettel für Mama steht: „Bis du um sechs kommst, **werde**
+ich mein Zimmer **aufgeräumt haben**.“
 
 - Aufgabe `freitag` (unten)
 
 ### Der Pfeil „dann“ in der Zukunft
 
-Wieder hilft der Pfeil **dann**. Diesmal steht er rechts vom Jetzt, bei Freitag. Was bis dahin fertig ist,
-liegt **vor dem Dann**. Dafür gibt es das **Futur II**: **werden**, das **Partizip II** und **haben** oder
-**sein** im Infinitiv. Die Ente wird gegossen haben. Der Igel wird eingeschlafen sein.
+Wieder hilft der Pfeil **dann**, diesmal rechts vom Jetzt, bei „sechs Uhr“. Was bis dahin fertig ist, liegt
+**vor dem Dann** und steht im **Futur II**: **werden**, das **Partizip II** und **haben** oder **sein** im
+Infinitiv, zum Beispiel „ich werde aufgeräumt haben“ oder „er wird angekommen sein“. Ob „haben“ oder „sein“,
+entscheidest du wie beim Perfekt.
 
-Ob „haben“ oder „sein“, entscheidest du wie beim Perfekt.
+**Merke: Futur II ist „werden“, Partizip II und „haben“ oder „sein“.**
 
-- **Futur II**: Eine Zeitform für das, was vor einem Zeitpunkt der Zukunft geschehen sein wird: werden, Partizip II und haben oder sein (wird gegossen haben).
+- **Futur II**: Eine Zeitform für das, was vor einem Zeitpunkt der Zukunft fertig sein wird: „wird gegossen haben“.
 
 ### Übung
 
-- Aufgabe `futur2-platz` (unten)
+- Aufgabe `futur-formen` (unten)
 
-- Aufgabe `futur2-tippen` (unten)
+- Aufgabe `futur2-platz` (unten)
 
 - Aufgabe `futur2-bau` (unten)
 
-- Aufgabe `futur-formen` (unten)
+- Aufgabe `futur2-tippen` (unten)
 
-Jetzt kennst du alle Plätze auf dem Strahl. Auf der nächsten Seite lernst du, dass das Futur manchmal gar
-nicht über die Zukunft spricht.
+Jetzt kennst du alle Plätze auf dem Strahl. Auf der nächsten Seite spricht das Futur manchmal gar nicht über später.
 
 ### Aufgabe freitag
 
-- Aufgabe: „Bis Freitag wird die Ente das Klavier gegossen haben.“ Wann gießt die Ente?
+- Aufgabe: Wann wird aufgeräumt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ zwischen jetzt und Freitag – Richtig. Am Freitag ist es schon geschehen. Also liegt das Gießen vor Freitag, aber nach dem Jetzt.
-  - ✗ nach Freitag – „bis Freitag“ heißt: spätestens am Freitag fertig.
-  - ✗ vor dem Jetzt – Noch ist nichts gegossen. Das Geschehen liegt in der Zukunft, vor Freitag.
-- Lösung: zwischen jetzt und Freitag
-- Erklärung: Das Futur II liegt vor einem Zeitpunkt der Zukunft.
+  - ✗ irgendwann nach sechs, wenn Mama schon da ist – „Bis du kommst“ heißt: Dann ist es fertig.
+  - ✓ irgendwann zwischen drei und sechs – Um sechs ist es fertig, jetzt noch nicht.
+  - ✗ vor drei Uhr, weil der Satz „aufgeräumt“ sagt – Um drei ist das Zimmer noch ein Chaos.
+- Lösung: irgendwann zwischen drei und sechs
+- Erklärung: Vor einem Zeitpunkt der Zukunft fertig: Futur II.
 - Link: [../?via=tutor#freitag](../?via=tutor#freitag)
+
+### Aufgabe futur-formen
+
+- Aufgabe: Zettel an Mama, geschrieben um drei Uhr: „Bis du um sechs kommst, werde ich aufgeräumt haben. Wenn du da bist, essen wir, und danach werde ich Mathe üben.“ Ordne von früh nach spät.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Der Zettel wird geschrieben., 2. Das Zimmer ist fertig aufgeräumt., 3. Mama kommt nach Hause., 4. Mathe wird geübt.
+- Erklärung: Aufräumen liegt vor dem Dann (sechs Uhr). Erst wenn Mama da ist, wird gegessen, danach geübt.
+- Link: [../?via=tutor#futur-formen](../?via=tutor#futur-formen)
 
 ### Aufgabe futur2-platz
 
@@ -172,6 +183,18 @@ nicht über die Zukunft spricht.
   - Nr. 66: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: übermorgen. Übermorgen werden Affen in einen Wald hüpfen. Der Pfeil „dann“ zeigt auf: übermorgen Plätze: jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: nach dem Jetzt
   - Nr. 67: Wo liegt der Satz auf dem Strahl? Der Pfeil „dann“ steht bei: morgen Abend. Bis morgen Abend wird eine Banane in ein Zimmer gefallen sein. Der Pfeil „dann“ zeigt auf: morgen Abend Plätze: jetzt · vor dem Dann (später) · nach dem Jetzt → Lösung: vor dem Dann (später)
 
+### Aufgabe futur2-bau
+
+- Aufgabe: Welcher Satz im Futur II ist richtig gebaut?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Bis morgen Abend wird der Opa den Kuchen haben gebacken. – Am Ende steht zuerst das Partizip II, dann „haben“: gebacken haben.
+  - ✗ Bis morgen Abend wird der Opa den Kuchen backen haben. – Im Futur II steht das Partizip II (gebacken), nicht der Infinitiv.
+  - ✓ Bis morgen Abend wird der Opa den Kuchen gebacken haben. – Richtig. „wird“ an zweiter Stelle, am Ende Partizip II und „haben“.
+- Lösung: Bis morgen Abend wird der Opa den Kuchen gebacken haben.
+- Erklärung: Futur II: werden an zweiter Stelle, am Ende Partizip II und haben oder sein.
+- Link: [../?via=tutor#futur2-bau](../?via=tutor#futur2-bau)
+
 ### Aufgabe futur2-tippen
 
 - Was zu tun ist: Ein Satz aus dem Satzbaukasten und ein Zeitstrahl mit festen Plätzen (noch früher, vor dem Jetzt, jetzt, vor dem Dann in der Zukunft, nach dem Jetzt, dazu das Band „immer“). Je nach Modus legt das Kind den Satz auf einen Platz, setzt für einen festen Platz die passende Zeitform oder Verbform ein, oder sagt, ob ein Geschehen vorher, gleichzeitig oder nachher war. Danach drückt es „Prüfen“.
@@ -250,23 +273,3 @@ nicht über die Zukunft spricht.
   - Nr. 65: Der Platz ist markiert. Schreib „rollen“ im Futur II in die Lücke. Bis morgen Abend ___ die Lampe in den Zoo ___. Der Pfeil „dann“ zeigt auf: morgen Abend Der Platz ist markiert: vor dem Dann (später) → Lösung: wird gerollt sein
   - Nr. 66: Der Platz ist markiert. Schreib „hüpfen“ im Futur II in die Lücke. Bis morgen Abend ___ Affen in einen Wald ___. Der Pfeil „dann“ zeigt auf: morgen Abend Der Platz ist markiert: vor dem Dann (später) → Lösung: werden gehüpft sein
   - Nr. 67: Der Platz ist markiert. Schreib „fallen“ im Futur II in die Lücke. Bis Freitag ___ eine Banane in ein Zimmer ___. Der Pfeil „dann“ zeigt auf: Freitag Der Platz ist markiert: vor dem Dann (später) → Lösung: wird gefallen sein
-
-### Aufgabe futur2-bau
-
-- Aufgabe: Welcher Satz im Futur II ist richtig gebaut?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Bis morgen Abend wird der Opa den Kuchen haben gebacken. – Am Ende steht zuerst das Partizip II, dann „haben“: gebacken haben.
-  - ✗ Bis morgen Abend wird der Opa den Kuchen backen haben. – Im Futur II steht das Partizip II (gebacken), nicht der Infinitiv.
-  - ✓ Bis morgen Abend wird der Opa den Kuchen gebacken haben. – Richtig. „wird“ an zweiter Stelle, am Ende Partizip II und „haben“.
-- Lösung: Bis morgen Abend wird der Opa den Kuchen gebacken haben.
-- Erklärung: Futur II: werden an zweiter Stelle, am Ende Partizip II und haben oder sein.
-- Link: [../?via=tutor#futur2-bau](../?via=tutor#futur2-bau)
-
-### Aufgabe futur-formen
-
-- Aufgabe: Welche Zeitform ist das?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: sie wird gerannt sein – Futur II; sie wird rennen – Futur I; sie ist gerannt – Perfekt
-- Erklärung: Futur II: werden, Partizip II, sein. Futur I: werden und Infinitiv. Perfekt: ist und Partizip II.
-- Link: [../?via=tutor#futur-formen](../?via=tutor#futur-formen)

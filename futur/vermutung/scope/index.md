@@ -1,13 +1,11 @@
 # Futur für eine Vermutung
 
-Futur I und Futur II drücken nicht nur Zukunft aus, sondern oft eine Vermutung; dann steht meist ein Signalwort wie
-„wohl“ oder „sicher“ dabei. Futur I mit „wohl“ ist eine Vermutung über jetzt („Der Igel wird wohl schon schlafen“,
-„Die Ente wird sicher schon zu Hause sein“). Futur II mit „wohl“ ist eine Vermutung über etwas, das vor dem Jetzt
-liegt („Der Opa wird wohl den Kuchen gegessen haben“). Zeitangaben wie „morgen“, „nächstes Jahr“, „bis Montag“ zeigen
-dagegen echte Zukunft. Die Probe: Spricht der Satz über später oder vermutet er etwas über jetzt? Typischer Fehler:
-Futur immer als Zukunft lesen. Bei der offenen Aufgabe schreibt das Kind einen Plan für morgen im Futur I und eine
-Vermutung mit „wohl“. Gut ist: „werden“ passend zur Person, der Infinitiv am Satzende, und die Vermutung enthält
-„wohl“ und meint jetzt oder Vergangenes, nicht später.
+Futur I und II drücken auch Vermutungen aus, oft mit „wohl“ oder „sicher“. Futur I mit „wohl“ vermutet über jetzt,
+Futur II mit „wohl“ über Vergangenes; Zeitangaben wie „morgen“ zeigen dagegen Zukunft. Bei der offenen Aufgabe
+antwortet das Kind der Nachbarin in vier Sätzen. Gut ist: Vermutung über jetzt im Futur I (Miro wird wohl unter dem
+Sofa liegen), Vermutung über früher im Futur II (Miro wird wohl gefressen haben), Plan für morgen im Futur I, und
+bis Sonntag Fertiges im Futur II (Ich werde das Katzenklo sauber gemacht haben). Andere passende Vermutungen und
+Formulierungen sind richtig.
 
 ## Gehört nicht dazu
 

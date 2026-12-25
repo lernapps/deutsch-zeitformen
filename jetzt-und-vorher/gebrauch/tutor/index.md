@@ -51,28 +51,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Das Präsens steht für das Jetzt, für das, was immer gilt, und mit einer Zeitangabe für Späteres.
 
-### Ist das jetzt?
+Bisher lag das Präsens beim Jetzt. Schreibt dir aber ein Freund „Ich komme!“, steht er vielleicht erst in zehn
+Minuten vor der Tür. Wenn du solche Sätze richtig liest, wartest du nicht an der falschen Stelle.
 
-Lies drei Sätze im Präsens: „Gerade schläft der Igel.“ – „Der Mond kreist um die Erde.“ – „Morgen fliegt
-die Ente nach Paris.“ Alle drei Verben stehen im Präsens. Aber passiert alles gerade jetzt?
+### Drei Sätze aus einem Chat
+
+Sami schreibt (ausgedacht): „Ich mache **gerade** Hausaufgaben. **Morgen** fahre ich zu Opa. **Freitags** spiele ich Handball.“
 
 - Aufgabe `morgen-ente` (unten)
 
 ### Drei Aufgaben des Präsens
 
-Das Präsens hat drei Aufgaben. Es sagt, was **jetzt** geschieht: „Gerade schläft der Igel.“ Es sagt, was
-**immer gilt** oder immer wieder passiert: „Der Mond kreist um die Erde.“, „Jeden Morgen frühstückt der
-Opa.“ Auf dem Strahl ist das ein Band über die ganze Zeit. Und mit einer Zeitangabe wie „morgen“ sagt es,
-was **später** kommt.
+Samis Sätze zeigen: Das Präsens hat drei Aufgaben. Es sagt, was **jetzt** geschieht („gerade“). Es sagt,
+was **später** kommt, wenn eine Zeitangabe wie „morgen“ das zeigt. Und es sagt, was **immer wieder** passiert
+oder immer gilt: „freitags“ kommt jede Woche, und „Der Mond kreist um die Erde“ stimmt zu jeder Zeit. Auf
+dem Strahl ist das ein Band über die ganze Zeit. In allen drei Sätzen sieht das Verb gleich aus, die Verbform allein reicht also nicht.
 
-Das Präteritum dagegen braucht man vor allem, wenn man etwas Vergangenes aufschreibt: in einer Geschichte
-oder in einem Bericht.
-
-Präsens auf drei Plätzen:
-- Satz | Signal | Platz
-- Gerade schläft der Igel. | gerade | jetzt
-- Jeden Tag gießt die Oma die Rosen. | jeden Tag | immer
-- Morgen fliegt die Ente. | morgen | nach dem Jetzt
+**Merke: Frag beim Präsens: Welche Zeitangabe steht da, oder gilt der Satz immer?**
 
 ### Übung
 
@@ -80,25 +75,22 @@ Präsens auf drei Plätzen:
 
 - Aufgabe `aufgaben-praesens` (unten)
 
-- Aufgabe `praesens-nur-jetzt` (unten)
+- Aufgabe `immer-saetze` (unten)
 
 - Aufgabe `strahl-form-gebrauch` (unten)
 
-- Aufgabe `immer-saetze` (unten)
-
-Jetzt kennst du alle Aufgaben des Präsens. Auf der nächsten Seite schreibst du eine kleine Geschichte im
-Präteritum.
+Du kennst die Aufgaben des Präsens. Auf der nächsten Seite schreibst du selbst und entscheidest, was Präsens bleibt.
 
 ### Aufgabe morgen-ente
 
-- Aufgabe: „Morgen fliegt die Ente nach Paris.“ Wann fliegt die Ente?
+- Aufgabe: Alle drei Verben stehen im Präsens. Woran erkennst du, dass nur das Erste jetzt passiert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ jetzt – Die Verbform ist Präsens, aber „morgen“ sagt: noch nicht jetzt.
-  - ✗ vor dem Jetzt – „fliegt“ ist kein Präteritum, und „morgen“ liegt nicht in der Vergangenheit.
-  - ✓ nach dem Jetzt – Richtig. „morgen“ zeigt nach rechts. Das Präsens kann mit einer Zeitangabe Späteres ausdrücken.
-- Lösung: nach dem Jetzt
-- Erklärung: Die Zeitangabe „morgen“ legt das Präsens nach rechts, in die Zukunft.
+  - ✓ An den Wörtern „gerade“, „morgen“ und „freitags“. – Sie sagen, wann es passiert: jetzt, später, immer wieder.
+  - ✗ An der Reihenfolge: Der erste Satz ist immer jetzt. – Die Reihenfolge im Text sagt nichts über die Zeit.
+  - ✗ An der Verbform, sie ist in jedem Satz anders gebaut. – Alle drei sind gewöhnliche Präsensformen.
+- Lösung: An den Wörtern „gerade“, „morgen“ und „freitags“.
+- Erklärung: Beim Präsens zeigt die Zeitangabe den Platz.
 - Link: [../?via=tutor#morgen-ente](../?via=tutor#morgen-ente)
 
 ### Aufgabe strahl-gebrauch
@@ -182,19 +174,28 @@ Präteritum.
 
 ### Aufgabe aufgaben-praesens
 
-- Aufgabe: Welche Aufgabe hat das Präsens in welchem Satz?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Wasser kocht bei 100 Grad. – was immer gilt; Nächste Woche besucht mich mein Onkel. – was später kommt; Gerade klingelt das Telefon. – was jetzt geschieht
-- Erklärung: Ohne Zeitangabe und allgemein gültig: immer. Mit „nächste Woche“: später. Mit „gerade“: jetzt.
+- Aufgabe: Im Vereinsheim hängt: „Wir trainieren montags.“ Heute ist Donnerstag. Ein Kind will gleich zur Halle. Was sagst du ihm?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Sie trainieren gerade, denn „trainieren“ ist Präsens. – Präsens heißt nicht immer „jetzt“. Schau auf „montags“.
+  - ✓ „montags“ heißt jede Woche am Montag, also nicht heute. – Das Präsens steht hier für etwas, das immer wieder passiert.
+  - ✗ Am Montag war das Training schon, denn Montag liegt zurück. – „montags“ meint jeden Montag, auch den nächsten.
+- Lösung: „montags“ heißt jede Woche am Montag, also nicht heute.
+- Erklärung: „montags“ zeigt: immer wieder an diesem Tag.
 - Link: [../?via=tutor#aufgaben-praesens](../?via=tutor#aufgaben-praesens)
 
-### Aufgabe praesens-nur-jetzt
+### Aufgabe immer-saetze
 
-- Aufgabe: Stimmt das? Ein Satz im Präsens liegt immer beim Jetzt.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Das Präsens kann auch für das stehen, was immer gilt, und mit einer Zeitangabe für Späteres.
-- Link: [../?via=tutor#praesens-nur-jetzt](../?via=tutor#praesens-nur-jetzt)
+- Aufgabe: Welche Sätze sagen, was immer gilt oder immer wieder passiert?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Gerade putzt Paul sein Fahrrad. – „gerade“ meint jetzt, einmal.
+  - ✓ Die Erde dreht sich um die Sonne. – Das gilt zu jeder Zeit.
+  - ✓ Jeden Montag putzt Paul sein Fahrrad. – „jeden Montag“: Es passiert immer wieder.
+  - ✗ Morgen putzt Paul sein Fahrrad. – „morgen“ meint einmal, später.
+- Lösung: Die Erde dreht sich um die Sonne.; Jeden Montag putzt Paul sein Fahrrad.
+- Erklärung: Was zu jeder Zeit gilt oder sich regelmäßig wiederholt, liegt auf dem Band „immer“.
+- Link: [../?via=tutor#immer-saetze](../?via=tutor#immer-saetze)
 
 ### Aufgabe strahl-form-gebrauch
 
@@ -274,16 +275,3 @@ Präteritum.
   - Nr. 65: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Nächste Woche ___ die Maus. Der Platz ist markiert: nach dem Jetzt → Lösung: schläft
   - Nr. 66: Der Platz ist markiert. Schreib die passende Form von „schlafen“ in die Lücke. Übermorgen ___ Affen. Der Platz ist markiert: nach dem Jetzt → Lösung: schlafen
   - Nr. 67: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Jetzt ___ ein Opa. Der Platz ist markiert: jetzt → Lösung: träumt
-
-### Aufgabe immer-saetze
-
-- Aufgabe: Welche Sätze sagen, was immer gilt oder immer wieder passiert?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Gerade putzt Paul sein Fahrrad. – „gerade“ meint jetzt, einmal.
-  - ✓ Die Erde dreht sich um die Sonne. – Das gilt zu jeder Zeit.
-  - ✓ Jeden Montag putzt Paul sein Fahrrad. – „jeden Montag“: Es passiert immer wieder.
-  - ✗ Morgen putzt Paul sein Fahrrad. – „morgen“ meint einmal, später.
-- Lösung: Die Erde dreht sich um die Sonne.; Jeden Montag putzt Paul sein Fahrrad.
-- Erklärung: Was zu jeder Zeit gilt oder sich regelmäßig wiederholt, liegt auf dem Band „immer“.
-- Link: [../?via=tutor#immer-saetze](../?via=tutor#immer-saetze)

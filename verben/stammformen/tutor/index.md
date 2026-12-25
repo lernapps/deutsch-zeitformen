@@ -30,11 +30,11 @@ Futur II, Infinitiv, Personalform, Partizip II, Hilfsverb, starkes und schwaches
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?reihe-ergaenzen=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?reihe-waehlen=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/verben/stammformen/?reihe-ergaenzen=12&via=tutor#reihe-ergaenzen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/verben/stammformen/?reihe-waehlen=12&via=tutor#reihe-waehlen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -51,18 +51,22 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Infinitiv, Präteritum, Partizip II: die drei Stammformen eines Verbs, auch bei Verben mit ungewohntem Wechsel.
 
-### Drei Formen in einer Reihe
+Präteritum und Partizip II hast du einzeln gebildet. Schreibst du eine Geschichte oder korrigierst du eine
+Nachricht, musst du bei manchen Verben beide Formen sicher wissen. Dafür lernt man sie als Reihe.
 
-Du kennst jetzt drei Formen eines Verbs: den Infinitiv, das Präteritum und das Partizip II. Zusammen heißen
-sie die **Stammformen**. Welche Reihe stimmt? Prüf jede Form, bevor du wählst:
+### Das Muster stimmt nicht
 
 - Aufgabe `trinken-reihe` (unten)
 
-### Verben mit ungewohntem Wechsel
+### Die drei Stammformen
 
-Bei schwachen Verben ist die Reihe immer gleich gebaut: spielen, spielte, gespielt. Bei starken Verben
-musst du die Reihe kennen. Manche häufigen Verben wechseln mehr als einen Vokal. Diese Reihen lernst du am
-besten auswendig.
+Infinitiv, Präteritum und Partizip II zusammen heißen **Stammformen**, weil man aus ihnen die Zeitformen
+bildet. Bei schwachen Verben ist die Reihe immer gleich gebaut: spielen, spielte, gespielt. Bei starken
+Verben wie „trinken“ musst du sie kennen. Gemischte Verben ändern den Stamm und hängen trotzdem „-te“ oder
+„-t“ an: bringen, brachte, gebracht; denken, dachte, gedacht; rennen, rannte, gerannt; wissen, wusste,
+gewusst. Die Tabelle zeigt vier häufige Verben mit Reihen, die man sich gut einprägen muss.
+
+**Merke: Starke und gemischte Verben lernst du als Reihe.**
 
 Häufige Verben mit ungewohntem Wechsel:
 - Infinitiv | Präteritum | Partizip II
@@ -71,120 +75,47 @@ Häufige Verben mit ungewohntem Wechsel:
 - stehen | stand | gestanden
 - sein | war | gewesen
 
-„sein“ ist ein ganz unregelmäßiges Verb: ich bin, ich war, ich bin gewesen.
-
-- **Stammformen**: Die drei wichtigsten Formen eines Verbs, aus denen man die Zeitformen bildet: Infinitiv, Präteritum, Partizip II (singen, sang, gesungen).
-
-### Besondere Verben
-
-**Merke: Merke**
-
-Einige Verben mischen beide Wege. Sie ändern den Stamm, hängen aber „-te“ oder „-t“ an:
-bringen, brachte, gebracht; denken, dachte, gedacht; rennen, rannte, gerannt; wissen, wusste, gewusst.
+- **Stammformen**: Infinitiv, Präteritum und Partizip II eines Verbs: singen, sang, gesungen.
 
 ### Übung
 
-- Aufgabe `reihe-ergaenzen` (unten)
+- Aufgabe `liegen` (unten)
 
 - Aufgabe `reihe-waehlen` (unten)
 
-- Aufgabe `liegen` (unten)
+- Aufgabe `reihe-ergaenzen` (unten)
 
 - Aufgabe `besondere-verben` (unten)
 
-Geschafft: Du kannst die Stammformen bilden. Im nächsten Kapitel bekommen sie einen Platz auf dem
-Zeitstrahl.
+### Eine Nachricht prüfen
+
+- Aufgabe `nachricht-pruefen` (unten)
+
+Du kannst die Formen bilden. Im nächsten Kapitel bekommen sie einen Platz auf dem Zeitstrahl.
 
 ### Aufgabe trinken-reihe
 
-- Aufgabe: Welche Reihe zeigt die Stammformen von „trinken“ richtig?
+- Aufgabe: Mira kennt „spielen, spielte, gespielt“ und sagt: „Dann heißt es auch trinken, trinkte, getrinkt.“ Warum klappt das nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ trinken, trank, getrunken – Richtig. „trinken“ ist stark: i, a, u.
-  - ✗ trinken, trinkte, getrinkt – So bilden schwache Verben ihre Formen. „trinken“ ändert den Vokal.
-  - ✗ trinken, trank, getrankt – Das Präteritum stimmt. Das Partizip II eines starken Verbs endet aber auf „-en“, mit u: getrunken.
-- Lösung: trinken, trank, getrunken
-- Erklärung: Die Stammformen von „trinken“: trinken, trank, getrunken.
+  - ✓ „trinken“ ist stark: Der Vokal wechselt, und das Partizip II endet auf „-en“. – trinken, trank, getrunken.
+  - ✗ Bei starken Verben ändert sich nur das Präteritum, das Partizip II bleibt schwach. – Auch das Partizip II ändert sich: getrunken, nicht „getrinkt“.
+  - ✗ „trinken“ gehört zu den gemischten Verben und endet deshalb auf „-te“. – Gemischte Verben hängen zwar „-te“ an, „trinken“ aber nicht: Es heißt „trank“.
+- Lösung: „trinken“ ist stark: Der Vokal wechselt, und das Partizip II endet auf „-en“.
+- Erklärung: Bei starken Verben gilt das Muster der schwachen nicht.
 - Link: [../?via=tutor#trinken-reihe](../?via=tutor#trinken-reihe)
 
-### Aufgabe reihe-ergaenzen
+### Aufgabe liegen
 
-- Was zu tun ist: Eine Tabelle mit den Stammformen eines Verbs (Infinitiv, Präteritum, Partizip II, Hilfsverb) oder mit seinen Formen in allen Personen. Je nach Modus schreibt das Kind die fehlende Form, entscheidet stark oder schwach, oder füllt drei Personalformen aus. Danach drückt es „Prüfen“.
-- Antwortformat: Die geschriebenen Formen der Lücken, oder die Wahl stark oder schwach.
-- Was als richtig zählt: Richtig, wenn jede Form der Wortliste entspricht (erlaubte Varianten zählen, Groß- und Kleinschreibung nicht) oder die Klasse stimmt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Ein starkes Verb schwach gebildet: schwimmte, geschwimmt.
-  - F2: Ein schwaches Verb stark gebildet, oder das „ge-“ vergessen.
-  - F3: Die Endung zur Person falsch: du sangest statt du sangst.
-- Link zu Nummer n: `../?reihe-ergaenzen=n&via=tutor#reihe-ergaenzen`
-- Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Schreib das Partizip II von „suchen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: suchen · Präteritum (er, sie, es): suchte · Partizip II: ___ → Lösung: gesucht
-  - Nr. 2: Schreib das Partizip II von „geben“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: geben · Präteritum (er, sie, es): gab · Partizip II: ___ → Lösung: gegeben
-  - Nr. 3: Schreib das Präteritum von „schenken“ in die Lücke: gestern er, sie, es … Infinitiv: schenken · Präteritum (er, sie, es): ___ · Partizip II: geschenkt → Lösung: schenkte
-  - Nr. 4: Schreib das Partizip II von „sitzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sitzen · Präteritum (er, sie, es): saß · Partizip II: ___ → Lösung: gesessen
-  - Nr. 5: Schreib das Präteritum von „erwachen“ in die Lücke: gestern er, sie, es … Infinitiv: erwachen · Präteritum (er, sie, es): ___ · Partizip II: erwacht → Lösung: erwachte
-  - Nr. 6: Schreib das Partizip II von „rollen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: rollen · Präteritum (er, sie, es): rollte · Partizip II: ___ → Lösung: gerollt
-  - Nr. 7: Schreib das Partizip II von „hoffen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: hoffen · Präteritum (er, sie, es): hoffte · Partizip II: ___ → Lösung: gehofft
-  - Nr. 8: Schreib das Partizip II von „sehen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sehen · Präteritum (er, sie, es): sah · Partizip II: ___ → Lösung: gesehen
-  - Nr. 9: Schreib das Präteritum von „rollen“ in die Lücke: gestern er, sie, es … Infinitiv: rollen · Präteritum (er, sie, es): ___ · Partizip II: gerollt → Lösung: rollte
-  - Nr. 10: Schreib das Präteritum von „gehören“ in die Lücke: gestern er, sie, es … Infinitiv: gehören · Präteritum (er, sie, es): ___ · Partizip II: gehört → Lösung: gehörte
-  - Nr. 11: Schreib das Partizip II von „trinken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: trinken · Präteritum (er, sie, es): trank · Partizip II: ___ → Lösung: getrunken
-  - Nr. 12: Schreib das Präteritum von „glauben“ in die Lücke: gestern er, sie, es … Infinitiv: glauben · Präteritum (er, sie, es): ___ · Partizip II: geglaubt → Lösung: glaubte
-  - Nr. 13: Schreib das Präteritum von „kochen“ in die Lücke: gestern er, sie, es … Infinitiv: kochen · Präteritum (er, sie, es): ___ · Partizip II: gekocht → Lösung: kochte
-  - Nr. 14: Schreib das Partizip II von „erwachen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: erwachen · Präteritum (er, sie, es): erwachte · Partizip II: ___ → Lösung: erwacht
-  - Nr. 15: Schreib das Präteritum von „warten“ in die Lücke: gestern er, sie, es … Infinitiv: warten · Präteritum (er, sie, es): ___ · Partizip II: gewartet → Lösung: wartete
-  - Nr. 16: Schreib das Partizip II von „wachsen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: wachsen · Präteritum (er, sie, es): wuchs · Partizip II: ___ → Lösung: gewachsen
-  - Nr. 17: Schreib das Präteritum von „bauen“ in die Lücke: gestern er, sie, es … Infinitiv: bauen · Präteritum (er, sie, es): ___ · Partizip II: gebaut → Lösung: baute
-  - Nr. 18: Schreib das Partizip II von „putzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: putzen · Präteritum (er, sie, es): putzte · Partizip II: ___ → Lösung: geputzt
-  - Nr. 19: Schreib das Präteritum von „reparieren“ in die Lücke: gestern er, sie, es … Infinitiv: reparieren · Präteritum (er, sie, es): ___ · Partizip II: repariert → Lösung: reparierte
-  - Nr. 20: Schreib das Partizip II von „schmelzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schmelzen · Präteritum (er, sie, es): schmolz · Partizip II: ___ → Lösung: geschmolzen
-  - Nr. 21: Schreib das Partizip II von „lesen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: lesen · Präteritum (er, sie, es): las · Partizip II: ___ → Lösung: gelesen
-  - Nr. 22: Schreib das Partizip II von „wissen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: wissen · Präteritum (er, sie, es): wusste · Partizip II: ___ → Lösung: gewusst
-  - Nr. 23: Schreib das Präteritum von „schmelzen“ in die Lücke: gestern er, sie, es … Infinitiv: schmelzen · Präteritum (er, sie, es): ___ · Partizip II: geschmolzen → Lösung: schmolz
-  - Nr. 24: Schreib das Partizip II von „hüpfen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: hüpfen · Präteritum (er, sie, es): hüpfte · Partizip II: ___ → Lösung: gehüpft
-  - Nr. 25: Schreib das Präteritum von „erblühen“ in die Lücke: gestern er, sie, es … Infinitiv: erblühen · Präteritum (er, sie, es): ___ · Partizip II: erblüht → Lösung: erblühte
-  - Nr. 26: Schreib das Partizip II von „essen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: essen · Präteritum (er, sie, es): aß · Partizip II: ___ → Lösung: gegessen
-  - Nr. 27: Schreib das Partizip II von „spielen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: spielen · Präteritum (er, sie, es): spielte · Partizip II: ___ → Lösung: gespielt
-  - Nr. 28: Schreib das Partizip II von „waschen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: waschen · Präteritum (er, sie, es): wusch · Partizip II: ___ → Lösung: gewaschen
-  - Nr. 29: Schreib das Partizip II von „streicheln“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: streicheln · Präteritum (er, sie, es): streichelte · Partizip II: ___ → Lösung: gestreichelt
-  - Nr. 30: Schreib das Partizip II von „füttern“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: füttern · Präteritum (er, sie, es): fütterte · Partizip II: ___ → Lösung: gefüttert
-  - Nr. 31: Schreib das Partizip II von „glauben“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: glauben · Präteritum (er, sie, es): glaubte · Partizip II: ___ → Lösung: geglaubt
-  - Nr. 32: Schreib das Präteritum von „gehen“ in die Lücke: gestern er, sie, es … Infinitiv: gehen · Präteritum (er, sie, es): ___ · Partizip II: gegangen → Lösung: ging
-  - Nr. 33: Schreib das Partizip II von „warten“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: warten · Präteritum (er, sie, es): wartete · Partizip II: ___ → Lösung: gewartet
-  - Nr. 34: Schreib das Partizip II von „winken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: winken · Präteritum (er, sie, es): winkte · Partizip II: ___ → Lösung: gewinkt
-  - Nr. 35: Schreib das Partizip II von „laufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: laufen · Präteritum (er, sie, es): lief · Partizip II: ___ → Lösung: gelaufen
-  - Nr. 36: Schreib das Partizip II von „kaufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: kaufen · Präteritum (er, sie, es): kaufte · Partizip II: ___ → Lösung: gekauft
-  - Nr. 37: Schreib das Partizip II von „werfen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: werfen · Präteritum (er, sie, es): warf · Partizip II: ___ → Lösung: geworfen
-  - Nr. 38: Schreib das Partizip II von „stellen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: stellen · Präteritum (er, sie, es): stellte · Partizip II: ___ → Lösung: gestellt
-  - Nr. 39: Schreib das Partizip II von „klettern“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: klettern · Präteritum (er, sie, es): kletterte · Partizip II: ___ → Lösung: geklettert
-  - Nr. 40: Schreib das Partizip II von „rufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: rufen · Präteritum (er, sie, es): rief · Partizip II: ___ → Lösung: gerufen
-  - Nr. 41: Schreib das Partizip II von „bauen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: bauen · Präteritum (er, sie, es): baute · Partizip II: ___ → Lösung: gebaut
-  - Nr. 42: Schreib das Präteritum von „danken“ in die Lücke: gestern er, sie, es … Infinitiv: danken · Präteritum (er, sie, es): ___ · Partizip II: gedankt → Lösung: dankte
-  - Nr. 43: Schreib das Präteritum von „werfen“ in die Lücke: gestern er, sie, es … Infinitiv: werfen · Präteritum (er, sie, es): ___ · Partizip II: geworfen → Lösung: warf
-  - Nr. 44: Schreib das Präteritum von „essen“ in die Lücke: gestern er, sie, es … Infinitiv: essen · Präteritum (er, sie, es): ___ · Partizip II: gegessen → Lösung: aß
-  - Nr. 45: Schreib das Partizip II von „legen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: legen · Präteritum (er, sie, es): legte · Partizip II: ___ → Lösung: gelegt
-  - Nr. 46: Schreib das Präteritum von „sitzen“ in die Lücke: gestern er, sie, es … Infinitiv: sitzen · Präteritum (er, sie, es): ___ · Partizip II: gesessen → Lösung: saß
-  - Nr. 47: Schreib das Partizip II von „bringen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: bringen · Präteritum (er, sie, es): brachte · Partizip II: ___ → Lösung: gebracht
-  - Nr. 48: Schreib das Präteritum von „rufen“ in die Lücke: gestern er, sie, es … Infinitiv: rufen · Präteritum (er, sie, es): ___ · Partizip II: gerufen → Lösung: rief
-  - Nr. 49: Schreib das Partizip II von „springen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: springen · Präteritum (er, sie, es): sprang · Partizip II: ___ → Lösung: gesprungen
-  - Nr. 50: Schreib das Präteritum von „wachsen“ in die Lücke: gestern er, sie, es … Infinitiv: wachsen · Präteritum (er, sie, es): ___ · Partizip II: gewachsen → Lösung: wuchs
-  - Nr. 51: Schreib das Präteritum von „schicken“ in die Lücke: gestern er, sie, es … Infinitiv: schicken · Präteritum (er, sie, es): ___ · Partizip II: geschickt → Lösung: schickte
-  - Nr. 52: Schreib das Präteritum von „klettern“ in die Lücke: gestern er, sie, es … Infinitiv: klettern · Präteritum (er, sie, es): ___ · Partizip II: geklettert → Lösung: kletterte
-  - Nr. 53: Schreib das Partizip II von „stehen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: stehen · Präteritum (er, sie, es): stand · Partizip II: ___ → Lösung: gestanden
-  - Nr. 54: Schreib das Partizip II von „kochen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: kochen · Präteritum (er, sie, es): kochte · Partizip II: ___ → Lösung: gekocht
-  - Nr. 55: Schreib das Präteritum von „lachen“ in die Lücke: gestern er, sie, es … Infinitiv: lachen · Präteritum (er, sie, es): ___ · Partizip II: gelacht → Lösung: lachte
-  - Nr. 56: Schreib das Partizip II von „gießen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gießen · Präteritum (er, sie, es): goss · Partizip II: ___ → Lösung: gegossen
-  - Nr. 57: Schreib das Präteritum von „wandern“ in die Lücke: gestern er, sie, es … Infinitiv: wandern · Präteritum (er, sie, es): ___ · Partizip II: gewandert → Lösung: wanderte
-  - Nr. 58: Schreib das Präteritum von „putzen“ in die Lücke: gestern er, sie, es … Infinitiv: putzen · Präteritum (er, sie, es): ___ · Partizip II: geputzt → Lösung: putzte
-  - Nr. 59: Schreib das Präteritum von „schlafen“ in die Lücke: gestern er, sie, es … Infinitiv: schlafen · Präteritum (er, sie, es): ___ · Partizip II: geschlafen → Lösung: schlief
-  - Nr. 60: Schreib das Präteritum von „streicheln“ in die Lücke: gestern er, sie, es … Infinitiv: streicheln · Präteritum (er, sie, es): ___ · Partizip II: gestreichelt → Lösung: streichelte
-  - Nr. 61: Schreib das Präteritum von „fragen“ in die Lücke: gestern er, sie, es … Infinitiv: fragen · Präteritum (er, sie, es): ___ · Partizip II: gefragt → Lösung: fragte
-  - Nr. 62: Schreib das Präteritum von „träumen“ in die Lücke: gestern er, sie, es … Infinitiv: träumen · Präteritum (er, sie, es): ___ · Partizip II: geträumt → Lösung: träumte
-  - Nr. 63: Schreib das Partizip II von „leihen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: leihen · Präteritum (er, sie, es): lieh · Partizip II: ___ → Lösung: geliehen
-  - Nr. 64: Schreib das Präteritum von „spielen“ in die Lücke: gestern er, sie, es … Infinitiv: spielen · Präteritum (er, sie, es): ___ · Partizip II: gespielt → Lösung: spielte
-  - Nr. 65: Schreib das Präteritum von „gefallen“ in die Lücke: gestern er, sie, es … Infinitiv: gefallen · Präteritum (er, sie, es): ___ · Partizip II: gefallen → Lösung: gefiel
-  - Nr. 66: Schreib das Präteritum von „bringen“ in die Lücke: gestern er, sie, es … Infinitiv: bringen · Präteritum (er, sie, es): ___ · Partizip II: gebracht → Lösung: brachte
-  - Nr. 67: Schreib das Partizip II von „träumen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: träumen · Präteritum (er, sie, es): träumte · Partizip II: ___ → Lösung: geträumt
+- Aufgabe: „Gestern ___ der Hund lange vor der Tür.“ (liegen) Was passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ liegte – „liegen“ ist stark und hängt kein „-te“ an. Es ändert den Vokal.
+  - ✗ gelegen – Das ist das Partizip II. Es steht nach „hat“ oder „ist“: Der Hund hat gelegen.
+  - ✓ lag – Richtig: liegen, lag, gelegen. Der Vokal wechselt von ie zu a.
+- Lösung: lag
+- Erklärung: Das Präteritum von „liegen“ heißt „lag“.
+- Link: [../?via=tutor#liegen](../?via=tutor#liegen)
 
 ### Aufgabe reihe-waehlen
 
@@ -268,17 +199,84 @@ Nr. | v.inf | Zur Wahl | Lösung | F1 | F2
 67 | zerbrechen | zerbrechen, zerbrechte, zerbrochen; zerbrechen, zerbrach, zerbrochen; zerbrechen, zerbrach, zerbrachen | zerbrechen, zerbrach, zerbrochen | zerbrechen, zerbrechte, zerbrochen | zerbrechen, zerbrach, zerbrachen
 ```
 
-### Aufgabe liegen
+### Aufgabe reihe-ergaenzen
 
-- Aufgabe: „Gestern ___ der Hund lange vor der Tür.“ (liegen) Was passt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ liegte – „liegen“ ist stark und hängt kein „-te“ an. Es ändert den Vokal.
-  - ✗ gelegen – Das ist das Partizip II. Es steht nach „hat“ oder „ist“: Der Hund hat gelegen.
-  - ✓ lag – Richtig: liegen, lag, gelegen. Der Vokal wechselt von ie zu a.
-- Lösung: lag
-- Erklärung: Das Präteritum von „liegen“ heißt „lag“.
-- Link: [../?via=tutor#liegen](../?via=tutor#liegen)
+- Was zu tun ist: Eine Tabelle mit den Stammformen eines Verbs (Infinitiv, Präteritum, Partizip II, Hilfsverb) oder mit seinen Formen in allen Personen. Je nach Modus schreibt das Kind die fehlende Form, entscheidet stark oder schwach, oder füllt drei Personalformen aus. Danach drückt es „Prüfen“.
+- Antwortformat: Die geschriebenen Formen der Lücken, oder die Wahl stark oder schwach.
+- Was als richtig zählt: Richtig, wenn jede Form der Wortliste entspricht (erlaubte Varianten zählen, Groß- und Kleinschreibung nicht) oder die Klasse stimmt.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Ein starkes Verb schwach gebildet: schwimmte, geschwimmt.
+  - F2: Ein schwaches Verb stark gebildet, oder das „ge-“ vergessen.
+  - F3: Die Endung zur Person falsch: du sangest statt du sangst.
+- Link zu Nummer n: `../?reihe-ergaenzen=n&via=tutor#reihe-ergaenzen`
+- Aufgaben nach Nummer, mit Lösung:
+  - Nr. 1: Schreib das Partizip II von „suchen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: suchen · Präteritum (er, sie, es): suchte · Partizip II: ___ → Lösung: gesucht
+  - Nr. 2: Schreib das Partizip II von „schenken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schenken · Präteritum (er, sie, es): schenkte · Partizip II: ___ → Lösung: geschenkt
+  - Nr. 3: Schreib das Präteritum von „gießen“ in die Lücke: gestern er, sie, es … Infinitiv: gießen · Präteritum (er, sie, es): ___ · Partizip II: gegossen → Lösung: goss
+  - Nr. 4: Schreib das Partizip II von „legen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: legen · Präteritum (er, sie, es): legte · Partizip II: ___ → Lösung: gelegt
+  - Nr. 5: Schreib das Präteritum von „erwachen“ in die Lücke: gestern er, sie, es … Infinitiv: erwachen · Präteritum (er, sie, es): ___ · Partizip II: erwacht → Lösung: erwachte
+  - Nr. 6: Schreib das Partizip II von „rollen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: rollen · Präteritum (er, sie, es): rollte · Partizip II: ___ → Lösung: gerollt
+  - Nr. 7: Schreib das Partizip II von „hoffen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: hoffen · Präteritum (er, sie, es): hoffte · Partizip II: ___ → Lösung: gehofft
+  - Nr. 8: Schreib das Partizip II von „sehen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sehen · Präteritum (er, sie, es): sah · Partizip II: ___ → Lösung: gesehen
+  - Nr. 9: Schreib das Präteritum von „rollen“ in die Lücke: gestern er, sie, es … Infinitiv: rollen · Präteritum (er, sie, es): ___ · Partizip II: gerollt → Lösung: rollte
+  - Nr. 10: Schreib das Präteritum von „helfen“ in die Lücke: gestern er, sie, es … Infinitiv: helfen · Präteritum (er, sie, es): ___ · Partizip II: geholfen → Lösung: half
+  - Nr. 11: Schreib das Partizip II von „trinken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: trinken · Präteritum (er, sie, es): trank · Partizip II: ___ → Lösung: getrunken
+  - Nr. 12: Schreib das Präteritum von „glauben“ in die Lücke: gestern er, sie, es … Infinitiv: glauben · Präteritum (er, sie, es): ___ · Partizip II: geglaubt → Lösung: glaubte
+  - Nr. 13: Schreib das Präteritum von „kochen“ in die Lücke: gestern er, sie, es … Infinitiv: kochen · Präteritum (er, sie, es): ___ · Partizip II: gekocht → Lösung: kochte
+  - Nr. 14: Schreib das Partizip II von „erwachen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: erwachen · Präteritum (er, sie, es): erwachte · Partizip II: ___ → Lösung: erwacht
+  - Nr. 15: Schreib das Präteritum von „wohnen“ in die Lücke: gestern er, sie, es … Infinitiv: wohnen · Präteritum (er, sie, es): ___ · Partizip II: gewohnt → Lösung: wohnte
+  - Nr. 16: Schreib das Partizip II von „wachsen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: wachsen · Präteritum (er, sie, es): wuchs · Partizip II: ___ → Lösung: gewachsen
+  - Nr. 17: Schreib das Präteritum von „holen“ in die Lücke: gestern er, sie, es … Infinitiv: holen · Präteritum (er, sie, es): ___ · Partizip II: geholt → Lösung: holte
+  - Nr. 18: Schreib das Partizip II von „putzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: putzen · Präteritum (er, sie, es): putzte · Partizip II: ___ → Lösung: geputzt
+  - Nr. 19: Schreib das Präteritum von „bauen“ in die Lücke: gestern er, sie, es … Infinitiv: bauen · Präteritum (er, sie, es): ___ · Partizip II: gebaut → Lösung: baute
+  - Nr. 20: Schreib das Partizip II von „schmelzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schmelzen · Präteritum (er, sie, es): schmolz · Partizip II: ___ → Lösung: geschmolzen
+  - Nr. 21: Schreib das Partizip II von „tragen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: tragen · Präteritum (er, sie, es): trug · Partizip II: ___ → Lösung: getragen
+  - Nr. 22: Schreib das Partizip II von „wissen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: wissen · Präteritum (er, sie, es): wusste · Partizip II: ___ → Lösung: gewusst
+  - Nr. 23: Schreib das Präteritum von „schmelzen“ in die Lücke: gestern er, sie, es … Infinitiv: schmelzen · Präteritum (er, sie, es): ___ · Partizip II: geschmolzen → Lösung: schmolz
+  - Nr. 24: Schreib das Partizip II von „hüpfen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: hüpfen · Präteritum (er, sie, es): hüpfte · Partizip II: ___ → Lösung: gehüpft
+  - Nr. 25: Schreib das Präteritum von „erblühen“ in die Lücke: gestern er, sie, es … Infinitiv: erblühen · Präteritum (er, sie, es): ___ · Partizip II: erblüht → Lösung: erblühte
+  - Nr. 26: Schreib das Partizip II von „essen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: essen · Präteritum (er, sie, es): aß · Partizip II: ___ → Lösung: gegessen
+  - Nr. 27: Schreib das Partizip II von „schwimmen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: schwimmen · Präteritum (er, sie, es): schwamm · Partizip II: ___ → Lösung: geschwommen
+  - Nr. 28: Schreib das Partizip II von „geben“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: geben · Präteritum (er, sie, es): gab · Partizip II: ___ → Lösung: gegeben
+  - Nr. 29: Schreib das Partizip II von „waschen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: waschen · Präteritum (er, sie, es): wusch · Partizip II: ___ → Lösung: gewaschen
+  - Nr. 30: Schreib das Partizip II von „streicheln“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: streicheln · Präteritum (er, sie, es): streichelte · Partizip II: ___ → Lösung: gestreichelt
+  - Nr. 31: Schreib das Präteritum von „gehören“ in die Lücke: gestern er, sie, es … Infinitiv: gehören · Präteritum (er, sie, es): ___ · Partizip II: gehört → Lösung: gehörte
+  - Nr. 32: Schreib das Partizip II von „füttern“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: füttern · Präteritum (er, sie, es): fütterte · Partizip II: ___ → Lösung: gefüttert
+  - Nr. 33: Schreib das Partizip II von „glauben“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: glauben · Präteritum (er, sie, es): glaubte · Partizip II: ___ → Lösung: geglaubt
+  - Nr. 34: Schreib das Partizip II von „warten“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: warten · Präteritum (er, sie, es): wartete · Partizip II: ___ → Lösung: gewartet
+  - Nr. 35: Schreib das Partizip II von „lachen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: lachen · Präteritum (er, sie, es): lachte · Partizip II: ___ → Lösung: gelacht
+  - Nr. 36: Schreib das Partizip II von „laufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: laufen · Präteritum (er, sie, es): lief · Partizip II: ___ → Lösung: gelaufen
+  - Nr. 37: Schreib das Partizip II von „kaufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: kaufen · Präteritum (er, sie, es): kaufte · Partizip II: ___ → Lösung: gekauft
+  - Nr. 38: Schreib das Partizip II von „werfen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: werfen · Präteritum (er, sie, es): warf · Partizip II: ___ → Lösung: geworfen
+  - Nr. 39: Schreib das Partizip II von „springen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: springen · Präteritum (er, sie, es): sprang · Partizip II: ___ → Lösung: gesprungen
+  - Nr. 40: Schreib das Partizip II von „klettern“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: klettern · Präteritum (er, sie, es): kletterte · Partizip II: ___ → Lösung: geklettert
+  - Nr. 41: Schreib das Partizip II von „rufen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: rufen · Präteritum (er, sie, es): rief · Partizip II: ___ → Lösung: gerufen
+  - Nr. 42: Schreib das Partizip II von „bauen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: bauen · Präteritum (er, sie, es): baute · Partizip II: ___ → Lösung: gebaut
+  - Nr. 43: Schreib das Präteritum von „danken“ in die Lücke: gestern er, sie, es … Infinitiv: danken · Präteritum (er, sie, es): ___ · Partizip II: gedankt → Lösung: dankte
+  - Nr. 44: Schreib das Präteritum von „werfen“ in die Lücke: gestern er, sie, es … Infinitiv: werfen · Präteritum (er, sie, es): ___ · Partizip II: geworfen → Lösung: warf
+  - Nr. 45: Schreib das Partizip II von „danken“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: danken · Präteritum (er, sie, es): dankte · Partizip II: ___ → Lösung: gedankt
+  - Nr. 46: Schreib das Präteritum von „lesen“ in die Lücke: gestern er, sie, es … Infinitiv: lesen · Präteritum (er, sie, es): ___ · Partizip II: gelesen → Lösung: las
+  - Nr. 47: Schreib das Präteritum von „legen“ in die Lücke: gestern er, sie, es … Infinitiv: legen · Präteritum (er, sie, es): ___ · Partizip II: gelegt → Lösung: legte
+  - Nr. 48: Schreib das Partizip II von „bringen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: bringen · Präteritum (er, sie, es): brachte · Partizip II: ___ → Lösung: gebracht
+  - Nr. 49: Schreib das Präteritum von „rufen“ in die Lücke: gestern er, sie, es … Infinitiv: rufen · Präteritum (er, sie, es): ___ · Partizip II: gerufen → Lösung: rief
+  - Nr. 50: Schreib das Partizip II von „gehen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gehen · Präteritum (er, sie, es): ging · Partizip II: ___ → Lösung: gegangen
+  - Nr. 51: Schreib das Präteritum von „wachsen“ in die Lücke: gestern er, sie, es … Infinitiv: wachsen · Präteritum (er, sie, es): ___ · Partizip II: gewachsen → Lösung: wuchs
+  - Nr. 52: Schreib das Präteritum von „gefallen“ in die Lücke: gestern er, sie, es … Infinitiv: gefallen · Präteritum (er, sie, es): ___ · Partizip II: gefallen → Lösung: gefiel
+  - Nr. 53: Schreib das Präteritum von „reparieren“ in die Lücke: gestern er, sie, es … Infinitiv: reparieren · Präteritum (er, sie, es): ___ · Partizip II: repariert → Lösung: reparierte
+  - Nr. 54: Schreib das Präteritum von „leihen“ in die Lücke: gestern er, sie, es … Infinitiv: leihen · Präteritum (er, sie, es): ___ · Partizip II: geliehen → Lösung: lieh
+  - Nr. 55: Schreib das Präteritum von „klettern“ in die Lücke: gestern er, sie, es … Infinitiv: klettern · Präteritum (er, sie, es): ___ · Partizip II: geklettert → Lösung: kletterte
+  - Nr. 56: Schreib das Partizip II von „sitzen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sitzen · Präteritum (er, sie, es): saß · Partizip II: ___ → Lösung: gesessen
+  - Nr. 57: Schreib das Partizip II von „kochen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: kochen · Präteritum (er, sie, es): kochte · Partizip II: ___ → Lösung: gekocht
+  - Nr. 58: Schreib das Präteritum von „lachen“ in die Lücke: gestern er, sie, es … Infinitiv: lachen · Präteritum (er, sie, es): ___ · Partizip II: gelacht → Lösung: lachte
+  - Nr. 59: Schreib das Partizip II von „gießen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: gießen · Präteritum (er, sie, es): goss · Partizip II: ___ → Lösung: gegossen
+  - Nr. 60: Schreib das Partizip II von „sagen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: sagen · Präteritum (er, sie, es): sagte · Partizip II: ___ → Lösung: gesagt
+  - Nr. 61: Schreib das Präteritum von „spielen“ in die Lücke: gestern er, sie, es … Infinitiv: spielen · Präteritum (er, sie, es): ___ · Partizip II: gespielt → Lösung: spielte
+  - Nr. 62: Schreib das Präteritum von „putzen“ in die Lücke: gestern er, sie, es … Infinitiv: putzen · Präteritum (er, sie, es): ___ · Partizip II: geputzt → Lösung: putzte
+  - Nr. 63: Schreib das Präteritum von „warten“ in die Lücke: gestern er, sie, es … Infinitiv: warten · Präteritum (er, sie, es): ___ · Partizip II: gewartet → Lösung: wartete
+  - Nr. 64: Schreib das Präteritum von „schlafen“ in die Lücke: gestern er, sie, es … Infinitiv: schlafen · Präteritum (er, sie, es): ___ · Partizip II: geschlafen → Lösung: schlief
+  - Nr. 65: Schreib das Präteritum von „streicheln“ in die Lücke: gestern er, sie, es … Infinitiv: streicheln · Präteritum (er, sie, es): ___ · Partizip II: gestreichelt → Lösung: streichelte
+  - Nr. 66: Schreib das Präteritum von „fliegen“ in die Lücke: gestern er, sie, es … Infinitiv: fliegen · Präteritum (er, sie, es): ___ · Partizip II: geflogen → Lösung: flog
+  - Nr. 67: Schreib das Präteritum von „träumen“ in die Lücke: gestern er, sie, es … Infinitiv: träumen · Präteritum (er, sie, es): ___ · Partizip II: geträumt → Lösung: träumte
 
 ### Aufgabe besondere-verben
 
@@ -358,3 +356,18 @@ Nr. | v.inf | Zur Wahl | Lösung | F1 | F2
   - Nr. 65: Schreib das Präteritum von „fallen“ in die Lücke: gestern er, sie, es … Infinitiv: fallen · Präteritum (er, sie, es): ___ · Partizip II: gefallen → Lösung: fiel
   - Nr. 66: Schreib das Präteritum von „tragen“ in die Lücke: gestern er, sie, es … Infinitiv: tragen · Präteritum (er, sie, es): ___ · Partizip II: getragen → Lösung: trug
   - Nr. 67: Schreib das Partizip II von „kommen“ in die Lücke: Ich habe … oder Ich bin … Infinitiv: kommen · Präteritum (er, sie, es): kam · Partizip II: ___ → Lösung: gekommen
+
+### Aufgabe nachricht-pruefen
+
+- Aufgabe: Dein Cousin Mats (ausgedacht) will Oma diese Nachricht schicken und bittet dich, sie vorher zu prüfen. Schreib ihm, welche Verbformen nicht stimmen, wie sie richtig heißen und warum. Er glaubt auch, „rannte“ sei falsch, weil es auf „-te“ endet und trotzdem den Vokal ändert. Sag ihm, ob das stimmt.
+- Material:
+
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) „gehte“ heißt „ging“: „gehen“ ändert im Präteritum den Stamm und bekommt kein „-te“. Quelle: [/verben/stammformen/#regel](../../../verben/stammformen/#regel)
+  - P2 (Inhalt) „werfte“ heißt „warf“: „werfen“ ist stark, aus e wird a, ohne „-te“. Quelle: [/verben/praeteritum/#regel](../../../verben/praeteritum/#regel)
+  - P3 (Inhalt) „geesst“ heißt „gegessen“: Das Partizip II eines starken Verbs endet auf „-en“, nicht auf „-t“. Quelle: [/verben/partizip/#regel](../../../verben/partizip/#regel)
+  - P4 (Inhalt) „rannte“ ist richtig: „rennen“ ist ein gemischtes Verb, neuer Vokal und trotzdem „-te“. Quelle: [/verben/stammformen/#regel](../../../verben/stammformen/#regel)
+- Musterantwort: Hallo Mats, drei Formen muss man ändern. Statt „gehte“ heißt es „ging“, denn „gehen“ ändert den Stamm. Statt „werfte“ heißt es „warf“, weil „werfen“ stark ist. Und nach „habe“ steht „gegessen“: Starke Verben enden dort auf „-en“. „rannte“ lässt du so. „rennen“ ist ein gemischtes Verb, das beides macht.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#nachricht-pruefen](../?via=tutor#nachricht-pruefen)

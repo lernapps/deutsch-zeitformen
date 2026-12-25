@@ -51,52 +51,59 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Was vorher geschah, steht einen Platz weiter links: Präteritum mit Plusquamperfekt, Präsens mit Perfekt.
 
-### Nachdem er aß?
+Du liest die Reihenfolge am Wort ab. Erzählst du selbst, was nacheinander passiert ist, fällt eine falsche
+Zeitform sofort auf, vor allem, wenn du schreibst.
+
+### Klingt seltsam
 
 - Aufgabe `nachdem-ass` (unten)
 
 ### Einen Platz weiter links
 
-Was vorher geschah, steht auf dem Strahl einen **Platz weiter links**. Erzählt der Hauptsatz im
-**Präteritum**, steht das Frühere im **Plusquamperfekt**. Steht der Hauptsatz im **Präsens**, steht das
-Frühere im **Perfekt**.
+Richtig ist: „Nachdem ich gegessen hatte, putzte ich die Zähne.“ Warum? Weil das Essen vor dem Putzen war und auf dem Strahl **einen Platz
+weiter links** steht. Erzählt der Hauptsatz im **Präteritum**, steht das Frühere im **Plusquamperfekt**.
+Ein **Perfekt** im Hauptsatz zählt wie das Präteritum: „Nachdem ich gegessen hatte, habe ich die Zähne geputzt.“ Steht der Hauptsatz im **Präsens**, steht das Frühere im **Perfekt**: „Nachdem ich gegessen habe, putze ich die
+Zähne.“ Läuft beides **gleichzeitig** (während, als) oder heißt es **bevor**, stehen beide Teile meist in
+**derselben** Zeitform. Nach „als“ darf auch das Plusquamperfekt stehen, wenn das eine schon fertig war.
+Im Nebensatz steht die Personalform ganz am Ende: „nachdem er **gegessen hatte**“.
 
-Geschieht beides **gleichzeitig** (während, als), stehen beide Teile in **derselben** Zeitform. Das gilt
-auch bei „bevor“. Nach „als“ darf auch das Plusquamperfekt stehen, wenn das eine schon fertig war: „Als er
-gegessen hatte, schlief er ein.“
-
-Achte auf die Wortstellung: Im **Nebensatz** steht der Teil mit der Personalform ganz am Ende. Also nicht
-„nachdem er hatte gegessen“, sondern „nachdem er **gegessen hatte**“.
-
-Zeitformen-Paare:
-- Hauptsatz | Nebensatz mit „nachdem“ | Beispiel
-- Präteritum | Plusquamperfekt | Sie lachte, nachdem sie das Bild gesehen hatte.
-- Präsens | Perfekt | Sie lacht, nachdem sie das Bild gesehen hat.
+**Merke: Was vorher war, steht einen Platz weiter links.**
 
 ### Übung
 
-- Aufgabe `paar-tippen` (unten)
-
 - Aufgabe `paare` (unten)
+
+- Aufgabe `paar-tippen` (unten)
 
 - Aufgabe `waehrend` (unten)
 
 - Aufgabe `perfekt-praesens` (unten)
 
-Jetzt passen deine Zeitformen zueinander. Auf der letzten Seite hältst du eine Zeitform in einer ganzen
-Geschichte durch.
+Jetzt passen deine Zeitformen zueinander. Auf der letzten Seite hältst du sie in einem ganzen Text durch.
 
 ### Aufgabe nachdem-ass
 
-- Aufgabe: Welcher Satz ist richtig gebaut?
+- Aufgabe: Mia schreibt: „Nachdem ich aß, putzte ich die Zähne.“ Was stört?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nachdem der Igel aß, schlief er ein. – Hier stehen beide Geschehen im Präteritum, als wären sie gleichzeitig. Nach „nachdem“ gehört das Frühere einen Platz weiter links.
-  - ✗ Nachdem der Igel gegessen hat, schlief er ein. – „hat gegessen“ ist Perfekt. Zu „schlief“ (Präteritum) passt für das Frühere das Plusquamperfekt: hatte gegessen.
-  - ✓ Nachdem der Igel gegessen hatte, schlief er ein. – Richtig. Das Essen war vorher: Plusquamperfekt. Das Einschlafen: Präteritum.
-- Lösung: Nachdem der Igel gegessen hatte, schlief er ein.
-- Erklärung: Steht der Hauptsatz im Präteritum, steht das Frühere nach „nachdem“ im Plusquamperfekt.
+  - ✓ Beide Verben stehen gleich da, als liefe beides zugleich. Das Essen war aber vorher. – Für das Frühere braucht es eine Form einen Platz weiter links.
+  - ✗ „nachdem“ passt nicht zum Essen, man müsste „während“ sagen. – Erst essen, dann putzen: „nachdem“ passt.
+  - ✗ „putzte“ müsste „putze“ heißen, weil Mia von sich spricht. – „ich putzte“ ist richtig gebildet.
+- Lösung: Beide Verben stehen gleich da, als liefe beides zugleich. Das Essen war aber vorher.
+- Erklärung: Das Frühere muss man an der Zeitform erkennen.
 - Link: [../?via=tutor#nachdem-ass](../?via=tutor#nachdem-ass)
+
+### Aufgabe paare
+
+- Aufgabe: Ben schreibt: „Nachdem ich hatte gegessen, ging ich raus.“ Was muss er ändern?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „hatte“ muss hier „habe“ heißen, sonst passt es nicht. – Der Hauptsatz steht im Präteritum, „habe“ passt nicht.
+  - ✗ „gegessen“ muss hier „aß“ heißen, sonst klingt es falsch. – Dann fehlt das Plusquamperfekt für das Frühere.
+  - ✓ „hatte“ muss ans Ende: „nachdem ich gegessen hatte“. – Im Nebensatz steht die Personalform am Ende.
+- Lösung: „hatte“ muss ans Ende: „nachdem ich gegessen hatte“.
+- Erklärung: Zeitform richtig, nur die Stellung falsch.
+- Link: [../?via=tutor#paare](../?via=tutor#paare)
 
 ### Aufgabe paar-tippen
 
@@ -177,14 +184,6 @@ Geschichte durch.
   - Nr. 66: Welche Form von „spielen“ passt in die Lücke? Schreib sie auf. Affen hüpfen in einen Wald, während eine Eule ___. Der Platz ist markiert: jetzt → Lösung: spielt
   - Nr. 67: Welche Form von „schlafen“ passt in die Lücke? Schreib sie auf. Eine Banane fiel in ein Zimmer, bevor der Hund ___. Der Platz ist markiert: vor dem Jetzt → Lösung: schlief
 
-### Aufgabe paare
-
-- Aufgabe: Welche Zeitform gehört in den Nebensatz?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „nachdem“, Hauptsatz im Präteritum – Plusquamperfekt; „nachdem“, Hauptsatz im Präsens – Perfekt; „während“, Hauptsatz im Präteritum – Präteritum; „bevor“, Hauptsatz im Präsens – Präsens
-- Erklärung: Nach „nachdem“ einen Platz weiter links: vor dem Präteritum das Plusquamperfekt, vor dem Präsens das Perfekt. Bei „während“ und „bevor“ dieselbe Zeitform wie im Hauptsatz.
-- Link: [../?via=tutor#paare](../?via=tutor#paare)
-
 ### Aufgabe waehrend
 
 - Aufgabe: „Der Opa las die Zeitung, während die Oma ___.“ (singen) Was passt?
@@ -199,8 +198,13 @@ Geschichte durch.
 
 ### Aufgabe perfekt-praesens
 
-- Aufgabe: Stimmt das? „Nachdem die Katze gefressen hat, schläft sie.“ ist richtig gebaut.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Der Hauptsatz steht im Präsens („schläft“). Das Frühere steht einen Platz weiter links: im Perfekt („hat gefressen“).
+- Aufgabe: Tom hat Sätze über seine Katze geschrieben. Bei welchen passen die Zeitformen zusammen?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nachdem die Katze gefressen hatte, schläft sie. – Vor dem Präsens steht das Perfekt: gefressen hat.
+  - ✓ Nachdem die Katze gefressen hat, schläft sie. – Präsens im Hauptsatz, Perfekt für das Frühere.
+  - ✓ Während die Katze schlief, las Tom ein Buch. – Gleichzeitig: beide im Präteritum.
+  - ✗ Während die Katze schlief, liest Tom ein Buch. – Gleichzeitig braucht dieselbe Zeitform.
+- Lösung: Nachdem die Katze gefressen hat, schläft sie.; Während die Katze schlief, las Tom ein Buch.
+- Erklärung: Früher heißt einen Platz weiter links, gleichzeitig dieselbe Zeitform.
 - Link: [../?via=tutor#perfekt-praesens](../?via=tutor#perfekt-praesens)

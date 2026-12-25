@@ -51,49 +51,37 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Präsens und Präteritum auf dem Zeitstrahl: Zeitangabe und Verbform zeigen, ob etwas jetzt ist oder vorbei.
 
-### Jetzt oder vorbei?
+Im Kapitel davor hast du das Präteritum gebildet: fütterte, ging. Wozu? Stell dir vor, du kommst heim und auf
+einem Zettel steht etwas über den Hund. Dann musst du wissen: Hat er sein Futter schon, oder nicht? Das verrät
+oft die Verbform.
 
-**Erinnerung:** Im Kapitel davor hast du das Präteritum gebildet: sang, strickte, ging.
+### Zwei Zettel am Kühlschrank
 
-Lies zwei Sätze: „Jetzt **singt** der Toaster.“ und „Gestern **sang** der Toaster.“ Der Toaster ist gleich.
-Was ist anders? Das **Wann**. Auf dieser Seite lernst du, das Wann auf einem **Zeitstrahl** zu zeigen.
-Probier es gleich aus: Wo liegt der Satz?
+Zwei Zettel (ausgedacht). Jonas schreibt: „Ich **füttere** den Hund.“ Mia schreibt: „Ich **fütterte** den Hund.“
 
-- Aufgabe `strahl-einstieg` (unten)
+- Aufgabe `ohne-zeitangabe` (unten)
 
-### So liest du den Strahl
+### Ein Strahl für das Wann
 
-Der Strahl läuft von links nach rechts, von früher nach später. Über ihm steht ein Dreieck mit dem Wort
-**jetzt**. Das ist der Pfeil „jetzt“: der Moment, in dem jemand den Satz sagt. Was gerade passiert, liegt beim
-Pfeil. Was schon vorbei ist, liegt links davon: **vor dem Jetzt**.
+Damit du das Wann sehen kannst, hilft ein **Zeitstrahl**. Er läuft von links nach rechts, von früher nach
+später. Ein Pfeil zeigt das **Jetzt**: den Moment, in dem jemand spricht. Mias Füttern liegt links davon,
+**vor dem Jetzt**, Jonas' Füttern beim Pfeil. Zwei Dinge im Satz zeigen den Platz. Die **Verbform**: Im
+**Präsens** (füttere) liegt ein Satz meist beim Jetzt, im Präteritum (fütterte) davor. Und die
+**Zeitangabe**, ein Wort wie „gestern“, „jetzt“ oder „gerade“. Fehlt sie, reicht beim Präteritum die Form.
+Beim Präsens ist das anders: Mit einer Zeitangabe wie „morgen“ kann es auch Späteres meinen, dazu kommt
+eine spätere Seite.
 
-Zwei Dinge im Satz zeigen dir den Platz. Das eine ist die **Zeitangabe**: ein Wort wie „gestern“ oder
-„jetzt“, das sagt, wann etwas passiert. Das andere ist die **Verbform**: sang oder singt. Steht das Verb im
-**Präsens**, liegt der Satz meist beim Jetzt. Steht es im **Präteritum**, liegt er vor dem Jetzt.
+**Merke: Zeitangabe und Verbform müssen auf denselben Platz zeigen.**
 
-Sätze und ihre Plätze:
-- Satz | Zeitangabe und Verbform | Platz
-- Gerade singt die Ente. | gerade, singt (Präsens) | jetzt
-- Gestern sang die Ente. | gestern, sang (Präteritum) | vor dem Jetzt
-- Die Ente lief weg. | keine Zeitangabe, lief (Präteritum) | vor dem Jetzt
+- **Präsens**: Eine Zeitform, mit der man vor allem sagt, was jetzt geschieht: „sie singt“. Ein anderer Name ist Gegenwartsform.
 
-- **Präsens**: Eine Zeitform. Mit ihr sagt man vor allem, was jetzt geschieht, zum Beispiel „sie singt“. Ein anderer Name ist Gegenwartsform.
+- **Zeitstrahl**: Eine Linie von früher nach später. Der Pfeil „jetzt“ zeigt, wann jemand spricht.
 
-- **Zeitstrahl**: Eine Linie von früher nach später. Der Pfeil „jetzt“ zeigt, wann jemand spricht. Jede Zeitform hat einen Platz darauf.
-
-- **Zeitangabe**: Ein Wort oder eine Wortgruppe, die sagt, wann etwas geschieht, zum Beispiel „gestern“, „jetzt“ oder „letzte Woche“.
-
-### Wenn die Zeitangabe fehlt
-
-**Merke: Merke**
-
-Das Präteritum zeigt auch allein: vorbei. Achte auf die Form: „-te“ bei schwachen Verben (kochte), ein
-neuer Vokal bei starken Verben (lief, sang). Beim Präsens ist das anders: Mit einer Zeitangabe kann es
-auch Späteres meinen. Das kommt auf einer späteren Seite dieses Kapitels.
+- **Zeitangabe**: Ein Wort oder eine Wortgruppe, die sagt, wann etwas geschieht: „gestern“, „letzte Woche“.
 
 ### Übung
 
-- Aufgabe `ohne-zeitangabe` (unten)
+- Aufgabe `strahl-einstieg` (unten)
 
 - Aufgabe `strahl-form` (unten)
 
@@ -101,8 +89,19 @@ auch Späteres meinen. Das kommt auf einer späteren Seite dieses Kapitels.
 
 - Aufgabe `fehler-finden` (unten)
 
-Jetzt kennst du zwei Plätze auf dem Strahl. Auf der nächsten Seite bildest du Präsens und Präteritum in
-allen Personen: ich sang, du sangst, wir sangen.
+Du kennst zwei Plätze auf dem Strahl. Auf der nächsten Seite bildest du die Formen für alle Personen.
+
+### Aufgabe ohne-zeitangabe
+
+- Aufgabe: Du kommst heim. Bei welchem Zettel weißt du: Das Füttern ist schon vorbei?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Bei Jonas, weil „füttere“ kürzer ist. – Die Länge sagt nichts über die Zeit. „füttere“ kann gerade jetzt passieren.
+  - ✓ Bei Mia, weil „fütterte“ das Präteritum ist. – Mit „-te“ sagt Mia: Es ist vorbei, auch ohne „gestern“.
+  - ✗ Bei beiden, denn es ist dasselbe Verb. – Dasselbe Verb, aber zwei verschiedene Formen mit zwei Bedeutungen.
+- Lösung: Bei Mia, weil „fütterte“ das Präteritum ist.
+- Erklärung: Die Form „fütterte“ zeigt auch ohne Zeitangabe, dass etwas vorbei ist.
+- Link: [../?via=tutor#ohne-zeitangabe](../?via=tutor#ohne-zeitangabe)
 
 ### Aufgabe strahl-einstieg
 
@@ -182,14 +181,6 @@ allen Personen: ich sang, du sangst, wir sangen.
   - Nr. 65: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche rollte die Lampe in den Zoo. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 66: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Affen hüpften in einen Wald. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 67: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt fällt eine Banane in ein Zimmer. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
-
-### Aufgabe ohne-zeitangabe
-
-- Aufgabe: „Die Katze lief über den Tisch.“ Der Satz hat keine Zeitangabe. Stimmt das: Trotzdem kannst du sagen, wo er auf dem Strahl liegt?
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: „lief“ ist das Präteritum von „laufen“: Der Vokal hat sich geändert. Also liegt der Satz vor dem Jetzt.
-- Link: [../?via=tutor#ohne-zeitangabe](../?via=tutor#ohne-zeitangabe)
 
 ### Aufgabe strahl-form
 
@@ -272,26 +263,25 @@ allen Personen: ich sang, du sangst, wir sangen.
 
 ### Aufgabe ohne-angabe-vorbei
 
-- Aufgabe: Keiner dieser Sätze hat eine Zeitangabe. Welche Sätze liegen vor dem Jetzt?
+- Aufgabe: Auf Zetteln ohne Zeitangabe stehen Aufgaben. Welche sind schon erledigt?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Ente singt. – „singt“ ist Präsens. Der Satz liegt beim Jetzt.
-  - ✓ Der Opa kochte. – „kochte“ hat „-te“: Präteritum eines schwachen Verbs. Vor dem Jetzt.
-  - ✗ Ihr gebt mir ein Buch. – „gebt“ ist Präsens. Im Präteritum hieße es „ihr gabt“.
-  - ✓ Wir fanden einen Schuh. – „fanden“ ist Präteritum von „finden“: neuer Vokal. Vor dem Jetzt.
-  - ✓ Der Igel schlief. – „schlief“ ist Präteritum von „schlafen“: neuer Vokal. Vor dem Jetzt.
-- Lösung: Der Opa kochte.; Wir fanden einen Schuh.; Der Igel schlief.
-- Erklärung: Schlief, kochte und fanden stehen im Präteritum. Auch ohne Zeitangabe liegen diese Sätze vor dem Jetzt.
+  - ✓ „Ich goss die Blumen.“ – „goss“ ist Präteritum von „gießen“: schon geschehen.
+  - ✗ „Papa holt das Paket.“ – „holt“ ist Präsens: Das ist noch nicht als erledigt erzählt.
+  - ✓ „Mia kaufte Brot.“ – „kaufte“ ist Präteritum: schon geschehen.
+  - ✗ „Wir füttern die Fische.“ – „füttern“ ist Präsens.
+- Lösung: „Ich goss die Blumen.“; „Mia kaufte Brot.“
+- Erklärung: Erledigt ist, was im Präteritum steht: goss, kaufte.
 - Link: [../?via=tutor#ohne-angabe-vorbei](../?via=tutor#ohne-angabe-vorbei)
 
 ### Aufgabe fehler-finden
 
-- Aufgabe: „Gestern singt die Ente im Garten.“ Was stimmt an dem Satz nicht?
+- Aufgabe: „Gestern gießt Oma die Blumen.“ Wie verbesserst du den Satz, ohne „gestern“ zu streichen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nichts, der Satz ist richtig. – Vergleich Zeitangabe und Verbform: „gestern“ heißt vorbei, „singt“ ist Präsens. Sie passen nicht zusammen.
-  - ✗ „singt“ ist Präteritum, es müsste Präsens sein. – „singt“ ist Präsens. Das Präteritum von „singen“ heißt „sang“. Und genau das passt zu „gestern“.
-  - ✓ Zeitangabe und Verbform zeigen auf verschiedene Plätze. – Richtig. „gestern“ zeigt vor das Jetzt, „singt“ (Präsens) zeigt auf das Jetzt. Richtig wäre: „Gestern sang die Ente.“
-- Lösung: Zeitangabe und Verbform zeigen auf verschiedene Plätze.
-- Erklärung: Zeitangabe und Verbform müssen auf denselben Platz zeigen. Zu „gestern“ passt das Präteritum „sang“.
+  - ✓ „gießt“ wird zu „goss“, denn „gestern“ liegt vor dem Jetzt. – Jetzt zeigen Zeitangabe und Verbform auf denselben Platz.
+  - ✗ „gießt“ wird zu „gießen“, denn die Grundform passt zu jeder Zeit. – Die Grundform passt nicht zu „Oma“ und sagt nichts über die Zeit.
+  - ✗ Gar nicht, „gießt“ ist schon die Form für gestern. – „gießt“ ist Präsens. Vergleich „Heute gießt sie“.
+- Lösung: „gießt“ wird zu „goss“, denn „gestern“ liegt vor dem Jetzt.
+- Erklärung: Zu „gestern“ passt das Präteritum „goss“.
 - Link: [../?via=tutor#fehler-finden](../?via=tutor#fehler-finden)

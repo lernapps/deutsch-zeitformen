@@ -55,12 +55,12 @@ Kurz wiederholt: Verben konjugieren, Infinitiv und Personalform.
 
 ### Kannst du das schon?
 
-Dieses Kapitel braucht den Baustein **Verben konjugieren**: „Ich kann Verben konjugieren und Grundform
-(Infinitiv) und Personalform unterscheiden.“ Prüf kurz, ob du das noch kannst.
+Gleich geht es darum, von gestern zu erzählen. Dafür ändern Verben ihre Form, und zuerst muss die Form zur Person
+passen: „ich spiele“, aber „du spielst“. Das ist der Baustein **Verben konjugieren**: „Ich kann Verben konjugieren
+und Grundform (Infinitiv) und Personalform unterscheiden.“ Prüf kurz, ob du das noch kannst.
 
-Der **Infinitiv** ist die Grundform eines Verbs, so wie im Wörterbuch: singen, spielen. Die **Personalform**
-passt zur Person: ich singe, du singst, sie singt. Wenn du ein Verb in alle Personen setzt, **konjugierst**
-du es.
+Der **Infinitiv** ist die Grundform eines Verbs, so wie im Wörterbuch: singen, spielen. Die **Personalform** passt
+zur Person. Wenn du ein Verb in alle Personen setzt, **konjugierst** du es.
 
 Das Verb „singen“ im Präsens konjugiert:
 - Person | Personalform

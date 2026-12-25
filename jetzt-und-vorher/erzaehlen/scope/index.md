@@ -1,13 +1,10 @@
 # Im Präteritum erzählen
 
-Wer Vergangenes aufschreibt, eine Geschichte oder einen Bericht, nimmt meist das Präteritum („Es war einmal …“), und
-der ganze Text bleibt darin; ein Sprung ins Präsens verwirrt, weil unklar wird, ob etwas jetzt ist oder vorbei. Nur
-wörtliche Rede darf im Präsens stehen, weil die Figur so spricht. Einen Text vom Präsens ins Präteritum setzen heißt:
-in jedem Satz die Verbform suchen und das Präteritum passend zur Person bilden (wacht auf – wachte auf, sucht –
-suchte, findet – fand). Bei der offenen Aufgabe schreibt das Kind eine kurze eigene Geschichte im Präteritum. Eine
-gute Antwort erzählt ein vergangenes Geschehen in mehreren Sätzen, alle erzählenden Verben stehen im Präteritum, sind
-richtig gebildet (stark oder schwach, Endung passend zur Person) und der Text rutscht nicht ins Präsens oder Perfekt.
-Inhalt darf frei, auch verrückt sein.
+Wer Vergangenes aufschreibt, eine Geschichte oder einen Bericht, nimmt meist das Präteritum und bleibt dabei; ein
+Sprung ins Präsens verwirrt. Im Präsens dürfen stehen: die wörtliche Rede und das, was auch heute noch gilt oder
+immer wieder passiert. Bei der offenen Aufgabe macht das Kind aus Notizen im Präsens einen Bericht. Gut ist:
+„trifft, läuft, fällt, steht“ werden zu „traf, lief, fiel, stand“, „ruft“ wird zu „rief“, die Rede „Alles gut?“
+bleibt, und „Unsere Schule macht jedes Jahr ein Sportfest“ bleibt im Präsens.
 
 ## Gehört nicht dazu
 

@@ -51,67 +51,53 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Schwache Verben hängen „-te“ an, starke Verben wechseln den Vokal: das Präteritum bilden und sortieren.
 
-### Was passt in die Lücke?
+Du kannst ein Verb an die Person anpassen: ich spiele, du spielst. Verben passen sich auch an die Zeit an.
+Willst du aufschreiben, was du am Wochenende gemacht hast, brauchst du die Form für „vorbei“. Schau, was einem Kind dabei passiert.
 
-Wenn etwas vorbei ist, ändert das Verb seine Form. Probier es aus, ganz ohne Regel. Auf dieser Seite lernst
-du danach, wie Verben das machen.
+### Ein Wort klingt schief
+
+Tildas kleiner Bruder erzählt (ausgedacht): „Gestern **spielte** ich im Hof, und dann **singte** ich ein Lied.“
 
 - Aufgabe `toaster` (unten)
 
 ### Zwei Wege ins Präteritum
 
-Das **Präteritum** ist eine Zeitform für das, was vorbei ist. Verben bilden es auf zwei Wegen.
+Der Bruder hat eine Regel gelernt, die oft stimmt: „-te“ anhängen, und die Sache ist vorbei. So machen es
+die **schwachen Verben**, und der Vokal bleibt gleich: spielen, spielte; kochen, kochte; nach d oder t heißt es „-ete“: warten, wartete; reden, redete. „singen“ gehört aber zu den **starken Verben**. Sie ändern den Vokal im Stamm, dem Teil ohne Endung, und
+hängen kein „-te“ an: singen, sang; laufen, lief; fliegen, flog. Welches Verb welchen Weg geht, hörst du
+mit dem Satzpaar „Heute singt sie, gestern sang sie“. Ein paar Verben machen beides, man nennt sie gemischt, zum Beispiel bringen,
+brachte; denken, dachte; rennen, rannte. Die Form für „vorbei“, um die es hier geht, heißt **Präteritum**.
 
-**Schwache Verben** hängen „-te“ an den Stamm. Der Vokal bleibt gleich: spielen, spielte; stricken,
-strickte. **Starke Verben** hängen kein „-te“ an. Sie ändern den Vokal im Stamm: singen, sang; laufen,
-lief.
+**Merke: Probier „heute …, gestern …“ aus, bevor du „-te“ anhängst.**
 
-So findest du es heraus: Sag „Heute …, gestern …“. Heute singt sie, gestern sang sie.
-
-Schwach oder stark? Vergleiche Infinitiv und Präteritum.:
-- Infinitiv | Präteritum | Weg
-- spielen | spielte | „-te“, Vokal bleibt: schwach
-- warten | wartete | „-ete“ nach t: schwach
-- singen | sang | neuer Vokal: stark
-- laufen | lief | neuer Vokal: stark
-
-- **Präteritum**: Eine Zeitform für das, was vorbei ist, zum Beispiel „sie sang“, „er spielte“. Ein anderer Name ist Vergangenheitsform.
+- **Präteritum**: Eine Zeitform für das, was vorbei ist: „sie sang“, „er spielte“. Ein anderer Name ist Vergangenheitsform.
 
 - **schwaches Verb**: Ein Verb, das im Präteritum „-te“ anhängt und seinen Vokal behält: spielen, spielte.
 
 - **starkes Verb**: Ein Verb, das im Präteritum seinen Vokal ändert und kein „-te“ anhängt: singen, sang.
 
-### Ein paar Verben sind besonders
-
-**Merke: Merke**
-
-Wenige Verben machen beides: Sie ändern den Stamm und hängen trotzdem „-te“ an. Zum Beispiel bringen,
-brachte; denken, dachte; rennen, rannte. Diese Verben lernst du einzeln. Beim Sortieren kommen sie
-nicht vor.
-
 ### Übung
 
 - Aufgabe `sortieren` (unten)
 
-- Aufgabe `welche-stark` (unten)
-
 - Aufgabe `praeteritum-waehlen` (unten)
+
+- Aufgabe `welche-stark` (unten)
 
 - Aufgabe `praeteritum-schreiben` (unten)
 
-Jetzt kennst du die zwei Wege ins Präteritum. Auf der nächsten Seite bildest du die Form nach „ich habe“:
-das Partizip II.
+Jetzt kannst du sagen, was du getan hast. Auf der nächsten Seite kommt die Form, die nach „ich habe“ steht.
 
 ### Aufgabe toaster
 
-- Aufgabe: „Gestern ___ der Toaster durch die Suppe.“ (schwimmen) Was passt in die Lücke?
+- Aufgabe: „spielte“ klingt richtig, „singte“ nicht. Woran liegt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ schwimmte – So klingt es bei Verben wie „spielen, spielte“. „schwimmen“ macht es anders: Es ändert den Vokal.
-  - ✗ schwammte – Hier sind beide Wege gemischt: neuer Vokal und „-te“. „schwimmen“ ändert nur den Vokal.
-  - ✓ schwamm – Richtig. „schwimmen“ ändert im Präteritum den Vokal: i wird zu a.
-- Lösung: schwamm
-- Erklärung: Das Präteritum von „schwimmen“ heißt „schwamm“. Der Satz ist verrückt, aber die Form stimmt.
+  - ✗ „-te“ passt nur zu Verben, bei denen man sich bewegt. – Auch „lachte“ und „kochte“ haben „-te“. Mit Bewegung hat die Endung nichts zu tun.
+  - ✗ „singen“ hat gar keine Form für „gestern“. – Jedes Verb kann sagen, dass etwas vorbei ist. Nur der Weg ist verschieden.
+  - ✓ „singen“ zeigt „vorbei“ anders: Der Vokal ändert sich. – Heute singt er, gestern sang er. Der Vokal wechselt von i zu a, ein „-te“ braucht es nicht.
+- Lösung: „singen“ zeigt „vorbei“ anders: Der Vokal ändert sich.
+- Erklärung: „spielen“ hängt „-te“ an, „singen“ ändert den Vokal.
 - Link: [../?via=tutor#toaster](../?via=tutor#toaster)
 
 ### Aufgabe sortieren
@@ -193,19 +179,6 @@ das Partizip II.
   - Nr. 66: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: lachen · Präteritum (er, sie, es): lachte stark · schwach → Lösung: schwach
   - Nr. 67: Ist das Verb stark oder schwach? Vergleiche Infinitiv und Präteritum. Infinitiv: rufen · Präteritum (er, sie, es): rief stark · schwach → Lösung: stark
 
-### Aufgabe welche-stark
-
-- Aufgabe: Welche dieser Verben sind stark?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ fliegen, flog – ie wird zu o, kein „-te“: stark.
-  - ✗ malen, malte – Der Vokal bleibt, „-te“ hängt an: schwach.
-  - ✓ finden, fand – i wird zu a, kein „-te“: stark.
-  - ✗ kochen, kochte – Der Vokal bleibt, „-te“ hängt an: schwach.
-- Lösung: fliegen, flog; finden, fand
-- Erklärung: Starke Verben ändern im Präteritum den Vokal und hängen kein „-te“ an.
-- Link: [../?via=tutor#welche-stark](../?via=tutor#welche-stark)
-
 ### Aufgabe praeteritum-waehlen
 
 - Aufgabe: „Welche Form ist das Präteritum von „{v.inf}“? Denk an: Heute …, gestern …“
@@ -213,7 +186,7 @@ das Partizip II.
 - Tipp der App: „Sprich: Heute … er, gestern … er.“
 - Typische Fehler und was die App sagt:
   - F1: „So bildet ein schwaches Verb das Präteritum, mit „-te“. Ein starkes Verb ändert den Vokal.“
-  - F2: „Das ist Präsens: heute er … Gesucht ist die Form nach „gestern“.“
+  - F2: „Das ist die Form für heute. Gesucht ist die Form nach „gestern“.“
 - Link zu Nummer n: `../?praeteritum-waehlen=n&via=tutor#praeteritum-waehlen`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -287,6 +260,19 @@ Nr. | v.inf | Zur Wahl | Lösung | F1 | F2
 66 | rufen | rief; rufte; ruft | rief | rufte | ruft
 67 | geben | gebte; gibt; gab | gab | gebte | gibt
 ```
+
+### Aufgabe welche-stark
+
+- Aufgabe: In einem Ferientagebuch (ausgedacht) stehen diese Sätze. Welche muss man ändern?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Er rufte mich an. – „rufen“ ist stark: rief.
+  - ✗ Sie brachte Kuchen mit. – „brachte“ ist richtig, „bringen“ macht beides.
+  - ✓ Oma laufte zum Bus. – „laufen“ ist stark: lief.
+  - ✗ Am Abend lachten alle. – „lachen“ ist schwach: lachte, lachten.
+- Lösung: Er rufte mich an.; Oma laufte zum Bus.
+- Erklärung: Ändern musst du die starken Verben, die wie schwache gebildet sind.
+- Link: [../?via=tutor#welche-stark](../?via=tutor#welche-stark)
 
 ### Aufgabe praeteritum-schreiben
 

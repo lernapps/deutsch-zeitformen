@@ -51,46 +51,62 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Futur I: „werden“ und der Infinitiv. Es liegt rechts vom Jetzt, in der Zukunft.
 
-### Rechts vom Jetzt
+Links vom Jetzt kennst du alle Plätze. Nun geht es nach rechts: Du versprichst deinem Bruder Hilfe oder
+kündigst an, was am Wochenende passiert. Dafür gibt es eine eigene Zeitform.
 
-Rechts vom Jetzt kennst du bisher nur das Präsens mit einer Zeitangabe wie „morgen“. Jetzt kommt eine eigene
-Zeitform für die Zukunft. Lies: „Der Igel **wird** morgen **tanzen**.“ Wann tanzt der Igel?
+### Ein Versprechen ohne Zeitangabe
+
+Du liest auf einem Zettel: „Ich **werde** dein Rad **reparieren**.“
 
 - Aufgabe `igel-tanzt` (unten)
 
 ### So bildest du das Futur I
 
-Das **Futur I** hat zwei Teile: **werden** in der Personalform und den **Infinitiv** des Verbs am Ende des
-Satzes. Ich werde tanzen, du wirst tanzen, sie wird tanzen. Auf dem Strahl liegt es rechts vom Jetzt.
+„werde … reparieren“ ist das **Futur I**: **werden** in der Personalform und der **Infinitiv** am Ende des
+Satzes. Ich werde helfen, du wirst helfen, sie wird helfen. Auf dem Strahl liegt es rechts vom Jetzt. Oft
+reicht für die Zukunft aber auch das Präsens mit einer Zeitangabe, wie du es schon kennst: „Morgen helfe ich
+dir.“
 
-Für die Zukunft reicht oft auch das Präsens mit einer Zeitangabe: „Morgen tanzt der Igel.“ Das kennst du
-schon.
+**Merke: Futur I ist „werden“ in der Personalform und der Infinitiv am Ende.**
 
-- **Futur I**: Eine Zeitform für das, was noch kommt: „werden“ und der Infinitiv (sie wird tanzen).
+- **Futur I**: Eine Zeitform für das, was noch kommt: „werden“ und der Infinitiv („sie wird tanzen“).
 
 ### Übung
 
-- Aufgabe `futur-platz` (unten)
+- Aufgabe `praesens-zukunft` (unten)
 
-- Aufgabe `futur-tippen` (unten)
+- Aufgabe `futur-platz` (unten)
 
 - Aufgabe `futur-falsch` (unten)
 
-- Aufgabe `praesens-zukunft` (unten)
+- Aufgabe `futur-tippen` (unten)
 
-Du kannst jetzt über die Zukunft sprechen. Auf der nächsten Seite kommt der Pfeil „dann“ in die Zukunft.
+Du kannst jetzt über die Zukunft sprechen. Auf der nächsten Seite bekommt sie ebenfalls den Pfeil „dann“.
 
 ### Aufgabe igel-tanzt
 
-- Aufgabe: „Der Igel wird morgen tanzen.“ Wo liegt der Satz auf dem Strahl?
+- Aufgabe: Woran merkst du, dass das Rad noch nicht repariert ist?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ jetzt – Das Tanzen hat noch nicht angefangen: „morgen“.
-  - ✓ nach dem Jetzt – Richtig. „morgen“ und „wird tanzen“ zeigen beide in die Zukunft.
-  - ✗ vor dem Jetzt – Nichts davon ist vorbei. „wird tanzen“ zeigt nach vorn.
-- Lösung: nach dem Jetzt
-- Erklärung: „wird tanzen“ ist Futur I. Es liegt nach dem Jetzt.
+  - ✓ An „werde … reparieren“: Die zwei Teile zeigen nach vorn. – „werde“ mit Infinitiv kündigt an, was noch kommt.
+  - ✗ Gar nicht, denn ohne Zeitangabe ist alles vorbei. – Ein Satz ohne Zeitangabe kann vorbei sein oder noch kommen. Die Verbform entscheidet.
+  - ✗ An „reparieren“: Die Grundform steht für Vergangenes. – Die Grundform allein sagt nichts über die Zeit.
+- Lösung: An „werde … reparieren“: Die zwei Teile zeigen nach vorn.
+- Erklärung: „werde reparieren“ liegt nach dem Jetzt.
 - Link: [../?via=tutor#igel-tanzt](../?via=tutor#igel-tanzt)
+
+### Aufgabe praesens-zukunft
+
+- Aufgabe: Auf Omas Kühlschrank liegen Zettel. Bei welchen kommt das, was da steht, erst noch?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Nächste Woche fahre ich ans Meer.“ – Präsens, aber „nächste Woche“ legt den Satz nach dem Jetzt.
+  - ✗ „Gestern habe ich den Rasen gemäht.“ – „gestern“ und „habe gemäht“: Das ist vorbei.
+  - ✓ „Ich werde die Pflanzen gießen.“ – „werde gießen“ ist Futur I, auch ohne Zeitangabe.
+  - ✗ „Gerade backe ich einen Kuchen.“ – „gerade“ meint jetzt, nicht später.
+- Lösung: „Nächste Woche fahre ich ans Meer.“; „Ich werde die Pflanzen gießen.“
+- Erklärung: Zukunft zeigen „werden“ mit Infinitiv oder eine Zeitangabe wie „nächste Woche“.
+- Link: [../?via=tutor#praesens-zukunft](../?via=tutor#praesens-zukunft)
 
 ### Aufgabe futur-platz
 
@@ -171,6 +187,18 @@ Du kannst jetzt über die Zukunft sprechen. Auf der nächsten Seite kommt der Pf
   - Nr. 66: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Affen sind in einen Wald gehüpft. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt → Lösung: vor dem Jetzt
   - Nr. 67: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Vorgestern fiel eine Banane in ein Zimmer. Plätze: vor dem Jetzt · jetzt · nach dem Jetzt → Lösung: vor dem Jetzt
 
+### Aufgabe futur-falsch
+
+- Aufgabe: Mia schreibt: „Morgen werde ich mein Zimmer aufgeräumt.“ Was stimmt nicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „werde“ müsste „wird“ heißen, weil „ich“ dabei steht. – Zu „ich“ passt „werde“. Der Fehler steckt im zweiten Teil.
+  - ✗ Nichts, „aufgeräumt“ passt nach „werde“ ganz genau. – „aufgeräumt“ ist ein Partizip II. Ins Futur I gehört der Infinitiv.
+  - ✓ Nach „werde“ gehört der Infinitiv: aufräumen. – Richtig. Futur I ist „werden“ und der Infinitiv: Ich werde mein Zimmer aufräumen.
+- Lösung: Nach „werde“ gehört der Infinitiv: aufräumen.
+- Erklärung: Im Futur I steht nach „werden“ der Infinitiv, nicht das Partizip II.
+- Link: [../?via=tutor#futur-falsch](../?via=tutor#futur-falsch)
+
 ### Aufgabe futur-tippen
 
 - Was zu tun ist: Ein Satz aus dem Satzbaukasten und ein Zeitstrahl mit festen Plätzen (noch früher, vor dem Jetzt, jetzt, vor dem Dann in der Zukunft, nach dem Jetzt, dazu das Band „immer“). Je nach Modus legt das Kind den Satz auf einen Platz, setzt für einen festen Platz die passende Zeitform oder Verbform ein, oder sagt, ob ein Geschehen vorher, gleichzeitig oder nachher war. Danach drückt es „Prüfen“.
@@ -249,23 +277,3 @@ Du kannst jetzt über die Zukunft sprechen. Auf der nächsten Seite kommt der Pf
   - Nr. 65: Der Platz ist markiert. Schreib „rollen“ im Futur I in die Lücke. Nächste Woche ___ die Lampe in den Zoo ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird rollen
   - Nr. 66: Der Platz ist markiert. Schreib „hüpfen“ im Futur I in die Lücke. Übermorgen ___ Affen in einen Wald ___. Der Platz ist markiert: nach dem Jetzt → Lösung: werden hüpfen
   - Nr. 67: Der Platz ist markiert. Schreib „fallen“ im Futur I in die Lücke. Morgen ___ eine Banane in ein Zimmer ___. Der Platz ist markiert: nach dem Jetzt → Lösung: wird fallen
-
-### Aufgabe futur-falsch
-
-- Aufgabe: Mia schreibt: „Morgen werde ich mein Zimmer aufgeräumt.“ Was stimmt nicht?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „werde“ müsste „wird“ heißen. – Zu „ich“ passt „werde“. Der Fehler steckt im zweiten Teil.
-  - ✗ Nichts, der Satz ist richtig. – „aufgeräumt“ ist ein Partizip II. Ins Futur I gehört der Infinitiv.
-  - ✓ Nach „werde“ gehört der Infinitiv: aufräumen. – Richtig. Futur I ist „werden“ und der Infinitiv: Ich werde mein Zimmer aufräumen.
-- Lösung: Nach „werde“ gehört der Infinitiv: aufräumen.
-- Erklärung: Im Futur I steht nach „werden“ der Infinitiv, nicht das Partizip II.
-- Link: [../?via=tutor#futur-falsch](../?via=tutor#futur-falsch)
-
-### Aufgabe praesens-zukunft
-
-- Aufgabe: Stimmt das? „Nächste Woche fahre ich ans Meer“ drückt auch Zukunft aus, obwohl das Verb im Präsens steht.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Die Zeitangabe „nächste Woche“ legt den Satz in die Zukunft. Für die Zukunft reicht oft das Präsens.
-- Link: [../?via=tutor#praesens-zukunft](../?via=tutor#praesens-zukunft)

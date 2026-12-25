@@ -49,49 +49,80 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Eine Zeitform durchhalten“
 
-Eine Geschichte im Präteritum rutscht ins Präsens: die Stellen finden und berichtigen.
+Eine Geschichte im Präteritum: Welche Verben müssen sich ändern, welche dürfen aus der Reihe tanzen?
 
-### Hier stimmt etwas nicht
+Zwei Sätze kannst du verbinden. In einem ganzen Text, etwa in der Nachricht an den Hausmeister, müssen aber
+alle Sätze zusammenpassen, sonst versteht niemand, was wann war.
 
-Lies diese kleine Geschichte: „Gestern ging die Ente zum See. Dort traf sie einen Frosch. Er springt ins
-Wasser. Die Ente lachte.“ Ein Satz passt nicht zu den anderen.
+### Zwei Verben tanzen aus der Reihe
+
+„Gestern fand Lena einen Schlüssel. Jemand verlor ihn vorher. Sie hebt ihn auf. Er liegt noch heute in ihrer Schublade.“
 
 - Aufgabe `welcher-satz` (unten)
 
-### Bleib in der Zeitform
+### Bleib in der Zeitform, außer mit Grund
 
-Ein Text wählt eine Zeitform und bleibt dabei. Eine Geschichte im Präteritum bleibt im Präteritum. Nur was
-vorher war, rückt einen Platz nach links, ins Plusquamperfekt.
+Eine Geschichte im Präteritum bleibt im Präteritum. Nur aus drei Gründen darf ein Satz abweichen. Was **vorher** war, rückt einen Platz nach links ins
+**Plusquamperfekt**: „Gestern fand Lena einen Schlüssel. Jemand hatte ihn vorher verloren.“ Was **jetzt noch gilt**,
+steht im **Präsens**: „Er liegt noch heute in ihrer Schublade.“ Und **wörtliche Rede** bleibt, wie sie gesagt wurde:
+Ali rief: „Ich sehe ihn!“ So prüfst du einen Text: Such in jedem Satz das Verb und frag, ob es Präteritum ist. Wenn nicht,
+brauchst du einen dieser Gründe.
 
-So prüfst du einen Text: Such in jedem Satz das Verb. Frag: Steht es im Präteritum? Wenn nicht, und es war
-nicht vorher, berichtige es.
+**Merke: Ein Wechsel der Zeitform braucht einen Grund.**
 
 ### Übung
+
+- Aufgabe `geschichte-pruefen` (unten)
+
+- Aufgabe `plusquam-erlaubt` (unten)
 
 - Aufgabe `fehlertext` (unten)
 
 - Aufgabe `fehlertext-lang` (unten)
 
-- Aufgabe `plusquam-erlaubt` (unten)
-
-- Aufgabe `geschichte-pruefen` (unten)
+### Der Ball auf dem Dach
 
 - Aufgabe `geschichte-rueckblick` (unten)
 
-Geschafft! Du kennst alle sechs Zeitformen, ihre Plätze auf dem Zeitstrahl und wie du sie zusammen benutzt.
-Leg den nächsten Satz, den du liest, einmal im Kopf auf den Strahl.
+Du kennst alle sechs Zeitformen, ihre Plätze und wie sie zusammenpassen. Leg den nächsten Satz, den du liest, im Kopf auf den Strahl.
 
 ### Aufgabe welcher-satz
 
-- Aufgabe: Welcher Satz passt nicht in die Geschichte?
+- Aufgabe: Welche Verben musst du ändern?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „verlor“ – Das Verlieren war vor dem Finden: hatte verloren.
+  - ✗ „fand“ – „fand“ passt zur Geschichte im Präteritum.
+  - ✓ „hebt“ – „hebt“ ist Präsens, das Aufheben ist aber vorbei: hob.
+  - ✗ „liegt“ – „noch heute“ zeigt: Das gilt jetzt, also bleibt das Präsens.
+- Lösung: „verlor“; „hebt“
+- Erklärung: Ein Verb darf aus der Reihe tanzen, wenn es dafür einen Grund gibt.
+- Link: [../?via=tutor#welcher-satz](../?via=tutor#welcher-satz)
+
+### Aufgabe geschichte-pruefen
+
+- Aufgabe: Eine Geschichte steht im Präteritum. Welche dieser Sätze passen hinein?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Danach essen alle zusammen. – „essen“ ist Präsens. In der Geschichte hieße es „aßen“.
+  - ✓ Der Opa kochte eine Suppe. – „kochte“ ist Präteritum.
+  - ✗ Die Katze schläft auf dem Sofa. – „schläft“ ist Präsens. In der Geschichte hieße es „schlief“.
+  - ✓ Vorher hatte er Tomaten gekauft. – Plusquamperfekt für das, was vorher war: Das passt.
+- Lösung: Der Opa kochte eine Suppe.; Vorher hatte er Tomaten gekauft.
+- Erklärung: Präteritum und, für das Frühere, Plusquamperfekt passen in eine Geschichte im Präteritum.
+- Link: [../?via=tutor#geschichte-pruefen](../?via=tutor#geschichte-pruefen)
+
+### Aufgabe plusquam-erlaubt
+
+- Aufgabe: „Gestern fand Lena einen Schlüssel. Sie hatte ihn vorher noch nie gesehen.“ Jonas sagt: „Der zweite Satz rutscht aus der Zeitform.“ Stimmt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er springt ins Wasser. – Richtig. „springt“ ist Präsens. Die Geschichte steht im Präteritum: Er sprang ins Wasser.
-  - ✗ Dort traf sie einen Frosch. – „traf“ ist Präteritum, wie die Geschichte.
-  - ✗ Die Ente lachte. – „lachte“ ist Präteritum, wie die Geschichte.
-- Lösung: Er springt ins Wasser.
-- Erklärung: Die Geschichte steht im Präteritum. „springt“ rutscht ins Präsens.
-- Link: [../?via=tutor#welcher-satz](../?via=tutor#welcher-satz)
+  - ✓ Nein, „hatte gesehen“ erzählt, was vorher war. – Vorher heißt: ein Platz weiter links, das ist erlaubt.
+  - ✗ Ja, ein Text darf nur eine einzige Zeitform haben. – Für das Frühere gibt es das Plusquamperfekt.
+  - ✗ Ja, er müsste im Präsens stehen. – Im Präsens steht nur, was jetzt noch gilt.
+- Lösung: Nein, „hatte gesehen“ erzählt, was vorher war.
+- Erklärung: Ein Wechsel mit Grund ist kein Fehler.
+- Link: [../?via=tutor#plusquam-erlaubt](../?via=tutor#plusquam-erlaubt)
 
 ### Aufgabe fehlertext
 
@@ -166,9 +197,7 @@ Leg den nächsten Satz, den du liest, einmal im Kopf auf den Strahl.
   - Nr. 60: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Vorgestern aß der Hamster eine Suppe. Der Hamster kletterte. Die Lehrerin gießt einen Kaktus. Vorher hatte der Freund gespielt. → Lösung: Satz 3: statt „gießt“ richtig „goss“.
   - Nr. 61: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Vorgestern baute die Lehrerin das Bett. Danach holt der Onkel ein Bild. Danach schläft der Hund. Vorher war die Maus gekommen. → Lösung: Satz 2: statt „holt“ richtig „holte“. Satz 3: statt „schläft“ richtig „schlief“.
   - Nr. 62: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Letzte Woche läuft die Freundin. Danach rief die Banane den Löwen. Vorher hatte die schnelle Nachbarin ein Kissen repariert. Später wusch der Freund das Bild. → Lösung: Satz 1: statt „läuft“ richtig „lief“.
-  - Nr. 63: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Letzte Woche tanzt der Nachbar. Vorher hatte das große Baby eine Kiste gefangen. Danach rennt der Affe. Danach wusch das Mädchen die Ziege. → Lösung: Satz 1: statt „tanzt“ richtig „tanzte“. Satz 3: statt „rennt“ richtig „rannte“.
-  - Nr. 64: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Gestern lacht die Lehrerin. Das Pferd fing die Tasse. Vorher hatte die Lehrerin die Kuh gewaschen. Danach läuft der Hund. → Lösung: Satz 1: statt „lacht“ richtig „lachte“. Satz 4: statt „läuft“ richtig „lief“.
-- Hier stehen die Nummern 1 bis 64 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 62 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe fehlertext-lang
 
@@ -242,39 +271,19 @@ Leg den nächsten Satz, den du liest, einmal im Kopf auf den Strahl.
   - Nr. 59: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Letzten Sommer hüpfte der freche Pinguin. Später kocht die Oma die Suppe. Vorher hatte die Tomate den Pinguin gesehen. Dann fängt das Krokodil das Kissen. Später malte das Baby einen Schrank. → Lösung: Satz 2: statt „kocht“ richtig „kochte“. Satz 4: statt „fängt“ richtig „fing“.
   - Nr. 60: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Vorgestern isst der Hamster eine Suppe. Der Hamster kletterte. Die Lehrerin goss einen Kaktus. Dann spielt der Freund. Vorher hatte die Nachbarin ein Ei gekocht. → Lösung: Satz 1: statt „isst“ richtig „aß“. Satz 4: statt „spielt“ richtig „spielte“.
   - Nr. 61: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Vorgestern baute die Lehrerin das Bett. Danach holt der Onkel ein Bild. Danach schläft der Hund. Dann kam die Maus. Vorher hatte der Nachbar eine Banane getragen. → Lösung: Satz 2: statt „holt“ richtig „holte“. Satz 3: statt „schläft“ richtig „schlief“.
-  - Nr. 62: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Letzte Woche läuft die Freundin. Danach rief die Banane den Löwen. Die schnelle Nachbarin repariert ein Kissen. Vorher hatte der Freund das Bild gewaschen. Danach aß der Opa einen Apfel. → Lösung: Satz 1: statt „läuft“ richtig „lief“. Satz 3: statt „repariert“ richtig „reparierte“.
-  - Nr. 63: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Letzte Woche tanzte der Nachbar. Vorher hatte das große Baby eine Kiste gefangen. Danach rennt der Affe. Danach wusch das Mädchen die Ziege. Dann holte das Kind das Bild. → Lösung: Satz 3: statt „rennt“ richtig „rannte“.
-- Hier stehen die Nummern 1 bis 63 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe plusquam-erlaubt
-
-- Aufgabe: „Gestern fand die Ente einen Hut. Sie hatte ihn vorher noch nie gesehen.“ Stimmt das: Der zweite Satz rutscht aus der Zeitform?
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: „hatte gesehen“ ist Plusquamperfekt: Es war vorher. Das passt in eine Geschichte im Präteritum.
-- Link: [../?via=tutor#plusquam-erlaubt](../?via=tutor#plusquam-erlaubt)
-
-### Aufgabe geschichte-pruefen
-
-- Aufgabe: Eine Geschichte steht im Präteritum. Welche dieser Sätze passen hinein?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Danach essen alle zusammen. – „essen“ ist Präsens. In der Geschichte hieße es „aßen“.
-  - ✓ Der Opa kochte eine Suppe. – „kochte“ ist Präteritum.
-  - ✗ Die Katze schläft auf dem Sofa. – „schläft“ ist Präsens. In der Geschichte hieße es „schlief“.
-  - ✓ Vorher hatte er Tomaten gekauft. – Plusquamperfekt für das, was vorher war: Das passt.
-- Lösung: Der Opa kochte eine Suppe.; Vorher hatte er Tomaten gekauft.
-- Erklärung: Präteritum und, für das Frühere, Plusquamperfekt passen in eine Geschichte im Präteritum.
-- Link: [../?via=tutor#geschichte-pruefen](../?via=tutor#geschichte-pruefen)
+- Hier stehen die Nummern 1 bis 61 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe geschichte-rueckblick
 
-- Aufgabe: Schreib eine Geschichte mit drei oder vier Sätzen im Präteritum. Ein Satz soll mit „nachdem“ erzählen, was vorher geschehen war.
+- Aufgabe: Herr Öz, der Hausmeister, fragt schriftlich, wie euer Ball aufs Dach kam. Du hast nur diese Notizen, sie sind durcheinander und im Präsens. Schreib ihm den Bericht in vier bis fünf Sätzen und beginne mit „Nachdem …“, damit man sieht, was zuerst war. Bring das Geschehen in die richtige Reihenfolge und entscheide bei jedem Satz, welche Zeitform passt.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Geschichte bleibt im Präteritum. Quelle: [/zeitverhaeltnisse/durchhalten/#regel](../../../zeitverhaeltnisse/durchhalten/#regel)
-  - P2 (Inhalt) Was vorher geschehen war, steht im Plusquamperfekt (hatte oder war und Partizip II). Quelle: [/zeitverhaeltnisse/zeitformen-paare/#regel](../../../zeitverhaeltnisse/zeitformen-paare/#regel)
-  - P3 (Inhalt) Im Nebensatz mit „nachdem“ steht die Personalform ganz am Ende: nachdem er gegessen hatte. Quelle: [/zeitverhaeltnisse/zeitformen-paare/#regel](../../../zeitverhaeltnisse/zeitformen-paare/#regel)
-- Musterantwort: Der Opa kam spät nach Hause. Nachdem er den ganzen Tag gearbeitet hatte, war er müde. Er setzte sich aufs Sofa und schlief sofort ein.
+  - P1 (Inhalt) Die Reihenfolge stimmt: zuerst das Aufpumpen („Nachdem wir den Ball aufgepumpt hatten, …“), dann das Spiel, erst danach Timos Schuss. Quelle: [/zeitverhaeltnisse/zeitformen-paare/#regel](../../../zeitverhaeltnisse/zeitformen-paare/#regel)
+  - P2 (Inhalt) Spielen und Frau Bergs Sitzen geschehen gleichzeitig: beide im Präteritum, etwa mit „während“. Quelle: [/zeitverhaeltnisse/vorher-gleichzeitig/#regel](../../../zeitverhaeltnisse/vorher-gleichzeitig/#regel)
+  - P3 (Inhalt) Timos Schuss passt ins Präteritum: „Timo schoss den Ball zu hoch.“ Quelle: [/zeitverhaeltnisse/durchhalten/#regel](../../../zeitverhaeltnisse/durchhalten/#regel)
+  - P4 (Inhalt) „Der Ball liegt noch auf dem Dach.“ bleibt im Präsens, weil er jetzt noch dort liegt. Quelle: [/zeitverhaeltnisse/durchhalten/#regel](../../../zeitverhaeltnisse/durchhalten/#regel)
+- Musterantwort: Lieber Herr Öz, nachdem wir den Ball aufgepumpt hatten, spielten wir auf dem Hof. Während wir spielten, saß Frau Berg auf der Bank. Dann schoss Timo den Ball zu hoch. Der Ball liegt noch auf dem Dach. Können Sie uns helfen?
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#geschichte-rueckblick](../?via=tutor#geschichte-rueckblick)

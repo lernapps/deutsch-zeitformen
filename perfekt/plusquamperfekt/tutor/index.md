@@ -51,56 +51,64 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Das Plusquamperfekt liegt vor einem Zeitpunkt in der Vergangenheit: der zweite Pfeil „dann“ auf dem Strahl.
 
-### Was war noch früher?
+Bisher lag alles, was vorbei ist, an einem Platz. Wenn du erklärst, warum du zu spät warst, gibt es aber zwei
+Dinge in der Vergangenheit, und eines war zuerst. Wer das vertauscht, bekommt schnell die falsche Schuld.
 
-Lies zwei Sätze: „Die Tante kam nach Hause. Der Igel **hatte** vorher den Kuchen **gegessen**.“ Beide
-Geschehen sind vorbei. Aber eines war noch früher als das andere. Welches?
+### Zwei Entschuldigungen
+
+Zwei Kinder erzählen (ausgedacht). Ali: „Als ich zur Haltestelle kam, **fuhr** der Bus ab.“ Jule: „Als ich
+zur Haltestelle kam, **war** der Bus **abgefahren**.“
 
 - Aufgabe `frueher` (unten)
 
 ### Der Pfeil „dann“
 
-Der Zeitstrahl bekommt einen zweiten Pfeil: **dann**. Er zeigt auf ein Geschehen in der Vergangenheit, hier
-„Die Tante kam nach Hause“. Was **vor diesem Dann** geschah, liegt noch weiter links. Dafür gibt es das
-**Plusquamperfekt**.
+Um Jules Satz zu zeigen, braucht der Strahl einen zweiten Pfeil, **dann**. Er zeigt auf ein Geschehen in der
+Vergangenheit, hier auf „ich kam“. Was **vor diesem Dann** schon fertig war, liegt noch weiter links und
+steht im **Plusquamperfekt**. Du bildest es wie das Perfekt, nur steht das Hilfsverb im Präteritum: „hatte“
+oder „war“ und das Partizip II, also „ich hatte gegessen“, „der Bus war abgefahren“. Ob „haben“ oder
+„sein“, entscheidest du wie beim Perfekt.
 
-Du bildest es wie das Perfekt, nur steht das Hilfsverb im Präteritum: „hatte“ oder „war“ und das Partizip II.
-Der Igel hatte gegessen. Die Ente war geflogen.
+**Merke: Was vor dem „dann“ schon fertig war, steht im Plusquamperfekt.**
 
-Perfekt und Plusquamperfekt:
-- Zeitform | Hilfsverb | Beispiel
-- Perfekt | haben oder sein im Präsens | hat gegessen, ist geflogen
-- Plusquamperfekt | haben oder sein im Präteritum | hatte gegessen, war geflogen
+- **Plusquamperfekt**: Eine Zeitform für das, was vor einem anderen Geschehen in der Vergangenheit war: „hatte gegessen“, „war geflogen“.
 
-- **Plusquamperfekt**: Eine Zeitform für das, was vor einem anderen Geschehen in der Vergangenheit war: hatte gegessen, war geflogen.
-
-- **Pfeil „dann“**: Der zweite Pfeil auf dem Zeitstrahl. Er zeigt auf einen Zeitpunkt in der Vergangenheit oder Zukunft, auf den sich ein anderes Geschehen bezieht.
+- **Pfeil „dann“**: Der zweite Pfeil auf dem Zeitstrahl. Er zeigt auf einen Zeitpunkt, auf den sich ein anderes Geschehen bezieht.
 
 ### Übung
+
+- Aufgabe `formen-zuordnen` (unten)
 
 - Aufgabe `strahl-dann` (unten)
 
 - Aufgabe `plusquam-tippen` (unten)
 
-- Aufgabe `formen-zuordnen` (unten)
-
-- Aufgabe `plusquam-platz` (unten)
-
-Jetzt kennst du die Plätze links vom Jetzt: vor dem Jetzt (Präteritum und Perfekt) und noch weiter links,
-vor dem Dann (Plusquamperfekt). Auf der nächsten Seite klärst du, wann man das Perfekt und wann das
-Präteritum nimmt.
+Du kennst alle Plätze links vom Jetzt. Auf der nächsten Seite klärst du, wann du Perfekt und wann Präteritum nimmst.
 
 ### Aufgabe frueher
 
-- Aufgabe: Was geschah zuerst?
+- Aufgabe: Welches Kind hat den Bus noch gesehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Tante kam nach Hause. – „vorher“ sagt: Das Essen kam zuerst. „hatte gegessen“ zeigt dasselbe.
-  - ✗ Beides geschah zur selben Zeit. – „vorher“ zeigt eine Reihenfolge. Das Essen war vor dem Nachhausekommen.
-  - ✓ Der Igel aß den Kuchen. – Richtig. „hatte gegessen“ und „vorher“ zeigen: Das war vor dem Nachhausekommen der Tante.
-- Lösung: Der Igel aß den Kuchen.
-- Erklärung: Der Kuchen war schon gegessen, als die Tante kam.
+  - ✓ Ali: Er kommt an, während der Bus gerade abfährt. – „fuhr ab“ geschieht zur selben Zeit wie „kam“.
+  - ✗ Beide gleich, denn beide Sätze sind vorbei. – Vorbei sind beide, aber die Reihenfolge ist verschieden.
+  - ✗ Jule: Bei ihr fährt der Bus erst nach ihrer Ankunft. – „war abgefahren“ heißt: Als sie kam, war er schon weg.
+- Lösung: Ali: Er kommt an, während der Bus gerade abfährt.
+- Erklärung: Jule erzählt etwas, das vor ihrer Ankunft schon fertig war.
 - Link: [../?via=tutor#frueher](../?via=tutor#frueher)
+
+### Aufgabe formen-zuordnen
+
+- Aufgabe: Um sechs klingelte es. Welche Sätze erzählen, was beim Klingeln schon fertig war?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ich hatte den Tisch gedeckt. – „hatte gedeckt“: Vor dem Klingeln war der Tisch fertig.
+  - ✗ Ich deckte gerade den Tisch. – Das Präteritum mit „gerade“ läuft zur selben Zeit wie das Klingeln.
+  - ✓ Papa war schon gegangen. – „war gegangen“: Er war vor dem Klingeln weg.
+  - ✗ Mia ging in diesem Moment. – „in diesem Moment“: zur selben Zeit, nicht vorher.
+- Lösung: Ich hatte den Tisch gedeckt.; Papa war schon gegangen.
+- Erklärung: Was beim Klingeln schon fertig war, steht im Plusquamperfekt.
+- Link: [../?via=tutor#formen-zuordnen](../?via=tutor#formen-zuordnen)
 
 ### Aufgabe strahl-dann
 
@@ -259,19 +267,3 @@ Präteritum nimmt.
   - Nr. 65: Der Platz ist markiert. Schreib die passende Form von „rollen“ in die Lücke. Schon vorher ___ die Lampe in den Zoo ___. Der Pfeil „dann“ zeigt auf diesen Satz: Die Schwestern streichelten die Kuh. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: war gerollt
   - Nr. 66: Der Platz ist markiert. Schreib die passende Form von „hüpfen“ in die Lücke. Vorher ___ Affen in einen Wald ___. Der Pfeil „dann“ zeigt auf diesen Satz: Die Bälle zerbrachen. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: waren gehüpft
   - Nr. 67: Der Platz ist markiert. Schreib die passende Form von „fallen“ in die Lücke. Vorher ___ eine Banane in ein Zimmer ___. Der Pfeil „dann“ zeigt auf diesen Satz: Ein Kind warf eine Lampe. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: war gefallen
-
-### Aufgabe formen-zuordnen
-
-- Aufgabe: Welche Zeitform ist das?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: sie war gerannt – Plusquamperfekt; sie ist gerannt – Perfekt; sie rannte – Präteritum
-- Erklärung: „war“ (Präteritum von sein) und Partizip II: Plusquamperfekt. „ist“ und Partizip II: Perfekt.
-- Link: [../?via=tutor#formen-zuordnen](../?via=tutor#formen-zuordnen)
-
-### Aufgabe plusquam-platz
-
-- Aufgabe: Stimmt das? Ein Satz im Plusquamperfekt liegt auf dem Strahl am selben Platz wie ein Satz im Präteritum.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Das Plusquamperfekt liegt vor dem Pfeil „dann“, also noch weiter links als das Präteritum.
-- Link: [../?via=tutor#plusquam-platz](../?via=tutor#plusquam-platz)

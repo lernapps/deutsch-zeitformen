@@ -51,54 +51,66 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Das Hilfsverb im Perfekt wählen: „sein“ bei Bewegung von Ort zu Ort und bei Änderung eines Zustands, sonst „haben“.
 
-### Was klingt richtig?
+Das Perfekt braucht ein Hilfsverb. Nimmst du das falsche, etwa „Ich habe nach Hause gelaufen“, stutzen die
+anderen. Damit dir das nicht passiert, lohnt sich ein genauer Blick.
+
+### Eine Nachricht am Abend
+
+Ela schreibt (ausgedacht): „Ich **bin** zum Park gelaufen. Dort **habe** ich ein Brot gegessen. Zu Hause **bin** ich eingeschlafen.“
 
 - Aufgabe `geklettert` (unten)
 
-### Die Frage nach dem Hilfsverb
+### Zwei Fragen nach dem Hilfsverb
 
-Frag: **Bewegt sich etwas von einem Ort zum anderen?** (gehen, fliegen, klettern, fallen) Dann nimmt man
-„sein“: Sie ist gegangen. **Ändert sich ein Zustand?** (wachsen, verschwinden, erwachen) Auch dann nimmt
-man „sein“: Die Blume ist gewachsen. Außerdem bilden „sein“, „bleiben“ und „werden“ das Perfekt mit „sein“:
-Er ist geblieben.
+Frag bei Elas Sätzen: **Kommt jemand selbst an einen anderen Ort?** Beim Laufen ja, also „ist gelaufen“.
+**Ändert sich sein Zustand?** Wach zu schlafend, also „ist eingeschlafen“; genauso „ist gewachsen“ und „ist
+verschwunden“. Das gilt meist nicht, wenn im Satz etwas steht, nach dem man „wen oder was?“ fragt, oder ein
+„sich“: „Ela **hat** die Tür geöffnet“, „Der Hund **hat** sich versteckt“. Außerdem nehmen „sein“, „bleiben“
+und „werden“ das Hilfsverb „sein“: „ist geblieben“. Die meisten anderen Verben nehmen „haben“: „hat
+gegessen“. Bei „liegen“, „sitzen“ und „stehen“ sagen die einen „hat“, die anderen „ist“, je nachdem, wo
+man in Deutschland, Österreich oder der Schweiz lebt. Beides ist richtig, darum fragen die Übungen nicht
+danach.
 
-Bei allen anderen Verben nimmt man „haben“: Sie hat gelacht. Er hat ein Buch gelesen.
-
-Hilfsverb im Perfekt:
-- Verb | Frage | Perfekt
-- fliegen | Ort zu Ort? ja | ist geflogen
-- verschwinden | Zustand ändert sich? ja | ist verschwunden
-- lesen | beides nein | hat gelesen
-
-**Merke: Merke**
-
-Bei „liegen“, „sitzen“ und „stehen“ sagen die einen „hat“, die anderen „ist“. Das hängt davon ab, wo man
-in Deutschland, Österreich oder der Schweiz lebt. Beides ist richtig. Darum kommen diese Verben hier in
-den Übungen nicht vor.
+**Merke: „sein“, wenn jemand selbst den Ort oder Zustand wechselt und du nicht „wen oder was?“ fragen
+kannst, sonst meist „haben“.**
 
 ### Übung
 
-- Aufgabe `hilfsverb-tabelle` (unten)
-
-- Aufgabe `hilfsverb-satz` (unten)
-
 - Aufgabe `mit-sein` (unten)
+
+- Aufgabe `hilfsverb-tabelle` (unten)
 
 - Aufgabe `hat-gegangen` (unten)
 
-Jetzt weißt du, wann „sein“ und wann „haben“ kommt. Auf der nächsten Seite bekommt der Zeitstrahl einen
-zweiten Pfeil: für das, was noch früher war.
+- Aufgabe `hilfsverb-satz` (unten)
+
+Auf der nächsten Seite bekommt der Zeitstrahl einen zweiten Pfeil: für das, was noch früher war.
 
 ### Aufgabe geklettert
 
-- Aufgabe: „Die Schnecke ___ auf den Kühlschrank geklettert.“ Was passt?
+- Aufgabe: Zweimal steht „bin“, einmal „habe“. Was passiert in den „bin“-Sätzen, das beim Essen nicht passiert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ ist – Richtig. Die Schnecke bewegt sich von einem Ort zum anderen. Dann nimmt man „sein“.
-  - ✗ hat – Bei einer Bewegung von einem Ort zum anderen nimmt man „sein“: ist geklettert.
-- Lösung: ist
-- Erklärung: Klettern auf den Kühlschrank ist eine Bewegung von einem Ort zum anderen. Das Perfekt bildet man mit „sein“.
+  - ✗ Ela tut etwas mit einer Sache, die sie dabei in die Hand nimmt. – Mit einer Sache, dem Brot, geht Ela gerade beim Essen um.
+  - ✓ Ela ist danach an einem anderen Ort oder in einem anderen Zustand. – Beim Laufen wechselt der Ort, beim Einschlafen der Zustand.
+  - ✗ Das Ganze dauert jedes Mal viel länger als das Essen im Park. – Einschlafen geht schnell. Die Dauer zählt nicht.
+- Lösung: Ela ist danach an einem anderen Ort oder in einem anderen Zustand.
+- Erklärung: Ortswechsel und Zustandsänderung: „sein“.
 - Link: [../?via=tutor#geklettert](../?via=tutor#geklettert)
+
+### Aufgabe mit-sein
+
+- Aufgabe: Aus Elas Ferienbericht: Bei welchen Verben gehört „ist“ dazu?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Sonnenblume wächst jetzt bis zum Fenster. – Der Zustand ändert sich: ist gewachsen.
+  - ✗ Opa malt den Zaun. – Weder Ortswechsel noch neuer Zustand: hat gemalt.
+  - ✗ Oma lacht laut. – Lachen wechselt weder Ort noch Zustand: hat gelacht.
+  - ✓ Ela bleibt im Zelt. – „bleiben“ nimmt immer „sein“: ist geblieben.
+  - ✓ Der Hund rennt über die Wiese. – Er kommt woanders an: ist gerannt.
+- Lösung: Die Sonnenblume wächst jetzt bis zum Fenster.; Ela bleibt im Zelt.; Der Hund rennt über die Wiese.
+- Erklärung: Mit „sein“: Ortswechsel, Zustandsänderung und „bleiben“.
+- Link: [../?via=tutor#mit-sein](../?via=tutor#mit-sein)
 
 ### Aufgabe hilfsverb-tabelle
 
@@ -123,56 +135,67 @@ zweiten Pfeil: für das, was noch früher war.
   - Nr. 10: Welches Hilfsverb hat „platzen“ im Perfekt: hat oder ist? Infinitiv: platzen · Präteritum (er, sie, es): platzte · Partizip II: geplatzt · Hilfsverb: ___ → Lösung: ist
   - Nr. 11: Welches Hilfsverb hat „springen“ im Perfekt: hat oder ist? Infinitiv: springen · Präteritum (er, sie, es): sprang · Partizip II: gesprungen · Hilfsverb: ___ → Lösung: ist
   - Nr. 12: Welches Hilfsverb hat „essen“ im Perfekt: hat oder ist? Infinitiv: essen · Präteritum (er, sie, es): aß · Partizip II: gegessen · Hilfsverb: ___ → Lösung: hat
-  - Nr. 13: Welches Hilfsverb hat „lächeln“ im Perfekt: hat oder ist? Infinitiv: lächeln · Präteritum (er, sie, es): lächelte · Partizip II: gelächelt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 13: Welches Hilfsverb hat „wandern“ im Perfekt: hat oder ist? Infinitiv: wandern · Präteritum (er, sie, es): wanderte · Partizip II: gewandert · Hilfsverb: ___ → Lösung: ist
   - Nr. 14: Welches Hilfsverb hat „bleiben“ im Perfekt: hat oder ist? Infinitiv: bleiben · Präteritum (er, sie, es): blieb · Partizip II: geblieben · Hilfsverb: ___ → Lösung: ist
   - Nr. 15: Welches Hilfsverb hat „finden“ im Perfekt: hat oder ist? Infinitiv: finden · Präteritum (er, sie, es): fand · Partizip II: gefunden · Hilfsverb: ___ → Lösung: hat
   - Nr. 16: Welches Hilfsverb hat „putzen“ im Perfekt: hat oder ist? Infinitiv: putzen · Präteritum (er, sie, es): putzte · Partizip II: geputzt · Hilfsverb: ___ → Lösung: hat
   - Nr. 17: Welches Hilfsverb hat „sehen“ im Perfekt: hat oder ist? Infinitiv: sehen · Präteritum (er, sie, es): sah · Partizip II: gesehen · Hilfsverb: ___ → Lösung: hat
   - Nr. 18: Welches Hilfsverb hat „wachsen“ im Perfekt: hat oder ist? Infinitiv: wachsen · Präteritum (er, sie, es): wuchs · Partizip II: gewachsen · Hilfsverb: ___ → Lösung: ist
   - Nr. 19: Welches Hilfsverb hat „waschen“ im Perfekt: hat oder ist? Infinitiv: waschen · Präteritum (er, sie, es): wusch · Partizip II: gewaschen · Hilfsverb: ___ → Lösung: hat
-  - Nr. 20: Welches Hilfsverb hat „laufen“ im Perfekt: hat oder ist? Infinitiv: laufen · Präteritum (er, sie, es): lief · Partizip II: gelaufen · Hilfsverb: ___ → Lösung: ist
+  - Nr. 20: Welches Hilfsverb hat „gehen“ im Perfekt: hat oder ist? Infinitiv: gehen · Präteritum (er, sie, es): ging · Partizip II: gegangen · Hilfsverb: ___ → Lösung: ist
   - Nr. 21: Welches Hilfsverb hat „fragen“ im Perfekt: hat oder ist? Infinitiv: fragen · Präteritum (er, sie, es): fragte · Partizip II: gefragt · Hilfsverb: ___ → Lösung: hat
   - Nr. 22: Welches Hilfsverb hat „erblühen“ im Perfekt: hat oder ist? Infinitiv: erblühen · Präteritum (er, sie, es): erblühte · Partizip II: erblüht · Hilfsverb: ___ → Lösung: ist
   - Nr. 23: Welches Hilfsverb hat „lesen“ im Perfekt: hat oder ist? Infinitiv: lesen · Präteritum (er, sie, es): las · Partizip II: gelesen · Hilfsverb: ___ → Lösung: hat
-  - Nr. 24: Welches Hilfsverb hat „lachen“ im Perfekt: hat oder ist? Infinitiv: lachen · Präteritum (er, sie, es): lachte · Partizip II: gelacht · Hilfsverb: ___ → Lösung: hat
-  - Nr. 25: Welches Hilfsverb hat „werfen“ im Perfekt: hat oder ist? Infinitiv: werfen · Präteritum (er, sie, es): warf · Partizip II: geworfen · Hilfsverb: ___ → Lösung: hat
-  - Nr. 26: Welches Hilfsverb hat „kaufen“ im Perfekt: hat oder ist? Infinitiv: kaufen · Präteritum (er, sie, es): kaufte · Partizip II: gekauft · Hilfsverb: ___ → Lösung: hat
-  - Nr. 27: Welches Hilfsverb hat „bauen“ im Perfekt: hat oder ist? Infinitiv: bauen · Präteritum (er, sie, es): baute · Partizip II: gebaut · Hilfsverb: ___ → Lösung: hat
-  - Nr. 28: Welches Hilfsverb hat „kochen“ im Perfekt: hat oder ist? Infinitiv: kochen · Präteritum (er, sie, es): kochte · Partizip II: gekocht · Hilfsverb: ___ → Lösung: hat
-  - Nr. 29: Welches Hilfsverb hat „helfen“ im Perfekt: hat oder ist? Infinitiv: helfen · Präteritum (er, sie, es): half · Partizip II: geholfen · Hilfsverb: ___ → Lösung: hat
-  - Nr. 30: Welches Hilfsverb hat „legen“ im Perfekt: hat oder ist? Infinitiv: legen · Präteritum (er, sie, es): legte · Partizip II: gelegt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 24: Welches Hilfsverb hat „singen“ im Perfekt: hat oder ist? Infinitiv: singen · Präteritum (er, sie, es): sang · Partizip II: gesungen · Hilfsverb: ___ → Lösung: hat
+  - Nr. 25: Welches Hilfsverb hat „kaufen“ im Perfekt: hat oder ist? Infinitiv: kaufen · Präteritum (er, sie, es): kaufte · Partizip II: gekauft · Hilfsverb: ___ → Lösung: hat
+  - Nr. 26: Welches Hilfsverb hat „holen“ im Perfekt: hat oder ist? Infinitiv: holen · Präteritum (er, sie, es): holte · Partizip II: geholt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 27: Welches Hilfsverb hat „kochen“ im Perfekt: hat oder ist? Infinitiv: kochen · Präteritum (er, sie, es): kochte · Partizip II: gekocht · Hilfsverb: ___ → Lösung: hat
+  - Nr. 28: Welches Hilfsverb hat „lächeln“ im Perfekt: hat oder ist? Infinitiv: lächeln · Präteritum (er, sie, es): lächelte · Partizip II: gelächelt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 29: Welches Hilfsverb hat „schicken“ im Perfekt: hat oder ist? Infinitiv: schicken · Präteritum (er, sie, es): schickte · Partizip II: geschickt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 30: Welches Hilfsverb hat „stellen“ im Perfekt: hat oder ist? Infinitiv: stellen · Präteritum (er, sie, es): stellte · Partizip II: gestellt · Hilfsverb: ___ → Lösung: hat
   - Nr. 31: Welches Hilfsverb hat „reparieren“ im Perfekt: hat oder ist? Infinitiv: reparieren · Präteritum (er, sie, es): reparierte · Partizip II: repariert · Hilfsverb: ___ → Lösung: hat
   - Nr. 32: Welches Hilfsverb hat „wohnen“ im Perfekt: hat oder ist? Infinitiv: wohnen · Präteritum (er, sie, es): wohnte · Partizip II: gewohnt · Hilfsverb: ___ → Lösung: hat
-  - Nr. 33: Welches Hilfsverb hat „schreiben“ im Perfekt: hat oder ist? Infinitiv: schreiben · Präteritum (er, sie, es): schrieb · Partizip II: geschrieben · Hilfsverb: ___ → Lösung: hat
-  - Nr. 34: Welches Hilfsverb hat „schicken“ im Perfekt: hat oder ist? Infinitiv: schicken · Präteritum (er, sie, es): schickte · Partizip II: geschickt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 33: Welches Hilfsverb hat „legen“ im Perfekt: hat oder ist? Infinitiv: legen · Präteritum (er, sie, es): legte · Partizip II: gelegt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 34: Welches Hilfsverb hat „schreiben“ im Perfekt: hat oder ist? Infinitiv: schreiben · Präteritum (er, sie, es): schrieb · Partizip II: geschrieben · Hilfsverb: ___ → Lösung: hat
   - Nr. 35: Welches Hilfsverb hat „tragen“ im Perfekt: hat oder ist? Infinitiv: tragen · Präteritum (er, sie, es): trug · Partizip II: getragen · Hilfsverb: ___ → Lösung: hat
   - Nr. 36: Welches Hilfsverb hat „gießen“ im Perfekt: hat oder ist? Infinitiv: gießen · Präteritum (er, sie, es): goss · Partizip II: gegossen · Hilfsverb: ___ → Lösung: hat
   - Nr. 37: Welches Hilfsverb hat „trinken“ im Perfekt: hat oder ist? Infinitiv: trinken · Präteritum (er, sie, es): trank · Partizip II: getrunken · Hilfsverb: ___ → Lösung: hat
-  - Nr. 38: Welches Hilfsverb hat „stellen“ im Perfekt: hat oder ist? Infinitiv: stellen · Präteritum (er, sie, es): stellte · Partizip II: gestellt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 38: Welches Hilfsverb hat „leihen“ im Perfekt: hat oder ist? Infinitiv: leihen · Präteritum (er, sie, es): lieh · Partizip II: geliehen · Hilfsverb: ___ → Lösung: hat
   - Nr. 39: Welches Hilfsverb hat „malen“ im Perfekt: hat oder ist? Infinitiv: malen · Präteritum (er, sie, es): malte · Partizip II: gemalt · Hilfsverb: ___ → Lösung: hat
-  - Nr. 40: Welches Hilfsverb hat „holen“ im Perfekt: hat oder ist? Infinitiv: holen · Präteritum (er, sie, es): holte · Partizip II: geholt · Hilfsverb: ___ → Lösung: hat
-  - Nr. 41: Welches Hilfsverb hat „schenken“ im Perfekt: hat oder ist? Infinitiv: schenken · Präteritum (er, sie, es): schenkte · Partizip II: geschenkt · Hilfsverb: ___ → Lösung: hat
-  - Nr. 42: Welches Hilfsverb hat „träumen“ im Perfekt: hat oder ist? Infinitiv: träumen · Präteritum (er, sie, es): träumte · Partizip II: geträumt · Hilfsverb: ___ → Lösung: hat
-  - Nr. 43: Welches Hilfsverb hat „winken“ im Perfekt: hat oder ist? Infinitiv: winken · Präteritum (er, sie, es): winkte · Partizip II: gewinkt · Hilfsverb: ___ → Lösung: hat
-  - Nr. 44: Welches Hilfsverb hat „tanzen“ im Perfekt: hat oder ist? Infinitiv: tanzen · Präteritum (er, sie, es): tanzte · Partizip II: getanzt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 40: Welches Hilfsverb hat „schenken“ im Perfekt: hat oder ist? Infinitiv: schenken · Präteritum (er, sie, es): schenkte · Partizip II: geschenkt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 41: Welches Hilfsverb hat „träumen“ im Perfekt: hat oder ist? Infinitiv: träumen · Präteritum (er, sie, es): träumte · Partizip II: geträumt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 42: Welches Hilfsverb hat „helfen“ im Perfekt: hat oder ist? Infinitiv: helfen · Präteritum (er, sie, es): half · Partizip II: geholfen · Hilfsverb: ___ → Lösung: hat
+  - Nr. 43: Welches Hilfsverb hat „laufen“ im Perfekt: hat oder ist? Infinitiv: laufen · Präteritum (er, sie, es): lief · Partizip II: gelaufen · Hilfsverb: ___ → Lösung: ist
+  - Nr. 44: Welches Hilfsverb hat „lachen“ im Perfekt: hat oder ist? Infinitiv: lachen · Präteritum (er, sie, es): lachte · Partizip II: gelacht · Hilfsverb: ___ → Lösung: hat
   - Nr. 45: Welches Hilfsverb hat „glauben“ im Perfekt: hat oder ist? Infinitiv: glauben · Präteritum (er, sie, es): glaubte · Partizip II: geglaubt · Hilfsverb: ___ → Lösung: hat
-  - Nr. 46: Welches Hilfsverb hat „singen“ im Perfekt: hat oder ist? Infinitiv: singen · Präteritum (er, sie, es): sang · Partizip II: gesungen · Hilfsverb: ___ → Lösung: hat
-  - Nr. 47: Welches Hilfsverb hat „leihen“ im Perfekt: hat oder ist? Infinitiv: leihen · Präteritum (er, sie, es): lieh · Partizip II: geliehen · Hilfsverb: ___ → Lösung: hat
-  - Nr. 48: Welches Hilfsverb hat „spielen“ im Perfekt: hat oder ist? Infinitiv: spielen · Präteritum (er, sie, es): spielte · Partizip II: gespielt · Hilfsverb: ___ → Lösung: hat
-  - Nr. 49: Welches Hilfsverb hat „gefallen“ im Perfekt: hat oder ist? Infinitiv: gefallen · Präteritum (er, sie, es): gefiel · Partizip II: gefallen · Hilfsverb: ___ → Lösung: hat
-  - Nr. 50: Welches Hilfsverb hat „warten“ im Perfekt: hat oder ist? Infinitiv: warten · Präteritum (er, sie, es): wartete · Partizip II: gewartet · Hilfsverb: ___ → Lösung: hat
-  - Nr. 51: Welches Hilfsverb hat „verwelken“ im Perfekt: hat oder ist? Infinitiv: verwelken · Präteritum (er, sie, es): verwelkte · Partizip II: verwelkt · Hilfsverb: ___ → Lösung: ist
-  - Nr. 52: Welches Hilfsverb hat „erwachen“ im Perfekt: hat oder ist? Infinitiv: erwachen · Präteritum (er, sie, es): erwachte · Partizip II: erwacht · Hilfsverb: ___ → Lösung: ist
-  - Nr. 53: Welches Hilfsverb hat „gehören“ im Perfekt: hat oder ist? Infinitiv: gehören · Präteritum (er, sie, es): gehörte · Partizip II: gehört · Hilfsverb: ___ → Lösung: hat
-  - Nr. 54: Welches Hilfsverb hat „sagen“ im Perfekt: hat oder ist? Infinitiv: sagen · Präteritum (er, sie, es): sagte · Partizip II: gesagt · Hilfsverb: ___ → Lösung: hat
-  - Nr. 55: Welches Hilfsverb hat „rufen“ im Perfekt: hat oder ist? Infinitiv: rufen · Präteritum (er, sie, es): rief · Partizip II: gerufen · Hilfsverb: ___ → Lösung: hat
-  - Nr. 56: Welches Hilfsverb hat „wandern“ im Perfekt: hat oder ist? Infinitiv: wandern · Präteritum (er, sie, es): wanderte · Partizip II: gewandert · Hilfsverb: ___ → Lösung: ist
-  - Nr. 57: Welches Hilfsverb hat „danken“ im Perfekt: hat oder ist? Infinitiv: danken · Präteritum (er, sie, es): dankte · Partizip II: gedankt · Hilfsverb: ___ → Lösung: hat
-  - Nr. 58: Welches Hilfsverb hat „hoffen“ im Perfekt: hat oder ist? Infinitiv: hoffen · Präteritum (er, sie, es): hoffte · Partizip II: gehofft · Hilfsverb: ___ → Lösung: hat
-  - Nr. 59: Welches Hilfsverb hat „hüpfen“ im Perfekt: hat oder ist? Infinitiv: hüpfen · Präteritum (er, sie, es): hüpfte · Partizip II: gehüpft · Hilfsverb: ___ → Lösung: ist
-  - Nr. 60: Welches Hilfsverb hat „gehen“ im Perfekt: hat oder ist? Infinitiv: gehen · Präteritum (er, sie, es): ging · Partizip II: gegangen · Hilfsverb: ___ → Lösung: ist
-  - Nr. 61: Welches Hilfsverb hat „geben“ im Perfekt: hat oder ist? Infinitiv: geben · Präteritum (er, sie, es): gab · Partizip II: gegeben · Hilfsverb: ___ → Lösung: hat
-  - Nr. 62: Welches Hilfsverb hat „kommen“ im Perfekt: hat oder ist? Infinitiv: kommen · Präteritum (er, sie, es): kam · Partizip II: gekommen · Hilfsverb: ___ → Lösung: ist
+  - Nr. 46: Welches Hilfsverb hat „tanzen“ im Perfekt: hat oder ist? Infinitiv: tanzen · Präteritum (er, sie, es): tanzte · Partizip II: getanzt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 47: Welches Hilfsverb hat „spielen“ im Perfekt: hat oder ist? Infinitiv: spielen · Präteritum (er, sie, es): spielte · Partizip II: gespielt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 48: Welches Hilfsverb hat „gefallen“ im Perfekt: hat oder ist? Infinitiv: gefallen · Präteritum (er, sie, es): gefiel · Partizip II: gefallen · Hilfsverb: ___ → Lösung: hat
+  - Nr. 49: Welches Hilfsverb hat „warten“ im Perfekt: hat oder ist? Infinitiv: warten · Präteritum (er, sie, es): wartete · Partizip II: gewartet · Hilfsverb: ___ → Lösung: hat
+  - Nr. 50: Welches Hilfsverb hat „verwelken“ im Perfekt: hat oder ist? Infinitiv: verwelken · Präteritum (er, sie, es): verwelkte · Partizip II: verwelkt · Hilfsverb: ___ → Lösung: ist
+  - Nr. 51: Welches Hilfsverb hat „erwachen“ im Perfekt: hat oder ist? Infinitiv: erwachen · Präteritum (er, sie, es): erwachte · Partizip II: erwacht · Hilfsverb: ___ → Lösung: ist
+  - Nr. 52: Welches Hilfsverb hat „bauen“ im Perfekt: hat oder ist? Infinitiv: bauen · Präteritum (er, sie, es): baute · Partizip II: gebaut · Hilfsverb: ___ → Lösung: hat
+  - Nr. 53: Welches Hilfsverb hat „sagen“ im Perfekt: hat oder ist? Infinitiv: sagen · Präteritum (er, sie, es): sagte · Partizip II: gesagt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 54: Welches Hilfsverb hat „rufen“ im Perfekt: hat oder ist? Infinitiv: rufen · Präteritum (er, sie, es): rief · Partizip II: gerufen · Hilfsverb: ___ → Lösung: hat
+  - Nr. 55: Welches Hilfsverb hat „danken“ im Perfekt: hat oder ist? Infinitiv: danken · Präteritum (er, sie, es): dankte · Partizip II: gedankt · Hilfsverb: ___ → Lösung: hat
+  - Nr. 56: Welches Hilfsverb hat „werfen“ im Perfekt: hat oder ist? Infinitiv: werfen · Präteritum (er, sie, es): warf · Partizip II: geworfen · Hilfsverb: ___ → Lösung: hat
+  - Nr. 57: Welches Hilfsverb hat „hüpfen“ im Perfekt: hat oder ist? Infinitiv: hüpfen · Präteritum (er, sie, es): hüpfte · Partizip II: gehüpft · Hilfsverb: ___ → Lösung: ist
+  - Nr. 58: Welches Hilfsverb hat „gehören“ im Perfekt: hat oder ist? Infinitiv: gehören · Präteritum (er, sie, es): gehörte · Partizip II: gehört · Hilfsverb: ___ → Lösung: hat
+  - Nr. 59: Welches Hilfsverb hat „geben“ im Perfekt: hat oder ist? Infinitiv: geben · Präteritum (er, sie, es): gab · Partizip II: gegeben · Hilfsverb: ___ → Lösung: hat
+  - Nr. 60: Welches Hilfsverb hat „kommen“ im Perfekt: hat oder ist? Infinitiv: kommen · Präteritum (er, sie, es): kam · Partizip II: gekommen · Hilfsverb: ___ → Lösung: ist
+  - Nr. 61: Welches Hilfsverb hat „hoffen“ im Perfekt: hat oder ist? Infinitiv: hoffen · Präteritum (er, sie, es): hoffte · Partizip II: gehofft · Hilfsverb: ___ → Lösung: hat
+
+### Aufgabe hat-gegangen
+
+- Aufgabe: Lisa schreibt: „Papa ___ das Auto in die Garage gefahren.“ Und: „Papa ___ nach Köln gefahren.“ Was gehört in die Lücken?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Zweimal „ist“, denn mit „fahren“ wechselt man immer den Ort. – Im ersten Satz fragst du „wen oder was?“: das Auto.
+  - ✓ Zuerst „hat“, dann „ist“, denn im ersten Satz steht „das Auto“. – „das Auto“ antwortet auf „wen oder was?“: „hat“. Im zweiten fährt Papa selbst woandershin: „ist“.
+  - ✗ Zweimal „hat“, denn „fahren“ braucht immer „haben“. – Wer selbst an einen anderen Ort fährt, sagt „ist gefahren“.
+- Lösung: Zuerst „hat“, dann „ist“, denn im ersten Satz steht „das Auto“.
+- Erklärung: Entscheidend ist der ganze Satz, nicht nur das Verb.
+- Link: [../?via=tutor#hat-gegangen](../?via=tutor#hat-gegangen)
 
 ### Aufgabe hilfsverb-satz
 
@@ -252,29 +275,3 @@ zweiten Pfeil: für das, was noch früher war.
   - Nr. 65: Der Platz ist markiert. Schreib „zerbrechen“ im Perfekt in die Lücke. Letzte Woche ___ die kurze Mütze ___. Der Platz ist markiert: vor dem Jetzt → Lösung: ist zerbrochen
   - Nr. 66: Der Platz ist markiert. Schreib „erschrecken“ im Perfekt in die Lücke. Vorgestern ___ freche Affen ___. Der Platz ist markiert: vor dem Jetzt → Lösung: sind erschrocken
   - Nr. 67: Der Platz ist markiert. Schreib „platzen“ im Perfekt in die Lücke. Gestern ___ eine Gitarre ___. Der Platz ist markiert: vor dem Jetzt → Lösung: ist geplatzt
-
-### Aufgabe mit-sein
-
-- Aufgabe: Welche Verben bilden das Perfekt mit „sein“?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ wachsen – Der Zustand ändert sich: ist gewachsen.
-  - ✗ malen – Weder Ortswechsel noch Zustandsänderung: hat gemalt.
-  - ✗ tanzen – Tanzen bewegt den Körper, aber nicht von einem Ort zum anderen: hat getanzt.
-  - ✓ bleiben – „bleiben“ bildet das Perfekt immer mit „sein“: ist geblieben.
-  - ✓ rennen – Bewegung von einem Ort zum anderen: ist gerannt.
-- Lösung: wachsen; bleiben; rennen
-- Erklärung: Mit „sein“: Ortswechsel (rennen), Zustandsänderung (wachsen), dazu sein, bleiben, werden.
-- Link: [../?via=tutor#mit-sein](../?via=tutor#mit-sein)
-
-### Aufgabe hat-gegangen
-
-- Aufgabe: Tim sagt: „Ich habe in die Schule gegangen.“ Was stimmt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es ist richtig, weil „haben“ immer passt. – „haben“ passt nicht immer. Bei Bewegung von Ort zu Ort nimmt man „sein“.
-  - ✓ Es heißt „Ich bin in die Schule gegangen“, weil Tim den Ort wechselt. – Richtig. Gehen von einem Ort zum anderen bildet das Perfekt mit „sein“.
-  - ✗ Es heißt „Ich habe in die Schule gegeht“. – „gehen“ ist stark: Das Partizip II heißt „gegangen“. Und das Hilfsverb ist „sein“.
-- Lösung: Es heißt „Ich bin in die Schule gegangen“, weil Tim den Ort wechselt.
-- Erklärung: Bei „gehen“ wechselt man den Ort: Ich bin in die Schule gegangen.
-- Link: [../?via=tutor#hat-gegangen](../?via=tutor#hat-gegangen)

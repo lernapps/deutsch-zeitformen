@@ -51,32 +51,26 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Präsens und Präteritum in allen Personen bilden: ich sang, du sangst, wir sangen.
 
-### Du sangst oder du sangest?
+Du weißt jetzt, wo Präsens und Präteritum auf dem Strahl liegen. Wenn du erzählst, was ihr gestern gemacht
+habt, redest du von „ich“, „du“, „wir“ und „ihr“. Jede Person braucht ihre eigene Form, sonst klingt es schief.
 
-Im Präsens kannst du Verben schon konjugieren: ich singe, du singst. Auch das Präteritum hat eine Form für
-jede Person. Probier es, bevor du die Regel liest:
+### Zwei Reihen vergleichen
 
-- Aufgabe `du-sangst` (unten)
+Lies laut: „**ich singe**, er **singt**.“ Und: „**ich sang**, er **sang**.“
 
-### Die Endungen im Präteritum
+- Aufgabe `ich-er-gleich` (unten)
 
-Erst ein Blick zurück ins Präsens: Viele starke Verben ändern dort bei „du“ und „er, sie, es“ den Vokal.
-Aus e wird i oder ie, aus a wird ä. Bei „ich“ und im Plural bleibt der Vokal.
+### Die Endungen
 
-Vokalwechsel im Präsens:
-- Infinitiv | ich | du | er, sie, es | wir
-- geben | gebe | gibst | gibt | geben
-- sehen | sehe | siehst | sieht | sehen
-- waschen | wasche | wäschst | wäscht | waschen
+Darum ist das Präteritum leichter als gedacht: „ich“ und „er, sie, es“ tragen keine Endung (ich sang, sie
+sang; ich spielte, sie spielte). Die anderen Personen bekommen Endungen fast wie im Präsens, die Tabelle
+zeigt sie. Endet der Stamm auf d oder t, kommt bei „ihr“ ein „e“ dazu (ihr fandet). Bei „du“ geht beides
+(du fandest, du fandst), und nach s, ß, z, x oder sch kann ebenfalls ein „e“ stehen (du lasest, du wuschest). Nach „ng“ nicht: du sangst. Im Präsens ändern viele starke Verben bei „du“ und „er“ den Vokal: du gibst, du siehst, er
+wäscht. Bei „ich“ und im Plural bleibt er.
 
-Im Präteritum bekommen „ich“ und „er, sie, es“ keine eigene Endung: ich sang, sie sang; ich spielte, sie
-spielte. Die anderen Personen bekommen Endungen, fast wie im Präsens.
+**Merke: Im Präteritum sind „ich“ und „er, sie, es“ immer gleich.**
 
-Steht der Stamm auf d oder t, kommt bei „ihr“ ein „e“ dazu: ihr fandet. Bei „du“ geht beides: du fandest
-oder du fandst. Auch nach s, ß, z, x oder sch darf bei „du“ ein „e“ stehen: du lasest oder du last. Nach
-anderen Lauten kommt kein „e“ dazu: du sangst.
-
-Präsens und Präteritum von „singen“ (stark) und „spielen“ (schwach):
+„singen“ (stark) und „spielen“ (schwach):
 - Person | Präsens | Präteritum
 - ich | singe, spiele | sang, spielte
 - du | singst, spielst | sangst, spieltest
@@ -87,30 +81,37 @@ Präsens und Präteritum von „singen“ (stark) und „spielen“ (schwach):
 
 ### Übung
 
-- Aufgabe `tabelle-praesens` (unten)
+- Aufgabe `endungen` (unten)
 
-- Aufgabe `ich-er-gleich` (unten)
+- Aufgabe `tabelle-praesens` (unten)
 
 - Aufgabe `strahl-person` (unten)
 
+- Aufgabe `du-sangst` (unten)
+
 - Aufgabe `tabelle-praeteritum` (unten)
 
-- Aufgabe `endungen` (unten)
+Du kannst beide Zeitformen in allen Personen bilden. Auf der nächsten Seite kann das Präsens mehr als „jetzt“.
 
-Jetzt kannst du beide Zeitformen in allen Personen bilden. Auf der nächsten Seite siehst du, dass das
-Präsens mehr kann als „jetzt“.
+### Aufgabe ich-er-gleich
 
-### Aufgabe du-sangst
-
-- Aufgabe: „Gestern ___ du so schön.“ (singen) Was passt?
+- Aufgabe: Was ist in der zweiten Reihe anders als in der ersten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ sangest – Ein „e“ vor „-st“ kann nur nach d oder t und nach Zischlauten wie s oder z stehen: du fandest, du lasest. Nach „ng“ nicht.
-  - ✓ sangst – Richtig. Im Präteritum hängt bei „du“ „-st“ an: du sangst.
-  - ✗ singst – „singst“ ist Präsens. Zu „gestern“ passt das Präteritum.
-- Lösung: sangst
-- Erklärung: Präteritum von „singen“ mit „du“: du sangst.
-- Link: [../?via=tutor#du-sangst](../?via=tutor#du-sangst)
+  - ✓ „ich“ und „er“ sehen gleich aus, beide ohne Endung. – Im Präteritum bekommen diese zwei Personen keine eigene Endung.
+  - ✗ Nur „er“ bekommt im Präteritum einen neuen Vokal. – Beide haben „a“: sang.
+  - ✗ „er“ bekommt wie im Präsens auch hier ein „-t“. – Es heißt „er sang“, ohne „-t“.
+- Lösung: „ich“ und „er“ sehen gleich aus, beide ohne Endung.
+- Erklärung: Im Präteritum sind „ich“ und „er, sie, es“ gleich.
+- Link: [../?via=tutor#ich-er-gleich](../?via=tutor#ich-er-gleich)
+
+### Aufgabe endungen
+
+- Aufgabe: Welche Präteritumform von „spielen“ gehört zu welcher Person?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: du – spieltest; ihr – spieltet; wir – spielten
+- Erklärung: Du spieltest, ihr spieltet, wir spielten. „spielst“ ist Präsens.
+- Link: [../?via=tutor#endungen](../?via=tutor#endungen)
 
 ### Aufgabe tabelle-praesens
 
@@ -179,16 +180,7 @@ Präsens mehr kann als „jetzt“.
   - Nr. 54: Schreib die fehlenden Formen von „klettern“ im Präsens. ich: Präsens: ___ du: Präsens: kletterst er, sie, es: Präsens: ___ wir: Präsens: klettern ihr: Präsens: ___ sie (Plural): Präsens: klettern → Lösung: klettere oder klettre, klettert, klettert
   - Nr. 55: Schreib die fehlenden Formen von „legen“ im Präsens. ich: Präsens: lege du: Präsens: legst er, sie, es: Präsens: ___ wir: Präsens: ___ ihr: Präsens: legt sie (Plural): Präsens: ___ → Lösung: legt, legen, legen
   - Nr. 56: Schreib die fehlenden Formen von „wachsen“ im Präsens. ich: Präsens: ___ du: Präsens: wächst er, sie, es: Präsens: wächst wir: Präsens: wachsen ihr: Präsens: ___ sie (Plural): Präsens: ___ → Lösung: wachse, wachst, wachsen
-  - Nr. 57: Schreib die fehlenden Formen von „gefallen“ im Präsens. ich: Präsens: gefalle du: Präsens: ___ er, sie, es: Präsens: ___ wir: Präsens: gefallen ihr: Präsens: gefallt sie (Plural): Präsens: ___ → Lösung: gefällst, gefällt, gefallen
-- Hier stehen die Nummern 1 bis 57 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe ich-er-gleich
-
-- Aufgabe: Stimmt das? Im Präteritum sind die Formen für „ich“ und „er, sie, es“ immer gleich.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Ich sang, er sang; ich kochte, sie kochte. Beide haben keine eigene Endung.
-- Link: [../?via=tutor#ich-er-gleich](../?via=tutor#ich-er-gleich)
+- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe strahl-person
 
@@ -257,8 +249,19 @@ Präsens mehr kann als „jetzt“.
   - Nr. 54: Der Platz ist markiert. Schreib die passende Form von „singen“ in die Lücke. Letzte Woche ___ du. Der Platz ist markiert: vor dem Jetzt → Lösung: sangst
   - Nr. 55: Der Platz ist markiert. Schreib die passende Form von „tanzen“ in die Lücke. Letzten Sommer ___ ein Nachbar. Der Platz ist markiert: vor dem Jetzt → Lösung: tanzte
   - Nr. 56: Der Platz ist markiert. Schreib die passende Form von „träumen“ in die Lücke. Letzte Woche ___ ihr. Der Platz ist markiert: vor dem Jetzt → Lösung: träumtet
-  - Nr. 57: Der Platz ist markiert. Schreib die passende Form von „kaufen“ in die Lücke. Gestern ___ Mädchen einen Rucksack. Der Platz ist markiert: vor dem Jetzt → Lösung: kauften
-- Hier stehen die Nummern 1 bis 57 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe du-sangst
+
+- Aufgabe: Tom schreibt: „Du fandst den Schlüssel und sangest vor Freude.“ Welche Form muss er ändern?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „fandst“ muss „fandest“ heißen, „sangest“ bleibt. – „fandst“ und „fandest“ gehen beide. Nach „ng“ sagt man heute aber „sangst“.
+  - ✓ „sangest“ muss „sangst“ heißen, „fandst“ bleibt. – Ein „e“ steht nach d, t oder Zischlauten, nicht nach „ng“. „fandst“ ist erlaubt.
+  - ✗ Beide Formen sind falsch. – Nur eine ist falsch. Schau, auf welchem Laut der Stamm endet.
+- Lösung: „sangest“ muss „sangst“ heißen, „fandst“ bleibt.
+- Erklärung: Du sangst, aber du fandest oder du fandst.
+- Link: [../?via=tutor#du-sangst](../?via=tutor#du-sangst)
 
 ### Aufgabe tabelle-praeteritum
 
@@ -328,11 +331,3 @@ Präsens mehr kann als „jetzt“.
   - Nr. 55: Schreib die fehlenden Formen von „legen“ im Präteritum. ich: Präsens: lege · Präteritum: legte du: Präsens: legst · Präteritum: legtest er, sie, es: Präsens: legt · Präteritum: ___ wir: Präsens: legen · Präteritum: ___ ihr: Präsens: legt · Präteritum: legtet sie (Plural): Präsens: legen · Präteritum: ___ → Lösung: legte, legten, legten
   - Nr. 56: Schreib die fehlenden Formen von „wachsen“ im Präteritum. ich: Präsens: wachse · Präteritum: ___ du: Präsens: wächst · Präteritum: wuchsest er, sie, es: Präsens: wächst · Präteritum: wuchs wir: Präsens: wachsen · Präteritum: wuchsen ihr: Präsens: wachst · Präteritum: ___ sie (Plural): Präsens: wachsen · Präteritum: ___ → Lösung: wuchs, wuchst, wuchsen
 - Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe endungen
-
-- Aufgabe: Welche Präteritumform von „finden“ gehört zu welcher Person?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: du – fandest; ihr – fandet; wir – fanden
-- Erklärung: Du fandest (auch: du fandst), ihr fandet, wir fanden. Nach d kommt bei „ihr“ ein „e“ dazu.
-- Link: [../?via=tutor#endungen](../?via=tutor#endungen)

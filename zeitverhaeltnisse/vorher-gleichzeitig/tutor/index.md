@@ -51,63 +51,64 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zwei Geschehen in einem Satz ordnen: „nachdem“, „als“, „während“ und „bevor“ zeigen, was zuerst war.
 
-### Was war zuerst?
+Du kennst alle sechs Zeitformen. Jetzt stehen zwei Dinge in einem Satz, zum Beispiel in einem Rezept oder in
+einer Spielregel. Liest du die Reihenfolge falsch, rührst du die Eier ein, bevor das Mehl gesiebt ist.
 
-**Erinnerung:** Das Plusquamperfekt liegt vor einem anderen Geschehen in der Vergangenheit. Lies: „Die
-Tomaten applaudierten, **nachdem** der Kühlschrank gesungen hatte.“ Zwei Geschehen stehen in einem Satz.
+### Ein Zettel aus der Küche
+
+„Ich gebe die Eier in die Schüssel, **nachdem** ich das Mehl gesiebt habe.“
 
 - Aufgabe `kuehlschrank` (unten)
 
-### Wörter und Zeitformen zeigen das Zeitverhältnis
+### Wörter und Zeitformen zeigen die Reihenfolge
 
-Ein Satz kann zwei Geschehen verbinden. Ein kleines Wort am Anfang des Nebensatzes zeigt, wie sie zeitlich
-zueinander stehen: das **Zeitverhältnis**.
+Der Teil „nachdem ich das Mehl gesiebt habe“ kann nicht allein stehen, er ist ein **Nebensatz**. „Ich gebe die Eier in die Schüssel“ dagegen kann allein stehen, das ist der **Hauptsatz**. Das erste Wort des Nebensatzes zeigt das **Zeitverhältnis**, wie die beiden Geschehen zueinander stehen. Nach **nachdem** kommt, was
+**vorher** war. Nach **bevor** kommt, was **nachher** kommt. Nach **während** und **als** kommt, was
+**gleichzeitig** läuft; „als“ nimmt man für ein einmaliges Geschehen in der Vergangenheit. Eine Ausnahme: Steht nach „als“ das Plusquamperfekt, war es schon vorher fertig: „Als er gegessen hatte, ging er.“ Das Plusquamperfekt zeigt auch
+ohne solches Wort, was vorher war: „Er ging. Er hatte gegessen.“
 
-**nachdem**: Das Geschehen im Nebensatz war **vorher**. **bevor**: Es kommt **nachher**. **während** und
-**als**: Beide Geschehen laufen **gleichzeitig**. „als“ nimmt man für ein einmaliges Geschehen in der
-Vergangenheit.
+**Merke: Nicht die Reihenfolge im Satz zählt, sondern Wort und Zeitform.**
 
-Achte auch auf die **Zeitform**: Steht nach „als“ das Plusquamperfekt, war das Geschehen schon fertig, also
-**vorher**: „Als er gegessen hatte, ging er.“ Das Plusquamperfekt zeigt auch ohne solches Wort, was vorher
-war: „Er ging. Er hatte gegessen.“
+- **Nebensatz**: Ein Teilsatz, der nicht allein stehen kann; die Personalform steht am Ende: „…, nachdem er gegessen hatte“.
 
-Das Zeitverhältnis des Nebensatzes zum Hauptsatz:
-- Wort | Nebensatz | Beispiel
-- nachdem | vorher | …, nachdem er gegessen hatte.
-- bevor | nachher | …, bevor er ging.
-- während | gleichzeitig | …, während sie sang.
-- als | gleichzeitig | …, als es klingelte.
-- als + Plusquamperfekt | vorher | …, als er gegessen hatte.
-
-- **Nebensatz**: Ein Teilsatz, der nicht allein stehen kann. Er beginnt oft mit einem Wort wie „nachdem“ oder „während“, und das Verb mit der Personalform steht am Ende: …, nachdem er gegessen hatte.
-
-- **Hauptsatz**: Ein Satz, der allein stehen kann. Das Verb mit der Personalform steht an zweiter Stelle: Die Tomaten applaudierten.
+- **Hauptsatz**: Ein Satz, der allein stehen kann; die Personalform steht an zweiter Stelle: „Er ging.“
 
 - **Zeitverhältnis**: Wie zwei Geschehen zeitlich zueinander stehen: vorher, gleichzeitig oder nachher.
 
 ### Übung
 
-- Aufgabe `reihenfolge` (unten)
-
 - Aufgabe `woerter-verhaeltnis` (unten)
 
-- Aufgabe `bevor-zuerst` (unten)
+- Aufgabe `reihenfolge` (unten)
 
 - Aufgabe `drei-geschehen` (unten)
 
-Du kannst jetzt zwei Geschehen ordnen. Auf der nächsten Seite wählst du dazu die passenden Zeitformen.
+Du kannst zwei Geschehen ordnen. Auf der nächsten Seite wählst du dafür die passenden Zeitformen.
 
 ### Aufgabe kuehlschrank
 
-- Aufgabe: „Die Tomaten applaudierten, nachdem der Kühlschrank gesungen hatte.“ Was geschah zuerst?
+- Aufgabe: Das Eiergeben steht im Satz zuerst. Was passiert trotzdem zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Tomaten applaudierten. – „nachdem“ heißt: erst das eine, danach das andere. Zuerst kam, was nach „nachdem“ steht.
-  - ✓ Der Kühlschrank sang. – Richtig. „nachdem“ zeigt: Das Singen war zuerst fertig. Dann kam der Applaus.
-  - ✗ Beides gleichzeitig. – Gleichzeitig wäre „während“. „nachdem“ zeigt eine Reihenfolge.
-- Lösung: Der Kühlschrank sang.
-- Erklärung: Was nach „nachdem“ steht, war zuerst.
+  - ✗ Die Eier kommen in die Schüssel. – Die Reihenfolge im Satz ist nicht die in der Küche.
+  - ✗ Beides geschieht zur selben Zeit. – „nachdem“ zeigt, dass eins nach dem anderen kommt.
+  - ✓ Das Mehl wird gesiebt. – Nach „nachdem“ steht, was vorher war.
+- Lösung: Das Mehl wird gesiebt.
+- Erklärung: Entscheidend ist das Wort am Anfang des Nebensatzes.
 - Link: [../?via=tutor#kuehlschrank](../?via=tutor#kuehlschrank)
+
+### Aufgabe woerter-verhaeltnis
+
+- Aufgabe: In welchen Sätzen wird zuerst gegessen und danach gespielt?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wir spielten, nachdem wir gegessen hatten. – Nach „nachdem“ steht das Frühere: das Essen.
+  - ✗ Wir aßen, nachdem wir gespielt hatten. – Hier war das Spielen vorher.
+  - ✓ Bevor wir spielten, aßen wir. – „bevor wir spielten“: Das Spielen kommt danach.
+  - ✗ Während wir aßen, spielten wir. – „während“: beides zur selben Zeit.
+- Lösung: Wir spielten, nachdem wir gegessen hatten.; Bevor wir spielten, aßen wir.
+- Erklärung: Entscheidend ist, welches Geschehen das Wort am Anfang nach vorn oder hinten rückt.
+- Link: [../?via=tutor#woerter-verhaeltnis](../?via=tutor#woerter-verhaeltnis)
 
 ### Aufgabe reihenfolge
 
@@ -188,26 +189,10 @@ Du kannst jetzt zwei Geschehen ordnen. Auf der nächsten Seite wählst du dazu d
   - Nr. 66: „Eine Eule spielte“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Affen hüpften in einen Wald“? Affen hüpften in einen Wald, bevor eine Eule spielte. vorher · gleichzeitig · nachher → Lösung: nachher
   - Nr. 67: „Der Hund schlief“: Kommt das vorher, gleichzeitig oder nachher, verglichen mit „Eine Banane fiel in ein Zimmer“? Eine Banane fiel in ein Zimmer, bevor der Hund schlief. vorher · gleichzeitig · nachher → Lösung: nachher
 
-### Aufgabe woerter-verhaeltnis
-
-- Aufgabe: Was zeigt das Wort über das Geschehen im Nebensatz?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: nachdem – vorher; bevor – nachher; während – gleichzeitig
-- Erklärung: nachdem: vorher. bevor: nachher. während und als: gleichzeitig.
-- Link: [../?via=tutor#woerter-verhaeltnis](../?via=tutor#woerter-verhaeltnis)
-
-### Aufgabe bevor-zuerst
-
-- Aufgabe: „Die Ente putzte ihre Federn, bevor sie zum See flog.“ Stimmt das: Die Ente flog zuerst zum See?
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: „bevor“ zeigt: Das Fliegen kam danach. Zuerst putzte die Ente ihre Federn.
-- Link: [../?via=tutor#bevor-zuerst](../?via=tutor#bevor-zuerst)
-
 ### Aufgabe drei-geschehen
 
-- Aufgabe: „Nachdem der Igel aufgewacht war, frühstückte er. Danach putzte er die Zähne, bevor er losging.“ Ordne die Geschehen von früh nach spät.
+- Aufgabe: „Nachdem Ben aufgewacht war, frühstückte er. Danach putzte er die Zähne, bevor er losging.“ Ordne die Geschehen von früh nach spät.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Igel wachte auf., 2. Der Igel frühstückte., 3. Der Igel putzte die Zähne., 4. Der Igel ging los.
+- Lösung: 1. Ben wachte auf., 2. Ben frühstückte., 3. Ben putzte die Zähne., 4. Ben ging los.
 - Erklärung: Aufwachen, dann Frühstück, danach Zähneputzen. „bevor er losging“: Das Losgehen kommt zuletzt.
 - Link: [../?via=tutor#drei-geschehen](../?via=tutor#drei-geschehen)

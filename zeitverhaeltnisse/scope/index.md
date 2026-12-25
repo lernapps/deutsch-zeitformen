@@ -24,14 +24,10 @@ ins Präsens.
 
 ## Eine Zeitform durchhalten
 
-Ein Text wählt eine Zeitform und bleibt dabei: Eine Geschichte im Präteritum bleibt im Präteritum. Nur was vorher
-war, rückt einen Platz nach links ins Plusquamperfekt („Gestern fand die Ente einen Hut. Sie hatte ihn vorher noch
-nie gesehen.“); das ist kein Fehler. Die Probe: in jedem Satz das Verb suchen und fragen, ob es im Präteritum steht;
-wenn nicht und es nicht vorher war, berichtigen. Typischer Fehler ist das Rutschen ins Präsens (springt statt sprang,
-schläft statt schlief, essen statt aßen). Bei der offenen Aufgabe schreibt das Kind eine Geschichte mit einem
-Rückblick. Gut ist: Die Geschichte steht durchgehend im Präteritum, der Rückblick auf Früheres im Plusquamperfekt,
-und mindestens ein Satz mit „nachdem“ hat den Nebensatz im Plusquamperfekt mit der Personalform am Ende
-(„nachdem sie gegessen hatte“) und den Hauptsatz im Präteritum.
+Ein Text bleibt in einer Zeitform; Ausnahmen haben einen Grund: was vorher war, im Plusquamperfekt, was jetzt noch
+gilt, im Präsens. Bei der offenen Aufgabe schreibt das Kind dem Hausmeister, wie ein Ball aufs Dach kam. Gut ist:
+Aufpumpen vor dem Spiel („nachdem wir den Ball aufgepumpt hatten“), Spielen und Frau Bergs Sitzen gleichzeitig im
+Präteritum, Timos Schuss im Präteritum, und „Der Ball liegt noch auf dem Dach“ im Präsens.
 
 ## Gehört nicht dazu
 

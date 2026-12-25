@@ -51,26 +51,24 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Geschichten und Berichte schreibt man im Präteritum: einen kurzen Text vom Präsens ins Präteritum setzen.
 
-### Wie klingt eine Geschichte?
+Du kannst Präsens und Präteritum bilden und auf den Strahl legen. Jetzt brauchst du beides, wenn du etwas
+aufschreibst, zum Beispiel für die Klassenzeitung. Wer es liest, soll sofort merken: Das ist vorbei.
 
-Märchen beginnen oft so: „Es war einmal …“. Das „war“ ist Präteritum. Wer etwas Vergangenes aufschreibt,
-eine Geschichte oder einen Bericht, nimmt meist das Präteritum.
+### Beim Vorlesen stocken
+
+Ein Text (ausgedacht): „Gestern suchte Ali seinen Schlüssel. Er schaut unter das Bett. Dort fand er ihn.“
 
 - Aufgabe `welcher-anfang` (unten)
 
 ### Eine Zeitform für den ganzen Text
 
-Eine Geschichte im Präteritum bleibt im Präteritum, von Satz zu Satz. So weiß der Leser: Das alles ist
-vorbei. Willst du einen Text aus dem Präsens ins Präteritum setzen, suchst du in jedem Satz die Verbform und
-bildest das Präteritum dazu, passend zur Person.
+„schaut“ reißt die Leserin aus der Geschichte. Deshalb schreibt man Geschichten und Berichte meist im
+**Präteritum** und bleibt dabei. Prüf dazu in jedem Satz das Verb. Zwei Dinge dürfen anders sein.
+Die **wörtliche Rede** steht so da, wie die Person spricht, oft im Präsens: Ali rief: „Ich sehe ihn!“ Und was
+auch heute noch gilt oder immer wieder passiert, bleibt im Präsens, wie auf der Seite davor: „Unsere Schule
+macht jedes Jahr ein Sportfest.“
 
-Nur die **wörtliche Rede** darf im Präsens stehen, denn so spricht die Figur: Die Ente rief: „Ich komme!“
-
-Ein Text im Präsens und im Präteritum:
-- Präsens | Präteritum
-- Der Igel wacht auf. | Der Igel wachte auf.
-- Er sucht sein Frühstück. | Er suchte sein Frühstück.
-- Dann findet er einen Apfel. | Dann fand er einen Apfel.
+**Merke: Der Erzähler bleibt im Präteritum, außer bei wörtlicher Rede und bei dem, was immer gilt.**
 
 ### Übung
 
@@ -78,25 +76,24 @@ Ein Text im Präsens und im Präteritum:
 
 - Aufgabe `text-umsetzen` (unten)
 
-- Aufgabe `springen` (unten)
-
 - Aufgabe `woertliche-rede` (unten)
+
+### Ein Bericht vom Sportfest
 
 - Aufgabe `eigene-geschichte` (unten)
 
-Geschafft: Präsens und Präteritum hast du jetzt sicher. Im nächsten Kapitel kommen zwei Zeitformen dazu, die
-auch vorbei sind: Perfekt und Plusquamperfekt.
+Du kannst jetzt erzählen. Im nächsten Kapitel kommt die Form, mit der man im Gespräch erzählt.
 
 ### Aufgabe welcher-anfang
 
-- Aufgabe: Welcher Anfang klingt wie eine aufgeschriebene Geschichte?
+- Aufgabe: Lies ihn vor. Warum stolpert man?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Es ist einmal ein Igel. Er wohnt in einem Garten.“ – Das ist Präsens. „Es ist einmal“ sagt man nicht, wenn man von früher erzählt.
-  - ✗ „Es war einmal ein Igel. Er wohnt in einem Garten.“ – Hier springt die Geschichte vom Präteritum ins Präsens. Bleib in einer Zeitform.
-  - ✓ „Es war einmal ein Igel. Er wohnte in einem Garten.“ – Richtig. „war“ und „wohnte“ sind Präteritum, die Zeitform für Geschichten.
-- Lösung: „Es war einmal ein Igel. Er wohnte in einem Garten.“
-- Erklärung: Geschichten schreibt man im Präteritum und bleibt dann dabei.
+  - ✓ Der zweite Satz springt ins Präsens, als schaute Ali jetzt. – „schaut“ passt nicht zu „suchte“ und „fand“.
+  - ✗ Der erste Satz dürfte kein „gestern“ haben. – „gestern“ passt gut zu „suchte“.
+  - ✗ Der dritte Satz ist im Präsens, als wäre es noch nicht vorbei. – „fand“ ist Präteritum.
+- Lösung: Der zweite Satz springt ins Präsens, als schaute Ali jetzt.
+- Erklärung: Ein Text bleibt in seiner Zeitform, sonst weiß man nicht, wann es war.
 - Link: [../?via=tutor#welcher-anfang](../?via=tutor#welcher-anfang)
 
 ### Aufgabe strahl-geschichte
@@ -257,36 +254,29 @@ auch vorbei sind: Perfekt und Plusquamperfekt.
   - Nr. 66: Diese Geschichte soll im Präteritum stehen. Nur der erste Satz ist schon fertig. Tipp in jedem anderen Satz das Verb an und schreib es im Präteritum. Gestern schrieb die Nachbarin den Brief. Später putzt der Brief ein Sofa. Der Hund fängt den Schuh. Der Regenschirm sucht eine Giraffe. → Lösung: Satz 2: statt „putzt“ richtig „putzte“. Satz 3: statt „fängt“ richtig „fing“. Satz 4: statt „sucht“ richtig „suchte“.
   - Nr. 67: Diese Geschichte soll im Präteritum stehen. Nur der erste Satz ist schon fertig. Tipp in jedem anderen Satz das Verb an und schreib es im Präteritum. Vorgestern fiel die Kiste. Danach gießt der Onkel die Blume. Dann holt die Maus die Gitarre. Der Brief hüpft. → Lösung: Satz 2: statt „gießt“ richtig „goss“. Satz 3: statt „holt“ richtig „holte“. Satz 4: statt „hüpft“ richtig „hüpfte“.
 
-### Aufgabe springen
-
-- Aufgabe: Stimmt das? In einer Geschichte im Präteritum kann man ruhig aus Versehen zwischendurch ins Präsens wechseln.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Eine Geschichte bleibt in ihrer Zeitform. Ein Wechsel aus Versehen verwirrt: Ist das jetzt oder vorbei?
-- Link: [../?via=tutor#springen](../?via=tutor#springen)
-
 ### Aufgabe woertliche-rede
 
-- Aufgabe: Eine Geschichte im Präteritum: Welche Sätze dürfen so darin stehen?
+- Aufgabe: In einem Bericht über den Wandertag im Präteritum: Welche Sätze dürfen so stehen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Dann läuft der Igel nach Hause. – „läuft“ ist Präsens und steht nicht in wörtlicher Rede. In der Geschichte: Dann lief der Igel nach Hause.
-  - ✓ Die Ente rief: „Ich komme!“ – Richtig. „rief“ ist Präteritum. „komme“ steht in der wörtlichen Rede: So spricht die Figur.
-  - ✗ Die Ente ruft laut nach dem Igel. – „ruft“ ist Präsens. Der Erzähler bleibt im Präteritum: Die Ente rief laut nach dem Igel.
-  - ✓ Der Igel sagte: „Ich habe Hunger.“ – Richtig. Die Rede in den Anführungszeichen darf im Präsens stehen, „sagte“ steht im Präteritum.
-- Lösung: Die Ente rief: „Ich komme!“; Der Igel sagte: „Ich habe Hunger.“
-- Erklärung: Der Erzähler bleibt im Präteritum. Nur was eine Figur in Anführungszeichen sagt, darf im Präsens stehen.
+  - ✗ Dann läuft die Klasse zum See. – Der Erzähler springt ins Präsens: lief.
+  - ✓ Frau Weber rief: „Bleibt zusammen!“ – „rief“ ist Präteritum, die Rede steht so, wie sie gesagt wurde.
+  - ✓ Der See liegt südlich von unserer Stadt. – Das gilt auch heute noch, deshalb bleibt „liegt“.
+  - ✗ Mia findet eine Feder. – Das ist am Wandertag einmal passiert: fand.
+- Lösung: Frau Weber rief: „Bleibt zusammen!“; Der See liegt südlich von unserer Stadt.
+- Erklärung: Im Präsens darf stehen, was jemand sagt und was weiterhin gilt.
 - Link: [../?via=tutor#woertliche-rede](../?via=tutor#woertliche-rede)
 
 ### Aufgabe eigene-geschichte
 
-- Aufgabe: Schreib eine kleine Geschichte mit vier Sätzen. Sie darf verrückt sein, zum Beispiel über einen Toaster, der schwimmen lernt. Fang so an: „Gestern …“. Prüf danach jedes Verb mit der Checkliste.
+- Aufgabe: Du schreibst für die Eltern einen Bericht über das Sportfest, eine Woche danach. Du hast nur diese Notizen, die während des Festes im Präsens aufgeschrieben wurden. Mach daraus den Bericht. Entscheide bei jedem Satz, ob er ins Präteritum muss.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jeder Satz hat ein Verb im Präteritum. Quelle: [/jetzt-und-vorher/erzaehlen/#regel](../../../jetzt-und-vorher/erzaehlen/#regel)
-  - P2 (Inhalt) Starke Verben haben einen neuen Vokal (lief), schwache ein „-te“ (kochte). Quelle: [/verben/praeteritum/#regel](../../../verben/praeteritum/#regel)
-  - P3 (Inhalt) Die Endung passt zur Person (du liefst, wir liefen). Quelle: [/jetzt-und-vorher/konjugieren/#regel](../../../jetzt-und-vorher/konjugieren/#regel)
-  - P4 (Inhalt) Nur wörtliche Rede in Anführungszeichen steht im Präsens. Quelle: [/jetzt-und-vorher/erzaehlen/#regel](../../../jetzt-und-vorher/erzaehlen/#regel)
-- Musterantwort: Gestern wachte der Toaster früh auf. Er sprang vom Küchentisch und lief zum See. Dort sah er eine Ente. Sie rief: „Ich zeige dir das Schwimmen!“ Alle Verben des Erzählers stehen im Präteritum: wachte, sprang, lief, sah, rief. Nur „zeige“ steht im Präsens, weil die Ente es sagt.
+  - P1 (Inhalt) „trifft“, „läuft“, „fällt“ und „steht“ werden zu „traf“ (oder „trafen“), „lief“, „fiel“ und „stand“. Quelle: [/jetzt-und-vorher/erzaehlen/#regel](../../../jetzt-und-vorher/erzaehlen/#regel)
+  - P2 (Inhalt) „ruft“ wird zu „rief“, aber „Alles gut?“ bleibt in Anführungszeichen so. Quelle: [/jetzt-und-vorher/erzaehlen/#regel](../../../jetzt-und-vorher/erzaehlen/#regel)
+  - P3 (Inhalt) „Unsere Schule macht jedes Jahr ein Sportfest.“ bleibt im Präsens, weil es immer wieder gilt. Quelle: [/jetzt-und-vorher/gebrauch/#regel](../../../jetzt-und-vorher/gebrauch/#regel)
+- Musterantwort: Um neun Uhr traf sich die Klasse am Sportplatz. Ben lief los und fiel hin. Die Trainerin rief: „Alles gut?“ Ben stand auf und lief weiter. Unsere Schule macht jedes Jahr ein Sportfest.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-geschichte](../?via=tutor#eigene-geschichte)

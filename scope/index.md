@@ -48,12 +48,11 @@ das Präteritum statt des Partizips II wählen.
 
 Die drei Stammformen eines Verbs sind Infinitiv, Präteritum und Partizip II; aus ihnen bildet man die Zeitformen
 (singen, sang, gesungen). Bei schwachen Verben ist die Reihe immer gleich gebaut (spielen, spielte, gespielt), bei
-starken Verben muss man sie kennen, etwa trinken, trank, getrunken (i – a – u) oder liegen, lag, gelegen. Häufige
-Verben mit ungewohntem Wechsel lernt man auswendig: gehen, ging, gegangen; sitzen, saß, gesessen; stehen, stand,
-gestanden; „sein“ ist ganz unregelmäßig (ich bin, ich war, ich bin gewesen). Gemischte Verben ändern den Stamm und
-hängen trotzdem „-te“ bzw. „-t“ an: bringen, brachte, gebracht; denken, dachte, gedacht; rennen, rannte, gerannt;
-wissen, wusste, gewusst. Typische Fehler: starke Formen schwach bilden („trinkte“, „getrinkt“, „liegte“), ein
-starkes Partizip II auf „-t“ enden lassen („getrankt“) oder das Präteritum eines anderen Verbs einsetzen.
+starken Verben muss man sie kennen, etwa trinken, trank, getrunken. Häufige Verben mit ungewohntem Wechsel: gehen,
+ging, gegangen; sitzen, saß, gesessen; stehen, stand, gestanden; sein, war, gewesen. Gemischte Verben ändern den
+Stamm und hängen trotzdem „-te“ bzw. „-t“ an: bringen, denken, rennen, wissen. Bei der offenen Aufgabe prüft das
+Kind eine Nachricht. Gut ist: „gehte“ zu „ging“, „werfte“ zu „warf“, „geesst“ zu „gegessen“, jeweils mit Grund
+(starkes Verb, kein „-te“, Partizip II auf „-en“), und „rannte“ bleibt, weil „rennen“ ein gemischtes Verb ist.
 
 ## Präsens und Präteritum
 
@@ -92,14 +91,11 @@ Präsens liege immer beim Jetzt, oder „morgen“ zu übersehen. Geübt wird, P
 
 ### Im Präteritum erzählen
 
-Wer Vergangenes aufschreibt, eine Geschichte oder einen Bericht, nimmt meist das Präteritum („Es war einmal …“), und
-der ganze Text bleibt darin; ein Sprung ins Präsens verwirrt, weil unklar wird, ob etwas jetzt ist oder vorbei. Nur
-wörtliche Rede darf im Präsens stehen, weil die Figur so spricht. Einen Text vom Präsens ins Präteritum setzen heißt:
-in jedem Satz die Verbform suchen und das Präteritum passend zur Person bilden (wacht auf – wachte auf, sucht –
-suchte, findet – fand). Bei der offenen Aufgabe schreibt das Kind eine kurze eigene Geschichte im Präteritum. Eine
-gute Antwort erzählt ein vergangenes Geschehen in mehreren Sätzen, alle erzählenden Verben stehen im Präteritum, sind
-richtig gebildet (stark oder schwach, Endung passend zur Person) und der Text rutscht nicht ins Präsens oder Perfekt.
-Inhalt darf frei, auch verrückt sein.
+Wer Vergangenes aufschreibt, eine Geschichte oder einen Bericht, nimmt meist das Präteritum und bleibt dabei; ein
+Sprung ins Präsens verwirrt. Im Präsens dürfen stehen: die wörtliche Rede und das, was auch heute noch gilt oder
+immer wieder passiert. Bei der offenen Aufgabe macht das Kind aus Notizen im Präsens einen Bericht. Gut ist:
+„trifft, läuft, fällt, steht“ werden zu „traf, lief, fiel, stand“, „ruft“ wird zu „rief“, die Rede „Alles gut?“
+bleibt, und „Unsere Schule macht jedes Jahr ein Sportfest“ bleibt im Präsens.
 
 ## Perfekt und Plusquamperfekt
 
@@ -137,14 +133,11 @@ denselben Platz wie das Präteritum legen oder die Reihenfolge der beiden Gesche
 
 ### Erzählen im Gespräch und im Text
 
-Präteritum und Perfekt liegen am selben Platz, vor dem Jetzt; sie unterscheiden sich im Gebrauch, nicht im Platz.
-Im Gespräch, am Telefon oder in einer Sprachnachricht erzählt man Vergangenes meist im Perfekt („Ich habe gestern
-einen Igel gesehen“). In geschriebenen Texten, einer Geschichte, einem Märchen oder einem Bericht, steht meist das
-Präteritum („Gestern sah ich einen Igel“). Bei „sein“ und „haben“ nimmt man auch im Gespräch gern das Präteritum (ich
-war, ich hatte). Das Präteritum ist im Gespräch nicht falsch, klingt aber wie aus einem Buch. Bei der offenen
-Aufgabe erzählt das Kind dasselbe Erlebnis zweimal. Gut ist: Die Sprachnachricht steht im Perfekt (passendes
-Hilfsverb, Partizip II am Satzende; war und hatte sind erlaubt), der Bericht durchgehend im Präteritum, beide
-erzählen dasselbe, die Formen passen zur Person.
+Präteritum und Perfekt liegen am selben Platz; sie unterscheiden sich im Gebrauch. Im Gespräch meist Perfekt, im
+geschriebenen Text meist Präteritum; „war“ und „hatte“ auch im Gespräch. Bei der offenen Aufgabe wird eine
+Sprachnachricht zum Bericht. Gut ist: „bin gegangen, gesprungen, rausgekommen, hat gefunden“ werden zu „ging,
+sprang, kam heraus, fand“; „hatte gekauft“ bleibt Plusquamperfekt, weil es vor dem Freibadbesuch war; „war weg“
+bleibt. Die Ichform wird zu Noah (er).
 
 ## Futur I und II
 
@@ -152,7 +145,7 @@ erzählen dasselbe, die Formen passen zur Person.
 
 Wiederholung vor dem Futur: das Verb „werden“ im Präsens konjugieren. Es ist unregelmäßig: ich werde, du wirst,
 er/sie/es wird, wir werden, ihr werdet, sie werden. Bei „du“ und „er, sie, es“ wechselt der Vokal zu i, und die
-Formen sind verkürzt (wirst, wird). Typische Fehler sind „du werdest“, eine Form, die es im Präsens nicht gibt, und
+Formen sind verkürzt (wirst, wird). Typische Fehler sind „du werdest“, eine Form, die hier nicht passt, und
 „du wird“, weil „wird“ zu „er, sie, es“ gehört. Beispiel aus der Übung: „Morgen wirst du zwölf.“ Mit diesen Formen
 von „werden“ wird auf den folgenden Seiten das Futur I und das Futur II gebildet.
 
@@ -179,14 +172,12 @@ vor das Jetzt legen. Abgrenzung: sie wird rennen (Futur I), sie ist gerannt (Per
 
 ### Futur für eine Vermutung
 
-Futur I und Futur II drücken nicht nur Zukunft aus, sondern oft eine Vermutung; dann steht meist ein Signalwort wie
-„wohl“ oder „sicher“ dabei. Futur I mit „wohl“ ist eine Vermutung über jetzt („Der Igel wird wohl schon schlafen“,
-„Die Ente wird sicher schon zu Hause sein“). Futur II mit „wohl“ ist eine Vermutung über etwas, das vor dem Jetzt
-liegt („Der Opa wird wohl den Kuchen gegessen haben“). Zeitangaben wie „morgen“, „nächstes Jahr“, „bis Montag“ zeigen
-dagegen echte Zukunft. Die Probe: Spricht der Satz über später oder vermutet er etwas über jetzt? Typischer Fehler:
-Futur immer als Zukunft lesen. Bei der offenen Aufgabe schreibt das Kind einen Plan für morgen im Futur I und eine
-Vermutung mit „wohl“. Gut ist: „werden“ passend zur Person, der Infinitiv am Satzende, und die Vermutung enthält
-„wohl“ und meint jetzt oder Vergangenes, nicht später.
+Futur I und II drücken auch Vermutungen aus, oft mit „wohl“ oder „sicher“. Futur I mit „wohl“ vermutet über jetzt,
+Futur II mit „wohl“ über Vergangenes; Zeitangaben wie „morgen“ zeigen dagegen Zukunft. Bei der offenen Aufgabe
+antwortet das Kind der Nachbarin in vier Sätzen. Gut ist: Vermutung über jetzt im Futur I (Miro wird wohl unter dem
+Sofa liegen), Vermutung über früher im Futur II (Miro wird wohl gefressen haben), Plan für morgen im Futur I, und
+bis Sonntag Fertiges im Futur II (Ich werde das Katzenklo sauber gemacht haben). Andere passende Vermutungen und
+Formulierungen sind richtig.
 
 ## Zeitverhältnisse
 
@@ -214,14 +205,10 @@ ins Präsens.
 
 ### Eine Zeitform durchhalten
 
-Ein Text wählt eine Zeitform und bleibt dabei: Eine Geschichte im Präteritum bleibt im Präteritum. Nur was vorher
-war, rückt einen Platz nach links ins Plusquamperfekt („Gestern fand die Ente einen Hut. Sie hatte ihn vorher noch
-nie gesehen.“); das ist kein Fehler. Die Probe: in jedem Satz das Verb suchen und fragen, ob es im Präteritum steht;
-wenn nicht und es nicht vorher war, berichtigen. Typischer Fehler ist das Rutschen ins Präsens (springt statt sprang,
-schläft statt schlief, essen statt aßen). Bei der offenen Aufgabe schreibt das Kind eine Geschichte mit einem
-Rückblick. Gut ist: Die Geschichte steht durchgehend im Präteritum, der Rückblick auf Früheres im Plusquamperfekt,
-und mindestens ein Satz mit „nachdem“ hat den Nebensatz im Plusquamperfekt mit der Personalform am Ende
-(„nachdem sie gegessen hatte“) und den Hauptsatz im Präteritum.
+Ein Text bleibt in einer Zeitform; Ausnahmen haben einen Grund: was vorher war, im Plusquamperfekt, was jetzt noch
+gilt, im Präsens. Bei der offenen Aufgabe schreibt das Kind dem Hausmeister, wie ein Ball aufs Dach kam. Gut ist:
+Aufpumpen vor dem Spiel („nachdem wir den Ball aufgepumpt hatten“), Spielen und Frau Bergs Sitzen gleichzeitig im
+Präteritum, Timos Schuss im Präteritum, und „Der Ball liegt noch auf dem Dach“ im Präsens.
 
 ## Gehört nicht dazu
 

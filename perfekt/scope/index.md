@@ -34,14 +34,11 @@ denselben Platz wie das Präteritum legen oder die Reihenfolge der beiden Gesche
 
 ## Erzählen im Gespräch und im Text
 
-Präteritum und Perfekt liegen am selben Platz, vor dem Jetzt; sie unterscheiden sich im Gebrauch, nicht im Platz.
-Im Gespräch, am Telefon oder in einer Sprachnachricht erzählt man Vergangenes meist im Perfekt („Ich habe gestern
-einen Igel gesehen“). In geschriebenen Texten, einer Geschichte, einem Märchen oder einem Bericht, steht meist das
-Präteritum („Gestern sah ich einen Igel“). Bei „sein“ und „haben“ nimmt man auch im Gespräch gern das Präteritum (ich
-war, ich hatte). Das Präteritum ist im Gespräch nicht falsch, klingt aber wie aus einem Buch. Bei der offenen
-Aufgabe erzählt das Kind dasselbe Erlebnis zweimal. Gut ist: Die Sprachnachricht steht im Perfekt (passendes
-Hilfsverb, Partizip II am Satzende; war und hatte sind erlaubt), der Bericht durchgehend im Präteritum, beide
-erzählen dasselbe, die Formen passen zur Person.
+Präteritum und Perfekt liegen am selben Platz; sie unterscheiden sich im Gebrauch. Im Gespräch meist Perfekt, im
+geschriebenen Text meist Präteritum; „war“ und „hatte“ auch im Gespräch. Bei der offenen Aufgabe wird eine
+Sprachnachricht zum Bericht. Gut ist: „bin gegangen, gesprungen, rausgekommen, hat gefunden“ werden zu „ging,
+sprang, kam heraus, fand“; „hatte gekauft“ bleibt Plusquamperfekt, weil es vor dem Freibadbesuch war; „war weg“
+bleibt. Die Ichform wird zu Noah (er).
 
 ## Gehört nicht dazu
 

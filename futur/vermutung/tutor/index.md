@@ -49,35 +49,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Futur für eine Vermutung“
 
-„Der Igel wird wohl schon schlafen“: Futur I und II mit „wohl“ oder „sicher“ drücken eine Vermutung aus.
+„Opa wird wohl schon schlafen“: Futur I und II mit „wohl“ oder „sicher“ drücken eine Vermutung aus.
 
-### Später oder jetzt?
+Bisher zeigte das Futur immer nach rechts. Schaust du aber abends auf die Uhr und sagst „Opa wird wohl schon
+schlafen“, redest du über jetzt. Wer das nicht merkt, ruft zur falschen Zeit an.
 
-Es ist neun Uhr abends. Die Tante sagt: „Der Igel **wird wohl** schon **schlafen**.“ Das ist Futur I. Aber
-redet sie über morgen?
+### Noch anrufen?
+
+Es ist neun Uhr abends. Du willst Opa anrufen. Mama sagt: „Er **wird wohl** schon **schlafen**.“
 
 - Aufgabe `igel-schlaeft` (unten)
 
-### Das Signalwort „wohl“
+### Vermutungen erkennen
 
-Futur I und Futur II können auch eine **Vermutung** ausdrücken. Dann steht oft ein **Signalwort** dabei:
-„wohl“ oder „sicher“. Frag dich: Spricht der Satz über später, oder vermutet er etwas über jetzt?
+„wird … schlafen“ sieht aus wie Zukunft, aber „wohl“ verrät: Mama rät. Solche **Signalwörter** sind „wohl“
+und „sicher“, oft mit „schon“. Mit Futur I vermutet man über **jetzt** („Er wird wohl schlafen“), mit Futur
+II über etwas, das **schon vorbei** ist: „Er wird wohl eingeschlafen sein.“ Trotzdem entscheidet auch die
+Zeitangabe: „Morgen wird es wohl regnen.“ spricht über später und ist trotzdem nur vermutet.
 
-„Gerade wird der Igel wohl schlafen.“ ist eine Vermutung über **jetzt** (Futur I). „Der Igel wird wohl schon
-gegessen haben.“ ist eine Vermutung über etwas, das **vor dem Jetzt** liegt (Futur II).
+„sicher“ kann auch eine Zusage sein: „Ich werde sicher kommen.“
 
-Die **Zeitangabe** entscheidet mit: Steht „morgen“ oder „nächste Woche“ im Satz, geht es um später, auch mit
-„wohl“: „Morgen wird es wohl regnen.“ Steht „jetzt“ oder „gerade“ im Satz, geht es um jetzt.
-
-Oft kommt noch **schon** dazu: „wohl schon“, „sicher schon“. Es zeigt: Das ist jetzt schon so, oder es ist
-schon geschehen.
-
-Zukunft oder Vermutung?:
-- Satz | Signal | Platz
-- Morgen wird der Igel schlafen. | morgen | nach dem Jetzt
-- Gerade wird der Igel wohl schlafen. | gerade, wohl | jetzt (Vermutung)
-- Morgen wird es wohl regnen. | morgen, wohl | nach dem Jetzt (Vermutung über später)
-- Der Igel wird wohl schon gegessen haben. | wohl schon | vor dem Jetzt (Vermutung)
+**Merke: Frag zweierlei: Wann ist es (jetzt, vorbei, später), und ist es geraten?**
 
 - **Signalwort**: Ein Wort, das dir einen Hinweis gibt. „wohl“ und „sicher“ zeigen beim Futur oft eine Vermutung an.
 
@@ -87,25 +79,24 @@ Zukunft oder Vermutung?:
 
 - Aufgabe `welche-vermutung` (unten)
 
-- Aufgabe `futur-immer-zukunft` (unten)
-
 - Aufgabe `zukunft-oder-vermutung` (unten)
+
+### Frau Kaya fragt nach ihrer Katze
 
 - Aufgabe `plan-und-vermutung` (unten)
 
-Geschafft: Du kennst alle sechs Zeitformen und ihre Plätze. Im letzten Kapitel legst du zwei Geschehen auf
-einen Strahl.
+Du kennst alle sechs Zeitformen. Im letzten Kapitel legst du zwei Geschehen auf einen Strahl.
 
 ### Aufgabe igel-schlaeft
 
-- Aufgabe: „Der Igel wird wohl schon schlafen.“ Was meint die Tante?
+- Aufgabe: Was meint Mama?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Igel wird später einschlafen. – „schon“ und „wohl“ zeigen: Es geht um jetzt, und es ist eine Vermutung.
-  - ✓ Sie vermutet, dass der Igel jetzt schläft. – Richtig. „wohl“ zeigt: Sie weiß es nicht genau, sie vermutet es. Und zwar über jetzt.
-  - ✗ Der Igel schlief gestern. – Im Satz steht nichts von gestern. „wird schlafen“ ist kein Präteritum.
-- Lösung: Sie vermutet, dass der Igel jetzt schläft.
-- Erklärung: Mit „wohl“ drückt das Futur I eine Vermutung über das Jetzt aus.
+  - ✗ Opa wird später einschlafen, du hast noch Zeit. – „schon“ zeigt: Es geht darum, was jetzt wahrscheinlich ist.
+  - ✓ Sie vermutet, dass er jetzt schläft. – „wohl“ zeigt: Sie weiß es nicht sicher, sie rät.
+  - ✗ Opa hat gestern schon geschlafen. – Der Satz spricht nicht über gestern.
+- Lösung: Sie vermutet, dass er jetzt schläft.
+- Erklärung: Hier sagt das Futur I eine Vermutung über jetzt.
 - Link: [../?via=tutor#igel-schlaeft](../?via=tutor#igel-schlaeft)
 
 ### Aufgabe vermutung-platz
@@ -192,43 +183,37 @@ einen Strahl.
 - Aufgabe: Welche Sätze drücken eine Vermutung aus?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nächstes Jahr wird die Ente schwimmen lernen. – „nächstes Jahr“: Das spricht über später.
+  - ✗ Nächstes Jahr wird meine Schwester schwimmen lernen. – „nächstes Jahr“: Das spricht über später.
   - ✓ Der Opa wird wohl den Kuchen gegessen haben. – „wohl“ mit Futur II: eine Vermutung über etwas, das schon vorbei ist.
-  - ✗ Bis Montag wird der Opa den Kuchen gegessen haben. – „bis Montag“ setzt den Pfeil „dann“ in die Zukunft: Das ist echte Zukunft.
-  - ✓ Die Ente wird sicher schon zu Hause sein. – „sicher“ und „schon“: eine Vermutung über jetzt.
-- Lösung: Der Opa wird wohl den Kuchen gegessen haben.; Die Ente wird sicher schon zu Hause sein.
-- Erklärung: „wohl“ und „sicher“ zeigen oft eine Vermutung. Zeitangaben wie „nächstes Jahr“ oder „bis Montag“ zeigen echte Zukunft.
+  - ✗ Ich verspreche dir: Bis Montag werde ich den Kuchen gebacken haben. – Ein Versprechen, kein Raten: Das ist echte Zukunft.
+  - ✓ Die Nachbarin wird sicher schon zu Hause sein. – „sicher“ und „schon“: eine Vermutung über jetzt.
+- Lösung: Der Opa wird wohl den Kuchen gegessen haben.; Die Nachbarin wird sicher schon zu Hause sein.
+- Erklärung: „wohl“ und „sicher“ zeigen oft, dass jemand rät. Ein Plan oder Versprechen ist kein Raten.
 - Link: [../?via=tutor#welche-vermutung](../?via=tutor#welche-vermutung)
-
-### Aufgabe futur-immer-zukunft
-
-- Aufgabe: Stimmt das? Ein Satz im Futur spricht immer über die Zukunft.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Mit „wohl“ oder „sicher“ drückt das Futur oft eine Vermutung über jetzt oder über Vergangenes aus.
-- Link: [../?via=tutor#futur-immer-zukunft](../?via=tutor#futur-immer-zukunft)
 
 ### Aufgabe zukunft-oder-vermutung
 
-- Aufgabe: „Es ist schon spät. Die Oma wird jetzt wohl schlafen.“ Was drückt das Futur hier aus?
+- Aufgabe: „Morgen wird es wohl regnen.“ Tim sagt: „Da steht „wohl“, also geht es um jetzt.“ Hat er recht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ eine Vermutung über jetzt – Richtig. „jetzt“ und „wohl“ zeigen: Es geht um jetzt, und es ist nicht sicher.
-  - ✗ etwas, das später kommt – „jetzt“ zeigt: Es geht nicht um später. „wohl“ zeigt eine Vermutung.
-  - ✗ etwas, das schon vorbei ist – Dafür bräuchte man das Futur II (wird geschlafen haben). Hier steht das Futur I.
-- Lösung: eine Vermutung über jetzt
-- Erklärung: Futur I mit „wohl“ und „jetzt“: eine Vermutung über das Jetzt.
+  - ✓ Nein, „morgen“ zeigt auf später, „wohl“ nur auf Unsicherheit. – Die Zeitangabe bestimmt, worüber vermutet wird.
+  - ✗ Nein, der Satz spricht über etwas, das schon vorbei ist. – „morgen“ liegt nicht in der Vergangenheit.
+  - ✗ Ja, „wohl“ bedeutet beim Futur immer jetzt. – „wohl“ zeigt Unsicherheit, aber nicht den Zeitpunkt.
+- Lösung: Nein, „morgen“ zeigt auf später, „wohl“ nur auf Unsicherheit.
+- Erklärung: Signalwort und Zeitangabe sagen Verschiedenes.
 - Link: [../?via=tutor#zukunft-oder-vermutung](../?via=tutor#zukunft-oder-vermutung)
 
 ### Aufgabe plan-und-vermutung
 
-- Aufgabe: Schreib zwei Sätze über morgen: was du vorhast, im Futur I, mit einer Zeitangabe wie „morgen“ oder „bald“. Schreib dann einen Satz mit „gerade“ oder „jetzt“ und „wohl“, der etwas vermutet, zum Beispiel über ein Tier oder einen Menschen, den du gerade nicht siehst.
+- Aufgabe: Deine Nachbarin Frau Kaya ist bis Sonntag verreist. Du fütterst ihre Katze Miro. Am Freitagabend schreibt sie: „Wo steckt Miro gerade? Hat Miro gefressen? Was machst du morgen? Was ist erledigt, wenn ich Sonntag komme?“ Antworte ihr mit vier Sätzen, einer zu jeder Frage, jeder mit „werden“. Nimm dafür deine Notizen.
+- Material:
+  - Notizen, Freitagabend: Napf leer. Miro nicht zu sehen. Unter dem Sofa schnurrt etwas. Katzenklo noch nicht sauber, das mache ich vor Sonntag. Morgen fülle ich Futter nach.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Sätze über morgen haben „werden“ an zweiter Stelle und den Infinitiv am Ende. Quelle: [/futur/futur-eins/#regel](../../../futur/futur-eins/#regel)
-  - P2 (Inhalt) Die Sätze über morgen haben eine Zeitangabe der Zukunft (morgen, bald …). Quelle: [/futur/vermutung/#regel](../../../futur/vermutung/#regel)
-  - P3 (Inhalt) Die Vermutung hat „wohl“ und spricht über jetzt, mit „jetzt“ oder „gerade“. Quelle: [/futur/vermutung/#regel](../../../futur/vermutung/#regel)
-  - P4 (Inhalt) „werden“ passt zur Person (ich werde, du wirst, er wird). Quelle: [/futur/wiederholung/#selbstcheck](../../../futur/wiederholung/#selbstcheck)
-- Musterantwort: Morgen werde ich mit meinem Bruder Fußball spielen. Danach werden wir Pizza essen. Gerade wird mein Hund wohl auf dem Sofa schlafen.
+  - P1 (Inhalt) Über jetzt vermutest du im Futur I mit „wohl“, weil man Miro nicht sieht: „Miro wird wohl unter dem Sofa liegen.“ Quelle: [/futur/vermutung/#regel](../../../futur/vermutung/#regel)
+  - P2 (Inhalt) Über das, was schon passiert ist, vermutest du im Futur II mit „wohl“: „Miro wird wohl gefressen haben“, denn der Napf ist leer. Quelle: [/futur/vermutung/#regel](../../../futur/vermutung/#regel)
+  - P3 (Inhalt) Was du morgen tust, ist ein Plan: „Morgen werde ich Futter nachfüllen.“ Quelle: [/futur/futur-eins/#regel](../../../futur/futur-eins/#regel)
+  - P4 (Inhalt) Was am Sonntag fertig ist, steht im Futur II: „Bis Sonntag werde ich das Katzenklo sauber gemacht haben.“ Quelle: [/futur/futur-zwei/#regel](../../../futur/futur-zwei/#regel)
+- Musterantwort: Miro wird wohl gerade unter dem Sofa liegen, ich höre Schnurren. Miro wird wohl schon gefressen haben, denn der Napf ist leer. Morgen werde ich Futter nachfüllen. Bis Sonntag werde ich das Katzenklo sauber gemacht haben.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#plan-und-vermutung](../?via=tutor#plan-und-vermutung)
