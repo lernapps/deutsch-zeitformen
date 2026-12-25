@@ -172,12 +172,12 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Code fertig; Recherche und Plan bestätigt, PR #8 offen. Lern-, Fach- und Fable-Prüfung, danach Nachprüfung der geänderten Seiten.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+0 (Checkpoints beantwortet der Orchestrator: ein Ja, ein Hinweis zu Checkpoints).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+Komponentenfunde nur gemeldet, nicht behoben (Auftrag). Branch `ueberarbeitung` statt `increment/…` (Auftrag). Kein Musterseiten-Zwischenstopp (Orchestrator).
