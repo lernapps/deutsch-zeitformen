@@ -65,9 +65,9 @@ Tildas kleiner Bruder erzählt (ausgedacht): „Gestern **spielte** ich im Hof, 
 
 Der Bruder hat eine Regel gelernt, die oft stimmt: „-te“ anhängen, und die Sache ist vorbei. So machen es
 die **schwachen Verben**, und der Vokal bleibt gleich: spielen, spielte; kochen, kochte; nach t heißt es
-„-ete“: warten, wartete. „singen“ gehört aber zu den **starken Verben**. Sie ändern den Vokal im Stamm und
+„-ete“: warten, wartete. „singen“ gehört aber zu den **starken Verben**. Sie ändern den Vokal im Stamm, dem Teil ohne Endung, und
 hängen kein „-te“ an: singen, sang; laufen, lief; fliegen, flog. Welches Verb welchen Weg geht, hörst du
-mit dem Satzpaar „Heute singt sie, gestern sang sie“. Ein paar Verben machen beides, zum Beispiel bringen,
+mit dem Satzpaar „Heute singt sie, gestern sang sie“. Ein paar Verben machen beides, man nennt sie gemischt, zum Beispiel bringen,
 brachte; denken, dachte; rennen, rannte. Die Form für „vorbei“, um die es hier geht, heißt **Präteritum**.
 
 **Merke: Probier „heute …, gestern …“ aus, bevor du „-te“ anhängst.**
@@ -188,7 +188,7 @@ Jetzt kannst du sagen, was du getan hast. Auf der nächsten Seite kommt die Form
 - Tipp der App: „Sprich: Heute … er, gestern … er.“
 - Typische Fehler und was die App sagt:
   - F1: „So bildet ein schwaches Verb das Präteritum, mit „-te“. Ein starkes Verb ändert den Vokal.“
-  - F2: „Das ist Präsens: heute er … Gesucht ist die Form nach „gestern“.“
+  - F2: „Das ist die Form für heute. Gesucht ist die Form nach „gestern“.“
 - Link zu Nummer n: `../?praeteritum-waehlen=n&via=tutor#praeteritum-waehlen`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -268,12 +268,12 @@ Nr. | v.inf | Zur Wahl | Lösung | F1 | F2
 - Aufgabe: In einem Ferientagebuch (ausgedacht) stehen diese Sätze. Welche muss man ändern?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wir flogte nach Rom. – „fliegen“ ist stark: flog. Außerdem heißt es bei „wir“: wir flogen.
-  - ✗ Oma kochte eine Suppe. – „kochen“ ist schwach: Vokal bleibt, „-te“ kommt dazu.
-  - ✓ Ich schwimmte im See. – „schwimmen“ ist stark: Der Vokal ändert sich, ohne „-te“. Heute schwimme ich, gestern schwamm ich.
+  - ✓ Er rufte mich an. – „rufen“ ist stark: rief.
+  - ✗ Sie brachte Kuchen mit. – „brachte“ ist richtig, „bringen“ macht beides.
+  - ✓ Oma laufte zum Bus. – „laufen“ ist stark: lief.
   - ✗ Am Abend lachten alle. – „lachen“ ist schwach: lachte, lachten.
-- Lösung: Wir flogte nach Rom.; Ich schwimmte im See.
-- Erklärung: Ändern musst du die Formen, in denen ein starkes Verb wie ein schwaches behandelt wurde.
+- Lösung: Er rufte mich an.; Oma laufte zum Bus.
+- Erklärung: Ändern musst du die starken Verben, die wie schwache gebildet sind.
 - Link: [../?via=tutor#welche-stark](../?via=tutor#welche-stark)
 
 ### Aufgabe praeteritum-schreiben

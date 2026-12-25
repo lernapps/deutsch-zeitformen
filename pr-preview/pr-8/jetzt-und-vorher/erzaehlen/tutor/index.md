@@ -259,7 +259,7 @@ Du kannst jetzt erzählen. Im nächsten Kapitel kommt die Form, mit der man im G
 - Aufgabe: In einem Bericht über den Wandertag im Präteritum: Welche Sätze dürfen so stehen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Dann läuft die Klasse zum See. – Der Erzähler springt ins Präsens: liefen oder lief.
+  - ✗ Dann läuft die Klasse zum See. – Der Erzähler springt ins Präsens: lief.
   - ✓ Frau Weber rief: „Bleibt zusammen!“ – „rief“ ist Präteritum, die Rede steht so, wie sie gesagt wurde.
   - ✓ Der See liegt südlich von unserer Stadt. – Das gilt auch heute noch, deshalb bleibt „liegt“.
   - ✗ Mia findet eine Feder. – Das ist am Wandertag einmal passiert: fand.

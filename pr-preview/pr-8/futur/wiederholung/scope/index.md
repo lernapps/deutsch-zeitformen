@@ -2,7 +2,7 @@
 
 Wiederholung vor dem Futur: das Verb „werden“ im Präsens konjugieren. Es ist unregelmäßig: ich werde, du wirst,
 er/sie/es wird, wir werden, ihr werdet, sie werden. Bei „du“ und „er, sie, es“ wechselt der Vokal zu i, und die
-Formen sind verkürzt (wirst, wird). Typische Fehler sind „du werdest“, eine Form, die es im Präsens nicht gibt, und
+Formen sind verkürzt (wirst, wird). Typische Fehler sind „du werdest“, eine Form, die hier nicht passt, und
 „du wird“, weil „wird“ zu „er, sie, es“ gehört. Beispiel aus der Übung: „Morgen wirst du zwölf.“ Mit diesen Formen
 von „werden“ wird auf den folgenden Seiten das Futur I und das Futur II gebildet.
 

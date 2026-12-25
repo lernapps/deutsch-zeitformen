@@ -62,9 +62,10 @@ alle Sätze zusammenpassen, sonst versteht niemand, was wann war.
 
 ### Bleib in der Zeitform, außer mit Grund
 
-Eine Geschichte im Präteritum bleibt im Präteritum. Dafür gibt es zwei Gründe, abzuweichen. Was **vorher**
-war, rückt einen Platz nach links ins **Plusquamperfekt**: „Gestern fand Lena einen Schlüssel. Jemand hatte ihn
-vorher verloren.“ Was **jetzt noch gilt**, steht im **Präsens**: „Die Schule hat heute noch dasselbe Tor.“ So prüfst du einen Text: Such in jedem Satz das Verb und frag, ob es Präteritum ist. Wenn nicht,
+Eine Geschichte im Präteritum bleibt im Präteritum. Dafür gibt es drei Gründe, abzuweichen. Was **vorher** war, rückt einen Platz nach links ins
+**Plusquamperfekt**: „Gestern fand Lena einen Schlüssel. Jemand hatte ihn vorher verloren.“ Was **jetzt noch gilt**,
+steht im **Präsens**: „Die Schule hat heute noch dasselbe Tor.“ Und **wörtliche Rede** bleibt, wie sie gesagt wurde:
+Ali rief: „Ich sehe ihn!“ So prüfst du einen Text: Such in jedem Satz das Verb und frag, ob es Präteritum ist. Wenn nicht,
 brauchst du einen dieser Gründe.
 
 **Merke: Ein Wechsel der Zeitform braucht einen Grund.**
@@ -87,14 +88,14 @@ Du kennst alle sechs Zeitformen, ihre Plätze und wie sie zusammenpassen. Leg de
 
 ### Aufgabe welcher-satz
 
-- Aufgabe: Welchen Satz würdest du ändern?
+- Aufgabe: Lies: „Gestern fand Lena den Schlüssel. Jemand verlor ihn vorher. Er glänzt noch heute.“ Welches Verb muss sich ändern?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er springt ins Wasser. – „springt“ ist Präsens, die Geschichte steht im Präteritum: sprang.
-  - ✗ Dort traf sie Jonas. – „traf“ passt zu den anderen: Präteritum.
-  - ✗ Lena lachte. – „lachte“ ist Präteritum wie der Rest.
-- Lösung: Er springt ins Wasser.
-- Erklärung: Alle Sätze müssen dieselbe Zeitform zeigen, außer es gibt einen Grund.
+  - ✓ „verlor“ wird zu „hatte verloren“. – Das Verlieren war vor dem Finden: ein Platz weiter links.
+  - ✗ „glänzt“ wird zu „glänzte“. – „noch heute“ zeigt: Das gilt jetzt, also bleibt das Präsens.
+  - ✗ „fand“ wird zu „hat gefunden“. – „fand“ passt zur Geschichte im Präteritum.
+- Lösung: „verlor“ wird zu „hatte verloren“.
+- Erklärung: Nur ein Verb steht am falschen Platz.
 - Link: [../?via=tutor#welcher-satz](../?via=tutor#welcher-satz)
 
 ### Aufgabe geschichte-pruefen
@@ -269,17 +270,16 @@ Du kennst alle sechs Zeitformen, ihre Plätze und wie sie zusammenpassen. Leg de
   - Nr. 59: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Letzten Sommer hüpfte der freche Pinguin. Später kocht die Oma die Suppe. Vorher hatte die Tomate den Pinguin gesehen. Dann fängt das Krokodil das Kissen. Später malte das Baby einen Schrank. → Lösung: Satz 2: statt „kocht“ richtig „kochte“. Satz 4: statt „fängt“ richtig „fing“.
   - Nr. 60: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Vorgestern isst der Hamster eine Suppe. Der Hamster kletterte. Die Lehrerin goss einen Kaktus. Dann spielt der Freund. Vorher hatte die Nachbarin ein Ei gekocht. → Lösung: Satz 1: statt „isst“ richtig „aß“. Satz 4: statt „spielt“ richtig „spielte“.
   - Nr. 61: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Vorgestern baute die Lehrerin das Bett. Danach holt der Onkel ein Bild. Danach schläft der Hund. Dann kam die Maus. Vorher hatte der Nachbar eine Banane getragen. → Lösung: Satz 2: statt „holt“ richtig „holte“. Satz 3: statt „schläft“ richtig „schlief“.
-  - Nr. 62: Die Geschichte steht im Präteritum. Ein oder zwei Verben passen nicht dazu. Tipp sie an und schreib die richtige Form. Letzte Woche läuft die Freundin. Danach rief die Banane den Löwen. Die schnelle Nachbarin repariert ein Kissen. Vorher hatte der Freund das Bild gewaschen. Danach aß der Opa einen Apfel. → Lösung: Satz 1: statt „läuft“ richtig „lief“. Satz 3: statt „repariert“ richtig „reparierte“.
-- Hier stehen die Nummern 1 bis 62 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 61 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe geschichte-rueckblick
 
-- Aufgabe: Herr Öz, der Hausmeister, fragt schriftlich, wie euer Ball aufs Dach kam. Du hast nur diese Notizen, sie sind durcheinander und im Präsens. Schreib ihm den Bericht in vier bis fünf Sätzen. Bring das Geschehen in die richtige Reihenfolge und entscheide bei jedem Satz, welche Zeitform passt.
+- Aufgabe: Herr Öz, der Hausmeister, fragt schriftlich, wie euer Ball aufs Dach kam. Du hast nur diese Notizen, sie sind durcheinander und im Präsens. Schreib ihm den Bericht in vier bis fünf Sätzen und beginne mit „Nachdem …“, damit man sieht, was zuerst war. Bring das Geschehen in die richtige Reihenfolge und entscheide bei jedem Satz, welche Zeitform passt.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Das Aufpumpen war vor dem Spiel: „Nachdem wir den Ball aufgepumpt hatten, spielten wir.“ Quelle: [/zeitverhaeltnisse/zeitformen-paare/#regel](../../../zeitverhaeltnisse/zeitformen-paare/#regel)
+  - P1 (Inhalt) Die Reihenfolge stimmt: zuerst das Aufpumpen („Nachdem wir den Ball aufgepumpt hatten, …“), dann das Spiel, erst danach Timos Schuss. Quelle: [/zeitverhaeltnisse/zeitformen-paare/#regel](../../../zeitverhaeltnisse/zeitformen-paare/#regel)
   - P2 (Inhalt) Spielen und Frau Bergs Sitzen geschehen gleichzeitig: beide im Präteritum, etwa mit „während“. Quelle: [/zeitverhaeltnisse/vorher-gleichzeitig/#regel](../../../zeitverhaeltnisse/vorher-gleichzeitig/#regel)
   - P3 (Inhalt) Timos Schuss passt ins Präteritum: „Timo schoss den Ball zu hoch.“ Quelle: [/zeitverhaeltnisse/durchhalten/#regel](../../../zeitverhaeltnisse/durchhalten/#regel)
   - P4 (Inhalt) „Der Ball liegt noch auf dem Dach.“ bleibt im Präsens, weil er jetzt noch dort liegt. Quelle: [/zeitverhaeltnisse/durchhalten/#regel](../../../zeitverhaeltnisse/durchhalten/#regel)

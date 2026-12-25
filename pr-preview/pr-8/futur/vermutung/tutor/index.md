@@ -183,7 +183,7 @@ Du kennst alle sechs Zeitformen. Im letzten Kapitel legst du zwei Geschehen auf 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Nächstes Jahr wird die Ente schwimmen lernen. – „nächstes Jahr“: Das spricht über später.
   - ✓ Der Opa wird wohl den Kuchen gegessen haben. – „wohl“ mit Futur II: eine Vermutung über etwas, das schon vorbei ist.
-  - ✗ Bis Montag wird der Opa den Kuchen gegessen haben. – „bis Montag“ setzt den Pfeil „dann“ in die Zukunft: Das ist echte Zukunft.
+  - ✗ Ich verspreche dir: Bis Montag werde ich den Kuchen gebacken haben. – Ein Versprechen, kein Raten: Das ist echte Zukunft.
   - ✓ Die Ente wird sicher schon zu Hause sein. – „sicher“ und „schon“: eine Vermutung über jetzt.
 - Lösung: Der Opa wird wohl den Kuchen gegessen haben.; Die Ente wird sicher schon zu Hause sein.
 - Erklärung: „wohl“ und „sicher“ zeigen oft eine Vermutung. Zeitangaben wie „nächstes Jahr“ oder „bis Montag“ zeigen echte Zukunft.
@@ -203,9 +203,9 @@ Du kennst alle sechs Zeitformen. Im letzten Kapitel legst du zwei Geschehen auf 
 
 ### Aufgabe plan-und-vermutung
 
-- Aufgabe: Deine Nachbarin Frau Kaya ist bis Sonntag verreist. Du fütterst ihre Katze Miro. Am Freitagabend schreibt sie: „Wo steckt Miro gerade? Hat Miro gefressen? Was machst du morgen? Was ist erledigt, wenn ich Sonntag komme?“ Antworte ihr mit vier Sätzen, einer zu jeder Frage. Nimm dafür deine Notizen.
+- Aufgabe: Deine Nachbarin Frau Kaya ist bis Sonntag verreist. Du fütterst ihre Katze Miro. Am Freitagabend schreibt sie: „Wo steckt Miro gerade? Hat Miro gefressen? Was machst du morgen? Was ist erledigt, wenn ich Sonntag komme?“ Antworte ihr mit vier Sätzen, einer zu jeder Frage, jeder mit „werden“. Nimm dafür deine Notizen.
 - Material:
-
+  - Notizen, Freitagabend: Napf leer. Miro nicht zu sehen. Unter dem Sofa schnurrt etwas. Katzenklo noch nicht sauber, das mache ich vor Sonntag. Morgen fülle ich Futter nach.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Über jetzt vermutest du im Futur I mit „wohl“, weil man Miro nicht sieht: „Miro wird wohl unter dem Sofa liegen.“ Quelle: [/futur/vermutung/#regel](../../../futur/vermutung/#regel)

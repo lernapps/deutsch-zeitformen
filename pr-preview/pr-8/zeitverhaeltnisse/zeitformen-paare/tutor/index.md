@@ -60,7 +60,7 @@ nicht, ob du erst geputzt oder erst gefrühstückt hast.
 
 ### Einen Platz weiter links
 
-Warum klingt nur der dritte Satz gut? Weil das Essen vor dem Putzen war und auf dem Strahl **einen Platz
+Warum klingt nur „Nachdem ich gegessen hatte, …“ gut? Weil das Essen vor dem Putzen war und auf dem Strahl **einen Platz
 weiter links** steht. Erzählt der Hauptsatz im **Präteritum**, steht das Frühere im **Plusquamperfekt**.
 Steht der Hauptsatz im **Präsens**, steht es im **Perfekt**: „Nachdem ich gegessen habe, putze ich die
 Zähne.“ Läuft beides **gleichzeitig** (während, als) oder heißt es **bevor**, stehen beide Teile in

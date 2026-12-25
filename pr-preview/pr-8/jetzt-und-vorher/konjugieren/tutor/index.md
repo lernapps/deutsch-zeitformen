@@ -257,7 +257,7 @@ Du kannst beide Zeitformen in allen Personen bilden. Auf der nächsten Seite kan
 - Aufgabe: Tom schreibt: „Du fandst den Schlüssel und sangest vor Freude.“ Welche Form muss er ändern?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „fandst“ muss „fandest“ heißen, „sangest“ bleibt. – „fandst“ und „fandest“ gehen beide. Nach „ng“ steht aber kein „e“.
+  - ✗ „fandst“ muss „fandest“ heißen, „sangest“ bleibt. – „fandst“ und „fandest“ gehen beide. Nach „ng“ sagt man heute aber „sangst“.
   - ✓ „sangest“ muss „sangst“ heißen, „fandst“ bleibt. – Ein „e“ steht nach d, t oder Zischlauten, nicht nach „ng“. „fandst“ ist erlaubt.
   - ✗ Beide Formen sind falsch. – Nur eine ist falsch. Schau, auf welchem Laut der Stamm endet.
 - Lösung: „sangest“ muss „sangst“ heißen, „fandst“ bleibt.

@@ -64,7 +64,7 @@ Infinitiv, Präteritum und Partizip II zusammen heißen **Stammformen**, weil ma
 bildet. Bei schwachen Verben ist die Reihe immer gleich gebaut: spielen, spielte, gespielt. Bei starken
 Verben wie „trinken“ musst du sie kennen. Gemischte Verben ändern den Stamm und hängen trotzdem „-te“ oder
 „-t“ an: bringen, brachte, gebracht; denken, dachte, gedacht; rennen, rannte, gerannt; wissen, wusste,
-gewusst. Die Tabelle zeigt häufige Verben, die sich stärker ändern.
+gewusst. Die Tabelle zeigt vier häufige Verben mit Reihen, die man sich gut einprägen muss.
 
 **Merke: Starke und gemischte Verben lernst du als Reihe.**
 
@@ -99,7 +99,7 @@ Du kannst die Formen bilden. Im nächsten Kapitel bekommen sie einen Platz auf d
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „trinken“ ist stark: Der Vokal wechselt, und das Partizip II endet auf „-en“. – trinken, trank, getrunken.
-  - ✗ Nach „tr“ darf nie ein „-te“ stehen. – Auch „trennen“ beginnt mit „tr“ und heißt „trennte“.
+  - ✗ Bei starken Verben ändert sich nur das Präteritum, das Partizip II bleibt schwach. – Auch das Partizip II ändert sich: getrunken, nicht „getrinkt“.
   - ✗ „trinken“ gehört zu den gemischten Verben und endet deshalb auf „-te“. – Gemischte Verben hängen zwar „-te“ an, „trinken“ aber nicht: Es heißt „trank“.
 - Lösung: „trinken“ ist stark: Der Vokal wechselt, und das Partizip II endet auf „-en“.
 - Erklärung: Bei starken Verben gilt das Muster der schwachen nicht.

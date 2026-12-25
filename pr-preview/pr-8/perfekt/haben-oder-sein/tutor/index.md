@@ -62,14 +62,17 @@ Ela schreibt (ausgedacht): „Ich **bin** zum Park gelaufen. Dort **habe** ich e
 
 ### Zwei Fragen nach dem Hilfsverb
 
-Frag bei Elas Sätzen: **Kommt jemand von einem Ort an einen anderen?** Beim Laufen ja, also „ist gelaufen“.
-**Ändert sich ein Zustand?** Wach zu schlafend, also „ist eingeschlafen“; genauso „ist gewachsen“ und „ist
-verschwunden“. Außerdem nehmen „sein“, „bleiben“ und „werden“ das Hilfsverb „sein“: „ist geblieben“. Die
-meisten anderen Verben nehmen „haben“: „hat gegessen“, „hat gelacht“. Bei „liegen“, „sitzen“ und „stehen“
-sagen die einen „hat“, die anderen „ist“, je nachdem, wo man in Deutschland, Österreich oder der Schweiz
-lebt. Beides ist richtig, darum fragen die Übungen nicht danach.
+Frag bei Elas Sätzen: **Kommt jemand selbst an einen anderen Ort?** Beim Laufen ja, also „ist gelaufen“.
+**Ändert sich sein Zustand?** Wach zu schlafend, also „ist eingeschlafen“; genauso „ist gewachsen“ und „ist
+verschwunden“. Beides gilt nicht, wenn im Satz etwas steht, nach dem man „wen oder was?“ fragt, oder ein
+„sich“: „Ela **hat** die Tür geöffnet“, „Der Hund **hat** sich versteckt“. Außerdem nehmen „sein“, „bleiben“
+und „werden“ das Hilfsverb „sein“: „ist geblieben“. Die meisten anderen Verben nehmen „haben“: „hat
+gegessen“. Bei „liegen“, „sitzen“ und „stehen“ sagen die einen „hat“, die anderen „ist“, je nachdem, wo
+man in Deutschland, Österreich oder der Schweiz lebt. Beides ist richtig, darum fragen die Übungen nicht
+danach.
 
-**Merke: „sein“ bei neuem Ort oder neuem Zustand, sonst meist „haben“.**
+**Merke: „sein“, wenn jemand selbst den Ort oder Zustand wechselt und du nicht „wen oder was?“ fragen
+kannst, sonst meist „haben“.**
 
 ### Übung
 
@@ -185,14 +188,14 @@ Auf der nächsten Seite bekommt der Zeitstrahl einen zweiten Pfeil: für das, wa
 
 ### Aufgabe hat-gegangen
 
-- Aufgabe: Tim sagt: „Ich habe in die Schule gegangen.“ Was stimmt?
+- Aufgabe: Lisa schreibt: „Papa ___ das Auto in die Garage gefahren.“ Und: „Papa ___ nach Köln gefahren.“ Was gehört in die Lücken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es ist richtig, weil „haben“ bei jedem Verb im Perfekt passt. – „haben“ passt nicht immer. Bei Bewegung von Ort zu Ort nimmt man „sein“.
-  - ✓ Es heißt „Ich bin in die Schule gegangen“, weil Tim den Ort wechselt. – Richtig. Gehen von einem Ort zum anderen bildet das Perfekt mit „sein“.
-  - ✗ Es heißt „Ich habe in die Schule gegeht“, weil „gehen“ schwach ist. – „gehen“ ist stark: Das Partizip II heißt „gegangen“. Und das Hilfsverb ist „sein“.
-- Lösung: Es heißt „Ich bin in die Schule gegangen“, weil Tim den Ort wechselt.
-- Erklärung: Bei „gehen“ wechselt man den Ort: Ich bin in die Schule gegangen.
+  - ✗ Zweimal „ist“, denn mit „fahren“ wechselt man immer den Ort. – Im ersten Satz fragst du „wen oder was?“: das Auto.
+  - ✓ Zuerst „hat“, dann „ist“, denn im ersten Satz steht „das Auto“. – „das Auto“ antwortet auf „wen oder was?“: „hat“. Im zweiten fährt Papa selbst woandershin: „ist“.
+  - ✗ Zweimal „hat“, denn „fahren“ braucht immer „haben“. – Wer selbst an einen anderen Ort fährt, sagt „ist gefahren“.
+- Lösung: Zuerst „hat“, dann „ist“, denn im ersten Satz steht „das Auto“.
+- Erklärung: Entscheidend ist der ganze Satz, nicht nur das Verb.
 - Link: [../?via=tutor#hat-gegangen](../?via=tutor#hat-gegangen)
 
 ### Aufgabe hilfsverb-satz

@@ -98,10 +98,10 @@ Jetzt kennst du alle Plätze auf dem Strahl. Auf der nächsten Seite spricht das
 
 ### Aufgabe futur-formen
 
-- Aufgabe: Zettel an Mama, geschrieben um drei Uhr: „Bis du um sechs kommst, werde ich aufgeräumt haben. Nach dem Essen werde ich Mathe üben.“ Ordne von früh nach spät.
+- Aufgabe: Zettel an Mama, geschrieben um drei Uhr: „Bis du um sechs kommst, werde ich aufgeräumt haben. Wenn du da bist, essen wir, und danach werde ich Mathe üben.“ Ordne von früh nach spät.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Der Zettel wird geschrieben., 2. Das Zimmer ist fertig aufgeräumt., 3. Mama kommt nach Hause., 4. Mathe wird geübt.
-- Erklärung: Das Aufräumen liegt vor dem Dann (sechs Uhr), das Üben erst nach Mamas Ankunft und dem Essen.
+- Erklärung: Aufräumen liegt vor dem Dann (sechs Uhr). Erst wenn Mama da ist, wird gegessen, danach geübt.
 - Link: [../?via=tutor#futur-formen](../?via=tutor#futur-formen)
 
 ### Aufgabe futur2-platz

@@ -56,7 +56,7 @@ Im letzten Kapitel stand alles, was vorbei ist, im Präteritum. Kommst du aber a
 
 ### Was hast du getan?
 
-„Ich **habe** in der Pause ein Tor **geschossen**.“
+Zwei Sätze aus einem Chat (ausgedacht):
 
 - Aufgabe `zwei-teile` (unten)
 
@@ -97,14 +97,14 @@ Auf der nächsten Seite klärst du die wichtigste Frage beim Perfekt: „haben�
 
 ### Aufgabe zwei-teile
 
-- Aufgabe: Welche Wörter brauchst du zusammen, um zu sagen, was du getan hast?
+- Aufgabe: „Ich habe einen Hund.“ und „Ich habe einen Hund gesehen.“ Wo ist „habe“ Teil einer Zeitform aus zwei Teilen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „habe“ reicht, „geschossen“ kann man weglassen. – „Ich habe in der Pause ein Tor.“ sagt nicht, was du gemacht hast.
-  - ✗ „geschossen“ reicht, „habe“ kann man weglassen. – „Ich in der Pause ein Tor geschossen.“ ist kein ganzer Satz.
-  - ✓ „habe“ und „geschossen“, nur zusammen. – Zusammen bilden sie die Verbform, obwohl sie weit auseinander stehen.
-- Lösung: „habe“ und „geschossen“, nur zusammen.
-- Erklärung: Die Verbform hat zwei Teile.
+  - ✗ Im ersten Satz, denn dort steht „habe“ ganz allein. – Allein heißt „habe“: Der Hund gehört mir. Es ist Präsens.
+  - ✓ Im zweiten Satz, denn „habe“ gehört zu „gesehen“. – Zusammen sagen „habe … gesehen“, was du getan hast.
+  - ✗ In beiden Sätzen, denn „habe“ steht in beiden. – Im ersten Satz fehlt ein zweiter Verbteil.
+- Lösung: Im zweiten Satz, denn „habe“ gehört zu „gesehen“.
+- Erklärung: Die Verbform hat zwei Teile: „habe“ und „gesehen“.
 - Link: [../?via=tutor#zwei-teile](../?via=tutor#zwei-teile)
 
 ### Aufgabe rahmen
