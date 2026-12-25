@@ -14,7 +14,7 @@ import {
   type Zeitform,
   zufall,
 } from "./Satzbaukasten.ts";
-import { hilfsverbe, duPraeteritumOffen, praeteritum } from "./SatzbaukastenZeitformen.ts";
+import { hilfsverbe, praeteritum } from "./SatzbaukastenZeitformen.ts";
 import { mische, type Text, text } from "./Wortarten.ts";
 
 export interface Props {
@@ -119,9 +119,7 @@ export function generate(seed: number, d: Props): Task {
   if (d.modus === "konjugieren") {
     const zfs = (d.zeitformen ?? ["praesens", "praeteritum"]) as Zeitform[];
     const frage = zfs[zfs.length - 1] ?? "praeteritum";
-    // Index 1 ist „du“.
     const luecken = mische([0, 1, 2, 3, 4, 5], seed)
-      .filter((i) => !(i === 1 && frage === "praeteritum" && duPraeteritumOffen(v)))
       .slice(0, 3)
       .sort((a, b) => a - b);
     const richtig: string[][] = [];
