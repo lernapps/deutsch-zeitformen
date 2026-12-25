@@ -61,14 +61,14 @@ blocks:
     blocks:
       - type: ordering
         id: futur-formen
-        text: "Zettel an Mama, geschrieben um drei Uhr: „Bis du um sechs kommst, werde ich aufgeräumt haben. Nach
-          dem Essen werde ich Mathe üben.“ Ordne von früh nach spät."
+        text: "Zettel an Mama, geschrieben um drei Uhr: „Bis du um sechs kommst, werde ich aufgeräumt haben. Wenn
+          du da bist, essen wir, und danach werde ich Mathe üben.“ Ordne von früh nach spät."
         items:
           - Der Zettel wird geschrieben.
           - Das Zimmer ist fertig aufgeräumt.
           - Mama kommt nach Hause.
           - Mathe wird geübt.
-        explanation: Das Aufräumen liegt vor dem Dann (sechs Uhr), das Üben erst nach Mamas Ankunft und dem Essen.
+        explanation: Aufräumen liegt vor dem Dann (sechs Uhr). Erst wenn Mama da ist, wird gegessen, danach geübt.
       - type: vue-component
         id: futur2-platz
         component: Zeitstrahl

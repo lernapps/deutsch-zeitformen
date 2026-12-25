@@ -168,7 +168,7 @@ blocks:
         options:
           - text: „fandst“ muss „fandest“ heißen, „sangest“ bleibt.
             correct: false
-            info: „fandst“ und „fandest“ gehen beide. Nach „ng“ steht aber kein „e“.
+            info: „fandst“ und „fandest“ gehen beide. Nach „ng“ sagt man heute aber „sangst“.
           - text: „sangest“ muss „sangst“ heißen, „fandst“ bleibt.
             correct: true
             info: Ein „e“ steht nach d, t oder Zischlauten, nicht nach „ng“. „fandst“ ist erlaubt.

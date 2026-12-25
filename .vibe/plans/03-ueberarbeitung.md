@@ -117,15 +117,15 @@ page, which a link. -->
 - [x] (skipped: Tooling 0.27.1 und Templates 0.45.6 sind die neuesten) Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
 - [x] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Kapitel verben: 3 Seiten, Wiederholung, offene Aufgabe (selbst)
-- [ ] Kapitel jetzt-und-vorher: 4 Seiten, offene Aufgabe (selbst)
-- [ ] Kapitel perfekt: 4 Seiten, offene Aufgabe (selbst)
-- [ ] Kapitel futur: 3 Seiten, Wiederholung, offene Aufgabe (selbst)
-- [ ] Kapitel zeitverhaeltnisse: 3 Seiten, offene Aufgabe (selbst)
+- [x] Kapitel verben: 3 Seiten, Wiederholung, offene Aufgabe (selbst)
+- [x] Kapitel jetzt-und-vorher: 4 Seiten, offene Aufgabe (selbst)
+- [x] Kapitel perfekt: 4 Seiten, offene Aufgabe (selbst)
+- [x] Kapitel futur: 3 Seiten, Wiederholung, offene Aufgabe (selbst)
+- [x] Kapitel zeitverhaeltnisse: 3 Seiten, offene Aufgabe (selbst)
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its

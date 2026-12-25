@@ -160,3 +160,7 @@ Komponenten in `src/components/` (Logik in `<Name>.ts`, Test in `<Name>.test.ts`
   bei 360 px nicht über den Rand ragen.
 - Nachtrag 7 (Überarbeitung 2026-12-25): Text, Tabelle, Kasten und Karte mit demselben Inhalt waren der
   Hauptmangel; eine offene Aufgabe ohne Material prüft nichts, was die Checkliste prüfen könnte.
+- Prüferfunde 2026-12-25: „haben/sein“ entscheidet der ganze Satz (mit „wen oder was?“ oder „sich“: „haben“; so auch
+  die Hueber-Grammatik zu transitiven und reflexiven Verben). Eine Checkliste darf keine Form verlangen, die der
+  Auftrag nicht nennt („werden“, „Nachdem …“), sonst lehnt sie richtige Antworten ab. Nach der meist üblichen Zeitform
+  fragen, nicht nach der „natürlichen“.

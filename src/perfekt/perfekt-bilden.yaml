@@ -23,21 +23,22 @@ blocks:
     blocks:
       - type: text
         text: |
-          „Ich **habe** in der Pause ein Tor **geschossen**.“
+          Zwei Sätze aus einem Chat (ausgedacht):
       - type: single-choice
         id: zwei-teile
-        text: Welche Wörter brauchst du zusammen, um zu sagen, was du getan hast?
+        text: „Ich habe einen Hund.“ und „Ich habe einen Hund gesehen.“ Wo ist „habe“ Teil einer Zeitform aus zwei
+          Teilen?
         options:
-          - text: „habe“ reicht, „geschossen“ kann man weglassen.
+          - text: Im ersten Satz, denn dort steht „habe“ ganz allein.
             correct: false
-            info: „Ich habe in der Pause ein Tor.“ sagt nicht, was du gemacht hast.
-          - text: „geschossen“ reicht, „habe“ kann man weglassen.
-            correct: false
-            info: „Ich in der Pause ein Tor geschossen.“ ist kein ganzer Satz.
-          - text: „habe“ und „geschossen“, nur zusammen.
+            info: "Allein heißt „habe“: Der Hund gehört mir. Es ist Präsens."
+          - text: Im zweiten Satz, denn „habe“ gehört zu „gesehen“.
             correct: true
-            info: Zusammen bilden sie die Verbform, obwohl sie weit auseinander stehen.
-        explanation: Die Verbform hat zwei Teile.
+            info: Zusammen sagen „habe … gesehen“, was du getan hast.
+          - text: In beiden Sätzen, denn „habe“ steht in beiden.
+            correct: false
+            info: Im ersten Satz fehlt ein zweiter Verbteil.
+        explanation: "Die Verbform hat zwei Teile: „habe“ und „gesehen“."
   - type: section
     id: regel
     title: Die zwei Teile des Perfekts

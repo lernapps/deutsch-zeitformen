@@ -47,9 +47,9 @@ blocks:
         text: |
           Der Bruder hat eine Regel gelernt, die oft stimmt: „-te“ anhängen, und die Sache ist vorbei. So machen es
           die **schwachen Verben**, und der Vokal bleibt gleich: spielen, spielte; kochen, kochte; nach t heißt es
-          „-ete“: warten, wartete. „singen“ gehört aber zu den **starken Verben**. Sie ändern den Vokal im Stamm und
+          „-ete“: warten, wartete. „singen“ gehört aber zu den **starken Verben**. Sie ändern den Vokal im Stamm, dem Teil ohne Endung, und
           hängen kein „-te“ an: singen, sang; laufen, lief; fliegen, flog. Welches Verb welchen Weg geht, hörst du
-          mit dem Satzpaar „Heute singt sie, gestern sang sie“. Ein paar Verben machen beides, zum Beispiel bringen,
+          mit dem Satzpaar „Heute singt sie, gestern sang sie“. Ein paar Verben machen beides, man nennt sie gemischt, zum Beispiel bringen,
           brachte; denken, dachte; rennen, rannte. Die Form für „vorbei“, um die es hier geht, heißt **Präteritum**.
 
           **Merke: Probier „heute …, gestern …“ aus, bevor du „-te“ anhängst.**
@@ -112,26 +112,25 @@ blocks:
           - value: v.praetSchwach
             message: So bildet ein schwaches Verb das Präteritum, mit „-te“. Ein starkes Verb ändert den Vokal.
           - value: v.praesens
-            message: "Das ist Präsens: heute er … Gesucht ist die Form nach „gestern“."
+            message: "Das ist die Form für heute. Gesucht ist die Form nach „gestern“."
         hint: "Sprich: Heute … er, gestern … er."
       - type: multiple-choice
         id: welche-stark
         text: In einem Ferientagebuch (ausgedacht) stehen diese Sätze. Welche muss man ändern?
         options:
-          - text: Wir flogte nach Rom.
+          - text: Er rufte mich an.
             correct: true
-            info: "„fliegen“ ist stark: flog. Außerdem heißt es bei „wir“: wir flogen."
-          - text: Oma kochte eine Suppe.
+            info: "„rufen“ ist stark: rief."
+          - text: Sie brachte Kuchen mit.
             correct: false
-            info: "„kochen“ ist schwach: Vokal bleibt, „-te“ kommt dazu."
-          - text: Ich schwimmte im See.
+            info: „brachte“ ist richtig, „bringen“ macht beides.
+          - text: Oma laufte zum Bus.
             correct: true
-            info: "„schwimmen“ ist stark: Der Vokal ändert sich, ohne „-te“. Heute schwimme ich, gestern schwamm
-              ich."
+            info: "„laufen“ ist stark: lief."
           - text: Am Abend lachten alle.
             correct: false
             info: "„lachen“ ist schwach: lachte, lachten."
-        explanation: Ändern musst du die Formen, in denen ein starkes Verb wie ein schwaches behandelt wurde.
+        explanation: Ändern musst du die starken Verben, die wie schwache gebildet sind.
       - type: vue-component
         id: praeteritum-schreiben
         component: Verbtabelle

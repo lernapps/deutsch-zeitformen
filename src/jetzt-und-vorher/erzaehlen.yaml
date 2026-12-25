@@ -148,7 +148,7 @@ blocks:
         options:
           - text: Dann läuft die Klasse zum See.
             correct: false
-            info: "Der Erzähler springt ins Präsens: liefen oder lief."
+            info: "Der Erzähler springt ins Präsens: lief."
           - text: "Frau Weber rief: „Bleibt zusammen!“"
             correct: true
             info: „rief“ ist Präteritum, die Rede steht so, wie sie gesagt wurde.
