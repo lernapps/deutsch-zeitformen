@@ -143,8 +143,10 @@ const reihe = computed(() => [...spalten.value.filter((p) => offen(p)), ...(band
 function platzLabel(p: string): string {
   const teile = [t(`platz.${p}`)];
   if (p === "jetzt") teile.push(t("pfeil.hier.jetzt"));
-  if (p === dannSpalte.value)
-    teile.push(t("pfeil.hier.dann") + (task.value.dannName ? ` (${task.value.dannName})` : ""));
+  // Der Pfeil „dann“ steht auf der Grenze zwischen dem Platz davor und seiner Spalte.
+  const i = dannSpalte.value ? spalten.value.indexOf(dannSpalte.value) : -1;
+  const grenze = p === dannSpalte.value ? "pfeil.nach.dann" : p === spalten.value[i - 1] ? "pfeil.vor.dann" : "";
+  if (grenze) teile.push(t(grenze) + (task.value.dannName ? ` (${task.value.dannName})` : ""));
   return teile.join(", ");
 }
 function melde(): void {
@@ -366,6 +368,9 @@ const tab = (liste: string[], x: string) =>
   display: block;
 }
 .zs-dannpfeil {
+  /* Auf die Grenze zwischen den Plätzen: „vor dem Dann“ endet hier. */
+  position: relative;
+  left: -50%;
   color: var(--page-muted);
 }
 .zs-pfeil {

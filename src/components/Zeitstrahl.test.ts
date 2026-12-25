@@ -158,6 +158,62 @@ test("Präteritum und Perfekt gelten beide vor dem Jetzt, außer die Aufgabe nen
   expect(check(geschichte, "perfekt")).toBe(false);
 });
 
+test("„du“ im Präteritum: nie gefragt für lesen und wachsen; bei waschen gilt nur „wuschst“", () => {
+  const props: Props = {
+    ...basis,
+    modus: "zeitform",
+    plaetze: ["vergangen"],
+    zeitformen: ["praeteritum"],
+    eingabe: "tippen",
+    plaene: ["zeit-akk", "zeit-ohne", "zeit-bewegung"],
+    textsorte: "geschichte",
+  };
+  let waschen = 0;
+  for (let seed = 1; seed <= 3000; seed++) {
+    const task = generate(seed, props);
+    const du = task.stuecke.some((s) => /^du$/i.test(s.text));
+    if (!du) continue;
+    expect(["lesen", "wachsen"], `#${seed}: ${satzText(task)}`).not.toContain(task.verb);
+    if (task.verb === "waschen") {
+      waschen++;
+      expect(check(task, "wuschst")).toBe(true);
+      expect(check(task, "wuscht")).toBe(false);
+    }
+  }
+  expect(waschen).toBeGreaterThan(0);
+});
+
+test("Pfeil „dann“: jede Aufgabe nennt genau, wo der Satz liegt", () => {
+  const vergangen: Props = {
+    ...basis,
+    modus: "platz",
+    plaetze: ["vorvergangen", "vergangen", "jetzt"],
+    bezug: "vergangen",
+    zeitformen: ["praesens", "praeteritum", "perfekt", "plusquamperfekt"],
+  };
+  const vermutung: Props = {
+    ...basis,
+    modus: "platz",
+    plaetze: ["vergangen", "jetzt", "vorzukunft", "zukunft"],
+    bezug: "zukunft",
+    zeitformen: ["futur1", "futur2"],
+    vermutung: true,
+  };
+  let vermutet = 0;
+  for (let seed = 1; seed <= 500; seed++) {
+    const a = generate(seed, vergangen);
+    expect(a.zeitform, `#${seed}`).not.toBe("perfekt");
+    if (a.platz === "vergangen") expect(a.angabe, `#${seed}: ${satzText(a)}`).toBe("da");
+    const b = generate(seed, vermutung);
+    if (b.platz === "vergangen" && b.zeitform === "futur2") {
+      vermutet++;
+      expect(satzText(b), `#${seed}`).toMatch(/gestern|vorgestern|letzte Woche|letzten Sommer/i);
+      expect(satzText(b), `#${seed}`).not.toContain(b.dannName);
+    }
+  }
+  expect(vermutet).toBeGreaterThan(0);
+});
+
 test("Tippen: Groß- und Kleinschreibung und Leerzeichen egal, Hilfsverb und Partizip zählen", () => {
   const props: Props = {
     ...basis,
