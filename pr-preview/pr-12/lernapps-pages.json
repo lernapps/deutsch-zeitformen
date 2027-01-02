@@ -1,0 +1,136 @@
+{
+  "format": 1,
+  "strand": "deutsch/sprache",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "verben/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/verb-konjugieren"
+    },
+    {
+      "path": "verben/praeteritum/",
+      "title": "Das Präteritum bilden",
+      "competencies": [
+        "starke-und-schwache-verben"
+      ]
+    },
+    {
+      "path": "verben/partizip/",
+      "title": "Das Partizip II bilden",
+      "competencies": [
+        "starke-und-schwache-verben"
+      ]
+    },
+    {
+      "path": "verben/stammformen/",
+      "title": "Die Stammformen",
+      "competencies": [
+        "starke-und-schwache-verben"
+      ]
+    },
+    {
+      "path": "jetzt-und-vorher/zeitstrahl/",
+      "title": "Der Zeitstrahl",
+      "competencies": [
+        "tempus-praesens-praeteritum"
+      ]
+    },
+    {
+      "path": "jetzt-und-vorher/konjugieren/",
+      "title": "Präsens und Präteritum konjugieren",
+      "competencies": [
+        "tempus-praesens-praeteritum"
+      ]
+    },
+    {
+      "path": "jetzt-und-vorher/gebrauch/",
+      "title": "Wofür man das Präsens braucht",
+      "competencies": [
+        "tempus-praesens-praeteritum"
+      ]
+    },
+    {
+      "path": "jetzt-und-vorher/erzaehlen/",
+      "title": "Im Präteritum erzählen",
+      "competencies": [
+        "tempus-praesens-praeteritum"
+      ]
+    },
+    {
+      "path": "perfekt/perfekt-bilden/",
+      "title": "Das Perfekt bilden",
+      "competencies": [
+        "tempus-perfekt-plusquamperfekt"
+      ]
+    },
+    {
+      "path": "perfekt/haben-oder-sein/",
+      "title": "Haben oder sein?",
+      "competencies": [
+        "tempus-perfekt-plusquamperfekt"
+      ]
+    },
+    {
+      "path": "perfekt/plusquamperfekt/",
+      "title": "Das Plusquamperfekt",
+      "competencies": [
+        "tempus-perfekt-plusquamperfekt"
+      ]
+    },
+    {
+      "path": "perfekt/gespraech-und-text/",
+      "title": "Erzählen im Gespräch und im Text",
+      "competencies": [
+        "tempus-perfekt-plusquamperfekt"
+      ]
+    },
+    {
+      "path": "futur/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/verb-konjugieren"
+    },
+    {
+      "path": "futur/futur-eins/",
+      "title": "Das Futur I",
+      "competencies": [
+        "tempus-futur"
+      ]
+    },
+    {
+      "path": "futur/futur-zwei/",
+      "title": "Das Futur II",
+      "competencies": [
+        "tempus-futur"
+      ]
+    },
+    {
+      "path": "futur/vermutung/",
+      "title": "Futur für eine Vermutung",
+      "competencies": [
+        "tempus-futur"
+      ]
+    },
+    {
+      "path": "zeitverhaeltnisse/vorher-gleichzeitig/",
+      "title": "Vorher, gleichzeitig, nachher",
+      "competencies": [
+        "zeitverhaeltnisse"
+      ]
+    },
+    {
+      "path": "zeitverhaeltnisse/zeitformen-paare/",
+      "title": "Passende Zeitformen für zwei Geschehen",
+      "competencies": [
+        "zeitverhaeltnisse"
+      ]
+    },
+    {
+      "path": "zeitverhaeltnisse/durchhalten/",
+      "title": "Eine Zeitform durchhalten",
+      "competencies": [
+        "zeitverhaeltnisse"
+      ]
+    }
+  ]
+}
